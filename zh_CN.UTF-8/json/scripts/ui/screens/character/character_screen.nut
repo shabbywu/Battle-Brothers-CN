@@ -19,8 +19,8 @@
     "ID": 293422916,
     "key": " get reparations for his time",
     "original": " get reparations for his time",
-    "translation": "根据服役时间获得了补偿而感到高兴",
-    "stage": 5,
+    "translation": "根据服役天数拿到了一笔安家费而高兴",
+    "stage": 1,
     "context": "other.improveMood(this.Const.MoodChange.SlaveCompensated, 'Glad to see ' + bro.getName() + ' get reparations for his time')"
   },
   {
