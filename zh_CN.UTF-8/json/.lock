@@ -58964,15 +58964,15 @@
         "total": 29,
         "translated": 28,
         "disputed": 0,
-        "checked": 28,
-        "reviewed": 28,
+        "checked": 27,
+        "reviewed": 27,
         "hidden": 1,
         "locked": 0,
         "createdAt": "2023-05-13T14:33:04.223Z",
         "updatedAt": "2023-06-26T05:49:52.681Z",
-        "modifiedAt": "2025-11-15T04:32:02Z",
+        "modifiedAt": "2026-12-10T08:37:21.32Z",
         "hash": "55b22f8a52f9a4597504c9c431bf2461",
-        "sha256": "2312ebecfa26ab3a82ee0db8b560a17c66161133ffede0a499faa6c12498e3cf"
+        "sha256": "b004005c4e2c2a0fcfef9233ad2feee0d99a515d8c717ea676b16f410301b0cd"
     },
     "scripts/ui/screens/menu/main_menu_screen.json": {
         "id": 920529,
