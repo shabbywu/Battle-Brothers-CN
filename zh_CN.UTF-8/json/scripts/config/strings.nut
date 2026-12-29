@@ -6243,7 +6243,7 @@
     "ID": 293406416,
     "key": "Brush",
     "original": "Brush",
-    "translation": "刷子",
+    "translation": "灌木",
     "stage": 1,
     "context": "Brush = 'Brush'"
   },

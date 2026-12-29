@@ -17322,9 +17322,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:44.396Z",
         "updatedAt": "2026-06-25T17:01:02.606Z",
-        "modifiedAt": "2026-07-13T09:54:48.295Z",
+        "modifiedAt": "2026-12-28T09:18:09.218Z",
         "hash": "2391631015230a785fca4d6c8a3efbc8",
-        "sha256": "4c9af26490720449a3ed4ffddfde02948daeb9906eb5ac10e4bb63f6ea897ad8"
+        "sha256": "8156efeb83625795f17fa94bf83cd313fbab6c1b953687d94e5751b5a4601df6"
     },
     "scripts/config/tactical.json": {
         "id": 918421,
@@ -21426,9 +21426,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:12.797Z",
         "updatedAt": "2023-06-26T05:47:10.498Z",
-        "modifiedAt": "2024-07-23T03:08:37Z",
+        "modifiedAt": "2026-12-29T03:16:46.52Z",
         "hash": "27507838702bc43aafae8eafdb3d75a0",
-        "sha256": "df64be1148732e54e6e91ab46e538dec1e90ad033bb064fec5aa8470b2ced3e6"
+        "sha256": "6c05617c7d8100620fff7bad41be2fc0d1949eba494dff5d949fe334618a57d5"
     },
     "scripts/entity/world/locations/abandoned_fortress_location.json": {
         "id": 918630,
@@ -49850,9 +49850,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:29:28.101Z",
         "updatedAt": "2023-06-26T05:49:17.695Z",
-        "modifiedAt": "2024-09-22T08:47:46Z",
+        "modifiedAt": "2026-12-29T02:28:06.5Z",
         "hash": "e7b625a3f84e7c3997093a1266a225da",
-        "sha256": "61d85e3931c3d370bee0c79aab9fb90f0e6a71cd1f219bceb961ec204c35cf08"
+        "sha256": "feac80d3e8ac538ca26aab931b08674d1b4ebaea1d80328183d0088ef47d0168"
     },
     "scripts/skills/actives/merge_golem_skill.json": {
         "id": 920059,
