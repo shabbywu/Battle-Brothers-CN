@@ -19,7 +19,7 @@
     "ID": 629143817,
     "key": ": Engaging to melee range with ",
     "original": ": Engaging to melee range with ",
-    "translation": "：接近目标进行近战",
+    "translation": "：接近至近战距离，目标为",
     "stage": 1,
     "context": "\"* \" + _entity.getName() + \": Engaging to melee range with \" + this.m.TargetActor.getName() + \" (\" + this.m.TargetActor.getTile().IsVisibleForEntity ? \"visible\" : \"not visible\" + \"), accepted_distance=\" + this.m.TargetDistance + \", value=\" + this.queryTargetValue(_entity, this.m.TargetActor)"
   },

@@ -35,7 +35,7 @@
     "ID": 293403672,
     "key": "\"As you are indeed men in pursuit of power, always listen to the weak...for the weak know the strong better than you do, and in turn they shall know you better than you know yourself.\" - Young Anselm",
     "original": "\"As you are indeed men in pursuit of power, always listen to the weak...for the weak know the strong better than you do, and in turn they shall know you better than you know yourself.\" - Young Anselm",
-    "translation": "“既然你们是追求力量，就要时刻倾听弱者的声音……因为弱者比你更了解强者，而他们也会比你更了解你自己。”——年轻的安瑟姆",
+    "translation": "“既然你们追求力量，就要时刻倾听弱者的声音……因为弱者比你更了解强者，而他们也会比你更了解你自己。”——小安瑟姆",
     "stage": 1,
     "context": "this.m.TooltipText = '\"As you are indeed men in pursuit of power, always listen to the weak...for the weak know the strong better than you do, and in turn they shall know you better than you know yourself.\" - Young Anselm'"
   },
@@ -75,7 +75,7 @@
     "ID": 293403677,
     "key": "[img]gfx/ui/events/event_180.png[/img]Any weak man can kneel, but to do so from a position of strength is true humility. While the %companyname% could have sought to wield its fame to make new fortunes, it instead stood aside, dedicating portions of its w",
     "original": "[img]gfx/ui/events/event_180.png[/img]Any weak man can kneel, but to do so from a position of strength is true humility. While the %companyname% could have sought to wield its fame to make new fortunes, it instead stood aside, dedicating portions of its wealth to the needy and back to the communities who were offering these contracts in the first place. Many of the men have learned well from this experience and there is some hope that the methods deployed will be of use going forward, whether in this life or the next.\n\nThe %companyname% are ready to take on their next challenge.",
-    "translation": "[img]gfx/ui/events/event_180.png[/img]任何软弱的人都可以跪下，但在强大的位置上做到这一点才是真正的谦卑。虽然%companyname%可以利用它的声誉来赚取新的财富，但它选择了退让，将其财富的一部分奉献给有需要的人，回馈社区，这些社区在第一时间提供了这些合同。很多人从这个经历中学到了很多，或许这些方法在今后的生活或来世都会有所用处。%companyname%已经准备好迎接下一个挑战了。",
+    "translation": "[img]gfx/ui/events/event_180.png[/img]任何软弱的人都可以跪下，但身为强者却肯屈膝才是真正的谦卑。虽然%companyname%可以利用它的声誉来赚取新的财富，但它选择了退让，将其财富的一部分奉献给有需要的人，回馈当初委托他们的乡亲们。很多人从这个经历中学到了很多，或许这些方法在今后的生活或来世都会有所用处。\n\n%companyname%已经准备好迎接下一个挑战了。",
     "stage": 1,
     "context": "this.m.SuccessText = '[img]gfx/ui/events/event_180.png[/img]Any weak man can kneel, but to do so from a position of strength is true humility. While the %companyname% could have sought to wield its fame to make new fortunes, it instead stood aside, dedicating portions of its wealth to the needy and back to the communities who were offering these contracts in the first place. Many of the men have learned well from this experience and there is some hope that the methods deployed will be of use going forward, whether in this life or the next.\n\nThe %companyname% are ready to take on their next challenge.'"
   }

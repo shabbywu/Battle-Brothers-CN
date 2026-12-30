@@ -19,7 +19,7 @@
     "ID": 629143827,
     "key": ": Engaging into firing range over ",
     "original": ": Engaging into firing range over ",
-    "translation": "：移动以进入射击范围",
+    "translation": "：进入射程所需的移动距离为",
     "stage": 1,
     "context": "\"* \" + _entity.getName() + \": Engaging into firing range over \" + movement.Tiles + \" tiles\""
   },

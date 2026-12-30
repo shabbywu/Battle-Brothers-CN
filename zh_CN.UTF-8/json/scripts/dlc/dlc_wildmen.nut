@@ -11,7 +11,7 @@
     "ID": 293410216,
     "key": "Barbarians look forward to meeting their ancestors in the afterlife.",
     "original": "Barbarians look forward to meeting their ancestors in the afterlife.",
-    "translation": "蛮族人期望在来世与他们的祖先相遇。",
+    "translation": "野蛮人期望在来世与他们的祖先相遇。",
     "stage": 1,
     "context": "'Barbarians look forward to meeting their ancestors in the afterlife.'"
   },
@@ -75,7 +75,7 @@
     "ID": 293410224,
     "key": "Barbarians often overwhelm their opponents at the start of battle, but quickly become fatigued.",
     "original": "Barbarians often overwhelm their opponents at the start of battle, but quickly become fatigued.",
-    "translation": "蛮族常常在战斗开始时压倒对手，但很快就会疲惫不堪。",
+    "translation": "野蛮人常常在战斗开始时压倒对手，但很快就会疲惫不堪。",
     "stage": 1,
     "context": "'Barbarians often overwhelm their opponents at the start of battle, but quickly become fatigued.'"
   },

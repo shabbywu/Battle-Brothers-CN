@@ -59,7 +59,7 @@
     "ID": 293406980,
     "key": "Road Brush undefined (",
     "original": "Road Brush undefined (",
-    "translation": "未定义道路笔刷（",
+    "translation": "未定义道路笔刷 (",
     "stage": 1,
     "context": "this.logWarning('Road Brush undefined (' + _d + ')!')"
   },

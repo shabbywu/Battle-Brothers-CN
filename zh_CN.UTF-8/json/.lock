@@ -14605,9 +14605,9 @@
         "locked": 0,
         "createdAt": "2025-03-25T16:07:04.699Z",
         "updatedAt": "2025-03-25T16:07:04.699Z",
-        "modifiedAt": "2025-09-16T10:56:37Z",
+        "modifiedAt": "2026-12-29T16:14:23.277Z",
         "hash": "1c55f986ccabbc8ffa77d8e580918c69",
-        "sha256": "4b98caf850fd7b43d48aaa7ed9ed901273161e1b89da0c23cfd47636db416b69"
+        "sha256": "a0495fdc1c6501ebd2ddb2bbabb5927f6c14288c436ca2d2bb31fc1a82d2a88b"
     },
     "scripts/ai/tactical/behaviors/ai_attack_handgonne.json": {
         "id": 1940576,
@@ -14738,9 +14738,9 @@
         "locked": 0,
         "createdAt": "2025-03-25T16:07:05.466Z",
         "updatedAt": "2025-03-25T16:07:05.466Z",
-        "modifiedAt": "2025-09-16T10:48:00Z",
+        "modifiedAt": "2026-12-29T16:14:35.242Z",
         "hash": "4366522b247ff989176530e0642752cc",
-        "sha256": "31dc5ed5a23c520905606737bf99132a1aa108f6d7bf41121cae6504ab137ed8"
+        "sha256": "d9a6fce928b5e75abf3dc97457e2cb1a0ddf2e2a578ae3e5bb3fceff0c417c74"
     },
     "scripts/ai/tactical/behaviors/ai_attack_splitshield.json": {
         "id": 1940582,
@@ -14757,9 +14757,9 @@
         "locked": 0,
         "createdAt": "2025-03-25T16:07:05.56Z",
         "updatedAt": "2025-03-25T16:07:05.56Z",
-        "modifiedAt": "2025-09-16T10:57:34Z",
+        "modifiedAt": "2026-12-29T16:14:57.081Z",
         "hash": "8bd41101c96e1944f72ed28a09f5b553",
-        "sha256": "ffbe7d55fd44d5b67684fd92c5f0f8c7c8c63f0291eccc3cc46d4a21aa7daf34"
+        "sha256": "14ed14996d35debe7c95374c377aa58c06449e814f977f6ee21a3dc39d1b3419"
     },
     "scripts/ai/tactical/behaviors/ai_attack_swallow_whole.json": {
         "id": 1940583,
@@ -14776,9 +14776,9 @@
         "locked": 0,
         "createdAt": "2025-03-25T16:07:05.675Z",
         "updatedAt": "2025-03-25T16:07:05.675Z",
-        "modifiedAt": "2025-09-16T10:57:39Z",
+        "modifiedAt": "2026-12-29T16:14:45.919Z",
         "hash": "d9604340245046146b148899e260b5e2",
-        "sha256": "a7d7d6ae908b5ce07378549d9fac29d37d701adcea54f182fa895edce989d374"
+        "sha256": "9474d2a713a1e053ee7c9119047ebec4fa9903f8eee4a59422b12a3e0d6b6210"
     },
     "scripts/ai/tactical/behaviors/ai_attack_swing.json": {
         "id": 1940584,
@@ -14814,9 +14814,9 @@
         "locked": 0,
         "createdAt": "2025-03-25T16:07:05.873Z",
         "updatedAt": "2025-03-25T16:07:05.873Z",
-        "modifiedAt": "2025-09-16T10:57:49Z",
+        "modifiedAt": "2026-12-29T16:15:10.749Z",
         "hash": "8292b8888a26f226ea6a6c8d11d073a9",
-        "sha256": "25e59d00e251f58eabc56b80573f8ff64a1f1ddf799cbe208cb7237ca14da6c9"
+        "sha256": "d0ec37927115ec55a03f27b3b03e65d9ae58cd85f75ed2e94a2dd44c55baced1"
     },
     "scripts/ai/tactical/behaviors/ai_attack_thresh.json": {
         "id": 1940586,
@@ -14833,9 +14833,9 @@
         "locked": 0,
         "createdAt": "2025-03-25T16:07:06.065Z",
         "updatedAt": "2025-03-25T16:07:06.065Z",
-        "modifiedAt": "2025-09-16T10:52:02Z",
+        "modifiedAt": "2026-12-29T16:15:25.937Z",
         "hash": "6d3fcf7604f045aec7db1446028555ca",
-        "sha256": "823129913a0abba475b061ea854248b3c72b3fd0cd0412c39ac1efc94f90aabc"
+        "sha256": "73efda0a3c3c01eb01f56fd884a9921d9f1ef45d2533cac8189a54e77873aaf3"
     },
     "scripts/ai/tactical/behaviors/ai_attack_throw_net.json": {
         "id": 1940587,
@@ -14966,9 +14966,9 @@
         "locked": 0,
         "createdAt": "2025-03-25T16:07:07.011Z",
         "updatedAt": "2025-03-25T16:07:07.011Z",
-        "modifiedAt": "2025-10-16T22:42:58Z",
+        "modifiedAt": "2026-12-29T16:16:28.564Z",
         "hash": "bd1161ddce2a17cb19aba59733152e3f",
-        "sha256": "02c4a0f2c772de88a00f7a28126ec9388949b4b0a4ffda47584080e32161c5d3"
+        "sha256": "1db682f1883ceee1b49561bda91d105a6d49b6ff3cb83ac350ac8eaeebf97548"
     },
     "scripts/ai/tactical/behaviors/ai_defend_rotation.json": {
         "id": 1940594,
@@ -15099,9 +15099,9 @@
         "locked": 0,
         "createdAt": "2025-03-25T16:07:07.771Z",
         "updatedAt": "2025-03-25T16:07:07.771Z",
-        "modifiedAt": "2025-10-16T23:15:46Z",
+        "modifiedAt": "2026-12-29T16:16:18.864Z",
         "hash": "a6db47e02c019385d13a778709e9d03b",
-        "sha256": "1b4093891bf037b3c0cba75d288195a715afc3ed95ef22a1205e517989c93a84"
+        "sha256": "dd62e190184c02a07eb3556bae0731fc367fb03025c053db59a376a8e16c81a1"
     },
     "scripts/ai/tactical/behaviors/ai_engage_ranged.json": {
         "id": 1940601,
@@ -15118,9 +15118,9 @@
         "locked": 0,
         "createdAt": "2025-03-25T16:07:07.871Z",
         "updatedAt": "2025-03-25T16:07:07.871Z",
-        "modifiedAt": "2025-10-16T22:47:49Z",
+        "modifiedAt": "2026-12-29T16:17:33.703Z",
         "hash": "24e3c90d5a9e36e3cc0fd9acf258fa62",
-        "sha256": "9e736d1f9286c36261afc4e45a588433c0aba94ef047944364653e81bd14b072"
+        "sha256": "c6b86eea358abfceac9a9122e139666288ee96fa1385b41f37ad15651f58cbdf"
     },
     "scripts/ai/tactical/behaviors/ai_explode_corpse.json": {
         "id": 1940602,
@@ -15384,9 +15384,9 @@
         "locked": 0,
         "createdAt": "2025-03-25T16:07:09.384Z",
         "updatedAt": "2025-03-25T16:07:09.384Z",
-        "modifiedAt": "2025-10-16T14:24:25Z",
+        "modifiedAt": "2026-12-29T16:16:44.282Z",
         "hash": "8888311b5cb17b446363f0eb80a6c28a",
-        "sha256": "f70ee2505d9e6fc58dc83e1a052115348c7baccee770b64a88e0130b7af50d77"
+        "sha256": "711077378890cf88ea4e2c8089ddbbbd4925960834ab784e39304954337af8f3"
     },
     "scripts/ai/tactical/behaviors/ai_possess_undead.json": {
         "id": 1940616,
@@ -15555,9 +15555,9 @@
         "locked": 0,
         "createdAt": "2023-05-25T10:40:22.863Z",
         "updatedAt": "2026-06-25T17:01:01.642Z",
-        "modifiedAt": "2026-06-26T02:13:52.411Z",
+        "modifiedAt": "2026-12-29T16:17:18.825Z",
         "hash": "57288fdaf286a5d70079f9b00a65e191",
-        "sha256": "d44aae1c72258d2a3f8831ad37540d7225c888e175bf1423a44b09531b9f8552"
+        "sha256": "6db4a5c5f8899e2812a596af283aa6b6f0bff8ba247ae2041ad51222cfa1d115"
     },
     "scripts/ai/tactical/behaviors/ai_switchto_ranged.json": {
         "id": 1940623,
@@ -16068,9 +16068,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:15:13.329Z",
         "updatedAt": "2023-06-26T05:46:20.756Z",
-        "modifiedAt": "2024-07-05T08:47:09Z",
+        "modifiedAt": "2026-12-29T16:18:57.919Z",
         "hash": "fc605f7786f78c5744e3d623a2a29a37",
-        "sha256": "33f8dd4889d8e5420d63089e6a98b7d0f8fd7207fd152b0e5462e2042e8afae8"
+        "sha256": "947ff44ab1e8051290c64bdcefb9b404d56b43a7e5522d15fa434e79b4366c5c"
     },
     "scripts/ambitions/ambitions/cart_ambition.json": {
         "id": 918355,
@@ -16106,9 +16106,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:15:14.643Z",
         "updatedAt": "2023-06-26T05:46:21Z",
-        "modifiedAt": "2024-07-05T09:17:13Z",
+        "modifiedAt": "2026-12-29T16:21:57.225Z",
         "hash": "5b185df821a651706e94dce30b04c039",
-        "sha256": "32b44d526cec04d631d23cf0c841f73f9bd7327be4faf093d4d233631c7d02d8"
+        "sha256": "442e6cb7b1bd7a8e3353e5053c6af3278e5d767fbbd1134a2760db903755d0e5"
     },
     "scripts/ambitions/ambitions/defeat_beasts_ambition.json": {
         "id": 918357,
@@ -16125,9 +16125,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:15:14.991Z",
         "updatedAt": "2023-06-26T05:46:21.29Z",
-        "modifiedAt": "2025-07-08T06:48:15Z",
+        "modifiedAt": "2026-12-29T17:33:08.855Z",
         "hash": "6701ea7ab61637ebb648900be645fcfe",
-        "sha256": "dfccf08594581eaad680a09797b89f6766f9a74f91045783497cf1da6dbb1891"
+        "sha256": "963e42dcfd81770e6e0dbf8a7ab0a3cca9424dfc180a2c5cd6501b487286ea79"
     },
     "scripts/ambitions/ambitions/defeat_civilwar_ambition.json": {
         "id": 918358,
@@ -16163,9 +16163,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:15:15.697Z",
         "updatedAt": "2023-06-26T05:46:21.815Z",
-        "modifiedAt": "2024-07-15T01:51:32Z",
+        "modifiedAt": "2026-12-29T17:36:24.952Z",
         "hash": "d7d1fb9701ee69edf9a58d25e377c261",
-        "sha256": "2bce961322b3427a4187883b0022966ff2c9abb298b5dfa44d2dc7c061da2381"
+        "sha256": "19674d1804e284962e7368b798a3d3b1e5fde02711aaf57769b29dc41008e5fb"
     },
     "scripts/ambitions/ambitions/defeat_greenskins_ambition.json": {
         "id": 918360,
@@ -16182,9 +16182,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:15:16.355Z",
         "updatedAt": "2023-06-26T05:46:21.951Z",
-        "modifiedAt": "2024-07-08T02:25:04Z",
+        "modifiedAt": "2026-12-29T16:28:35.273Z",
         "hash": "3d8c4a4e168765f05638f509516b41f1",
-        "sha256": "0530744f4cd249fda0bf331fcf4dba1d81960fac2ae79edcb0de878473b1995d"
+        "sha256": "de17d9938b8b9f77a3433caf49aa55e6fb8ef501bf67bda98778360516290928"
     },
     "scripts/ambitions/ambitions/defeat_holywar_ambition.json": {
         "id": 918361,
@@ -16201,9 +16201,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:15:16.997Z",
         "updatedAt": "2023-06-26T05:46:22.253Z",
-        "modifiedAt": "2025-10-06T23:44:34Z",
+        "modifiedAt": "2026-12-29T16:33:04.128Z",
         "hash": "684c9916891bc95f87aade347dfd27cb",
-        "sha256": "f3ecce1cce227210a0796ae5ebfed7ba606bac66fe11e8140a90bb5fd62ca366"
+        "sha256": "94940646837c2d17fceaaf77c423f0ff528ea753d8411e604c217cac5024c9d3"
     },
     "scripts/ambitions/ambitions/defeat_kraken_ambition.json": {
         "id": 918362,
@@ -16220,9 +16220,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:15:17.347Z",
         "updatedAt": "2023-06-26T05:46:22.401Z",
-        "modifiedAt": "2024-07-08T03:00:02Z",
+        "modifiedAt": "2026-12-29T16:33:48.715Z",
         "hash": "8cc7323f44e20acec3b6ec8dd34175c2",
-        "sha256": "5214a8ba9c4ef6744a79ce5fc9def077f303153faf9268b3e9093b20845b9250"
+        "sha256": "202f53e62cb50621e0e7c3c40a80c3afe86ec2a7b317eb1352d4b8f40794372a"
     },
     "scripts/ambitions/ambitions/defeat_mercenaries_ambition.json": {
         "id": 918363,
@@ -16239,9 +16239,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:15:17.723Z",
         "updatedAt": "2023-06-26T05:46:22.723Z",
-        "modifiedAt": "2024-07-08T03:04:40Z",
+        "modifiedAt": "2026-12-29T16:38:10.367Z",
         "hash": "6b2a680d0fe3e0edb3249e9f2c49e299",
-        "sha256": "e37e1ffbb1cdabd6808bc3057718e527388637a1ca27037cc2b4f067a3831f40"
+        "sha256": "b64cf82b471a5ac69b3956f5a0c22ddca73f4eec76595151be2f03f58609f86c"
     },
     "scripts/ambitions/ambitions/defeat_orc_location_ambition.json": {
         "id": 918364,
@@ -16999,9 +16999,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:37.754Z",
         "updatedAt": "2023-06-26T05:46:28.409Z",
-        "modifiedAt": "2025-12-13T08:14:40Z",
+        "modifiedAt": "2026-12-29T15:18:14.897Z",
         "hash": "185156ae852b2102a09b9ab97e1ffa0e",
-        "sha256": "9a833c000a61e3e832c063d1f74fd3d858694b786578463ce8b4b20b71a14900"
+        "sha256": "500b78922a1ef1e085b639fe635281a5c3d1b12650da9f25b9f658728fd97787"
     },
     "scripts/ambitions/oaths/oath_of_fortification_ambition.json": {
         "id": 918404,
@@ -17018,9 +17018,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:38.128Z",
         "updatedAt": "2026-02-11T17:21:49.599Z",
-        "modifiedAt": "2026-05-25T08:38:12.349Z",
+        "modifiedAt": "2026-12-29T17:37:32.407Z",
         "hash": "f20b246a766537e5c3d2c696665cfa46",
-        "sha256": "a4b505c3db191295a34297e2c617b0579692d1372a4d4b777d7596d1712b9f87"
+        "sha256": "3f53fa0ed1ab9c096478c6a31fcde7139b6caca3c6d083a984f5655eaf71b760"
     },
     "scripts/ambitions/oaths/oath_of_honor_ambition.json": {
         "id": 918405,
@@ -17037,9 +17037,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:38.464Z",
         "updatedAt": "2023-06-26T05:46:28.555Z",
-        "modifiedAt": "2025-07-09T01:50:39Z",
+        "modifiedAt": "2026-12-29T17:40:07.607Z",
         "hash": "c803613662e480f41620242e38c41982",
-        "sha256": "aee5f21be2d9e27ba4a92f04ad120a9e7fded0ed29583efcb1a5ae279ce8702b"
+        "sha256": "513a40ca4eb32748548c844c3be0743fcd3c9ad991fd80bd0e2494db109f27fb"
     },
     "scripts/ambitions/oaths/oath_of_humility_ambition.json": {
         "id": 918406,
@@ -17056,9 +17056,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:38.797Z",
         "updatedAt": "2023-06-26T05:46:28.63Z",
-        "modifiedAt": "2025-07-09T01:50:39Z",
+        "modifiedAt": "2026-12-29T17:41:42.619Z",
         "hash": "121256c0ae6c15b164804cb769bf8eed",
-        "sha256": "42d62150d84a0fed9ab11714620002e2bdd3b8078e1ee2418c2e2bd3c09c5f5f"
+        "sha256": "db13eddae5b8d3aee4dcb1931fe8caea5a4193466d29c300d84f368f92d0d028"
     },
     "scripts/ambitions/oaths/oath_of_righteousness_ambition.json": {
         "id": 918407,
@@ -17094,9 +17094,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:39.478Z",
         "updatedAt": "2023-06-26T05:46:28.871Z",
-        "modifiedAt": "2025-07-09T01:50:39Z",
+        "modifiedAt": "2026-12-29T17:44:12.057Z",
         "hash": "a575aee7fb0a7f0c6cf5627bda3e3045",
-        "sha256": "990b38109a5f75f679751d062080c8fda669fd7aa44fc590d3b2e1dada971d8f"
+        "sha256": "947fe022bd24e0b326b9e3a8cd17b705d075491177de0952f411cb7b5502561e"
     },
     "scripts/ambitions/oaths/oath_of_valor_ambition.json": {
         "id": 918409,
@@ -17113,9 +17113,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:39.817Z",
         "updatedAt": "2023-06-26T05:46:28.941Z",
-        "modifiedAt": "2025-07-09T01:50:39Z",
+        "modifiedAt": "2026-12-29T17:44:54.459Z",
         "hash": "8b5bf448c261e7ff2d9ed47baa3f0c72",
-        "sha256": "3a7d8615598f8e552e479e861cc185f808b24066797cc1f4262d329e27f3b741"
+        "sha256": "25982dc9f1252a1010642d51e3dcdc6907fdff6a705b0b1d87d38dd8d67985fb"
     },
     "scripts/ambitions/oaths/oath_of_vengeance_ambition.json": {
         "id": 918410,
@@ -17379,9 +17379,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:45.807Z",
         "updatedAt": "2026-06-25T17:01:02.755Z",
-        "modifiedAt": "2026-06-27T02:18:37.258Z",
+        "modifiedAt": "2026-12-29T17:45:54.763Z",
         "hash": "b1e2061f9d18a90363bb16fa7df57432",
-        "sha256": "baaa041d88214b67a42f5d6ca366899b1095b7b416b61ae7a5ab49513c2615ef"
+        "sha256": "82728d06b1264c95da5939505a58c6846f66b3f4d62a2cc13fd49f372be7e38e"
     },
     "scripts/config/world_location_names.json": {
         "id": 918424,
@@ -18462,9 +18462,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:18:13.399Z",
         "updatedAt": "2023-06-26T05:46:53.899Z",
-        "modifiedAt": "2025-11-10T03:49:28Z",
+        "modifiedAt": "2026-12-29T17:52:00.696Z",
         "hash": "1ab9aaef99cb1cf2105edaf001317c33",
-        "sha256": "6de3fd28095fbaa3a08546f6c38ba51d06013986f783a157eb97fa843a1c8989"
+        "sha256": "1771530a630ce0b866a92f14d4c5fbd05e8dcc3c56ce08f2ae825360498be708"
     },
     "scripts/dlc/dlc_paladins.json": {
         "id": 918480,
@@ -18500,9 +18500,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:18:14.082Z",
         "updatedAt": "2023-06-26T05:46:54.11Z",
-        "modifiedAt": "2025-10-05T02:25:08Z",
+        "modifiedAt": "2026-12-29T17:55:46.112Z",
         "hash": "12d49976e2dd648b3c6e291d13f5039e",
-        "sha256": "da8419a11355cd84641dec5ebdcd9de8fcb049bb427697b6a158bb77b65b06c5"
+        "sha256": "bfb85e1797e635e131044a4a27c9ffaeb7b6320ff3c3619e80f848c1561cfba1"
     },
     "scripts/dlc/dlc_wildmen.json": {
         "id": 918482,
@@ -18519,9 +18519,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:18:14.425Z",
         "updatedAt": "2023-06-26T05:46:54.184Z",
-        "modifiedAt": "2025-10-02T09:21:15Z",
+        "modifiedAt": "2026-12-29T17:56:35.439Z",
         "hash": "083fb629f34bb1f545ac6e26eb5bddaa",
-        "sha256": "4e4f7ba486ee729d0f039d009f1a24d26ae764b7e87ab9f19edfbd904fcd2ecb"
+        "sha256": "7c5212dad69660b8a2bc548132f650f9d67c2438654782a728f169b2eb9455bd"
     },
     "scripts/entity/tactical/actor.json": {
         "id": 918483,
@@ -19032,9 +19032,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:18:23.94Z",
         "updatedAt": "2023-06-26T05:46:56.651Z",
-        "modifiedAt": "2023-06-26T05:46:57Z",
+        "modifiedAt": "2026-12-29T17:57:00.036Z",
         "hash": "f27fd74454c518514218f9afd9ee01d9",
-        "sha256": "133ee47a315c89b28ae3cbd8894e96ccc7a2e198f439e39b218d3f140d26dd85"
+        "sha256": "5062de25313f1b3adc4a7519f64bbc870b529c2a3ab75e2db954fc52f54cafb7"
     },
     "scripts/entity/tactical/enemies/unhold.json": {
         "id": 918507,
@@ -19393,9 +19393,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:18:30.416Z",
         "updatedAt": "2023-06-26T05:46:58.996Z",
-        "modifiedAt": "2024-07-03T01:31:28Z",
+        "modifiedAt": "2026-12-29T17:57:25.786Z",
         "hash": "3f5386cd293ff5dbfd942ab7cdc84560",
-        "sha256": "7566210fe2a6e03104a066b3041f214cd1e9d68f80eccd3f200b36f95093ff80"
+        "sha256": "f0c72cbcbc99d8e28870aada2cda681fa575f1e93143688d586b12988ef54871"
     },
     "scripts/entity/tactical/objects/barbarian_camp_nithing_pole.json": {
         "id": 918526,
@@ -24333,9 +24333,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:20:11.072Z",
         "updatedAt": "2023-06-26T05:47:28.802Z",
-        "modifiedAt": "2024-04-16T08:12:57Z",
+        "modifiedAt": "2026-12-29T16:40:12.05Z",
         "hash": "77ba7837afb9be15ea1be03c948cf2f0",
-        "sha256": "8526e4a8cf0750a844b9d0514cd04824e3fb69ddb421b434371c55edf46f7bcc"
+        "sha256": "4e6743efdcc3cce0bcfc6200b2c16b1c6d18a0c7e2822854e1adde99da181053"
     },
     "scripts/entity/world/settlements/small_mountains_fort.json": {
         "id": 918781,
@@ -24751,9 +24751,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:20:21.153Z",
         "updatedAt": "2023-06-26T05:47:31.534Z",
-        "modifiedAt": "2025-10-16T14:26:39Z",
+        "modifiedAt": "2026-12-29T16:40:43.08Z",
         "hash": "e1de2d05b87224684d1a3a3dc6e70b7c",
-        "sha256": "697f54ef80638f5e9433738f2e256a7223c7327f808ae39970036fa69c0911aa"
+        "sha256": "b2f577b894379fd261854bbeb89b5fb82833fb741c4f39fc04a1f47a8f7c19ed"
     },
     "scripts/events/events/bastard_assassin_event.json": {
         "id": 918803,
@@ -24770,9 +24770,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:20:21.509Z",
         "updatedAt": "2023-06-26T05:47:31.652Z",
-        "modifiedAt": "2024-05-13T02:54:40Z",
+        "modifiedAt": "2026-12-29T16:41:10.345Z",
         "hash": "d27e359d7cc8875eff7434e3b8c64fb2",
-        "sha256": "74b6bb1a92d80d1e54e7ad24f78d6c7d039f35c5cb7ab731bef2d8d7968d62f2"
+        "sha256": "b027ac317fd4693cb58ef94a379fabd5b193b1433429530af0b78908b9146413"
     },
     "scripts/events/events/beat_up_old_man_event.json": {
         "id": 918804,
@@ -43878,15 +43878,15 @@
         "total": 2,
         "translated": 2,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:27:10.641Z",
         "updatedAt": "2023-06-26T05:48:57.945Z",
-        "modifiedAt": "2024-08-01T07:12:11Z",
+        "modifiedAt": "2026-12-29T16:46:07.126Z",
         "hash": "8737d75aaedae6b80f248a66de4e33b4",
-        "sha256": "a46aed95fca9fec7a8cd1bc4f87a8e20dee7d0767eedd09eb9a9b01dd092a959"
+        "sha256": "4c237880eccff1e24af820ff7ee1377dfd730ee52a36abb6e4f2aa2604ff005e"
     },
     "scripts/items/trade/peat_bricks_item.json": {
         "id": 919769,
@@ -44112,9 +44112,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:27:14.847Z",
         "updatedAt": "2023-06-26T05:48:58.691Z",
-        "modifiedAt": "2024-08-05T08:17:42Z",
+        "modifiedAt": "2026-12-29T16:47:31.318Z",
         "hash": "dfd2d3af284c18ee054493a596b907a0",
-        "sha256": "f942417224c186e0038e7f515b1db35d2cb78b3866624755df8136f030691a52"
+        "sha256": "1d8d26cb34f20e75f5fa8529570853ee1d2da000bd57a083d94a1c93091cb533"
     },
     "scripts/items/weapons/ancient/crypt_cleaver.json": {
         "id": 919781,
@@ -54087,9 +54087,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:31:09.574Z",
         "updatedAt": "2023-06-26T05:49:33.416Z",
-        "modifiedAt": "2024-01-24T01:41:14Z",
+        "modifiedAt": "2026-12-29T16:43:52.136Z",
         "hash": "c6f7b78101f777af395ea02c26867970",
-        "sha256": "5a6403eda0f7e152f36049d0b3421fac02a98f62407eb01eb3f206796e92dd8c"
+        "sha256": "e952113d73cb7765d61f68fc92a1f8c960c61e1dedccd20eda31a4e87eb1cffc"
     },
     "scripts/skills/effects/holy_water_effect.json": {
         "id": 920275,

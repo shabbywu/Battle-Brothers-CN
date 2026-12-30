@@ -59,7 +59,7 @@
     "ID": 293403667,
     "key": "\"While the arrow is nocked, the mind turns. While the sword swings, all is where it should be. Set aside the craft of archery and go unto the melee, trusting that what your steel seeks, it shall find.\" - Young Anselm",
     "original": "\"While the arrow is nocked, the mind turns. While the sword swings, all is where it should be. Set aside the craft of archery and go unto the melee, trusting that what your steel seeks, it shall find.\" - Young Anselm",
-    "translation": "“当箭被拉上弦时，心境转变。当剑挥舞时，一切都如应当的位置那样。把弓箭的技艺放下，走向近战，相信你的钢铁所寻求的，必然会找到。”——年轻的安瑟姆",
+    "translation": "“搭箭时心念百转，挥剑时一切各得其所。放下弓箭，投身近战，相信你手中的剑必能击中它所追寻的目标。”——小安瑟姆",
     "stage": 1,
     "context": "this.m.TooltipText = '\"While the arrow is nocked, the mind turns. While the sword swings, all is where it should be. Set aside the craft of archery and go unto the melee, trusting that what your steel seeks, it shall find.\" - Young Anselm'"
   }

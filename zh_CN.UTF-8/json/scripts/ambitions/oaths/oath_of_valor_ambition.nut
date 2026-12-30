@@ -3,7 +3,7 @@
     "ID": 293403704,
     "key": "\"Remember in times of peril that courage can overcome skill. While little can be learned through bravery alone, sheer determination shall keep you alive and that is well enough as any conclusion to the lessons of battle.\" - Young Anselm",
     "original": "\"Remember in times of peril that courage can overcome skill. While little can be learned through bravery alone, sheer determination shall keep you alive and that is well enough as any conclusion to the lessons of battle.\" - Young Anselm",
-    "translation": "“在危难时刻，请记住：勇气可以克服技能。虽然勇气不能单独决定战斗的胜负，但纯粹的决心可以让你活下来，这是战斗之教训最好的结论。”——年轻的安瑟姆",
+    "translation": "“危难之际，切记勇气能胜过技巧。单凭勇气固然学不到多少东西，但坚定的决心能让你活下来。能活着上完战场这一课，便是再好不过的结局。”——小安瑟姆",
     "stage": 1,
     "context": "this.m.TooltipText = '\"Remember in times of peril that courage can overcome skill. While little can be learned through bravery alone, sheer determination shall keep you alive and that is well enough as any conclusion to the lessons of battle.\" - Young Anselm'"
   },
@@ -11,7 +11,7 @@
     "ID": 293403705,
     "key": "[img]gfx/ui/events/event_180.png[/img]{A man cannot thrive merely on skill and capability. Many know how to swing a sword, heft an axe, or loose an arrow. It is not in martial matters where man is molded, but within himself, within the corridors of his ow",
     "original": "[img]gfx/ui/events/event_180.png[/img]{A man cannot thrive merely on skill and capability. Many know how to swing a sword, heft an axe, or loose an arrow. It is not in martial matters where man is molded, but within himself, within the corridors of his own heart. The steel forged there can't ever be defeated, for even a felled man of valor shall find himself eternal in the tomes of this world, celebrated in awe, and his name carried on the lips of those like him.\n\nNow that the company has proven itself of the firmest element, it is ready to accept another Oath!}",
-    "translation": "[img]gfx/ui/events/event_180.png[/img]{一个人不能仅凭技能和能力就获得成功。很多人都知道如何挥舞剑，举起斧头或者放箭。这并不是人类成长的关键，而是来自他自己内心的通过艰辛锻炼锤炼的品质。在那里锻造的坚如钢铁，永不言弃，因为即使是一个勇猛的战士在世界的历史长河中倒下了，他的名字也会被后人赞颂，被同类人传颂。\n\n现在，由于该战团已经证明了自己最坚定的元素，它已经准备好接受另一个誓言了!}",
+    "translation": "[img]gfx/ui/events/event_180.png[/img]{一个人不能仅凭技能和能力就获得成功。很多人都知道如何挥舞剑，举起斧头或者放箭。真正塑造一个人的并非武艺，而是他的内心。心中锻出的钢铁，谁也击不垮。即便勇士倒下了，他也将永载史册，受人敬仰，名字在同样勇敢的人们口中代代相传。\n\n如今战团已证明自己意志如钢，准备好立下新的誓言了！}",
     "stage": 1,
     "context": "this.m.SuccessText = \"[img]gfx/ui/events/event_180.png[/img]{A man cannot thrive merely on skill and capability. Many know how to swing a sword, heft an axe, or loose an arrow. It is not in martial matters where man is molded, but within himself, within the corridors of his own heart. The steel forged there can't ever be defeated, for even a felled man of valor shall find himself eternal in the tomes of this world, celebrated in awe, and his name carried on the lips of those like him.\n\nNow that the company has proven itself of the firmest element, it is ready to accept another Oath!}\""
   },

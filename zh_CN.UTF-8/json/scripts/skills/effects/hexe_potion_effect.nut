@@ -11,7 +11,7 @@
     "ID": 293421521,
     "key": "]100%[/color] of hitpoint damage received back at the attacker",
     "original": "]100%[/color] of hitpoint damage received back at the attacker",
-    "translation": "]100%[/color] 生命值伤害到攻击者",
+    "translation": "]100%[/color]反弹给攻击者",
     "stage": 1,
     "context": "text = 'Reflect [color=' + this.Const.UI.Color.PositiveValue + ']100%[/color] of hitpoint damage received back at the attacker'"
   },
@@ -19,7 +19,7 @@
     "ID": 293421522,
     "key": "Reflect [color=",
     "original": "Reflect [color=",
-    "translation": "反射 [color=",
+    "translation": "将所受生命值伤害的[color=",
     "stage": 1,
     "context": "text = 'Reflect [color=' + this.Const.UI.Color.PositiveValue + ']100%[/color] of hitpoint damage received back at the attacker'"
   },
