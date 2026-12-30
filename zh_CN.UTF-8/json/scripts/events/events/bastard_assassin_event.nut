@@ -139,7 +139,7 @@
     "ID": 293412664,
     "key": "You risked your life for the men",
     "original": "You risked your life for the men",
-    "translation": "你为了别人冒着生命危险",
+    "translation": "你为队员们冒了生命危险",
     "stage": 1,
     "context": "bro.improveMood(0.5, 'You risked your life for the men')"
   },

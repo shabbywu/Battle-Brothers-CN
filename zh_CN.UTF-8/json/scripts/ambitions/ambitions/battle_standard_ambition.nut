@@ -3,7 +3,7 @@
     "ID": 293403306,
     "key": "[img]gfx/ui/events/event_65.png[/img]No one likes a skinflint, least of all a group of wandering, bloodthirsty rabble motivated primarily by a love of coin. Not everyone, or more precisely, no one, was thrilled when you suggested cutting back on spending ",
     "original": "[img]gfx/ui/events/event_65.png[/img]No one likes a skinflint, least of all a group of wandering, bloodthirsty rabble motivated primarily by a love of coin. Not everyone, or more precisely, no one, was thrilled when you suggested cutting back on spending to save up for a company standard.\n\nOnce the %companyname%'s standard is finally paid for and hoisted for the first time to proudly snap in a fresh dawn breeze, however, no one claims it wasn't worth it. The men are proud of their new standard, even tossing around names for it around the campfire, though none of them really stick.\n\nIt's clear for everyone to see now, this is not some band of hired thugs, this is becoming a true mercenary company. Who should have the honor of carrying the standard?",
-    "translation": "[img]gfx/ui/events/event_65.png[/img]没人喜欢吝啬鬼，至少这群出于对金钱热爱凑到一起，流浪、嗜血的乌合之众不会喜欢。当你建议减少开支，积攒战团旗帜的费用时，并非所有人，更准确地说是没有人，对此感到兴奋。\n\n然而，当%companyname%的旗帜终于付清费用，并第一次被傲然举起，在清晨微风中猎猎作响时，没有人会说不值得。男人们为他们的新旗帜感到自豪，甚至在篝火旁讨论给它起什么名字，尽管最后也没定下来。\n\n现在所有人都能清楚地看到，这不是一伙受人雇佣的暴徒，而是一支货真价实的新兴佣兵团。谁能担负起执旗的荣耀呢？",
+    "translation": "[img]gfx/ui/events/event_65.png[/img]没人喜欢吝啬鬼，尤其是这群为了钱凑到一起、四处流浪的嗜血之徒。当你建议减少开支，攒钱置办一面战旗时，并非所有人，更准确地说是没有人，对此感到兴奋。\n\n然而，当你终于付清了钱，%companyname%的战旗第一次高高升起，在清晨微风中猎猎作响时，没有人会说不值得。男人们为他们的新旗帜感到自豪，甚至在篝火旁讨论给它起什么名字，尽管最后也没定下来。\n\n现在所有人都能清楚地看到，这不是一伙受人雇佣的暴徒，而是一支货真价实的新兴佣兵团。谁能担负起执旗的荣耀呢？",
     "stage": 1,
     "context": "this.m.SuccessText = \"[img]gfx/ui/events/event_65.png[/img]No one likes a skinflint, least of all a group of wandering, bloodthirsty rabble motivated primarily by a love of coin. Not everyone, or more precisely, no one, was thrilled when you suggested cutting back on spending to save up for a company standard.\n\nOnce the %companyname%'s standard is finally paid for and hoisted for the first time to proudly snap in a fresh dawn breeze, however, no one claims it wasn't worth it. The men are proud of their new standard, even tossing around names for it around the campfire, though none of them really stick.\n\nIt's clear for everyone to see now, this is not some band of hired thugs, this is becoming a true mercenary company. Who should have the honor of carrying the standard?\""
   },
@@ -11,7 +11,7 @@
     "ID": 293403307,
     "key": "We need a battle standard so that we're recognized from afar!\nHaving one be made is costly, so we shall gather 2,000 crowns for this.",
     "original": "We need a battle standard so that we're recognized from afar!\nHaving one be made is costly, so we shall gather 2,000 crowns for this.",
-    "translation": "我们需要一柄战旗，以便从远处认出我们！\n做一柄要花不少钱，我们要为此凑齐2000克朗。",
+    "translation": "我们需要一面战旗，让人一眼就能从远处认出我们！\n做一面战旗可不便宜，咱们得为此凑齐2000克朗。",
     "stage": 1,
     "context": "this.m.ButtonText = \"We need a battle standard so that we're recognized from afar!\nHaving one be made is costly, so we shall gather 2,000 crowns for this.\""
   },

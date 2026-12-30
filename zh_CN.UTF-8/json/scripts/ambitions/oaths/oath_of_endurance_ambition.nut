@@ -3,7 +3,7 @@
     "ID": 293403638,
     "key": "Your men recover [color=",
     "original": "Your men recover [color=",
-    "translation": "你的所有战团成员每回合额外恢复",
+    "translation": "你的所有战团成员每回合额外恢复[color=",
     "stage": 1,
     "context": "this.m.OathBoonText = 'Your men recover [color=' + this.Const.UI.Color.PositiveValue + ']+3[/color] Fatigue per turn.'"
   },

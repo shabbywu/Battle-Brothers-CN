@@ -3,7 +3,7 @@
     "ID": 293403359,
     "key": "Whether they love or hate us, everyone knows the %companyname% now!",
     "original": "Whether they love or hate us, everyone knows the %companyname% now!",
-    "translation": "不管是喜欢我们还是憎恨我们，%companyname%的名字传遍了每一个人！",
+    "translation": "不管是喜欢我们还是憎恨我们，如今人人都知道%companyname%的大名！",
     "stage": 1,
     "context": "this.m.SuccessButtonText = 'Whether they love or hate us, everyone knows the %companyname% now!'"
   },
@@ -27,7 +27,7 @@
     "ID": 293403362,
     "key": "The fires of religious turmoil threaten to engulf the lands. Let the company be forged\nstronger than ever by its heat and flames, and earn a fortune by winning the war!",
     "original": "The fires of religious turmoil threaten to engulf the lands. Let the company be forged\nstronger than ever by its heat and flames, and earn a fortune by winning the war!",
-    "translation": "宗教动乱之火恐要吞噬这片土地。让我们的战团在热火中锻\n炼得比以往任何时候都强大，并通过赢得战争来赚取财富！",
+    "translation": "宗教动乱之火恐要吞噬这片土地。\n让战团在烈火中淬炼得更加强大，赢下这场战争，发一笔横财！",
     "stage": 1,
     "context": "this.m.ButtonText = 'The fires of religious turmoil threaten to engulf the lands. Let the company be forged\nstronger than ever by its heat and flames, and earn a fortune by winning the war!'"
   },
@@ -51,7 +51,7 @@
     "ID": 293403365,
     "key": "[img]gfx/ui/events/event_92.png[/img]{The air you breathe, the ground beneath your feet, neither feel the least bit different. Yet around you there is the rejoice of the northern throngs as though every soul had been gifted their every wish. You've gotten",
     "original": "[img]gfx/ui/events/event_92.png[/img]{The air you breathe, the ground beneath your feet, neither feel the least bit different. Yet around you there is the rejoice of the northern throngs as though every soul had been gifted their every wish. You've gotten news that the Southerners have relented and sent the doves, ending the holy war in the favor of the North. In turn, the North will have occupation of the holy sites and permit southern entrance so long as they submit that their 'Gilder' is but one of many in the pantheon of the old gods. A young girl comes to you with a flower.%SPEECH_ON%They speak of knights and heroes, but I seen you myself. You went that way, and good news came, and you went thataway, and more good news came. It was as if you were heaven sent, the right hand of the old gods themselves.%SPEECH_OFF%You thank the girl and she pirouettes and runs off. %randombrother% walks up to you with pursed lips.%SPEECH_ON%Heaven sent and the best they can do is give you a bloody flower?%SPEECH_OFF%}",
-    "translation": "[img]gfx/ui/events/event_92.png[/img]{你呼吸的空气，你脚下的地面，都感觉不到丝毫不同。然而在你的周围却有北方人群的欢乐，仿佛每个灵魂都得偿所愿。你已经得到消息，南方人已经让步，派出鸽派谈判者，结束了北方占优的圣战。相对的，北方将占领圣地，并允许南方人进入，只要他们承认他们的“镀金者”只是古代众神神殿中的一个。一个年轻女孩带着一朵花向你走来。%SPEECH_ON%他们说着骑士和英雄，但我亲眼见过你。你朝这里去，好消息来了，你又朝那里去，更多的好消息来了。就好像你是上天派来的，是古代诸神的右手。%SPEECH_OFF%你感谢那个女孩，她转身跑开了。%randombrother%撅着嘴走向你。%SPEECH_ON%他们对上天派来的使者的尊敬就只值得一朵破花吗？%SPEECH_OFF%}",
+    "translation": "[img]gfx/ui/events/event_92.png[/img]{你呼吸的空气，你脚下的地面，都感觉不到丝毫不同。然而在你的周围却有北方人群的欢乐，仿佛每个灵魂都得偿所愿。你已经得到消息，南方人已经让步，派人求和，圣战以北方获胜告终。此后，北方将占领圣地，并允许南方人进入，只要他们承认他们的“镀金者”只是旧神中的一员。一个年轻女孩带着一朵花向你走来。%SPEECH_ON%他们说着骑士和英雄，但我亲眼见过你。你朝这里去，好消息来了，你又朝那里去，更多的好消息来了。就好像你是上天派来的，是旧神的得力助手。%SPEECH_OFF%你感谢那个女孩，她转身跑开了。%randombrother%撅着嘴走向你。%SPEECH_ON%他们对上天派来的使者的尊敬就只值得一朵破花吗？%SPEECH_OFF%}",
     "stage": 1,
     "context": "return \"[img]gfx/ui/events/event_92.png[/img]{The air you breathe, the ground beneath your feet, neither feel the least bit different. Yet around you there is the rejoice of the northern throngs as though every soul had been gifted their every wish. You've gotten news that the Southerners have relented and sent the doves, ending the holy war in the favor of the North. In turn, the North will have occupation of the holy sites and permit southern entrance so long as they submit that their 'Gilder' is but one of many in the pantheon of the old gods. A young girl comes to you with a flower.%SPEECH_ON%They speak of knights and heroes, but I seen you myself. You went that way, and good news came, and you went thataway, and more good news came. It was as if you were heaven sent, the right hand of the old gods themselves.%SPEECH_OFF%You thank the girl and she pirouettes and runs off. %randombrother% walks up to you with pursed lips.%SPEECH_ON%Heaven sent and the best they can do is give you a bloody flower?%SPEECH_OFF%}\";"
   },

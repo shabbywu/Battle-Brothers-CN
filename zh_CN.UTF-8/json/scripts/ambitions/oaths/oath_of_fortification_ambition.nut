@@ -3,7 +3,7 @@
     "ID": 293403648,
     "key": "]25%[/color] less Fatigue when using shield skills. The 'Shield Wall' skill now grants an additional [color=",
     "original": "]25%[/color] less Fatigue when using shield skills. The 'Shield Wall' skill now grants an additional [color=",
-    "translation": "25%疲劳值积累。”盾墙“技能提供额外 [color=",
+    "translation": "]25%[/color] 的疲劳值积累。“盾墙”技能额外提供 [color=",
     "stage": 1,
     "context": "this.m.OathBoonText = 'Your men build up [color=' + this.Const.UI.Color.NegativeValue + \"]25%[/color] less Fatigue when using shield skills. The 'Shield Wall' skill now grants an additional [color=\" + this.Const.UI.Color.PositiveValue + ']+5[/color] Melee Defense and [color=' + this.Const.UI.Color.PositiveValue + \"]+5[/color] Ranged Defense. The 'Knock Back' skill now staggers targets on hit.\""
   },
@@ -51,7 +51,7 @@
     "ID": 293403654,
     "key": "\"Trust your shields as you would put faith in the old gods, for the contribution of the trees and the earth shall not be wasted on the nervous hinge of a coward's arm.\" - Young Anselm",
     "original": "\"Trust your shields as you would put faith in the old gods, for the contribution of the trees and the earth shall not be wasted on the nervous hinge of a coward's arm.\" - Young Anselm",
-    "translation": "“信任你的盾牌，就像你相信旧神一样，因为树木和土地的贡献不应被浪费在懦夫的神经紧张上。” - 年轻的安瑟姆",
+    "translation": "“要像信奉旧神一样信赖你手中的盾牌，莫让树木与大地的馈赠白白糟蹋在懦夫颤抖的臂弯里。”——小安瑟姆",
     "stage": 1,
     "context": "this.m.TooltipText = '\"Trust your shields as you would put faith in the old gods, for the contribution of the trees and the earth shall not be wasted on the nervous hinge of a coward\\'s arm.\" - Young Anselm'"
   },

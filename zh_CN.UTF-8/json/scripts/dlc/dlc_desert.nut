@@ -3,7 +3,7 @@
     "ID": 293410156,
     "key": "The southerners call themselves 'Gilded' after their god, in whose shine they bask day in and out.",
     "original": "The southerners call themselves 'Gilded' after their god, in whose shine they bask day in and out.",
-    "translation": "南方人以他们的神命名自己为“金镀者”，他们整日沐浴在神光之中。",
+    "translation": "南方人借所信奉的神之名称自己为“金镀者”，日日沐浴在神的光辉之中。",
     "stage": 1,
     "context": "\"The southerners call themselves 'Gilded' after their god, in whose shine they bask day in and out.\""
   },
@@ -115,7 +115,7 @@
     "ID": 293410170,
     "key": "Every fifth arena match offers the chance to win a piece of gladiator equipment that can't be bought otherwise.",
     "original": "Every fifth arena match offers the chance to win a piece of gladiator equipment that can't be bought otherwise.",
-    "translation": "每五场竞技场比赛中的第五场中，你都可以赢得一件无法通过购买获得的角斗士装备。",
+    "translation": "每逢第五场竞技场比赛，你就有机会赢得一件买不到的角斗士装备。",
     "stage": 1,
     "context": "\"Every fifth arena match offers the chance to win a piece of gladiator equipment that can't be bought otherwise.\""
   },
@@ -171,7 +171,7 @@
     "ID": 293410177,
     "key": "The Fire Lance is reloaded after every battle just like throwing weapons are.",
     "original": "The Fire Lance is reloaded after every battle just like throwing weapons are.",
-    "translation": "火矛和投掷武器一样，每场战斗后都需要重新装填。",
+    "translation": "火矛和投掷武器一样，每场战斗后都会自动补充弹药。",
     "stage": 1,
     "context": "'The Fire Lance is reloaded after every battle just like throwing weapons are.'"
   },
@@ -235,7 +235,7 @@
     "ID": 293410185,
     "key": "Inventory full? Buy carts and wagons for your company in the Retinue screen.",
     "original": "Inventory full? Buy carts and wagons for your company in the Retinue screen.",
-    "translation": "背包已满？在战团界面购买板车和货车。",
+    "translation": "背包已满？在“随从”界面为战团购买板车和货车。",
     "stage": 1,
     "context": "'Inventory full? Buy carts and wagons for your company in the Retinue screen.'"
   }

@@ -3,7 +3,7 @@
     "ID": 293410299,
     "key": "A Webknecht",
     "original": "A Webknecht",
-    "translation": "一只蜘魔",
+    "translation": "一只蛛魔",
     "stage": 1,
     "context": "corpse.CorpseName = 'A Webknecht'"
   },

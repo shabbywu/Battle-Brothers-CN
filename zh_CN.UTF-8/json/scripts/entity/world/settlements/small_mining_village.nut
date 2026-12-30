@@ -219,7 +219,7 @@
     "ID": 293412178,
     "key": "ore",
     "original": "ore",
-    "translation": "矿产",
+    "translation": "矿石",
     "stage": 1,
     "context": "this.m.ProduceString = 'ore'"
   },

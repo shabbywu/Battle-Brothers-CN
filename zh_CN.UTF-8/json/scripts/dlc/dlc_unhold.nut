@@ -3,7 +3,7 @@
     "ID": 293410188,
     "key": "A Lindwurm is a wingless bipedal dragon resembling a large snake.",
     "original": "A Lindwurm is a wingless bipedal dragon resembling a large snake.",
-    "translation": "林德蠕龙（林德虫）是一种无翼的双足龙，形似一条巨蛇。",
+    "translation": "林德蠕龙是一种无翼的双足龙，形似一条巨蛇。",
     "stage": 1,
     "context": "'A Lindwurm is a wingless bipedal dragon resembling a large snake.'"
   },
@@ -51,7 +51,7 @@
     "ID": 293410194,
     "key": "Alps feed on the fear and agony of people having nightmares.",
     "original": "Alps feed on the fear and agony of people having nightmares.",
-    "translation": "梦魔以人们噩梦中的恐惧和痛苦为食。",
+    "translation": "梦魇以人们噩梦中的恐惧和痛苦为食。",
     "stage": 1,
     "context": "'Alps feed on the fear and agony of people having nightmares.'"
   },
@@ -99,7 +99,7 @@
     "ID": 293410200,
     "key": "A Schrat is a living tree, a being of bark and wood, with a mind truly alien.",
     "original": "A Schrat is a living tree, a being of bark and wood, with a mind truly alien.",
-    "translation": "树人是一棵棵活着的树，是树皮和木材组成的生命，其思维方式非人类所能理解。",
+    "translation": "树人是一棵活着的树，是树皮和木材组成的生命，其思维方式完全异于人类。",
     "stage": 1,
     "context": "'A Schrat is a living tree, a being of bark and wood, with a mind truly alien.'"
   },
@@ -195,7 +195,7 @@
     "ID": 293410212,
     "key": "Alps are almost exclusively encountered at night.",
     "original": "Alps are almost exclusively encountered at night.",
-    "translation": "梦魔几乎只在夜间出现。",
+    "translation": "梦魇几乎只在夜间出现。",
     "stage": 1,
     "context": "'Alps are almost exclusively encountered at night.'"
   },
@@ -211,7 +211,7 @@
     "ID": 293410214,
     "key": "The frozen wasteland of the north is home to a giant beast not seen anywhere else.",
     "original": "The frozen wasteland of the north is home to a giant beast not seen anywhere else.",
-    "translation": "北方的冰冻废土栖居着一种其他地方见不到的野兽。",
+    "translation": "北方的冰冻废土栖居着一种其他地方见不到的巨兽。",
     "stage": 1,
     "context": "'The frozen wasteland of the north is home to a giant beast not seen anywhere else.'"
   }

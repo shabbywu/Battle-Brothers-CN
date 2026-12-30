@@ -3,7 +3,7 @@
     "ID": 293403324,
     "key": "[img]gfx/ui/events/event_62.png[/img]When starting out, the world saw you for what you were: ambition armed with a weapon. Everyone has a dream, and about half those men have weapons on them. You were not unique, not outstanding, not even particularly dan",
     "original": "[img]gfx/ui/events/event_62.png[/img]When starting out, the world saw you for what you were: ambition armed with a weapon. Everyone has a dream, and about half those men have weapons on them. You were not unique, not outstanding, not even particularly dangerous if you're giving your old self a good look in the eye. But you made it. The doors shut in your face. The attempts at haggling that lost you good deals. The spitting. So much spitting. It's a cold world and you dared to warm your own damn self. And you succeeded.\n\n Contracts under your belt, contracts on the horizon, they're blurring together. A culture of victory has started to wash over the %companyname% and you've good reason to be proud of your command of it.",
-    "translation": "[img]gfx/ui/events/event_62.png[/img]出发的时候，全世界都看到了你的本来面目：武装起来的野心。每个人都有一个梦想，大约一半的人梦里都有武器。如果你回过头好好审视过去的自己，你不特别，不杰出，甚至不是多么危险。但你做到了。你梦到了在你面前关上的门。试图讨价还价而失去的好买卖。口水，横飞四溅的口水。 这是一个寒冷的世界，而你敢于温暖自己。你成功了。\n\n你手头上的合同，地平线上的合同，他们都模糊在一起。一种胜利的文化已经开始席卷%companyname%，你有充分的理由为自己的指挥感到自豪。",
+    "translation": "[img]gfx/ui/events/event_62.png[/img]出发的时候，全世界都看到了你的本来面目：武装起来的野心。人人都有梦想，其中差不多有一半人身上还带着家伙。如果你回过头好好审视过去的自己，你不特别，不杰出，甚至不是多么危险。可你熬过来了。你吃过闭门羹，讨价还价谈飞了好买卖，还挨过唾沫。好家伙，多少唾沫啊。这世道冷得要命，你偏要靠自己活出点热乎劲儿来。你做到了。\n\n刚完成的合同和即将到手的合同，一份接一份，几乎分不清了。%companyname%已经习惯了打胜仗，你有充分的理由为自己的指挥感到自豪。",
     "stage": 1,
     "context": "this.m.SuccessText = \"[img]gfx/ui/events/event_62.png[/img]When starting out, the world saw you for what you were: ambition armed with a weapon. Everyone has a dream, and about half those men have weapons on them. You were not unique, not outstanding, not even particularly dangerous if you're giving your old self a good look in the eye. But you made it. The doors shut in your face. The attempts at haggling that lost you good deals. The spitting. So much spitting. It's a cold world and you dared to warm your own damn self. And you succeeded.\n\n Contracts under your belt, contracts on the horizon, they're blurring together. A culture of victory has started to wash over the %companyname% and you've good reason to be proud of your command of it.\""
   },
@@ -27,7 +27,7 @@
     "ID": 293403327,
     "key": "Complete 8 more contracts of any kind to prove yourselves reliable beyond doubt.",
     "original": "Complete 8 more contracts of any kind to prove yourselves reliable beyond doubt.",
-    "translation": "完成8份任何形式的合同，证明自己的可靠毋庸置疑。",
+    "translation": "再完成8份任意类型的合同，证明你们绝对值得信赖。",
     "stage": 1,
     "context": "this.m.TooltipText = 'Complete 8 more contracts of any kind to prove yourselves reliable beyond doubt.'"
   },
