@@ -27,7 +27,7 @@
     "ID": 293412218,
     "key": "This motte with bailey looks wide over the endless snow",
     "original": "This motte with bailey looks wide over the endless snow",
-    "translation": "木制城寨在无尽的雪上显得很宽",
+    "translation": "这座带外郭的城寨俯瞰着一望无际的雪原",
     "stage": 1,
     "context": "this.m.UIDescription = 'This motte with bailey looks wide over the endless snow'"
   },
@@ -291,7 +291,7 @@
     "ID": 293412251,
     "key": "This motte with bailey looks wide over the endless snow, and offers shelter from the cold and warm food to the garrison stationed here.",
     "original": "This motte with bailey looks wide over the endless snow, and offers shelter from the cold and warm food to the garrison stationed here.",
-    "translation": "这座带有外郭的土丘在无尽的雪原上宽阔无垠，为驻扎在此的战团提供避寒之所和温暖的食物。",
+    "translation": "这座带外郭的城寨俯瞰着一望无际的雪原，为驻军提供了避寒之所和热腾腾的饭食。",
     "stage": 1,
     "context": "this.m.Description = 'This motte with bailey looks wide over the endless snow, and offers shelter from the cold and warm food to the garrison stationed here.'"
   },

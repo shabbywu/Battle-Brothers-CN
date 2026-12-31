@@ -27,7 +27,7 @@
     "ID": 293411815,
     "key": "The oh-so-noble highborns are preparing a feast at %settlement% while us peasants have but old grain to choke on...",
     "original": "The oh-so-noble highborns are preparing a feast at %settlement% while us peasants have but old grain to choke on...",
-    "translation": "高贵的贵族们正在 %settlement% 准备一场盛宴，而我们农民却只有老粮可吃…",
+    "translation": "那些高贵得不得了的老爷们正忙着在%settlement%筹备盛宴，咱们农民却只能啃些噎人的陈粮……",
     "stage": 1,
     "context": "'The oh-so-noble highborns are preparing a feast at %settlement% while us peasants have but old grain to choke on...'"
   },

@@ -3,7 +3,7 @@
     "ID": 293403461,
     "key": "We need real talent to bolster our ranks further.\nWe'll recruit the most talented we can find and mold him into a god of war!",
     "original": "We need real talent to bolster our ranks further.\nWe'll recruit the most talented we can find and mold him into a god of war!",
-    "translation": "我们需要真正的人才来进一步加强我们的队伍。我们\n会招募我们能找到的最有才华的人，把他塑造成战神！",
+    "translation": "我们需要真正的人才来壮大战团。\n招募我们能找到的最有天赋的人，把他打造成战神吧！",
     "stage": 1,
     "context": "this.m.ButtonText = \"We need real talent to bolster our ranks further.\nWe'll recruit the most talented we can find and mold him into a god of war!\""
   },

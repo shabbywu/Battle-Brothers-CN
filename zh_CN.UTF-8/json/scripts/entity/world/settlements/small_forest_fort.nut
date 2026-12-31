@@ -171,7 +171,7 @@
     "ID": 293412099,
     "key": "Surrounded by forest, this small wooden keep controls the surrounding woodlands.",
     "original": "Surrounded by forest, this small wooden keep controls the surrounding woodlands.",
-    "translation": "这个小木屋被森林环绕，控制着周围的林地。",
+    "translation": "这座小木堡坐落在森林中，控制着周围的林地。",
     "stage": 1,
     "context": "this.m.Description = 'Surrounded by forest, this small wooden keep controls the surrounding woodlands.'"
   },

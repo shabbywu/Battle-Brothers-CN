@@ -107,7 +107,7 @@
     "ID": 293410792,
     "key": "A large city surrounded by lush green meadows, orchards and fields. Food stocks are usually filled to the brim.",
     "original": "A large city surrounded by lush green meadows, orchards and fields. Food stocks are usually filled to the brim.",
-    "translation": "被茂盛的绿色草地、果园和田野包围的大城市。储备的食物通常是满的。",
+    "translation": "一座绿草丰茂、果园和农田环绕的大城市，粮仓通常都堆得满满当当。",
     "stage": 1,
     "context": "this.m.Description = 'A large city surrounded by lush green meadows, orchards and fields. Food stocks are usually filled to the brim.'"
   },

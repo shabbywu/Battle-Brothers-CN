@@ -11,7 +11,7 @@
     "ID": 293411709,
     "key": "There's a procession of cultists going through the city; a steady stream of people seemingly manifested themselves out of thin air and now slowly makes their way along the main roads. Clad in muted colors they ring bells and chant monotonously the name of",
     "original": "There's a procession of cultists going through the city; a steady stream of people seemingly manifested themselves out of thin air and now slowly makes their way along the main roads. Clad in muted colors they ring bells and chant monotonously the name of Davkul.",
-    "translation": "有一队邪教徒穿过城市；源源不断的人似乎凭空出现，现在慢慢地沿着主要道路前进。他们身着柔和的色彩，敲响铃铛，单调地吟唱着达库尔的名字。",
+    "translation": "一支邪教徒的游行队伍正在穿城而过。人群仿佛凭空冒出来一般，沿着大路缓缓前行，络绎不绝。他们身穿暗淡的衣袍，一边摇铃，一边用单调的声调反复吟唱达库尔的名号。",
     "stage": 1,
     "context": "this.m.Description = \"There's a procession of cultists going through the city; a steady stream of people seemingly manifested themselves out of thin air and now slowly makes their way along the main roads. Clad in muted colors they ring bells and chant monotonously the name of Davkul.\""
   },
@@ -19,7 +19,7 @@
     "ID": 293411710,
     "key": "It has awakened! The sleeping beast is about to rise from its century long slumber! Go to %settlement% and my brothers in faith will tell you the same! Davkul will come!",
     "original": "It has awakened! The sleeping beast is about to rise from its century long slumber! Go to %settlement% and my brothers in faith will tell you the same! Davkul will come!",
-    "translation": "它醒了！沉睡的野兽即将从长达几个世纪的沉睡中醒来！去 %settlement%，我虔诚的兄弟们也会这么说的！达库尔就要来了！",
+    "translation": "它醒了！沉睡百年的巨兽就要起身了！去 %settlement%，我虔诚的兄弟们也会这么说的！达库尔就要来了！",
     "stage": 1,
     "context": "'It has awakened! The sleeping beast is about to rise from its century long slumber! Go to %settlement% and my brothers in faith will tell you the same! Davkul will come!'"
   },

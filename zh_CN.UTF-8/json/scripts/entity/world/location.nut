@@ -19,7 +19,7 @@
     "ID": 293410596,
     "key": "Location forfeited combat - no defenders in spawnlist!",
     "original": "Location forfeited combat - no defenders in spawnlist!",
-    "translation": "地点丧失战斗力 —— 生成列表中没有防御者！",
+    "translation": "地点丧失战斗力 ，生成列表中没有守军！",
     "stage": 1,
     "context": "this.logWarning('Location forfeited combat - no defenders in spawnlist!')"
   },

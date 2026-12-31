@@ -115,7 +115,7 @@
     "ID": 293411085,
     "key": "A large citadel towering high over the surrounding tundra and securing the large and open region. Many come here to resupply, make repairs and rest until venturing on.",
     "original": "A large citadel towering high over the surrounding tundra and securing the large and open region. Many come here to resupply, make repairs and rest until venturing on.",
-    "translation": "一个高耸于周围冻原的大堡垒，巩固了大片开阔地区的安全。许多人来到这里补给、修理并休息，以便再次出发。",
+    "translation": "这座大城堡高踞苔原之上，护卫着周围开阔辽远的土地。许多人会在此补给、修理装备，歇够了再上路。",
     "stage": 1,
     "context": "this.m.Description = 'A large citadel towering high over the surrounding tundra and securing the large and open region. Many come here to resupply, make repairs and rest until venturing on.'"
   },

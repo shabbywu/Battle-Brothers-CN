@@ -11,7 +11,7 @@
     "ID": 293411677,
     "key": "This place is or has until recently been besieged by the enemy! It's suffered damage, the supplies are low and many have lost their lives.",
     "original": "This place is or has until recently been besieged by the enemy! It's suffered damage, the supplies are low and many have lost their lives.",
-    "translation": "这个地方一直被敌人围困到现在！它毁坏严重，补给不足，有许多人丧命。",
+    "translation": "这地方正在遭受敌军围攻，或是刚刚解围。城里损毁严重，补给紧缺，许多人丢了性命。",
     "stage": 1,
     "context": "this.m.Description = \"This place is or has until recently been besieged by the enemy! It's suffered damage, the supplies are low and many have lost their lives.\""
   },
@@ -27,7 +27,7 @@
     "ID": 293411679,
     "key": "When I was younger, I served in %randomnoble%'s army. The worst was a siege we partook in, it lasted for months. A shame that it is happening again right now in %settlement%.",
     "original": "When I was younger, I served in %randomnoble%'s army. The worst was a siege we partook in, it lasted for months. A shame that it is happening again right now in %settlement%.",
-    "translation": "我年轻时曾在 %randomnoble%的军队服役。最惨烈的莫过于围城战了，一打就是几个月。很遗憾现在%settlement%又发生了这种事 。",
+    "translation": "我年轻时曾在 %randomnoble%的军队服役。最惨的是我们参加过的一场围城战，一打就是几个月。很遗憾现在%settlement%又发生了这种事。",
     "stage": 1,
     "context": "\"When I was younger, I served in %randomnoble%'s army. The worst was a siege we partook in, it lasted for months. A shame that it is happening again right now in %settlement%.\""
   },

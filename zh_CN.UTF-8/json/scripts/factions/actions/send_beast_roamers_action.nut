@@ -11,7 +11,7 @@
     "ID": 293417337,
     "key": "A flock of scavenging nachzehrers.",
     "original": "A flock of scavenging nachzehrers.",
-    "translation": "一群寻觅的食尸鬼",
+    "translation": "一群四处搜寻腐肉的食尸鬼。",
     "stage": 1,
     "context": "party.setDescription('A flock of scavenging nachzehrers.')"
   },
@@ -59,7 +59,7 @@
     "ID": 293417343,
     "key": "A pack of esurient hyenas on the hunt for prey.",
     "original": "A pack of esurient hyenas on the hunt for prey.",
-    "translation": "一群贪婪的鬣狗在捕猎猎物。",
+    "translation": "一群饥肠辘辘的鬣狗正在觅食。",
     "stage": 1,
     "context": "party.setDescription('A pack of esurient hyenas on the hunt for prey.')"
   },
@@ -67,7 +67,7 @@
     "ID": 293417344,
     "key": "A tentacled horror from another age.",
     "original": "A tentacled horror from another age.",
-    "translation": "来自另一个时代的有触角的恐怖生物。",
+    "translation": "一头来自远古、浑身长满触手的恐怖生物。",
     "stage": 1,
     "context": "party.setDescription('A tentacled horror from another age.')"
   },
@@ -75,7 +75,7 @@
     "ID": 293417345,
     "key": "A creature of bark and wood, blending between trees and shambling slowly, its roots digging through the soil.",
     "original": "A creature of bark and wood, blending between trees and shambling slowly, its roots digging through the soil.",
-    "translation": "一种树皮和木头的生物，混迹于树间，缓慢地蹒跚而行，它的根在土壤中挖掘。",
+    "translation": "这种生物由树皮和木材构成，隐身于树木之间。它缓慢地蹒跚前行，树根深深扎入泥土。",
     "stage": 1,
     "context": "party.setDescription('A creature of bark and wood, blending between trees and shambling slowly, its roots digging through the soil.')"
   },
@@ -99,7 +99,7 @@
     "ID": 293417348,
     "key": "A malevolent old crone, said to lure and abduct little children to make broth and concoctions out of, strike sinister pacts with villagers, and weave curses.",
     "original": "A malevolent old crone, said to lure and abduct little children to make broth and concoctions out of, strike sinister pacts with villagers, and weave curses.",
-    "translation": "一个恶毒的老太婆，据说引诱和诱拐小孩子来做肉汤和调料，与村民签订邪恶的契约，并编织诅咒。",
+    "translation": "一个恶毒的老太婆，据说诱拐孩子，用他们熬汤、配制药剂，与村民签订邪恶的契约，并编织诅咒。",
     "stage": 1,
     "context": "party.setDescription('A malevolent old crone, said to lure and abduct little children to make broth and concoctions out of, strike sinister pacts with villagers, and weave curses.')"
   },

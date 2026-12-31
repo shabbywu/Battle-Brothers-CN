@@ -11,7 +11,7 @@
     "ID": 293411772,
     "key": "A local holiday has the people in a generous mood. Time for food and drink!",
     "original": "A local holiday has the people in a generous mood. Time for food and drink!",
-    "translation": "当地的节日使人们心情舒畅。盛宴时刻！",
+    "translation": "赶上当地过节，人们出手都大方起来。吃喝的时候到了！",
     "stage": 1,
     "context": "this.m.Description = 'A local holiday has the people in a generous mood. Time for food and drink!'"
   },
@@ -19,7 +19,7 @@
     "ID": 293411773,
     "key": "You don't look quite like the festive type, if I might say so, but perhaps your men would enjoy some food and drink. Alas, both can be found aplenty in %settlement%, as they're celebrating some holiday over there.",
     "original": "You don't look quite like the festive type, if I might say so, but perhaps your men would enjoy some food and drink. Alas, both can be found aplenty in %settlement%, as they're celebrating some holiday over there.",
-    "translation": "如果我可以这么说的话，你看起来不太像那种喜庆的人，但也许你的人会喜欢一些食物和饮料。唉，这两种在 %settlement% 很常见，因为他们正在那里庆祝节日。",
+    "translation": "恕我直言，你看着不大爱凑热闹，不过手下的弟兄们兴许想大吃大喝一顿。%settlement%正过节呢，好吃好喝的管够！",
     "stage": 1,
     "context": "\"You don't look quite like the festive type, if I might say so, but perhaps your men would enjoy some food and drink. Alas, both can be found aplenty in %settlement%, as they're celebrating some holiday over there.\""
   },
@@ -43,7 +43,7 @@
     "ID": 293411776,
     "key": "The good folks over in %settlement% are having their annual holiday right now. I'd be there drinking and eating and all, if only I had the crowns. Mind getting me another ale, friend?",
     "original": "The good folks over in %settlement% are having their annual holiday right now. I'd be there drinking and eating and all, if only I had the crowns. Mind getting me another ale, friend?",
-    "translation": "%settlement% 的好人们正在度每年的节日。如果我有克朗的话，我会在那里吃喝什么的。介意再给我拿杯啤酒吗，朋友？",
+    "translation": "%settlement%那帮人正过一年一度的节日呢。我兜里要是有几个克朗，早就去那儿大吃大喝了。朋友，能再请我喝杯啤酒吗？",
     "stage": 1,
     "context": "\"The good folks over in %settlement% are having their annual holiday right now. I'd be there drinking and eating and all, if only I had the crowns. Mind getting me another ale, friend?\""
   },

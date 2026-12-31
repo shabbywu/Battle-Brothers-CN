@@ -11,7 +11,7 @@
     "ID": 293411697,
     "key": "See this here dog tooth? I plan on selling it over in %settlement%, I heard they pay good coin for animal parts there.",
     "original": "See this here dog tooth? I plan on selling it over in %settlement%, I heard they pay good coin for animal parts there.",
-    "translation": "看到这个狗牙了吗？我打算把它卖到%settlement%，我听说那儿有人愿意为对动物身上的一些东西付的很多钱。",
+    "translation": "看到这颗狗牙没？我打算拿到%settlement%去卖，听说那儿有人出高价收兽牙兽骨之类的东西。",
     "stage": 1,
     "context": "'See this here dog tooth? I plan on selling it over in %settlement%, I heard they pay good coin for animal parts there.'"
   },
@@ -27,7 +27,7 @@
     "ID": 293411699,
     "key": "Are you lot beast hunters? I've heard that some strange characters have shown up in %settlement% and are buying every exotic monster trophy they can find.",
     "original": "Are you lot beast hunters? I've heard that some strange characters have shown up in %settlement% and are buying every exotic monster trophy they can find.",
-    "translation": "你们是猎兽人吗？我听说在%settlement%出现了一些奇怪的人，他们正在购买他们能找到的每一个奇异的怪物战利品。",
+    "translation": "你们是猎兽人吗？听说%settlement%来了几个怪人，见着稀奇的怪物战利品就买。",
     "stage": 1,
     "context": "\"Are you lot beast hunters? I've heard that some strange characters have shown up in %settlement% and are buying every exotic monster trophy they can find.\""
   },

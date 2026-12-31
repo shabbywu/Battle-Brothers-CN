@@ -11,7 +11,7 @@
     "ID": 293410652,
     "key": "A sea of tents, host to the army of a noble house.",
     "original": "A sea of tents, host to the army of a noble house.",
-    "translation": "一片帐篷的海洋，承载着一个贵族家族的军队。",
+    "translation": "连绵成海的帐篷里驻扎着一支贵族家族的军队。",
     "stage": 1,
     "context": "return 'A sea of tents, host to the army of a noble house.';"
   }

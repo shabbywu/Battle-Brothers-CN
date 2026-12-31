@@ -3,7 +3,7 @@
     "ID": 293403605,
     "key": "Young Anselm believed that, on occasion, it was right to bring as many to a battle as one could muster, even if the great throngs did threaten the chain of command. Indeed, \"All men deserve to stand by their brothers.\"",
     "original": "Young Anselm believed that, on occasion, it was right to bring as many to a battle as one could muster, even if the great throngs did threaten the chain of command. Indeed, \"All men deserve to stand by their brothers.\"",
-    "translation": "小安瑟姆认为，在特定情况下，即便会带来指挥上的问题，也应该将尽量多的人投入战斗。的确，“每个人都享有与兄弟并肩的权力”。",
+    "translation": "小安瑟姆认为，在特定情况下，即便会带来指挥上的问题，也应该将尽量多的人投入战斗。的确，“每个人都享有与兄弟并肩作战的权利”。",
     "stage": 1,
     "context": "this.m.TooltipText = 'Young Anselm believed that, on occasion, it was right to bring as many to a battle as one could muster, even if the great throngs did threaten the chain of command. Indeed, \"All men deserve to stand by their brothers.\"'"
   },
@@ -43,7 +43,7 @@
     "ID": 293403610,
     "key": "No single Oathtaker can face all the evils of the world alone.\nLet us take an Oath of Camaraderie, lest we lose sight of our true allies!",
     "original": "No single Oathtaker can face all the evils of the world alone.\nLet us take an Oath of Camaraderie, lest we lose sight of our true allies!",
-    "translation": "没有任何一位宣誓者能够独自面对世界上的所有邪恶。\n让我们立下友谊誓言，以免失去真正的盟友！",
+    "translation": "没有任何一位执誓者能够独自面对世界上的所有邪恶。\n让我们立下友谊誓言，以免忘了谁才是我们真正的盟友！",
     "stage": 1,
     "context": "this.m.ButtonText = 'No single Oathtaker can face all the evils of the world alone.\nLet us take an Oath of Camaraderie, lest we lose sight of our true allies!'"
   },

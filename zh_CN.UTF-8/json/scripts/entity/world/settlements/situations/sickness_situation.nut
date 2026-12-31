@@ -11,7 +11,7 @@
     "ID": 293411881,
     "key": "Don't go near %settlement%! A sickness struck that poor town and the folks are dying like flies over there...",
     "original": "Don't go near %settlement%! A sickness struck that poor town and the folks are dying like flies over there...",
-    "translation": "不要靠近 %settlement%！一场疾病袭击了那个贫穷的小镇，那里的人们像苍蝇一样死去…",
+    "translation": "可别靠近%settlement%！那座倒霉的小镇闹了疫病，人正一批批地死去……",
     "stage": 1,
     "context": "\"Don't go near %settlement%! A sickness struck that poor town and the folks are dying like flies over there...\""
   },
@@ -35,7 +35,7 @@
     "ID": 293411884,
     "key": "We had some folks coming here from %settlement%, but had to send them away at the gates. Everybody knows that a cruel disease is spreading in that cursed town.",
     "original": "We had some folks coming here from %settlement%, but had to send them away at the gates. Everybody knows that a cruel disease is spreading in that cursed town.",
-    "translation": "我们有一些人从 %settlement% 来，但不得不把他们送到大门口。每个人都知道一种残酷的恶疾正在那个被诅咒的城镇蔓延。",
+    "translation": "前阵子有些人从%settlement%来到我们这儿，我们只好在城门口把他们打发走。谁都知道那座倒霉的镇子正在闹恶疫。",
     "stage": 1,
     "context": "'We had some folks coming here from %settlement%, but had to send them away at the gates. Everybody knows that a cruel disease is spreading in that cursed town.'"
   },
@@ -43,7 +43,7 @@
     "ID": 293411885,
     "key": "A sickness has struck down many folks in this settlement. There are fewer recruits available, and food and medical supplies are scarce.",
     "original": "A sickness has struck down many folks in this settlement. There are fewer recruits available, and food and medical supplies are scarce.",
-    "translation": "一场疾病使这个定居点的许多人丧命。现有的新兵更少，食物和医疗用品也很稀缺。",
+    "translation": "疫病使这里许多居民病倒了。可招募的人手减少，食物和医疗用品也很紧缺。",
     "stage": 1,
     "context": "this.m.Description = 'A sickness has struck down many folks in this settlement. There are fewer recruits available, and food and medical supplies are scarce.'"
   },

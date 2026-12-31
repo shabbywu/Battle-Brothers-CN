@@ -3,7 +3,7 @@
     "ID": 293410659,
     "key": "A mighty fortress made from massive iron wood logs and covered in tribal paintings of war. The bloodthirsty shouts of orcs echoing behind the walls can be heard from afar.",
     "original": "A mighty fortress made from massive iron wood logs and covered in tribal paintings of war. The bloodthirsty shouts of orcs echoing behind the walls can be heard from afar.",
-    "translation": "一座巨大的要塞，由巨大的铁木原木制成，上面覆盖着部落战争的绘画。从远处可以听到兽人在墙后发出的嗜血的呼喊声。",
+    "translation": "一座用粗大的铁木原木筑成的雄伟要塞，墙上绘满部落的战争图案。隔着老远就能听到墙后回荡着兽人嗜血的呐喊。",
     "stage": 1,
     "context": "return 'A mighty fortress made from massive iron wood logs and covered in tribal paintings of war. The bloodthirsty shouts of orcs echoing behind the walls can be heard from afar.';"
   },

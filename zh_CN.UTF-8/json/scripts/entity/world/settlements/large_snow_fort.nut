@@ -187,7 +187,7 @@
     "ID": 293410946,
     "key": "This large citadel looks wide over the endless snow",
     "original": "This large citadel looks wide over the endless snow",
-    "translation": "这座大城堡在无尽的雪上显得很宽",
+    "translation": "这座大城堡俯瞰着一望无际的雪原",
     "stage": 1,
     "context": "this.m.UIDescription = 'This large citadel looks wide over the endless snow'"
   },

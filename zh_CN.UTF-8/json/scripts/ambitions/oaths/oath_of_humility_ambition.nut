@@ -27,7 +27,7 @@
     "ID": 293403671,
     "key": "]10%[/color] more experience.",
     "original": "]10%[/color] more experience.",
-    "translation": "]+10%[/color] 经验值 。",
+    "translation": "]+10%[/color] 经验值。",
     "stage": 1,
     "context": "this.m.OathBoonText = 'Your men gain [color=' + this.Const.UI.Color.PositiveValue + ']10%[/color] more experience.'"
   },

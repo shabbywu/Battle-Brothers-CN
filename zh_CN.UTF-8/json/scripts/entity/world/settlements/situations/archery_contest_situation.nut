@@ -27,7 +27,7 @@
     "ID": 293411665,
     "key": "If you're a skilled archer, you might want to head to that big contest over in %settlement% and let fly some arrows!",
     "original": "If you're a skilled archer, you might want to head to that big contest over in %settlement% and let fly some arrows!",
-    "translation": "如果你是一个熟练的弓箭手，你可能会想去 %settlement% 的那场大型比赛，让他们射箭！",
+    "translation": "你要是弓术了得，不妨去%settlement%参加那场射箭大赛，露两手！",
     "stage": 1,
     "context": "\"If you're a skilled archer, you might want to head to that big contest over in %settlement% and let fly some arrows!\""
   },
@@ -51,7 +51,7 @@
     "ID": 293411668,
     "key": "A contest in archery has attracted anyone proficient with a bow. A good time, perhaps, to look for according recruits.",
     "original": "A contest in archery has attracted anyone proficient with a bow. A good time, perhaps, to look for according recruits.",
-    "translation": "射箭比赛吸引了任何精通弓的人。也许是寻找新员工的好时机。",
+    "translation": "射箭比赛吸引了各路弓术好手。想招募擅长射箭的新兵，眼下或许正是好时机。",
     "stage": 1,
     "context": "this.m.Description = 'A contest in archery has attracted anyone proficient with a bow. A good time, perhaps, to look for according recruits.'"
   }

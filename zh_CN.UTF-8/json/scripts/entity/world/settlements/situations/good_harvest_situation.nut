@@ -3,7 +3,7 @@
     "ID": 293411743,
     "key": "Conditions for crops have been perfect. Food is readily available and offered at lower prices.",
     "original": "Conditions for crops have been perfect. Food is readily available and offered at lower prices.",
-    "translation": "农作物生长的条件已经很好了。食物很容易买到，价格也较低。",
+    "translation": "风调雨顺，庄稼长势极佳。食物供应充足，价格也比平时低。",
     "stage": 1,
     "context": "this.m.Description = 'Conditions for crops have been perfect. Food is readily available and offered at lower prices.'"
   },
@@ -11,7 +11,7 @@
     "ID": 293411744,
     "key": "I came here from %settlement% to sell our extra produce. The gods have been smiling on us and granted us the best harvest in many years!",
     "original": "I came here from %settlement% to sell our extra produce. The gods have been smiling on us and granted us the best harvest in many years!",
-    "translation": "我从 %settlement% 来这里卖我们的额外产品。上帝一直对我们微笑，赐予我们多年来最好的收成！",
+    "translation": "我从%settlement%过来卖些多收的粮食。诸神眷顾，赐给我们多年来最好的一次收成！",
     "stage": 1,
     "context": "'I came here from %settlement% to sell our extra produce. The gods have been smiling on us and granted us the best harvest in many years!'"
   },

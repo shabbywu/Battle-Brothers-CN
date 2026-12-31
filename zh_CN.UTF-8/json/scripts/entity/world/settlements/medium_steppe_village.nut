@@ -107,7 +107,7 @@
     "ID": 293411488,
     "key": "An established and thriving settlement in the steppe",
     "original": "An established and thriving settlement in the steppe",
-    "translation": "在大草原上建立的繁荣的定居点",
+    "translation": "一座在草原上扎根已久、兴旺繁荣的定居点",
     "stage": 1,
     "context": "this.m.UIDescription = 'An established and thriving settlement in the steppe'"
   },
@@ -179,7 +179,7 @@
     "ID": 293411497,
     "key": "An established settlement surrounded by the dry and flat lands of the steppe.",
     "original": "An established settlement surrounded by the dry and flat lands of the steppe.",
-    "translation": "被草原上干燥平坦的土地包围的已建立的定居点。",
+    "translation": "这座定居点已在此扎根多年，四周尽是干燥平坦的草原。",
     "stage": 1,
     "context": "this.m.Description = 'An established settlement surrounded by the dry and flat lands of the steppe.'"
   },

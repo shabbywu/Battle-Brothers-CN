@@ -275,7 +275,7 @@
     "ID": 293411644,
     "key": "An established village in the rough tundra that is a meeting point for the area.",
     "original": "An established village in the rough tundra that is a meeting point for the area.",
-    "translation": "一座建立在崎岖苔原上的古老村庄，附近的河流在此处会合。",
+    "translation": "一座坐落在崎岖苔原上的老村庄，附近的人们常在这里会合。",
     "stage": 1,
     "context": "this.m.Description = 'An established village in the rough tundra that is a meeting point for the area.'"
   },

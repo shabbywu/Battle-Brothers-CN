@@ -3,7 +3,7 @@
     "ID": 293411904,
     "key": "The other day I came through %settlement%. Something is wrong there. Pale faces, tired eyes and shambling walks. It's like they didn't sleep in a week!",
     "original": "The other day I came through %settlement%. Something is wrong there. Pale faces, tired eyes and shambling walks. It's like they didn't sleep in a week!",
-    "translation": "前几天我经过 %settlement%。那里有点不对劲。苍白的脸，疲惫的眼睛和蹒跚的行走。就像他们一个星期没睡觉一样！",
+    "translation": "前几天我路过%settlement%，那儿有点不对劲。人人脸色苍白，两眼无神，走路都打晃，像是整整一星期没合过眼！",
     "stage": 1,
     "context": "\"The other day I came through %settlement%. Something is wrong there. Pale faces, tired eyes and shambling walks. It's like they didn't sleep in a week!\""
   },
@@ -19,7 +19,7 @@
     "ID": 293411906,
     "key": "The best recipe for a good night's sleep is hard work and a pint of ale! Come to think of it, someone should tell it to the folks over in %settlement%; from what I've heard, whole town's got trouble sleeping.",
     "original": "The best recipe for a good night's sleep is hard work and a pint of ale! Come to think of it, someone should tell it to the folks over in %settlement%; from what I've heard, whole town's got trouble sleeping.",
-    "translation": "晚上睡个好觉的最好方法是努力工作和一品脱啤酒！我想起来了，应该有人告诉 %settlement% 那边的人们；据我所知，全镇人都睡不着觉。",
+    "translation": "要想睡个好觉，白天卖力干活，晚上来一品脱啤酒就成！说起来，真该把这法子告诉%settlement%的人，听说他们全镇都睡不好觉。",
     "stage": 1,
     "context": "\"The best recipe for a good night's sleep is hard work and a pint of ale! Come to think of it, someone should tell it to the folks over in %settlement%; from what I've heard, whole town's got trouble sleeping.\""
   },

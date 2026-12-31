@@ -139,7 +139,7 @@
     "ID": 293412399,
     "key": "A small and crude settlement in a swampy area",
     "original": "A small and crude settlement in a swampy area",
-    "translation": "沼泽地区的小而粗糙的定居点",
+    "translation": "沼泽地里的一座简陋的小型定居点",
     "stage": 1,
     "context": "this.m.UIDescription = 'A small and crude settlement in a swampy area'"
   },

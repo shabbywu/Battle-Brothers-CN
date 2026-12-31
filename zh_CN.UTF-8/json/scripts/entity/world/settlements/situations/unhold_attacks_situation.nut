@@ -27,7 +27,7 @@
     "ID": 293411914,
     "key": "Ever heard of unholds? Huge monsters that stomp whole carts under a foot! I heard rumors of sightings near %settlement%.",
     "original": "Ever heard of unholds? Huge monsters that stomp whole carts under a foot! I heard rumors of sightings near %settlement%.",
-    "translation": "有没有听说过巨魔？巨大的怪物把整个货车踩在脚下！我听目击者说那是在 %settlement%。",
+    "translation": "听说过巨魔吗？那种大怪物一脚就能踩扁整辆货车！听说最近有人在%settlement%附近见过它们。",
     "stage": 1,
     "context": "'Ever heard of unholds? Huge monsters that stomp whole carts under a foot! I heard rumors of sightings near %settlement%.'"
   },
@@ -43,7 +43,7 @@
     "ID": 293411916,
     "key": "A traveling merchant told me about giant footprints near the road from %settlement%. Sure as hell would not want to meet whatever beast left those!",
     "original": "A traveling merchant told me about giant footprints near the road from %settlement%. Sure as hell would not want to meet whatever beast left those!",
-    "translation": "一位旅行商人告诉我，从 %settlement% 来的路上有巨大的脚印。当然他妈的不想见到那些野兽留下的东西！",
+    "translation": "有个行商告诉我，从%settlement%过来的路边有些巨大的脚印。我可他娘的一点也不想碰上留下那些脚印的野兽！",
     "stage": 1,
     "context": "'A traveling merchant told me about giant footprints near the road from %settlement%. Sure as hell would not want to meet whatever beast left those!'"
   },
@@ -51,7 +51,7 @@
     "ID": 293411917,
     "key": "Large Unholds have been seen and heard in the area. The townsfolk are scared of leaving the vicinity of the settlement.",
     "original": "Large Unholds have been seen and heard in the area. The townsfolk are scared of leaving the vicinity of the settlement.",
-    "translation": "大量的巨魔在该地区被看到和听到。镇上的居民害怕离开定居点附近。",
+    "translation": "这一带有人见过体形巨大的巨魔，也有人听到过它们的动静。镇上的人都不敢离定居点太远。",
     "stage": 1,
     "context": "this.m.Description = 'Large Unholds have been seen and heard in the area. The townsfolk are scared of leaving the vicinity of the settlement.'"
   }

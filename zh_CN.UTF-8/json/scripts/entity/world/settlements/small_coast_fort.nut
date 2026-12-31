@@ -115,7 +115,7 @@
     "ID": 293411950,
     "key": "A wooden motte with a bailey towering high over the nearby coastline",
     "original": "A wooden motte with a bailey towering high over the nearby coastline",
-    "translation": "在附近的海岸线上高耸着一个木制城寨",
+    "translation": "一座带外郭的木制城寨，高踞海岸之上",
     "stage": 1,
     "context": "this.m.UIDescription = 'A wooden motte with a bailey towering high over the nearby coastline'"
   },
@@ -171,7 +171,7 @@
     "ID": 293411957,
     "key": "A wooden motte with a bailey towering high over the nearby coastline.",
     "original": "A wooden motte with a bailey towering high over the nearby coastline.",
-    "translation": "在附近的海岸线上高耸着一个木制城寨.",
+    "translation": "一座带外郭的木制城寨，高踞海岸之上。",
     "stage": 1,
     "context": "this.m.Description = 'A wooden motte with a bailey towering high over the nearby coastline.'"
   },

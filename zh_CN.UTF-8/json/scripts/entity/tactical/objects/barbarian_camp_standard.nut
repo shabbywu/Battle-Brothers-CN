@@ -3,7 +3,7 @@
     "ID": 293410345,
     "key": "Barbarian Standard",
     "original": "Barbarian Standard",
-    "translation": "蛮族旗帜",
+    "translation": "野蛮人旗帜",
     "stage": 1,
     "context": "return 'Barbarian Standard';"
   },

@@ -14909,9 +14909,9 @@
         "locked": 0,
         "createdAt": "2025-03-25T16:07:06.751Z",
         "updatedAt": "2025-03-25T16:07:06.751Z",
-        "modifiedAt": "2025-09-16T10:59:38Z",
+        "modifiedAt": "2026-12-30T13:28:41.3Z",
         "hash": "1c769ad0170c8e61230a32edd578d251",
-        "sha256": "cd10c240bded295868fa8e5326de793ec4aa35cae10394288325a9e030598df2"
+        "sha256": "f10f6112f1448be4df4c7c0afb4ed22e7da1fa9a5e9fda55175cc979a3f35476"
     },
     "scripts/ai/tactical/behaviors/ai_defend.json": {
         "id": 1940591,
@@ -15302,15 +15302,15 @@
         "total": 2,
         "translated": 2,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
-        "locked": 0,
+        "locked": 2,
         "createdAt": "2025-03-25T16:07:08.934Z",
         "updatedAt": "2025-03-25T16:07:08.934Z",
-        "modifiedAt": "2025-10-16T14:29:04Z",
+        "modifiedAt": "2026-12-31T00:51:47.717Z",
         "hash": "4eadc0059fea5a10a82db0e6fcefcd0f",
-        "sha256": "e64f497a8349c157d84c33cca5950ce86fbfee5b61cb02acaf30f4d6c4206654"
+        "sha256": "ade14ff1f0e1ad66ca5fdf78ef17915d97d36f274a4be854260bb75a12d66b81"
     },
     "scripts/ai/tactical/behaviors/ai_move_tail.json": {
         "id": 1940612,
@@ -16258,9 +16258,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:15:18.071Z",
         "updatedAt": "2023-06-26T05:46:22.857Z",
-        "modifiedAt": "2024-07-15T01:51:27Z",
+        "modifiedAt": "2026-12-30T13:32:25.059Z",
         "hash": "309494c0b96911a142bdcf26234b7e74",
-        "sha256": "38b9e6efe1955a994866e58037b1edd52d9366361150de25f433faf9255c637f"
+        "sha256": "3d367e2f2c626846489f72b1a4dff98ad4818529d947907b389e4a546fa8a9aa"
     },
     "scripts/ambitions/ambitions/defeat_undead_ambition.json": {
         "id": 918365,
@@ -16296,9 +16296,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:23.643Z",
         "updatedAt": "2023-06-26T05:46:23.114Z",
-        "modifiedAt": "2025-09-28T02:59:42Z",
+        "modifiedAt": "2026-12-30T13:41:07.346Z",
         "hash": "53f9e6827b7e86b84b946418b244ca36",
-        "sha256": "1c039092ea82890837805656cce22605dd10c1d24f644c97c965a7afead4249b"
+        "sha256": "bbd638eafd3ce5820c7da318bc0e074fb1cfb66ee751460ebe4b6094ddfd877d"
     },
     "scripts/ambitions/ambitions/discover_all_unique_locations_ambition.json": {
         "id": 918367,
@@ -16315,9 +16315,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:24.001Z",
         "updatedAt": "2023-06-26T05:46:23.24Z",
-        "modifiedAt": "2025-06-26T02:25:48Z",
+        "modifiedAt": "2026-12-30T13:43:52.811Z",
         "hash": "e6fbed3bd54b30c4fc50ba80dea079db",
-        "sha256": "e3b9b1f7ae969b865a226b49278fdf7a0b94a00b01e57b3764f12602188d4e20"
+        "sha256": "6939fbcf4cf51daba31c902b4612365d577eada0a967624d71b30e389dcaeb77"
     },
     "scripts/ambitions/ambitions/discover_locations_ambition.json": {
         "id": 918368,
@@ -16334,9 +16334,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:24.349Z",
         "updatedAt": "2023-06-26T05:46:23.312Z",
-        "modifiedAt": "2025-06-26T02:30:55Z",
+        "modifiedAt": "2026-12-30T13:45:47.564Z",
         "hash": "8bfc8a4cbdd8152a94999ebe6d650ce9",
-        "sha256": "5627cc717bd89fb3346f9d87634a181e3df7ad11bd8f0fcc23a2055044c5602d"
+        "sha256": "d404576efcf32c98d133ff9eb7a912942fa17f537b2b29a48d910bca052695ed"
     },
     "scripts/ambitions/ambitions/discover_unique_locations_ambition.json": {
         "id": 918369,
@@ -16372,9 +16372,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:25.053Z",
         "updatedAt": "2023-06-26T05:46:23.454Z",
-        "modifiedAt": "2025-06-26T02:46:26Z",
+        "modifiedAt": "2026-12-30T15:00:56.906Z",
         "hash": "5a430e639b4b8eb4c8566c8559e466db",
-        "sha256": "026f93094c338afd722310d6134bdf851a018b27c1459977b81a498d5324d7eb"
+        "sha256": "50a8dc41d3240e268014d4d1be753f0f8b10cedd129439bf66987c2a981f6a3a"
     },
     "scripts/ambitions/ambitions/fulfill_x_southern_contracts_ambition.json": {
         "id": 918371,
@@ -16391,9 +16391,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:25.408Z",
         "updatedAt": "2023-06-26T05:46:23.816Z",
-        "modifiedAt": "2025-06-26T02:58:40Z",
+        "modifiedAt": "2026-12-30T15:00:59.382Z",
         "hash": "9f4d57a153e7a3bbf09ec2093e23a58f",
-        "sha256": "625298f6b40561ba35a2682ccd375d125bb9fc4519ac5c5920279d730c190740"
+        "sha256": "2aac5d544283f45ed8f027082e33ccf5b0e73a81c5da09c319449d29ae1e4edc"
     },
     "scripts/ambitions/ambitions/hammer_mastery_ambition.json": {
         "id": 918372,
@@ -16410,9 +16410,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:25.851Z",
         "updatedAt": "2023-06-26T05:46:23.879Z",
-        "modifiedAt": "2024-07-15T08:23:39Z",
+        "modifiedAt": "2026-12-30T15:01:01.679Z",
         "hash": "7fc187831881ea8b072a52ccd7a130ce",
-        "sha256": "ac30522a80501534a0931c14c44bb57501dfe7081418b8d679ef71fb627e4baa"
+        "sha256": "b4cf8986e6fb8cabb85c688812f647046ce5b1cc6ab80b0f011771cb94ae650c"
     },
     "scripts/ambitions/ambitions/have_all_provisions_ambition.json": {
         "id": 918373,
@@ -16429,9 +16429,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:26.265Z",
         "updatedAt": "2023-06-26T05:46:24.929Z",
-        "modifiedAt": "2024-09-02T02:16:40Z",
+        "modifiedAt": "2026-12-30T15:01:07.079Z",
         "hash": "3d56e39d7a76ce8b762b1446978eedf2",
-        "sha256": "a625b5e997e478a051ebbcb667aa211d0ddef4bab31a8aca0e2cf85d84104c2c"
+        "sha256": "c47b525755ecda63909208f877eb88bec6759c48c827c41203dd3aae8345732f"
     },
     "scripts/ambitions/ambitions/have_armor_upgrades_ambition.json": {
         "id": 918374,
@@ -16448,9 +16448,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:26.627Z",
         "updatedAt": "2023-06-26T05:46:25.069Z",
-        "modifiedAt": "2025-06-26T04:58:15Z",
+        "modifiedAt": "2026-12-30T15:01:09.107Z",
         "hash": "1ca2cabf017fd282984e46c96d8df460",
-        "sha256": "55a3ba782dc64d9dab89998d28363b0c3edd9f880aaf9700217fb5ad41f92537"
+        "sha256": "974c9841d0e5513c9dd263229773475ebef6d0efddde7dc8b1c0880fd9fe92f7"
     },
     "scripts/ambitions/ambitions/have_talent_ambition.json": {
         "id": 918375,
@@ -16467,9 +16467,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:26.986Z",
         "updatedAt": "2023-06-26T05:46:25.549Z",
-        "modifiedAt": "2025-11-10T03:45:29Z",
+        "modifiedAt": "2026-12-30T15:01:12.106Z",
         "hash": "bd0a9d3200a44a1df651803c0d8436cb",
-        "sha256": "496c3d842011dad0bf7c5d5327e5eabc6e36455b0ee187a56af86f5465818df3"
+        "sha256": "e5157fd9461b53d9513a58ee89812d228c4b494642a63d56e464bae0092dce1c"
     },
     "scripts/ambitions/ambitions/have_y_crowns_ambition.json": {
         "id": 918376,
@@ -16486,9 +16486,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:27.339Z",
         "updatedAt": "2023-06-26T05:46:25.775Z",
-        "modifiedAt": "2025-06-26T03:22:22Z",
+        "modifiedAt": "2026-12-30T15:01:14.335Z",
         "hash": "8913f5a7c65d6d585a43dfec19e95c34",
-        "sha256": "9718883259f955ae391ed1c655bbb77124992bdad37eb84275a283e12c8391fa"
+        "sha256": "b8377f5ae69cf30f3462feb94017af1ff097f8027dc26bb785a53a559a7a64ed"
     },
     "scripts/ambitions/ambitions/have_y_renown_ambition.json": {
         "id": 918377,
@@ -16505,9 +16505,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:27.699Z",
         "updatedAt": "2023-06-26T05:46:25.869Z",
-        "modifiedAt": "2024-07-11T08:24:55Z",
+        "modifiedAt": "2026-12-30T15:01:17.639Z",
         "hash": "e25d742d129ebf4cac090ebd19f9a971",
-        "sha256": "c7317cdf9c4b471d6b8f62b76f3d882029603be97da410b1f133c783d916c454"
+        "sha256": "47d6ece9b8e0421e32f614b98a93d0004cd55fb9ae64c1c69d8e52cc166a6a7a"
     },
     "scripts/ambitions/ambitions/have_z_crowns_ambition.json": {
         "id": 918378,
@@ -16543,9 +16543,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:28.403Z",
         "updatedAt": "2023-06-26T05:46:25.996Z",
-        "modifiedAt": "2024-07-11T08:53:48Z",
+        "modifiedAt": "2026-12-30T15:01:21.392Z",
         "hash": "7a330014569af5530ac712ea139f9097",
-        "sha256": "4f090db8b5bc394df99e69709398e94b9691d775c7fa13fff9b266116fc99bd0"
+        "sha256": "c3553d6c111ffc10918597c94b67c5e24e6acd825b6d7f48ba2e0106a9d39234"
     },
     "scripts/ambitions/ambitions/hire_follower_ambition.json": {
         "id": 918380,
@@ -16562,9 +16562,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:28.745Z",
         "updatedAt": "2023-06-26T05:46:26.14Z",
-        "modifiedAt": "2026-06-29T04:51:35.383Z",
+        "modifiedAt": "2026-12-30T15:01:24.518Z",
         "hash": "f2dd0e3eeb74d0bb24a1bbd199838aba",
-        "sha256": "bdf3233eea0c55d4e7c06c40875c76cc3f3786bbac277654ebcee32d67e1817c"
+        "sha256": "27e2bb58e470b134735f63cc30f3c97465ed8ca4f7cbb1c0fa4b375072c747a3"
     },
     "scripts/ambitions/ambitions/make_nobles_aware_ambition.json": {
         "id": 918381,
@@ -16581,9 +16581,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:29.086Z",
         "updatedAt": "2023-06-26T05:46:26.279Z",
-        "modifiedAt": "2026-07-13T09:54:56.675Z",
+        "modifiedAt": "2026-12-30T15:01:27.886Z",
         "hash": "0e61728a3730ca612c5a323816fa6878",
-        "sha256": "a45cbfe8b766cc2e448a842190d33fe4e4a0389c11703d860310407e7bfcd76c"
+        "sha256": "b1c6a28f7a704406875f115f81fc63f92bdba245ded79b10492964dadaaac733"
     },
     "scripts/ambitions/ambitions/named_item_ambition.json": {
         "id": 918382,
@@ -16600,9 +16600,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:29.433Z",
         "updatedAt": "2023-06-26T05:46:26.347Z",
-        "modifiedAt": "2025-06-26T03:24:29Z",
+        "modifiedAt": "2026-12-30T15:01:30.207Z",
         "hash": "8b61ec0e95409254350568571cfa3aa0",
-        "sha256": "c176c9db77b162ca7e23e4ef7acbf3d12f11e58a21d52ea81952ed3258f4ea1f"
+        "sha256": "08455181462c5edaaa425ff390d2fb607221031486db03032bd37fc6f15b1bd6"
     },
     "scripts/ambitions/ambitions/named_item_set_ambition.json": {
         "id": 918383,
@@ -16619,9 +16619,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:30.366Z",
         "updatedAt": "2023-06-26T05:46:26.412Z",
-        "modifiedAt": "2024-07-12T08:11:07Z",
+        "modifiedAt": "2026-12-30T15:01:33.074Z",
         "hash": "bf00a0e7907ff76312ab1e59bfe04e9d",
-        "sha256": "6fe41908910520d5fba38b3b595cf2412bd6fde4aa681c64331f7065a2094da3"
+        "sha256": "8ef03b65f90654c401ac6ac3210767a64a57ec30f609924436eba5fa0b9c3307"
     },
     "scripts/ambitions/ambitions/no_ambition.json": {
         "id": 918384,
@@ -16657,9 +16657,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:31.033Z",
         "updatedAt": "2023-06-26T05:46:26.773Z",
-        "modifiedAt": "2026-07-06T03:25:06.465Z",
+        "modifiedAt": "2026-12-30T15:01:35.832Z",
         "hash": "4b1f37ab34bd3b34479f3d455107a925",
-        "sha256": "ccad0b08bc098434f0887e24d7231b49928485e2156807fcf096e311c1269dc6"
+        "sha256": "dba6b6fc45600b0d705b44c13d50c7cb549b9d7607e549f11fbcacb12b4e203c"
     },
     "scripts/ambitions/ambitions/ranged_mastery_ambition.json": {
         "id": 918386,
@@ -16733,9 +16733,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:32.394Z",
         "updatedAt": "2023-06-26T05:46:27.025Z",
-        "modifiedAt": "2024-07-15T02:39:06Z",
+        "modifiedAt": "2026-12-30T15:01:39.05Z",
         "hash": "cb7036ad787bce93786e4f38e51b1267",
-        "sha256": "af1714c9b04df6640b42b723ed46249078d279e8c78824b8c206f70c463aa760"
+        "sha256": "15c3f5097ba442c2a353eade8cdbefc9ed4fa1341965f74557fea4226d9dfa89"
     },
     "scripts/ambitions/ambitions/sergeant_ambition.json": {
         "id": 918390,
@@ -16752,9 +16752,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:32.742Z",
         "updatedAt": "2023-06-26T05:46:27.217Z",
-        "modifiedAt": "2024-10-08T08:35:57Z",
+        "modifiedAt": "2026-12-30T15:01:42.577Z",
         "hash": "18356c96028ef676ba4a76fbbdadded0",
-        "sha256": "9618f8eb7bc5cd955814cd3854f0492a7fcb409678893571ff275309b3a633bc"
+        "sha256": "ef645cafff3ee81e2623ccd91ca85d476689bf6a9de728b21fdc28843ab1504e"
     },
     "scripts/ambitions/ambitions/taxidermist_ambition.json": {
         "id": 918391,
@@ -16771,9 +16771,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:33.084Z",
         "updatedAt": "2023-06-26T05:46:27.299Z",
-        "modifiedAt": "2024-07-15T02:04:13Z",
+        "modifiedAt": "2026-12-30T15:01:47.753Z",
         "hash": "3e21c484a559c5af346b21833e57eae8",
-        "sha256": "b32f3619749537cde492f035ceedb538366a6dd69f8af65802197b9c8e98fa42"
+        "sha256": "15492cb8b0d038f20071006ed2870df42ac4d5d7b079cd2ef8f6623c4862d1a7"
     },
     "scripts/ambitions/ambitions/trade_ambition.json": {
         "id": 918392,
@@ -16790,9 +16790,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:33.434Z",
         "updatedAt": "2023-06-26T05:46:27.38Z",
-        "modifiedAt": "2024-07-15T02:17:31Z",
+        "modifiedAt": "2026-12-30T15:01:50.902Z",
         "hash": "35979f5d3af6f32d6ca5101bb72423e2",
-        "sha256": "60297a63002c553896a7b516b813b9383ec992936fb7c0b91f26c1cc5ea7e711"
+        "sha256": "30686ff7234d85178b74407db3b214db5d8bc58753d06a080a307789784d9909"
     },
     "scripts/ambitions/ambitions/visit_settlements_ambition.json": {
         "id": 918393,
@@ -16828,9 +16828,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:34.155Z",
         "updatedAt": "2023-07-05T12:35:51.81Z",
-        "modifiedAt": "2025-11-10T05:01:23Z",
+        "modifiedAt": "2026-12-30T15:01:54.235Z",
         "hash": "40667b7cbbc0224e84e4f23f3839179c",
-        "sha256": "450135303223b0614541426f2f9895933aac4fba238c8403dd7ba14fb797a87f"
+        "sha256": "aceacc5e4a237b4c1b3f970ac0946ce80a327a6f0c716ea6d4d4664cee8a4f4a"
     },
     "scripts/ambitions/ambitions/weapon_mastery_ambition.json": {
         "id": 918395,
@@ -16904,9 +16904,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:36.057Z",
         "updatedAt": "2023-06-26T05:46:27.962Z",
-        "modifiedAt": "2024-07-17T02:35:33Z",
+        "modifiedAt": "2026-12-30T15:01:57.722Z",
         "hash": "dfda337ea42f1877f336305172a53f91",
-        "sha256": "62c5265b0abae534be9bdb31c028f5b24d83281b85ba95304393ba3ddee391b4"
+        "sha256": "42e4a3b37067a6a2afeca2d5c1fab1e77a700a1da90ba6017e04f74be7af356b"
     },
     "scripts/ambitions/oaths/oath_ambition.json": {
         "id": 918399,
@@ -16942,9 +16942,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:36.741Z",
         "updatedAt": "2023-06-26T05:46:28.1Z",
-        "modifiedAt": "2025-08-04T02:05:12Z",
+        "modifiedAt": "2026-12-30T15:02:02.34Z",
         "hash": "792d0a17e16497a508d4b133b695c8b8",
-        "sha256": "b647e665240c39d36abea6c3015ca647b9aaa6c05828f5bff99d29affb7ff09c"
+        "sha256": "ddcf1851a003343cdea1c3d80c65ddd8c0df4ff1ffad09a8ba1ef052702915ef"
     },
     "scripts/ambitions/oaths/oath_of_distinction_ambition.json": {
         "id": 918401,
@@ -16961,9 +16961,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:37.083Z",
         "updatedAt": "2023-06-26T05:46:28.216Z",
-        "modifiedAt": "2026-05-25T08:24:51.341Z",
+        "modifiedAt": "2026-12-30T15:02:07.182Z",
         "hash": "b6e530a23037835fa3edc22f15f8b83d",
-        "sha256": "fe4ad6fce638c974ab1de2522f4d7a92e295f725b8bb6c2b43b9045941d41e1c"
+        "sha256": "d8486b0028e15e54a0e272d6d1293dbec59f64ec672f006101a6fc910e1f3c6b"
     },
     "scripts/ambitions/oaths/oath_of_dominion_ambition.json": {
         "id": 918402,
@@ -16980,9 +16980,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:37.422Z",
         "updatedAt": "2023-06-26T05:46:28.344Z",
-        "modifiedAt": "2025-08-04T02:08:47Z",
+        "modifiedAt": "2026-12-30T15:02:12.944Z",
         "hash": "b31b41d15787b71ea261c8ca5f71e7e2",
-        "sha256": "411501a0c122afb48ad691e5e34cf5426667b42028b376dc4e24d2b69ab834d9"
+        "sha256": "a7214da54f934945bea7bcfb2758df8e2f3569cca53c8de0a8ab8ba3741e69d2"
     },
     "scripts/ambitions/oaths/oath_of_endurance_ambition.json": {
         "id": 918403,
@@ -16999,9 +16999,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:37.754Z",
         "updatedAt": "2023-06-26T05:46:28.409Z",
-        "modifiedAt": "2026-12-29T15:18:14.897Z",
+        "modifiedAt": "2026-12-30T15:02:20.493Z",
         "hash": "185156ae852b2102a09b9ab97e1ffa0e",
-        "sha256": "500b78922a1ef1e085b639fe635281a5c3d1b12650da9f25b9f658728fd97787"
+        "sha256": "c51c2980491fb41417b140ac9251695a80ea468bc22c506b1e9117fa97b5f636"
     },
     "scripts/ambitions/oaths/oath_of_fortification_ambition.json": {
         "id": 918404,
@@ -17018,9 +17018,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:38.128Z",
         "updatedAt": "2026-02-11T17:21:49.599Z",
-        "modifiedAt": "2026-12-29T17:37:32.407Z",
+        "modifiedAt": "2026-12-30T15:02:23.405Z",
         "hash": "f20b246a766537e5c3d2c696665cfa46",
-        "sha256": "3f53fa0ed1ab9c096478c6a31fcde7139b6caca3c6d083a984f5655eaf71b760"
+        "sha256": "195b37ebde27b2d7ce31dd5ff486b00dcc4e30e7d5a7e7d8a37875743519d558"
     },
     "scripts/ambitions/oaths/oath_of_honor_ambition.json": {
         "id": 918405,
@@ -17037,9 +17037,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:38.464Z",
         "updatedAt": "2023-06-26T05:46:28.555Z",
-        "modifiedAt": "2026-12-29T17:40:07.607Z",
+        "modifiedAt": "2026-12-30T15:02:26.452Z",
         "hash": "c803613662e480f41620242e38c41982",
-        "sha256": "513a40ca4eb32748548c844c3be0743fcd3c9ad991fd80bd0e2494db109f27fb"
+        "sha256": "fa9cdcf03698693fbb15af0f9f0734f9911fb896e8942310f3c81b8ab15b2c7c"
     },
     "scripts/ambitions/oaths/oath_of_humility_ambition.json": {
         "id": 918406,
@@ -17056,9 +17056,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:38.797Z",
         "updatedAt": "2023-06-26T05:46:28.63Z",
-        "modifiedAt": "2026-12-29T17:41:42.619Z",
+        "modifiedAt": "2026-12-30T15:02:28.726Z",
         "hash": "121256c0ae6c15b164804cb769bf8eed",
-        "sha256": "db13eddae5b8d3aee4dcb1931fe8caea5a4193466d29c300d84f368f92d0d028"
+        "sha256": "38c4ea0e9829f2314804a38c39fe44dc154628ef55608fe73f04bd23162563c3"
     },
     "scripts/ambitions/oaths/oath_of_righteousness_ambition.json": {
         "id": 918407,
@@ -17075,9 +17075,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:39.136Z",
         "updatedAt": "2023-06-26T05:46:28.693Z",
-        "modifiedAt": "2025-12-13T07:21:40Z",
+        "modifiedAt": "2026-12-30T15:02:33.384Z",
         "hash": "6ccaa0449d88ab6e98be50425833df17",
-        "sha256": "d5766fea3684204b38ff5303cb78b324400014a411e3e283827d0ee5dcacc5d6"
+        "sha256": "be81ac6fb7fab2a6384422c04efe229ac94301c7b694ddcfc0c0c2a7e2334b28"
     },
     "scripts/ambitions/oaths/oath_of_sacrifice_ambition.json": {
         "id": 918408,
@@ -17094,9 +17094,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:39.478Z",
         "updatedAt": "2023-06-26T05:46:28.871Z",
-        "modifiedAt": "2026-12-29T17:44:12.057Z",
+        "modifiedAt": "2026-12-30T15:02:35.988Z",
         "hash": "a575aee7fb0a7f0c6cf5627bda3e3045",
-        "sha256": "947fe022bd24e0b326b9e3a8cd17b705d075491177de0952f411cb7b5502561e"
+        "sha256": "13f8d60980978d198218ef45c7df76ebf6f67e06211fb4546d2976ad36e776ad"
     },
     "scripts/ambitions/oaths/oath_of_valor_ambition.json": {
         "id": 918409,
@@ -17132,9 +17132,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:40.194Z",
         "updatedAt": "2023-06-26T05:46:29.009Z",
-        "modifiedAt": "2025-12-23T03:49:20.885Z",
+        "modifiedAt": "2026-12-30T15:02:42.187Z",
         "hash": "150d40adf9beaced1b0079806564b090",
-        "sha256": "0beb847bd1a0a4fc79730ad628e54c2a2d9b9b02a601a5cd2cb300c3b331bbea"
+        "sha256": "7994b7403b725116862f920b5c28f966987c7923a5189ea5b71f9b90bce42f49"
     },
     "scripts/ambitions/oaths/oath_of_wrath_ambition.json": {
         "id": 918411,
@@ -17151,9 +17151,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:40.54Z",
         "updatedAt": "2023-06-26T05:46:29.074Z",
-        "modifiedAt": "2025-07-09T01:50:39Z",
+        "modifiedAt": "2026-12-30T15:02:51.197Z",
         "hash": "5798bbaf946f184104a5b28d3a4980e9",
-        "sha256": "913e362f646ea4b6d1e7c8080b24f8b228dba1f4984390491b84260cebd687ac"
+        "sha256": "e16fc059aec78087dec79f70fd59ba0ce6ae90fa4ba8765bd4581fb92fe067d0"
     },
     "scripts/config/character.json": {
         "id": 918412,
@@ -17322,9 +17322,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:17:44.396Z",
         "updatedAt": "2026-06-25T17:01:02.606Z",
-        "modifiedAt": "2026-12-28T09:18:09.218Z",
+        "modifiedAt": "2026-12-30T12:46:30.78Z",
         "hash": "2391631015230a785fca4d6c8a3efbc8",
-        "sha256": "8156efeb83625795f17fa94bf83cd313fbab6c1b953687d94e5751b5a4601df6"
+        "sha256": "cd45daa00c40956b968e05258f6b4b41c5a54d0336ee70f50ad3f44a225651c7"
     },
     "scripts/config/tactical.json": {
         "id": 918421,
@@ -18215,9 +18215,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:18:07.921Z",
         "updatedAt": "2023-06-26T05:46:49.989Z",
-        "modifiedAt": "2026-07-06T03:26:44.644Z",
+        "modifiedAt": "2026-12-30T15:06:04.558Z",
         "hash": "10cdeb42093cf748c9d9d6e85bbbbd72",
-        "sha256": "ae2eaea62cb73549575cef617f7ff389f5b2418c71d5273badba87fce1f4422b"
+        "sha256": "533eb21064f61f1dbe0f61da4c6cd5cea451ec504cdad433ef90489ebb779552"
     },
     "scripts/contracts/contracts/raid_caravan_contract.json": {
         "id": 918467,
@@ -18234,9 +18234,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:18:08.538Z",
         "updatedAt": "2025-03-25T17:06:31.272Z",
-        "modifiedAt": "2026-07-06T03:27:36.824Z",
+        "modifiedAt": "2026-12-30T15:06:07.488Z",
         "hash": "e99c78ee79530f400bbb75af76b65db7",
-        "sha256": "7a2d96a4081321a0a6cccc9b6235360bda71a120a604e9cb2128a7a70a25eec7"
+        "sha256": "5affdbe0c240093227c6a924b3a5eeeec8353421c61b6a91e9a597c34fd38800"
     },
     "scripts/contracts/contracts/raze_attached_location_contract.json": {
         "id": 918468,
@@ -18253,9 +18253,9 @@
         "locked": 1,
         "createdAt": "2023-05-13T14:18:08.943Z",
         "updatedAt": "2025-03-25T17:06:31.486Z",
-        "modifiedAt": "2025-10-21T15:37:06Z",
+        "modifiedAt": "2026-12-30T15:06:10.8Z",
         "hash": "f86bd6792b66fad9693f530b0ddb30c3",
-        "sha256": "82f69a58f5a2ec42de850cbe2cffa3358ecb09eee2688d7d2ac84f3eeb851df3"
+        "sha256": "03303eac554719cc8c1a90bc3b7f127ad03681c7eaf53b42bbd1fac8da9a8035"
     },
     "scripts/contracts/contracts/restore_location_contract.json": {
         "id": 918469,
@@ -18367,9 +18367,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:18:11.523Z",
         "updatedAt": "2023-06-26T05:46:52.95Z",
-        "modifiedAt": "2025-10-24T13:44:21Z",
+        "modifiedAt": "2026-12-30T15:06:16.192Z",
         "hash": "032010b07d932bd63557565da39301dd",
-        "sha256": "a2d85abefcc5c5b1fc06f45c2a430404bf45c9cd420f95c910e8efeb5c9ac739"
+        "sha256": "4e7316641f016d564f1fcd9a12effba5cab48af16f7dedbe6e98123273ea3845"
     },
     "scripts/contracts/contracts/slave_uprising_contract.json": {
         "id": 918475,
@@ -18462,9 +18462,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:18:13.399Z",
         "updatedAt": "2023-06-26T05:46:53.899Z",
-        "modifiedAt": "2026-12-29T17:52:00.696Z",
+        "modifiedAt": "2026-12-30T15:07:47.632Z",
         "hash": "1ab9aaef99cb1cf2105edaf001317c33",
-        "sha256": "1771530a630ce0b866a92f14d4c5fbd05e8dcc3c56ce08f2ae825360498be708"
+        "sha256": "c08773e2d939313cd0ceafebfddcae1506a4d1248253f672eeebd4877da8706a"
     },
     "scripts/dlc/dlc_paladins.json": {
         "id": 918480,
@@ -18500,9 +18500,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:18:14.082Z",
         "updatedAt": "2023-06-26T05:46:54.11Z",
-        "modifiedAt": "2026-12-29T17:55:46.112Z",
+        "modifiedAt": "2026-12-30T15:07:50.044Z",
         "hash": "12d49976e2dd648b3c6e291d13f5039e",
-        "sha256": "bfb85e1797e635e131044a4a27c9ffaeb7b6320ff3c3619e80f848c1561cfba1"
+        "sha256": "595e539e1cbbdfd87a9bf7153429489be6415e8d5da39e5345fd2e2faf0f7458"
     },
     "scripts/dlc/dlc_wildmen.json": {
         "id": 918482,
@@ -18519,9 +18519,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:18:14.425Z",
         "updatedAt": "2023-06-26T05:46:54.184Z",
-        "modifiedAt": "2026-12-29T17:56:35.439Z",
+        "modifiedAt": "2026-12-30T15:07:53.717Z",
         "hash": "083fb629f34bb1f545ac6e26eb5bddaa",
-        "sha256": "7c5212dad69660b8a2bc548132f650f9d67c2438654782a728f169b2eb9455bd"
+        "sha256": "411eaf2c9602935710a7ea99d9aa02420174d531572d379ff266696b969d0738"
     },
     "scripts/entity/tactical/actor.json": {
         "id": 918483,
@@ -19355,9 +19355,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:18:29.74Z",
         "updatedAt": "2023-06-26T05:46:58.436Z",
-        "modifiedAt": "2023-06-26T05:46:59Z",
+        "modifiedAt": "2026-12-30T15:15:50.348Z",
         "hash": "66484f0f85155df34ae98c4b04170a0f",
-        "sha256": "f5c29fea1195ff7672eb4dfdc2e9ae9e26719fa94f9f0f299e1c285dd9e95555"
+        "sha256": "291118735a81abfbd740d2b3e46434e85ee859d91ebbba94f59bdfb8696b0fce"
     },
     "scripts/entity/tactical/objects/barbarian_camp_fireplace.json": {
         "id": 918524,
@@ -19412,9 +19412,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:18:31.062Z",
         "updatedAt": "2023-06-26T05:46:59.048Z",
-        "modifiedAt": "2024-10-29T02:54:51Z",
+        "modifiedAt": "2026-12-30T15:15:52.228Z",
         "hash": "0c7d4828c7f02f04a6907aa234079cfa",
-        "sha256": "aed5a2683a64d6430646a06820cf68970e36ccf78225185ed4c1393a8f78cd2d"
+        "sha256": "0c178ca6c454b7ab993c49e289e59cfcb06af5daa7fec83bddd99dfc39d99d99"
     },
     "scripts/entity/tactical/objects/barbarian_camp_small_idol.json": {
         "id": 918527,
@@ -19431,9 +19431,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:18:31.397Z",
         "updatedAt": "2023-06-26T05:46:59.104Z",
-        "modifiedAt": "2024-07-03T01:32:28Z",
+        "modifiedAt": "2026-12-30T15:15:54.152Z",
         "hash": "9f754e7f4305f4ab261de0c1ec71deea",
-        "sha256": "69f45f1a632ebf0c6eba6842c00d5ad750c6d8359b9c7772c84e742eefb63f5f"
+        "sha256": "74c4d16fce63562e066d6ad5d43921bbf82a38e4d182bfec3f355b5442c9ee73"
     },
     "scripts/entity/tactical/objects/barbarian_camp_standard.json": {
         "id": 918528,
@@ -19450,9 +19450,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:18:31.744Z",
         "updatedAt": "2023-06-26T05:46:59.274Z",
-        "modifiedAt": "2024-07-03T01:34:45Z",
+        "modifiedAt": "2026-12-30T15:15:56.296Z",
         "hash": "98df1d4c4c94a268f5916defb8333d23",
-        "sha256": "332e50291f00d265377786063eab11824c1a96cbf7a68b481b9710c21868c32a"
+        "sha256": "9dee88652880e24aa966747e2c2f999b1bd1c27bf0bf1a600a47f58d592fe785"
     },
     "scripts/entity/tactical/objects/desert_camp_fireplace.json": {
         "id": 918529,
@@ -19621,9 +19621,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:18:35.186Z",
         "updatedAt": "2023-06-25T06:20:18.374Z",
-        "modifiedAt": "2024-07-03T01:40:04Z",
+        "modifiedAt": "2026-12-30T15:15:59.384Z",
         "hash": "4f2f902a6bf850e1c4cf68dbd6c6dbb2",
-        "sha256": "f42d31b3f620a0a75339f274a36f3f480ee1f5ded3d0f2fb557ab26f5a7aa8b3"
+        "sha256": "85e4952b4058a0f02bb125be1edf03cba0fdeb1d3e0e397e06b21bbaa56c00b5"
     },
     "scripts/entity/tactical/objects/goblin_camp_brazier.json": {
         "id": 918536,
@@ -19640,9 +19640,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:18:35.534Z",
         "updatedAt": "2023-06-26T05:46:59.895Z",
-        "modifiedAt": "2023-06-26T05:47:00Z",
+        "modifiedAt": "2026-12-30T15:16:01.299Z",
         "hash": "a985fb19044789314d0dce5a07aa9fab",
-        "sha256": "f7dd25440c84ebf5ffcfeabef6235bcec657545608540de3dd12578a80d46507"
+        "sha256": "762290e69832fb84ed0f012426aa0772979d9d5f29d4524f3b8cae0996547b80"
     },
     "scripts/entity/tactical/objects/goblin_camp_cage.json": {
         "id": 918537,
@@ -20001,9 +20001,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:18:42.257Z",
         "updatedAt": "2023-06-26T05:47:02.129Z",
-        "modifiedAt": "2024-07-03T01:58:29Z",
+        "modifiedAt": "2026-12-30T15:16:05.646Z",
         "hash": "32c75876fd5dccfc484e20572b5f9edc",
-        "sha256": "6ab8399dee19d2c63719a67bfec7c82b3b098fa6ee2a6282a1ca67306c5b80ab"
+        "sha256": "21f1d414a61509f75cd09e142ceb334d9d583612355fcaf33d025f2c6863b138"
     },
     "scripts/entity/tactical/objects/orc_camp_idol.json": {
         "id": 918555,
@@ -20039,9 +20039,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:18:42.931Z",
         "updatedAt": "2023-06-26T05:47:02.452Z",
-        "modifiedAt": "2024-07-03T01:59:04Z",
+        "modifiedAt": "2026-12-30T15:16:08.639Z",
         "hash": "a01c1c99f1d160a98ea767e9cbb57c73",
-        "sha256": "169f1b8e4c13aae64ccc97ef40d39f4ff560bf52d97725549107a49f23f9aa55"
+        "sha256": "74ae8118795ee43c0a9569b7725982b6d509604790d451fb4748aca932fe1ca5"
     },
     "scripts/entity/tactical/objects/orc_camp_small_idol.json": {
         "id": 918557,
@@ -20305,9 +20305,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:18:47.726Z",
         "updatedAt": "2023-06-26T05:47:04.178Z",
-        "modifiedAt": "2023-06-26T05:47:04Z",
+        "modifiedAt": "2026-12-30T15:16:11.679Z",
         "hash": "c8b2d23af713afc28c2ae78fb445b0c7",
-        "sha256": "21515194076339edefa1e451b114821681f9c5868d71073205082699f16c518f"
+        "sha256": "9519d5f832810cae68637fd631e61b3ffda407caa23e238a0ad937019537663e"
     },
     "scripts/entity/tactical/objects/tree_needle1.json": {
         "id": 918571,
@@ -20324,9 +20324,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:18:48.167Z",
         "updatedAt": "2023-06-26T05:47:04.226Z",
-        "modifiedAt": "2023-06-26T05:47:04Z",
+        "modifiedAt": "2026-12-30T15:16:13.562Z",
         "hash": "a1c715bba28ce45665ad953fc8933883",
-        "sha256": "1640b20fbb7e288921ad07d28c382592680d33936109d444a20940b432a6bb4d"
+        "sha256": "a197127fae282e79b4480effe474b65d827147f40d9cd78afede9c80125e6635"
     },
     "scripts/entity/tactical/objects/tree_needle1_snow.json": {
         "id": 918572,
@@ -20343,9 +20343,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:18:48.542Z",
         "updatedAt": "2023-06-26T05:47:04.287Z",
-        "modifiedAt": "2023-06-26T05:47:04Z",
+        "modifiedAt": "2026-12-30T15:16:16.245Z",
         "hash": "89484e6fbfa4b16a0f5dcf1cd8b510ea",
-        "sha256": "971046040336eafc26ff2c4d89a8f73cfdd0c5ee6ef2cde22cfbc9b8fbeccfdb"
+        "sha256": "01ef44cbc7d5a797b4d09f2d51d63a0e39f922a5a9db11243dd1e77c2d440201"
     },
     "scripts/entity/tactical/objects/tree_olive.json": {
         "id": 918573,
@@ -20818,9 +20818,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:18:58.429Z",
         "updatedAt": "2023-06-26T05:47:06.434Z",
-        "modifiedAt": "2024-07-22T08:36:10Z",
+        "modifiedAt": "2026-12-30T15:16:19.127Z",
         "hash": "e59d2519460e6bb6c1afaa5479591b4a",
-        "sha256": "6fed3e6b23339398a129d78a2fcb6337e4655f73c5dbf84b3a98701a7885b279"
+        "sha256": "6200c335960c7f11cd7eb33b12551d226b6a9f93322b87f095f6d25a225692ab"
     },
     "scripts/entity/world/attached_location/goat_herd_location.json": {
         "id": 918597,
@@ -21426,9 +21426,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:12.797Z",
         "updatedAt": "2023-06-26T05:47:10.498Z",
-        "modifiedAt": "2026-12-29T03:16:46.52Z",
+        "modifiedAt": "2026-12-30T15:16:21.222Z",
         "hash": "27507838702bc43aafae8eafdb3d75a0",
-        "sha256": "6c05617c7d8100620fff7bad41be2fc0d1949eba494dff5d949fe334618a57d5"
+        "sha256": "ed5ac7cf93f75eac77d50e48448916f3ba490e1081559b23b6551d1e64bd8e02"
     },
     "scripts/entity/world/locations/abandoned_fortress_location.json": {
         "id": 918630,
@@ -22072,9 +22072,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:24.745Z",
         "updatedAt": "2023-06-26T05:47:14.094Z",
-        "modifiedAt": "2023-06-26T05:47:14Z",
+        "modifiedAt": "2026-12-30T15:16:23.047Z",
         "hash": "7f8592454a9894698684d98a63a9b247",
-        "sha256": "732707e0ade1ef9099eab93ba970bf761d8b4c28cd25f532bc04c4b9f6ce0039"
+        "sha256": "cf6c124f309e6795caa00e9e6fae60691b3a8ccd9a91a8278a07f0ce6620e19e"
     },
     "scripts/entity/world/locations/nomad_hidden_camp_location.json": {
         "id": 918662,
@@ -22148,9 +22148,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:26.089Z",
         "updatedAt": "2023-06-26T05:47:14.495Z",
-        "modifiedAt": "2023-06-26T05:47:14Z",
+        "modifiedAt": "2026-12-30T15:16:24.946Z",
         "hash": "17a897f441a3ed0e23ff0bd703aad3dc",
-        "sha256": "8f0028bfc19da63785309108235fa520649ded4c774aa89aa5d10a250b1a8fff"
+        "sha256": "3a2f0a70983fbe9064711dd2a43d611e53978229424ec87741b94a947ffb8919"
     },
     "scripts/entity/world/locations/orc_camp_location.json": {
         "id": 918666,
@@ -22205,9 +22205,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:27.573Z",
         "updatedAt": "2023-06-26T05:47:14.684Z",
-        "modifiedAt": "2023-06-26T05:47:15Z",
+        "modifiedAt": "2026-12-30T15:16:27.353Z",
         "hash": "3c5a358b19759112e6103c4b4ce7ce92",
-        "sha256": "b3f36e5871dd14051b8ae235495374d4ba02d42cdaab2740d12bdfc438b62606"
+        "sha256": "652fe3622396c9368ef72ae15737ba7ab9a733c65ef356ca334425046ba7ec53"
     },
     "scripts/entity/world/locations/orc_hideout_location.json": {
         "id": 918669,
@@ -22414,9 +22414,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:35.179Z",
         "updatedAt": "2023-06-26T05:47:15.593Z",
-        "modifiedAt": "2023-06-26T05:47:16Z",
+        "modifiedAt": "2026-12-30T15:16:30.385Z",
         "hash": "3851b385a1bff8cc6cc71206ba13ae53",
-        "sha256": "3134f50efd1f13d8d9815620ae98ac2b56423dbfd5ef66d9e95e655564039092"
+        "sha256": "ec1614851a3a96d73c14ef3d3cfea1881c18e8ad0cf3ce607915b0b2d4fd89f2"
     },
     "scripts/entity/world/locations/undead_ruins_location.json": {
         "id": 918680,
@@ -22509,9 +22509,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:36.967Z",
         "updatedAt": "2023-06-26T05:47:15.891Z",
-        "modifiedAt": "2023-06-26T05:47:16Z",
+        "modifiedAt": "2026-12-30T14:40:08.548Z",
         "hash": "f3b9b0660c718e32ce8a3821ac10eb9a",
-        "sha256": "147346499ffa6238ae6541f8c9b97694732722749602131e52ced502d2fdd9fb"
+        "sha256": "10826a1c120459e8205800d5a215c9cf4adca2ef9dfeaceb12c6ce99538e3ffb"
     },
     "scripts/entity/world/settlements/buildings/arena_building.json": {
         "id": 918685,
@@ -22832,9 +22832,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:42.766Z",
         "updatedAt": "2023-06-26T05:47:17.671Z",
-        "modifiedAt": "2024-04-21T12:31:09Z",
+        "modifiedAt": "2026-12-30T14:15:12.578Z",
         "hash": "14341c0e964d9b53cf3c0eb75d45c162",
-        "sha256": "58d8d08a2bfc56c1493c1cd7136dfab6189406ac097ec25270021677cf14b749"
+        "sha256": "f2b094c12067ce6a23c5bad1a7410e371d69bef24ca861b27e1066bc8d3104c2"
     },
     "scripts/entity/world/settlements/large_fishing_village.json": {
         "id": 918702,
@@ -22870,9 +22870,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:43.443Z",
         "updatedAt": "2023-06-26T05:47:17.883Z",
-        "modifiedAt": "2024-04-17T08:53:04Z",
+        "modifiedAt": "2026-12-30T14:15:40.944Z",
         "hash": "aa3a3ad720714a6fe99eab85a504bafd",
-        "sha256": "b1d4f9b8fa83c275ca2b9479a870f4f720c5b492b77bc9d71d0b1d45db2c3be1"
+        "sha256": "161e20eb9a221756717de9449dc05949965d3b6cc7337864f545ce5ef936ad38"
     },
     "scripts/entity/world/settlements/large_lumber_village.json": {
         "id": 918704,
@@ -22889,9 +22889,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:43.785Z",
         "updatedAt": "2023-06-26T05:47:18.157Z",
-        "modifiedAt": "2024-04-21T12:29:04Z",
+        "modifiedAt": "2026-12-30T14:16:11.822Z",
         "hash": "8bd9162657a37338623cdf3cf9b05da8",
-        "sha256": "6d265e99b16f233af0b8bf13a7d067893802051ab99f862beaff814707b7e5df"
+        "sha256": "f5d59da6d7328476b97344574d5109175253bc89f7170ed6f95cb261060260a1"
     },
     "scripts/entity/world/settlements/large_mountains_fort.json": {
         "id": 918705,
@@ -22927,9 +22927,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:44.478Z",
         "updatedAt": "2023-06-26T05:47:18.383Z",
-        "modifiedAt": "2024-04-16T02:50:26Z",
+        "modifiedAt": "2026-12-30T14:28:17.609Z",
         "hash": "067fa1c61b2c2a92b1f2fbf955045822",
-        "sha256": "4d874bbb60ebc55d1cfa1776224df453adb34c68d4bc67d0e4a70df8fdf9b7ef"
+        "sha256": "180d2074c3ca1aa1cda789b8615251bdc415fbf67a5ec101446b48ebfe163d42"
     },
     "scripts/entity/world/settlements/large_snow_village.json": {
         "id": 918707,
@@ -23022,9 +23022,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:46.232Z",
         "updatedAt": "2023-06-26T05:47:19.685Z",
-        "modifiedAt": "2025-10-09T11:49:47Z",
+        "modifiedAt": "2026-12-30T14:28:19.53Z",
         "hash": "d4c11a30b6810ce8a465222dc382e9bd",
-        "sha256": "9fd1741cf407a82b80d936690a1305418376382967e46896f01636af748d30c1"
+        "sha256": "5bd75ae86f1e79ba302f4fbf1e694bc2143b839dbc042cdb828cc0318806806f"
     },
     "scripts/entity/world/settlements/large_tundra_village.json": {
         "id": 918712,
@@ -23193,9 +23193,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:49.414Z",
         "updatedAt": "2023-06-26T05:47:20.988Z",
-        "modifiedAt": "2025-05-19T09:11:30Z",
+        "modifiedAt": "2026-12-30T14:28:23.692Z",
         "hash": "51ba552efd8f3e5e061589822c9bf900",
-        "sha256": "2ec01589173ce3a1226f2f81022f1447d43433541da6b43775ac497615ccd239"
+        "sha256": "67e132d11dc9b0acdd2ac499731e3f5823dd6b870ef108982d79f19be6532a70"
     },
     "scripts/entity/world/settlements/medium_snow_fort.json": {
         "id": 918721,
@@ -23269,9 +23269,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:50.793Z",
         "updatedAt": "2023-06-26T05:47:21.5Z",
-        "modifiedAt": "2024-04-15T07:48:34Z",
+        "modifiedAt": "2026-12-30T14:28:27.663Z",
         "hash": "97a7f341c343f441f3fee71b84e07d38",
-        "sha256": "cd2d720902ce6f6d4b0d4ae4a1cda970c64be41a2ae1cbf9a1dde2c156c6b470"
+        "sha256": "05ef5fb4ec413d2d025bcfc796b8cadd12f6d69e848398eb03a7070b9da698c4"
     },
     "scripts/entity/world/settlements/medium_swamp_fort.json": {
         "id": 918725,
@@ -23288,9 +23288,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:51.125Z",
         "updatedAt": "2023-06-26T05:47:21.604Z",
-        "modifiedAt": "2024-04-15T08:27:34Z",
+        "modifiedAt": "2026-12-30T14:28:30.192Z",
         "hash": "3e6b1080ac5a5d87770d2e61aeec2b95",
-        "sha256": "4795098105e46c1685a5d6e87b0b44f769eefae42c60e41735818d7aa91ef882"
+        "sha256": "83c8ee381e185810f18d4fa46914b3a27b10b94d31b819df442935ceaa942512"
     },
     "scripts/entity/world/settlements/medium_swamp_village.json": {
         "id": 918726,
@@ -23345,9 +23345,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:52.195Z",
         "updatedAt": "2023-06-26T05:47:22.015Z",
-        "modifiedAt": "2025-05-19T09:28:00Z",
+        "modifiedAt": "2026-12-30T14:28:32.696Z",
         "hash": "fb89414af8e51f65234d4122aa89f249",
-        "sha256": "d889d1cbf24a7819dcbd6c8819e021a02609c526d7184cd58fc005a2bb0c5468"
+        "sha256": "69212aa40756d8ae76e7fd4958403c3966543f6f8fbd9942a6c01f2a42a05fbe"
     },
     "scripts/entity/world/settlements/situations/abducted_children_situation.json": {
         "id": 918729,
@@ -23364,9 +23364,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:52.59Z",
         "updatedAt": "2023-06-26T05:47:22.107Z",
-        "modifiedAt": "2023-06-26T05:47:22Z",
+        "modifiedAt": "2026-12-30T14:28:44.769Z",
         "hash": "0961f2793db3d3ea2d9f8a1776fff195",
-        "sha256": "f4538912b793215dcd6d7a00f9f310c5f9de92916e60f7130fb5a25cab8d6a1e"
+        "sha256": "2350e18c8024aac5c69a510f4da4ad948c97619077a8981bc22f273c4f097819"
     },
     "scripts/entity/world/settlements/situations/ambushed_trade_routes_situation.json": {
         "id": 918730,
@@ -23402,9 +23402,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:53.279Z",
         "updatedAt": "2023-06-26T05:47:22.352Z",
-        "modifiedAt": "2023-06-26T05:47:22Z",
+        "modifiedAt": "2026-12-30T14:28:48.573Z",
         "hash": "23476f5bd01c58d8374477e75e039516",
-        "sha256": "9a7566c4a1607c96401834081d5edebe9d09f7ccd28d37dd82871b8fe39dad64"
+        "sha256": "018e5645d08933bd215a6798665043a32d61aeaf3c4c992b8eb50407a317e5fb"
     },
     "scripts/entity/world/settlements/situations/arena_tournament_situation.json": {
         "id": 918732,
@@ -23421,9 +23421,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:53.619Z",
         "updatedAt": "2023-06-26T05:47:22.426Z",
-        "modifiedAt": "2024-04-06T02:50:46Z",
+        "modifiedAt": "2026-12-30T14:28:56.959Z",
         "hash": "64921a020e4418b96e180093948321d7",
-        "sha256": "b66106eaf76a1e1394c772e0c9321d3445b375ed812eca59535fe1e463bd1472"
+        "sha256": "cda1037fe7128fd2fc4bccef79c76a2ebf36c48558695358c675ba2de991985c"
     },
     "scripts/entity/world/settlements/situations/besieged_situation.json": {
         "id": 918733,
@@ -23440,9 +23440,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:53.956Z",
         "updatedAt": "2023-06-26T05:47:22.511Z",
-        "modifiedAt": "2024-01-05T01:12:29Z",
+        "modifiedAt": "2026-12-30T14:29:01.34Z",
         "hash": "380ea4ddf597110466736a07cb4f78f9",
-        "sha256": "3829728a5d7f62e72a24615ac100fc1e8db08e119717ad7267649220bf1069e3"
+        "sha256": "8e93456f6eafc014bbde68fbdabbdfb28c669078953b950065fcfd837e6f91c9"
     },
     "scripts/entity/world/settlements/situations/bread_and_games_situation.json": {
         "id": 918734,
@@ -23459,9 +23459,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:54.288Z",
         "updatedAt": "2023-06-26T05:47:22.579Z",
-        "modifiedAt": "2023-06-26T05:47:23Z",
+        "modifiedAt": "2026-12-30T14:29:06.073Z",
         "hash": "748d5d63a5d32d1465c639d83ea72751",
-        "sha256": "8520089a2d71cdddfa29e1ed1db998167a6ecfcb14aa606b90b6c2b4d06ee30f"
+        "sha256": "a6fce52827156f94630127ec60c3e4c5adb44df7c2e3ef8924c547f8132d1761"
     },
     "scripts/entity/world/settlements/situations/ceremonial_season_situation.json": {
         "id": 918735,
@@ -23497,9 +23497,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:55.063Z",
         "updatedAt": "2023-06-26T05:47:22.876Z",
-        "modifiedAt": "2025-10-05T02:26:59Z",
+        "modifiedAt": "2026-12-30T13:48:14.283Z",
         "hash": "0a4530a485cf87e37dbe8ec9b23eba5e",
-        "sha256": "ebd6be6f9ea0c8d828e2073fbfd66f53876b36f107fdbcb18fb4f9d64c81786d"
+        "sha256": "d00eb33f8e26c2ee36ab8f727a644249aa58fc5fc6619fae774b385fb383f5b9"
     },
     "scripts/entity/world/settlements/situations/conquered_situation.json": {
         "id": 918737,
@@ -23535,9 +23535,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:55.737Z",
         "updatedAt": "2023-06-26T05:47:23.015Z",
-        "modifiedAt": "2024-01-05T01:45:15Z",
+        "modifiedAt": "2026-12-30T13:50:43.536Z",
         "hash": "e292f41f10e9dae05aa4b5c9bcfe2c0b",
-        "sha256": "3b2f5d89204940032ae089830bfc700d75ff8586557b8219b9ded7ab578038ab"
+        "sha256": "4dbe6a1c62a24c096c157815440c683ab3ff76fa3fe33f44510245e4a23858bd"
     },
     "scripts/entity/world/settlements/situations/disappearing_villagers_situation.json": {
         "id": 918739,
@@ -23554,9 +23554,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:56.086Z",
         "updatedAt": "2023-06-26T05:47:23.082Z",
-        "modifiedAt": "2024-01-05T03:06:12Z",
+        "modifiedAt": "2026-12-30T13:52:54.611Z",
         "hash": "1f8806d924780e3bfe93dd351661012f",
-        "sha256": "ad3809c9e72cb573318dff13adbbb6affb4d1312e978a8879d311cb6664aea46"
+        "sha256": "7f24009cc89e9817e601c7586ff4690059b5953a78ca50bbf82c25a4ee8fb9b3"
     },
     "scripts/entity/world/settlements/situations/disbanded_troops_situation.json": {
         "id": 918740,
@@ -23573,9 +23573,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:56.425Z",
         "updatedAt": "2023-06-26T05:47:23.431Z",
-        "modifiedAt": "2023-06-26T05:47:23Z",
+        "modifiedAt": "2026-12-30T13:55:46.89Z",
         "hash": "306d55a74eac5d2c35c6c1f733f57770",
-        "sha256": "ed04e677c6f447d71acf732cf11eb34b1e3e87fb4e6f4d69d9672e0fe0ae9bfa"
+        "sha256": "b20e5307a55cace4422cc25923cc3e551ea7f0e333c94c333fb8182760ce2f6e"
     },
     "scripts/entity/world/settlements/situations/draught_situation.json": {
         "id": 918741,
@@ -23592,9 +23592,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:56.766Z",
         "updatedAt": "2023-06-26T05:47:23.52Z",
-        "modifiedAt": "2023-06-26T05:47:24Z",
+        "modifiedAt": "2026-12-30T13:56:51.615Z",
         "hash": "49949ccfb3c061056d4b94d7e7771317",
-        "sha256": "533c1bfec8fcd30c5f37fea21068b42abc8c2e64ba8742e1a6043b1f9128f839"
+        "sha256": "a62679191a9318120c677f29b25b0400e2e88d8a62420d426317d5e8a86cc4b1"
     },
     "scripts/entity/world/settlements/situations/full_nets_situation.json": {
         "id": 918742,
@@ -23630,9 +23630,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:57.442Z",
         "updatedAt": "2023-06-26T05:47:23.665Z",
-        "modifiedAt": "2023-06-26T05:47:24Z",
+        "modifiedAt": "2026-12-30T13:57:41.905Z",
         "hash": "1a7129d288ac4c17d7b079b319fb404e",
-        "sha256": "2628f2e0e0dec0fa93ec7c13a3a2750f9464314e73da667986e754470451e3fe"
+        "sha256": "32d2bb625e2100bd59e9ab846b5004137205f83ff70366e3423c6b53d9e6c709"
     },
     "scripts/entity/world/settlements/situations/greenskins_situation.json": {
         "id": 918744,
@@ -23649,9 +23649,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:57.778Z",
         "updatedAt": "2023-06-26T05:47:23.792Z",
-        "modifiedAt": "2023-06-26T05:47:24Z",
+        "modifiedAt": "2026-12-30T14:03:34.985Z",
         "hash": "6b45809f7f07284b7902c9fce514dfab",
-        "sha256": "5427b3df79430a9fca7ce46c62547996d89b59772779302f803b95de8b3103f8"
+        "sha256": "f85c2543c215dc95629b2d0d7f09e9b752b523c5a9f7453f50906d75cf00bc07"
     },
     "scripts/entity/world/settlements/situations/high_spirits_situation.json": {
         "id": 918745,
@@ -23668,9 +23668,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:58.125Z",
         "updatedAt": "2023-06-26T05:47:23.925Z",
-        "modifiedAt": "2023-06-26T05:47:24Z",
+        "modifiedAt": "2026-12-30T14:05:20.526Z",
         "hash": "9394d56902ed5fdba4d473424bf60415",
-        "sha256": "c165d38b41d1d32efe5324a3756ece68edf82d5c1fc8a40f58a80f63e142083a"
+        "sha256": "4a77ba2cbd34e78261d757921779ce3b4d7ece62d172e0a17e9469dd526a0acd"
     },
     "scripts/entity/world/settlements/situations/hunting_season_situation.json": {
         "id": 918746,
@@ -23687,9 +23687,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:58.465Z",
         "updatedAt": "2023-06-26T05:47:23.989Z",
-        "modifiedAt": "2023-06-26T05:47:24Z",
+        "modifiedAt": "2026-12-30T14:06:33.314Z",
         "hash": "33bcfe4f1dea29675ccbaecb85608683",
-        "sha256": "26afa03808393ad67fec513deaa2cf18be577e3c45de18f2eeaf456eeedca96f"
+        "sha256": "8478a5db4ab20f604bd181b78627d634be38d00c7a0467b128684d33a36a058e"
     },
     "scripts/entity/world/settlements/situations/local_holiday_situation.json": {
         "id": 918747,
@@ -23706,9 +23706,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:58.798Z",
         "updatedAt": "2023-06-26T05:47:24.061Z",
-        "modifiedAt": "2023-06-26T05:47:24Z",
+        "modifiedAt": "2026-12-30T14:08:28.352Z",
         "hash": "03d884f7c9bf3f04c6f5bc0b83442457",
-        "sha256": "61a1e82ae5589deb5d39601649bd136ba9a606527a6ed4c3ed585a88181d5ef3"
+        "sha256": "d7791f60a3f51052fffdd477ddccd48eb985b077c0f487c8399d75902e2c8a81"
     },
     "scripts/entity/world/settlements/situations/lost_at_sea_situation.json": {
         "id": 918748,
@@ -23725,9 +23725,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:59.145Z",
         "updatedAt": "2023-06-26T05:47:24.123Z",
-        "modifiedAt": "2023-06-26T05:47:24Z",
+        "modifiedAt": "2026-12-30T14:14:26.628Z",
         "hash": "05051504f9afe2224c5ae9de03a42520",
-        "sha256": "f8d25dcd8322b77af35c061472f26847ca8f1990f17e4a330595a7dcdade336b"
+        "sha256": "4475313c05511b72b457e5fcf51f3d592187efe5c7186ce91737a8b8e3235d09"
     },
     "scripts/entity/world/settlements/situations/mine_cavein_situation.json": {
         "id": 918749,
@@ -23744,9 +23744,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:59.476Z",
         "updatedAt": "2023-06-26T05:47:24.191Z",
-        "modifiedAt": "2025-10-05T23:45:00Z",
+        "modifiedAt": "2026-12-30T14:29:09.923Z",
         "hash": "623de48961ecef4ebb787724365d1717",
-        "sha256": "eead9d7e76478f20ce89cacd4d7c580cd4787ae99a03b3fe5b4cab5b100c606d"
+        "sha256": "3764adb5aaec29aaac6ea20fbc655e3f8178b478bee6afaee921eaf6b9210db9"
     },
     "scripts/entity/world/settlements/situations/mirage_sightings_situation.json": {
         "id": 918750,
@@ -23763,9 +23763,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:19:59.815Z",
         "updatedAt": "2023-06-26T05:47:24.254Z",
-        "modifiedAt": "2023-06-26T05:47:24Z",
+        "modifiedAt": "2026-12-30T14:29:15.32Z",
         "hash": "f28758959783d9f1b6be211781405b7c",
-        "sha256": "469288f2aa77a4d9bd278e6c805d3b2d73d5d4e02d0213a78e756b4179d3ccd0"
+        "sha256": "aaea6aa20f8955edbd4b9f5ccb1729db6f5e3bfda7f991c3307385ee018b46a9"
     },
     "scripts/entity/world/settlements/situations/moving_sands_situation.json": {
         "id": 918751,
@@ -23782,9 +23782,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:20:00.153Z",
         "updatedAt": "2023-06-26T05:47:24.447Z",
-        "modifiedAt": "2023-06-26T05:47:24Z",
+        "modifiedAt": "2026-12-30T14:29:17.662Z",
         "hash": "a289d7a6db8bc30a93cfd1d47db1ffe2",
-        "sha256": "343719a4697ec59f743b84c903a5fa386d6727bec4d1fabb2e27472f579bfcd1"
+        "sha256": "064444ac70d5a84e353165d93bfc28f34dccfe42734e86ce498cae270dee33d7"
     },
     "scripts/entity/world/settlements/situations/mustering_troops_situation.json": {
         "id": 918752,
@@ -23801,9 +23801,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:20:00.494Z",
         "updatedAt": "2023-06-26T05:47:24.51Z",
-        "modifiedAt": "2023-06-26T05:47:25Z",
+        "modifiedAt": "2026-12-30T14:40:15.602Z",
         "hash": "54175bf68b6836e60dd91928207dff48",
-        "sha256": "e165cc2df59b7bd90df463e536a6456a8e73b162b1a2ac2208b1753c02747564"
+        "sha256": "b625fe3b377762cef19ef70aa727ecaefea24438e5de5bb7b6745a3aa9c5d0b2"
     },
     "scripts/entity/world/settlements/situations/preparing_feast_situation.json": {
         "id": 918753,
@@ -23820,9 +23820,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:20:00.835Z",
         "updatedAt": "2023-06-26T05:47:24.632Z",
-        "modifiedAt": "2023-06-26T05:47:25Z",
+        "modifiedAt": "2026-12-30T14:40:17.461Z",
         "hash": "45d953e62a2e7a7a72d276318bb3816a",
-        "sha256": "a914a59360530909df4e330d3aa7b885b583d798ac3aa9e57a34dd44d5647ed6"
+        "sha256": "f7014784a009614846709c44e272a4daef178b38aa15358d2dbcda4d4153e2bf"
     },
     "scripts/entity/world/settlements/situations/public_executions_situation.json": {
         "id": 918754,
@@ -23839,9 +23839,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:20:01.174Z",
         "updatedAt": "2023-06-26T05:47:24.704Z",
-        "modifiedAt": "2024-01-25T02:20:12Z",
+        "modifiedAt": "2026-12-30T14:40:23.055Z",
         "hash": "f15cd232963bd2a012bc92f43973a91f",
-        "sha256": "83bb617ed7da0fe068f688e5401db894476c4b01ed97c9c9451b5e18512841fe"
+        "sha256": "6618abbca208b3f77fe4337ca0cfe529031b89e70ea97dc43d8332246291a95c"
     },
     "scripts/entity/world/settlements/situations/raided_situation.json": {
         "id": 918755,
@@ -23858,9 +23858,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:20:01.542Z",
         "updatedAt": "2023-06-26T05:47:24.846Z",
-        "modifiedAt": "2024-01-23T04:31:55Z",
+        "modifiedAt": "2026-12-30T14:40:29.27Z",
         "hash": "d54f9bf91e8d8c373424e2569186e7a5",
-        "sha256": "8e6d8f1e98f3c5fd74de6464db8d67409bd71fa256dc2be25597e32b782bb856"
+        "sha256": "877661f310db69f2cbf3bee4d91bed6a11126cb2a0d38645fa749531b019fa08"
     },
     "scripts/entity/world/settlements/situations/razed_situation.json": {
         "id": 918756,
@@ -23877,9 +23877,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:20:01.877Z",
         "updatedAt": "2023-06-26T05:47:24.998Z",
-        "modifiedAt": "2023-06-26T05:47:25Z",
+        "modifiedAt": "2026-12-30T14:40:32.812Z",
         "hash": "26f7621cbc7e9792b3a8c0c7b53c8c66",
-        "sha256": "e6238de4ac7aff892738a57688aa8a14ed850638d26cc078adb1cf3354005d04"
+        "sha256": "fea9e8449c61ea6dcf7afb952eea0591a8322703899c46c2205dd66d86f8891b"
     },
     "scripts/entity/world/settlements/situations/rebuilding_effort_situation.json": {
         "id": 918757,
@@ -23915,9 +23915,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:20:02.616Z",
         "updatedAt": "2023-06-26T05:47:25.17Z",
-        "modifiedAt": "2023-06-26T05:47:25Z",
+        "modifiedAt": "2026-12-30T14:40:36.445Z",
         "hash": "2c81257e5f74a2386097467926f03691",
-        "sha256": "35e68e3d457a6dab8fc39be21f1da71e3414a064c3bda7c965fd3aa9573d9674"
+        "sha256": "436e78b3496c6da868cb0512e503eeb122786401ef5b13dca279042465e30f26"
     },
     "scripts/entity/world/settlements/situations/rich_veins_situation.json": {
         "id": 918759,
@@ -23934,9 +23934,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:20:03.029Z",
         "updatedAt": "2023-06-26T05:47:25.283Z",
-        "modifiedAt": "2024-06-29T03:59:35Z",
+        "modifiedAt": "2026-12-30T14:40:46.629Z",
         "hash": "b52da53e03faea3fd2886897f3a0320e",
-        "sha256": "a672eaf0cb7f99cad33828a48c3ce6ef8835052310a7fbfb1d5617c325015645"
+        "sha256": "7bbb99482f0d3930e707eed36dc36eb3713b9fe954dd12ff3b570f8ff25b0446"
     },
     "scripts/entity/world/settlements/situations/safe_roads_situation.json": {
         "id": 918760,
@@ -23953,9 +23953,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:20:03.374Z",
         "updatedAt": "2023-06-26T05:47:25.501Z",
-        "modifiedAt": "2023-06-26T05:47:26Z",
+        "modifiedAt": "2026-12-30T14:40:53.196Z",
         "hash": "5614754bb9c661399e3ad57342ea1d92",
-        "sha256": "6745ad52d52c23225bc4b39f88eeb98c4fafb0d84208560bc8b52c84fa20cddd"
+        "sha256": "6abdc9347645a738248410e5e7fa1c401c3c90c8b1b7b898956a7890a5888605"
     },
     "scripts/entity/world/settlements/situations/sand_storm_situation.json": {
         "id": 918761,
@@ -23991,9 +23991,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:20:04.058Z",
         "updatedAt": "2023-06-26T05:47:25.639Z",
-        "modifiedAt": "2024-01-25T08:00:06Z",
+        "modifiedAt": "2026-12-30T14:40:57.368Z",
         "hash": "a3ac92e861e7fc9a8cb10eceabcfa7b5",
-        "sha256": "c81fd1b600db2d6b61e7db82692db9f2e3427ad1c5c7b25ca03807af38074e90"
+        "sha256": "457dcdcf04777559fed75ee333b29c80c5981fb5bda086945510a68134fbcaa7"
     },
     "scripts/entity/world/settlements/situations/short_on_food_situation.json": {
         "id": 918763,
@@ -24010,9 +24010,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:20:04.41Z",
         "updatedAt": "2023-06-26T05:47:25.706Z",
-        "modifiedAt": "2023-06-26T05:47:26Z",
+        "modifiedAt": "2026-12-30T14:41:00.46Z",
         "hash": "0fac42c9f3022747ddc41a534d6650fd",
-        "sha256": "5dbcca3b69f4fbccfc5de7f8d5c469780a668036294d4a1df70257fa21a0a56c"
+        "sha256": "a26e8776c054799fd1d96d8d1bdea927ccf4de51279324208e0ea6c97a8b1136"
     },
     "scripts/entity/world/settlements/situations/sickness_situation.json": {
         "id": 918764,
@@ -24029,9 +24029,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:20:04.759Z",
         "updatedAt": "2023-06-26T05:47:25.775Z",
-        "modifiedAt": "2023-06-26T05:47:26Z",
+        "modifiedAt": "2026-12-30T14:41:08.659Z",
         "hash": "68e0e70b436b49a2026defd8a962d5fd",
-        "sha256": "c7d6d0ede933b7567a626d7a010ff81d20be03d5cf478d4a202b04a76435d1a6"
+        "sha256": "e900410475e87e23e63a2b920d27737a6b1acbe9b861a98ce319f00df2920744"
     },
     "scripts/entity/world/settlements/situations/situation.json": {
         "id": 918765,
@@ -24067,9 +24067,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:20:05.682Z",
         "updatedAt": "2023-06-26T05:47:26.137Z",
-        "modifiedAt": "2023-06-26T05:47:26Z",
+        "modifiedAt": "2026-12-30T14:41:13.98Z",
         "hash": "502da367d081bab25776c9cb2a03942a",
-        "sha256": "4e1ff35c8aa6c953bb20c2ef62097fe43e59f35ef503c8b521b8dd4b234ccf0b"
+        "sha256": "e6f837b3e21ea628645bbea414562c36fcf4f5157102ef8f84c756eddde6affd"
     },
     "scripts/entity/world/settlements/situations/snow_storms_situation.json": {
         "id": 918767,
@@ -24086,9 +24086,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:20:06.024Z",
         "updatedAt": "2023-06-26T05:47:26.227Z",
-        "modifiedAt": "2023-06-26T05:47:26Z",
+        "modifiedAt": "2026-12-30T14:41:16.031Z",
         "hash": "f6343c9a7d089812a29528834a9550ea",
-        "sha256": "26c7bc18d7b957fe96caec22079122ce3bb8fa74f94a30c9358243512d795422"
+        "sha256": "d1a9bb028c21b948eaa9406e618a818a55985ed272b3daf993c96e2e0fcad976"
     },
     "scripts/entity/world/settlements/situations/terrified_villagers_situation.json": {
         "id": 918768,
@@ -24105,9 +24105,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:20:06.374Z",
         "updatedAt": "2023-06-26T05:47:26.309Z",
-        "modifiedAt": "2024-01-05T03:06:15Z",
+        "modifiedAt": "2026-12-30T14:41:18.358Z",
         "hash": "8c0e1e0e065aa3b21997186d6d8998e9",
-        "sha256": "8a2c20148b5a218a16c517ea35d0e9d963b528bcce93323e00f6ed3fed945bf0"
+        "sha256": "36624cf3f46e28c0ef67ec25b7a7bb8eb89b817aec34f4ce1f879d510b69e747"
     },
     "scripts/entity/world/settlements/situations/terrifying_nightmares_situation.json": {
         "id": 918769,
@@ -24124,9 +24124,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:20:06.721Z",
         "updatedAt": "2023-06-26T05:47:26.544Z",
-        "modifiedAt": "2023-06-26T05:47:27Z",
+        "modifiedAt": "2026-12-30T14:41:25.131Z",
         "hash": "1915e169a651ee58972714e6936a2c4f",
-        "sha256": "210c9118220daaf9cd94cbbd7e83bcb5e2baec5fb026c350c3f15e7fedf1df3b"
+        "sha256": "838569b03fe99ef02d8c2c688030cc660a2a3c712b727db7d31a0a93627cda02"
     },
     "scripts/entity/world/settlements/situations/unhold_attacks_situation.json": {
         "id": 918770,
@@ -24143,9 +24143,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:20:07.06Z",
         "updatedAt": "2023-06-26T05:47:26.611Z",
-        "modifiedAt": "2023-06-26T05:47:27Z",
+        "modifiedAt": "2026-12-30T14:41:30.858Z",
         "hash": "1fe4fe3d00db2f48a775532d6e26813c",
-        "sha256": "9f484e8a1b113c602187cccf16715e8c12aec727eeb44c7c8aede736c87f6379"
+        "sha256": "2d5dc7aa61bbc06ff844755ebeeb309ae06c9e83e7dcf6539c938d88f729dc9c"
     },
     "scripts/entity/world/settlements/situations/warehouse_burned_down_situation.json": {
         "id": 918771,
@@ -24162,9 +24162,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:20:07.401Z",
         "updatedAt": "2023-06-26T05:47:26.758Z",
-        "modifiedAt": "2023-06-26T05:47:27Z",
+        "modifiedAt": "2026-12-30T14:41:34.674Z",
         "hash": "1fd0d63b2fa507b9381c770c7e0aaa65",
-        "sha256": "59853ede00f792d4a48dd09b3b01524e7abb5877e4507ab635fcb07b4dbf5518"
+        "sha256": "72c2e924f588f104edee93a1c810d1000ebab2c970a8ec5424342f30ac00c4b2"
     },
     "scripts/entity/world/settlements/situations/well_supplied_situation.json": {
         "id": 918772,
@@ -24200,9 +24200,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:20:08.081Z",
         "updatedAt": "2023-06-26T05:47:26.933Z",
-        "modifiedAt": "2023-06-26T05:47:27Z",
+        "modifiedAt": "2026-12-30T14:41:40.164Z",
         "hash": "79ced6937b4472b7245e912fdee1ee35",
-        "sha256": "b27e69e6229e393f0c08b1b5c9f345b757839fc2c6558a5b20163bba3bdd904d"
+        "sha256": "37227bf6a9430edc282ec56ee5d7198a6ed6bdb0c386e8eec11c876fb91db777"
     },
     "scripts/entity/world/settlements/small_coast_fort.json": {
         "id": 918774,
@@ -24219,9 +24219,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:20:08.421Z",
         "updatedAt": "2023-06-26T05:47:27.091Z",
-        "modifiedAt": "2024-04-16T08:17:08Z",
+        "modifiedAt": "2026-12-30T14:41:44.497Z",
         "hash": "a91948182400190c693e6a5e6a8d6300",
-        "sha256": "4918ec362100ed7fe339ed26fac110fd779a26c1b0f327715f3407d20fe99ab1"
+        "sha256": "9bf23c4594fb1d01bc04aab4fe7d540216b02e715339db7e033dccbd8e2e9fb2"
     },
     "scripts/entity/world/settlements/small_farm_fort.json": {
         "id": 918775,
@@ -24238,9 +24238,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:20:08.781Z",
         "updatedAt": "2023-06-26T05:47:27.267Z",
-        "modifiedAt": "2024-04-21T13:12:35Z",
+        "modifiedAt": "2026-12-30T14:41:47.988Z",
         "hash": "5672211e40b1099c99ec4e46a144160e",
-        "sha256": "14c5a949da8ce43543c586af721766680674fbd0ac1bfed3553c65e5d48e5495"
+        "sha256": "09b7f735ba4fadd5cf9712e1248baaa68e037ea5ea6e6e16f5b4bfb9c7bffcf6"
     },
     "scripts/entity/world/settlements/small_farming_village.json": {
         "id": 918776,
@@ -24295,9 +24295,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:20:09.842Z",
         "updatedAt": "2023-06-26T05:47:27.809Z",
-        "modifiedAt": "2024-04-17T08:53:19Z",
+        "modifiedAt": "2026-12-30T14:41:49.962Z",
         "hash": "1191f0559e5c79bf5d53c2a9207a2754",
-        "sha256": "85e0bdd550f6260050316b13350432cae1327f6b9767f7167ed06363207dd888"
+        "sha256": "4039e59348d99777f1b1164802119878dfb8e07c750c3e70f62082184fb34f79"
     },
     "scripts/entity/world/settlements/small_lumber_village.json": {
         "id": 918779,
@@ -24371,9 +24371,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:20:11.772Z",
         "updatedAt": "2023-06-26T05:47:29Z",
-        "modifiedAt": "2024-04-21T12:31:38Z",
+        "modifiedAt": "2026-12-30T14:41:53.532Z",
         "hash": "13bb0bf4a70c129e3916c36e602e135b",
-        "sha256": "3753065cddd62c9dd64b386defd2fff0cb868dc1899b330d4fe9a038803ef01d"
+        "sha256": "04190ff74b3da0a11dc6092a62ff805f581a3569e3ff533f97e951d9b1dd881e"
     },
     "scripts/entity/world/settlements/small_snow_village.json": {
         "id": 918783,
@@ -24428,9 +24428,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:20:12.823Z",
         "updatedAt": "2023-06-26T05:47:29.303Z",
-        "modifiedAt": "2024-04-15T07:48:26Z",
+        "modifiedAt": "2026-12-30T14:41:57.744Z",
         "hash": "916b6ca315db2cdf1c4ccda8f69f87f1",
-        "sha256": "cb614e8f3722c9ed96103c8ef6dbf43f8a64a19c64485f34df1591cdf9af692b"
+        "sha256": "44de232eb5d8097ecc708624ce4ef6b97b41e4f003a88d5c251bd676e2eb87ad"
     },
     "scripts/entity/world/settlements/small_swamp_fort.json": {
         "id": 918786,
@@ -24466,9 +24466,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:20:13.512Z",
         "updatedAt": "2023-06-26T05:47:29.52Z",
-        "modifiedAt": "2024-04-17T00:35:38Z",
+        "modifiedAt": "2026-12-30T14:41:59.836Z",
         "hash": "c4657dd1408db22d899232505f266fef",
-        "sha256": "d0b5fe3ae6d457bde6e512f718b94bb73b75bafc8f7ae6c0ef911ed3039c13b3"
+        "sha256": "a0d01e0182b4e0b79d55767e694bf0fa4a08f390ea72ff521c1f28f706e61776"
     },
     "scripts/entity/world/settlements/small_tundra_fort.json": {
         "id": 918788,
@@ -33092,9 +33092,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:23:13.855Z",
         "updatedAt": "2023-06-30T08:56:18.223Z",
-        "modifiedAt": "2025-10-01T22:50:14Z",
+        "modifiedAt": "2026-12-30T15:19:13.196Z",
         "hash": "6bac8936b14511c519abed7679dc6bdd",
-        "sha256": "5450d3791759f9a1074920ecfc4109bf4576a4a11f2f1c21920c1a30487705b2"
+        "sha256": "655d2551800f9af146eaaed7e30554bc6b52c046ad702ccf7d41e1f51cf8ab7f"
     },
     "scripts/factions/actions/send_caravan_action.json": {
         "id": 919235,
@@ -33491,9 +33491,9 @@
         "locked": 0,
         "createdAt": "2023-05-13T14:23:21.124Z",
         "updatedAt": "2023-06-25T06:22:12.232Z",
-        "modifiedAt": "2023-07-07T02:53:41Z",
+        "modifiedAt": "2026-12-30T15:19:17.057Z",
         "hash": "4635b60729140d9274e98b6c382148f7",
-        "sha256": "1a8154941a6773c967f0c7c92bb2c272a5241d2b6f33366644a389fcf7533b81"
+        "sha256": "cc64463652b87f73aaaa1461c10ac3a211ccac9f7dfb219c5c3cd38d0950f431"
     },
     "scripts/factions/noble_faction.json": {
         "id": 919256,
