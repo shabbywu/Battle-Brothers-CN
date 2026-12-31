@@ -27,7 +27,7 @@
     "ID": 293411921,
     "key": "I heard they caught the arsonist lighting the warehouse up in %settlement%. Hanged him from a tree right then and now, but it'll take them a lot longer to build up the warehouse again.",
     "original": "I heard they caught the arsonist lighting the warehouse up in %settlement%. Hanged him from a tree right then and now, but it'll take them a lot longer to build up the warehouse again.",
-    "translation": "我听说在 %settlement% 点燃仓库的纵火犯被抓住了。现在就把他吊死在树上，但他们要花很长时间才能重新建起仓库。",
+    "translation": "听说在%settlement%纵火烧仓库的家伙被抓了，当场就被吊死在树上。可要重建仓库，花的时间就长多了。",
     "stage": 1,
     "context": "\"I heard they caught the arsonist lighting the warehouse up in %settlement%. Hanged him from a tree right then and now, but it'll take them a lot longer to build up the warehouse again.\""
   },
@@ -43,7 +43,7 @@
     "ID": 293411923,
     "key": "A recent fire in a warehouse caused significant damage. What survived the fire is now sold at high prices.",
     "original": "A recent fire in a warehouse caused significant damage. What survived the fire is now sold at high prices.",
-    "translation": "最近仓库发生的火灾造成了严重的损失。火灾中幸存下来的现在以高价出售。",
+    "translation": "最近仓库发生的火灾造成了严重的损失。幸免于火灾的货物如今都卖出了高价。",
     "stage": 1,
     "context": "this.m.Description = 'A recent fire in a warehouse caused significant damage. What survived the fire is now sold at high prices.'"
   }

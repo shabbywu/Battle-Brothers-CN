@@ -115,7 +115,7 @@
     "ID": 293410878,
     "key": "A prospering city located close to the forest with its main produce being valuable timber and venison.",
     "original": "A prospering city located close to the forest with its main produce being valuable timber and venison.",
-    "translation": "一座繁荣的城市，靠近森林，其主要产品是有价值的木材和鹿肉。",
+    "translation": "一座靠近森林的繁荣城市，盛产名贵木材和鹿肉。",
     "stage": 1,
     "context": "this.m.Description = 'A prospering city located close to the forest with its main produce being valuable timber and venison.'"
   },

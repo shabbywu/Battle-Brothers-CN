@@ -3,7 +3,7 @@
     "ID": 293403427,
     "key": "Our company is ill-prepared to fight armored opponents. We shall train two men\nto master the hammer in combat, and no knight will be safe from us.",
     "original": "Our company is ill-prepared to fight armored opponents. We shall train two men\nto master the hammer in combat, and no knight will be safe from us.",
-    "translation": "战团面对重甲对手缺乏准备。我们要训练两\n名战锤专家，让骑士也逃不出我们的手掌心。",
+    "translation": "战团还没准备好对付重甲敌人。\n我们要练出两名战锤高手，让骑士也休想安然脱身。",
     "stage": 1,
     "context": "this.m.ButtonText = 'Our company is ill-prepared to fight armored opponents. We shall train two men\nto master the hammer in combat, and no knight will be safe from us.'"
   },

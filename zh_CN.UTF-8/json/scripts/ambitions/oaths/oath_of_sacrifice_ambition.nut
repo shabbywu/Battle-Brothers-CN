@@ -3,7 +3,7 @@
     "ID": 293403692,
     "key": " combat injuries (",
     "original": " combat injuries (",
-    "translation": "的创伤次数(已承受",
+    "translation": "次战斗创伤(已承受",
     "stage": 1,
     "context": "return 'You gain extra Renown for suffering no more than ' + this.getBonusObjectiveGoal() + ' combat injuries (' + this.getBonusObjectiveProgress() + this.getBonusObjectiveProgress() == 1 ? ' injury' : ' injuries' + ' taken so far).';"
   },

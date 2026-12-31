@@ -35,7 +35,7 @@
     "ID": 293411974,
     "key": "A wooden motte with a bailey overlooking the surrounding fields.",
     "original": "A wooden motte with a bailey overlooking the surrounding fields.",
-    "translation": "一个木制城寨，可以俯瞰周围的田野.",
+    "translation": "一座带外郭的木制城寨，俯瞰周围的田野。",
     "stage": 1,
     "context": "this.m.Description = 'A wooden motte with a bailey overlooking the surrounding fields.'"
   },
@@ -99,7 +99,7 @@
     "ID": 293411982,
     "key": "A wooden motte with a bailey overlooking the surrounding fields",
     "original": "A wooden motte with a bailey overlooking the surrounding fields",
-    "translation": "一个木制城寨，可以俯瞰周围的田野",
+    "translation": "一座带外郭的木制城寨，俯瞰周围的田野",
     "stage": 1,
     "context": "this.m.UIDescription = 'A wooden motte with a bailey overlooking the surrounding fields'"
   },

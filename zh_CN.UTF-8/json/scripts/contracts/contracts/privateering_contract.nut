@@ -315,7 +315,7 @@
     "ID": 293409635,
     "key": " near ",
     "original": " near ",
-    "translation": "附近",
+    "translation": "，位置靠近",
     "stage": 2,
     "context": "this.Contract.m.BulletpointsObjectives.push('Destroy ' + obj.getName() + ' near ' + obj.getSettlement().getName())"
   },

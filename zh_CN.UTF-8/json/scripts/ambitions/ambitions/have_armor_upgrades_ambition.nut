@@ -27,7 +27,7 @@
     "ID": 293403459,
     "key": "Have at least 6 armors with attachments in your possession. Buy them, loot them, or have a taxidermist craft them for you, then combine them with the armor of your men.",
     "original": "Have at least 6 armors with attachments in your possession. Buy them, loot them, or have a taxidermist craft them for you, then combine them with the armor of your men.",
-    "translation": "为你拥有的至少6件盔甲装上附件。买来的，抢来的，请剥制师做出来的，统统安到你的人的盔甲上。",
+    "translation": "为你拥有的至少6件盔甲装上附件。买来的，抢来的，请剥制师做出来的，统统安到队员的盔甲上。",
     "stage": 1,
     "context": "this.m.TooltipText = 'Have at least 6 armors with attachments in your possession. Buy them, loot them, or have a taxidermist craft them for you, then combine them with the armor of your men.'"
   },

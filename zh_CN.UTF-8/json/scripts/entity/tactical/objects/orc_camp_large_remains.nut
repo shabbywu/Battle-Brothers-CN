@@ -3,7 +3,7 @@
     "ID": 293410400,
     "key": "Flayed skin and intestines on display.",
     "original": "Flayed skin and intestines on display.",
-    "translation": "剥落的皮肤和肠子被展示出来。",
+    "translation": "剥下的人皮和肠子被展示出来。",
     "stage": 1,
     "context": "return 'Flayed skin and intestines on display.';"
   },

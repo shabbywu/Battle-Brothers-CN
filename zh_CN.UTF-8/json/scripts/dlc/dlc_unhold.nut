@@ -203,7 +203,7 @@
     "ID": 293410213,
     "key": "Hexen are known to strike ill-omened deals that people come to regret.",
     "original": "Hexen are known to strike ill-omened deals that people come to regret.",
-    "translation": "女巫以做令人后悔的不光彩交易而著称。",
+    "translation": "女巫惯于和人做些不祥的交易，往往让人事后追悔莫及。",
     "stage": 1,
     "context": "'Hexen are known to strike ill-omened deals that people come to regret.'"
   },

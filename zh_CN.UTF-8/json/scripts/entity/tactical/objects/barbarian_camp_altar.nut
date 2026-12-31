@@ -3,7 +3,7 @@
     "ID": 293410335,
     "key": "A sacrifical stone altar.",
     "original": "A sacrifical stone altar.",
-    "translation": "一个石头祭坛。",
+    "translation": "一座用于献祭的石坛。",
     "stage": 1,
     "context": "return 'A sacrifical stone altar.';"
   },

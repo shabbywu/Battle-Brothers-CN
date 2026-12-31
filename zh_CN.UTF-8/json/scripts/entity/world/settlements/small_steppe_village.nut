@@ -91,7 +91,7 @@
     "ID": 293412331,
     "key": "A small village in the steppe living mainly off of modest trading.",
     "original": "A small village in the steppe living mainly off of modest trading.",
-    "translation": "草原上的一个小村庄，主要靠适度的贸易生活.",
+    "translation": "草原上的一座小村庄，村民主要靠做些小买卖为生。",
     "stage": 1,
     "context": "this.m.Description = 'A small village in the steppe living mainly off of modest trading.'"
   },
@@ -131,7 +131,7 @@
     "ID": 293412336,
     "key": "A small village in the steppe living mainly off of modest trading",
     "original": "A small village in the steppe living mainly off of modest trading",
-    "translation": "草原上的一个小村庄，主要靠适度的贸易生活",
+    "translation": "草原上的一座小村庄，村民主要靠做些小买卖为生",
     "stage": 1,
     "context": "this.m.UIDescription = 'A small village in the steppe living mainly off of modest trading'"
   },

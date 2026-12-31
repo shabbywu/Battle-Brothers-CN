@@ -51,7 +51,7 @@
     "ID": 293411763,
     "key": "No need to get me a mug, I am still drunk from the celebrations in %settlement%. They sure know how to have a good time!",
     "original": "No need to get me a mug, I am still drunk from the celebrations in %settlement%. They sure know how to have a good time!",
-    "translation": "不用给我拿杯子，我还在 %settlement% 庆祝的时候喝醉了。他们当然知道如何玩得开心！",
+    "translation": "不用给我拿杯子了，我在%settlement%庆祝时喝的酒到现在还没醒呢。那帮人可真会找乐子！",
     "stage": 1,
     "context": "'No need to get me a mug, I am still drunk from the celebrations in %settlement%. They sure know how to have a good time!'"
   }

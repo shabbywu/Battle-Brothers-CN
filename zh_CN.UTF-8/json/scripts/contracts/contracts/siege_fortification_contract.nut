@@ -139,7 +139,7 @@
     "ID": 293409941,
     "key": "Wandered off during the siege of ",
     "original": "Wandered off during the siege of ",
-    "translation": "在围攻时擅离职守。",
+    "translation": "擅离职守，当时正围攻",
     "stage": 2,
     "context": "this.World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation(this.Const.World.Assets.RelationNobleContractFail, 'Wandered off during the siege of ' + this.Flags.get('ObjectiveName'))"
   },

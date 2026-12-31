@@ -27,7 +27,7 @@
     "ID": 293411821,
     "key": "A whole bunch of folks is headin' over to %settlement% for the big spectacle! Men, womenfolk, young ones, all on the road to see the upcoming executions!",
     "original": "A whole bunch of folks is headin' over to %settlement% for the big spectacle! Men, womenfolk, young ones, all on the road to see the upcoming executions!",
-    "translation": "一大群人正赶往 %settlement% 观看盛大的盛会！男人，女人，年轻人，都在路上要赶去看即将到来的处决！",
+    "translation": "好多人正往%settlement%赶着看热闹呢！男男女女，连孩子们也在路上，都要去看行刑！",
     "stage": 1,
     "context": "\"A whole bunch of folks is headin' over to %settlement% for the big spectacle! Men, womenfolk, young ones, all on the road to see the upcoming executions!\""
   },
@@ -35,7 +35,7 @@
     "ID": 293411822,
     "key": "A public execution is not to be missed and provides entertainment for the whole family. Food and drink are abundant during such an occasion, but merchants may also try to take advantage of spectators.",
     "original": "A public execution is not to be missed and provides entertainment for the whole family. Food and drink are abundant during such an occasion, but merchants may also try to take advantage of spectators.",
-    "translation": "公开处决是不容错过的，它为全家人提供了娱乐。在这样的场合，食物和饮料都很丰富，但商人也可能会试图利用观众。",
+    "translation": "公开行刑是全家老小都不愿错过的好戏。这时候吃喝应有尽有，不过商贩也可能趁机宰客。",
     "stage": 1,
     "context": "this.m.Description = 'A public execution is not to be missed and provides entertainment for the whole family. Food and drink are abundant during such an occasion, but merchants may also try to take advantage of spectators.'"
   },
@@ -51,7 +51,7 @@
     "ID": 293411824,
     "key": "Us poor folks don't have much to enjoy these days, but a good hanging is always welcome. Hasn't been one here since autumn, but they is hanging folk over at %settlement% is what %randomname% tells me.",
     "original": "Us poor folks don't have much to enjoy these days, but a good hanging is always welcome. Hasn't been one here since autumn, but they is hanging folk over at %settlement% is what %randomname% tells me.",
-    "translation": "现在，我们穷人没有什么好享受的，但是，一个好的绞刑总是受欢迎的。秋天以后这里就没人来过了，但他们在 %settlement% 有一些人，这是 %randomname% 告诉我的。",
+    "translation": "咱们穷人如今没什么乐子，能看场绞刑总是好的。入秋以来这儿就没再绞死过人，倒是听%randomname%说，%settlement%那边正要绞人呢。",
     "stage": 1,
     "context": "\"Us poor folks don't have much to enjoy these days, but a good hanging is always welcome. Hasn't been one here since autumn, but they is hanging folk over at %settlement% is what %randomname% tells me.\""
   }

@@ -3,7 +3,7 @@
     "ID": 293417400,
     "key": "STARTING GREATER EVIL - LIVE PHASE!",
     "original": "STARTING GREATER EVIL - LIVE PHASE!",
-    "translation": "启动巨大的邪恶-现场阶段！",
+    "translation": "后期危机进入爆发阶段！",
     "stage": 1,
     "context": "this.logInfo('STARTING GREATER EVIL - LIVE PHASE!')"
   },
@@ -43,7 +43,7 @@
     "ID": 293417405,
     "key": "STARTING GREATER EVIL - WARNING PHASE!",
     "original": "STARTING GREATER EVIL - WARNING PHASE!",
-    "translation": "开始魔王大军 - 警告阶段！",
+    "translation": "后期危机进入预警阶段！",
     "stage": 1,
     "context": "this.logInfo('STARTING GREATER EVIL - WARNING PHASE!')"
   },

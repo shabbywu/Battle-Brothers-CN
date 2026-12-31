@@ -11,7 +11,7 @@
     "ID": 293411896,
     "key": "Snow storms have more or less isolated this settlement from trade. Because few new goods have been coming in, the selection is lower and prices are higher.",
     "original": "Snow storms have more or less isolated this settlement from trade. Because few new goods have been coming in, the selection is lower and prices are higher.",
-    "translation": "暴风雪或多或少地将这个定居点与外界的贸易隔离开来。因为很少有新产品进入市场，所以选择较低，价格较高。",
+    "translation": "暴风雪几乎切断了这座定居点与外界的贸易。新货进不来，市面上的货品种类更少，价格也更高。",
     "stage": 1,
     "context": "this.m.Description = 'Snow storms have more or less isolated this settlement from trade. Because few new goods have been coming in, the selection is lower and prices are higher.'"
   },

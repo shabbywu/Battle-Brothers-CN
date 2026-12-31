@@ -3,7 +3,7 @@
     "ID": 293411785,
     "key": "I'd never work underground, I am no stinkin' mole! It's a damn deathtrap! Not long ago a mine gave in by %settlement%, don't even want to know how many died that day...",
     "original": "I'd never work underground, I am no stinkin' mole! It's a damn deathtrap! Not long ago a mine gave in by %settlement%, don't even want to know how many died that day...",
-    "translation": "我从不在地下工作，我不是臭鼹鼠！这是个该死的死亡陷阱！不久前，%settlement% 的一个矿井被毁了，我甚至不想知道那天死了多少人…",
+    "translation": "打死我也不下矿，我不是臭鼹鼠！这是个该死的死亡陷阱！不久前，%settlement% 的一座矿井塌了，我甚至不想知道那天死了多少人…",
     "stage": 1,
     "context": "\"I'd never work underground, I am no stinkin' mole! It's a damn deathtrap! Not long ago a mine gave in by %settlement%, don't even want to know how many died that day...\""
   },
@@ -11,7 +11,7 @@
     "ID": 293411786,
     "key": "A tragic accident occured, and there was a cave-in in one of the mines. Production came to a halt until the damages are repaired, and miners are without means to feed their families.",
     "original": "A tragic accident occured, and there was a cave-in in one of the mines. Production came to a halt until the damages are repaired, and miners are without means to feed their families.",
-    "translation": "在一个山洞的一个矿井里，一场悲惨的事故发生了。生产停止，直到损害得到修复，矿工们没有办法养家糊口。",
+    "translation": "一座矿井发生了惨烈的塌方事故。修复之前只能停产，矿工们也失去了养家糊口的生计。",
     "stage": 1,
     "context": "this.m.Description = 'A tragic accident occured, and there was a cave-in in one of the mines. Production came to a halt until the damages are repaired, and miners are without means to feed their families.'"
   },

@@ -59,7 +59,7 @@
     "ID": 293403498,
     "key": "We need to catch the eye of one of the noble houses for more profitable work. They\nplay their own dangerous game, but what does it matter as long as the pay is good?",
     "original": "We need to catch the eye of one of the noble houses for more profitable work. They\nplay their own dangerous game, but what does it matter as long as the pay is good?",
-    "translation": "我们要获得某个贵族家族的青睐，以期得到回报更丰厚的工\n作。他们老是惹火上身，但只要给得够多，那又有什么关系呢？",
+    "translation": "我们得引起某个贵族家族的注意，才能接到油水更足的活。\n他们玩的那套游戏危险得很，可只要钱给得够多，又有什么关系？",
     "stage": 1,
     "context": "this.m.ButtonText = 'We need to catch the eye of one of the noble houses for more profitable work. They\nplay their own dangerous game, but what does it matter as long as the pay is good?'"
   }

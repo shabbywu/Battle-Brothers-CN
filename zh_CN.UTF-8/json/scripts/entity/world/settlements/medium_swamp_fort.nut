@@ -123,7 +123,7 @@
     "ID": 293411518,
     "key": "A stone keep controlling routes through and access to the surrounding swamps and marshes.",
     "original": "A stone keep controlling routes through and access to the surrounding swamps and marshes.",
-    "translation": "一座石堡控制着通往周围沼泽和湿地的路线。",
+    "translation": "这座石堡扼守着通往和穿过周边沼泽湿地的道路。",
     "stage": 1,
     "context": "this.m.Description = 'A stone keep controlling routes through and access to the surrounding swamps and marshes.'"
   },

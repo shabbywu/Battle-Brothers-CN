@@ -203,7 +203,7 @@
     "ID": 293410181,
     "key": "Facing too few enemy champions? Hire a bounty hunter to find more and even earn a bounty for every one you kill.",
     "original": "Facing too few enemy champions? Hire a bounty hunter to find more and even earn a bounty for every one you kill.",
-    "translation": "冠军敌人太少？雇佣赏金猎人能帮你寻获他们，完成击杀还能获得赏金。",
+    "translation": "很少遇上敌方冠军？雇一名赏金猎人能让你遇到更多冠军，每击杀一名还能领到赏金。",
     "stage": 1,
     "context": "'Facing too few enemy champions? Hire a bounty hunter to find more and even earn a bounty for every one you kill.'"
   },

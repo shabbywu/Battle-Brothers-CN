@@ -51,7 +51,7 @@
     "ID": 293403438,
     "key": "[img]gfx/ui/events/event_61.png[/img]Having put in the legwork chasing down provisioners and haggling with farmers, you assemble a selection of foodstuffs that would catch the eye of even the most jaded nobleman. With the larder full, you call a feast for",
     "original": "[img]gfx/ui/events/event_61.png[/img]Having put in the legwork chasing down provisioners and haggling with farmers, you assemble a selection of foodstuffs that would catch the eye of even the most jaded nobleman. With the larder full, you call a feast for the %companyname% and invite every man to eat his fill. Your brothers waste no time. What they lack in manners, they make up in appetite. %randombrother% uses the opportunity to share his knowledge on meat.%SPEECH_ON%This beast died with joy in its heart, that's why it is so tender.%SPEECH_OFF%To the admiration of his comrades, %strongest_brother% gives a thunderous belch.%SPEECH_ON%I am ashamed to say it, but I must wash this down with water, not more grog.%SPEECH_OFF%After this, there is not much in the way of talk, but greasy beards and full bellies guarantee the men will be in good spirits for your next encounter.",
-    "translation": "[img]gfx/ui/events/event_61.png[/img]花大力气奔走在粮商与农夫之间，你收集到了整日山珍海味的贵族也会注目的食物。眼见储藏室被堆得满满当当，你随即为%companyname%举办了一场盛宴，请兄弟们吃个够。你的兄弟们立即投入‘战斗’。礼仪里缺了的就在饭量里补上。%randombrother%利用这个机会分享他对肉类的知识%SPEECH_ON%这只野兽死的时候心里充满了喜悦，这就是为什么它如此嫩滑。%SPEECH_OFF%%strongest_brother%打了个雷鸣般的嗝，引来了他战友们的钦佩。%SPEECH_ON%这么说挺不好意思的，但我接下来只能喝水顺气，喝不下再多酒了。%SPEECH_OFF%在这之后，说话的声音少了许多，但油腻的胡子和饱满的肚子保证了他们会在下次跟你见面时心情愉快。",
+    "translation": "[img]gfx/ui/events/event_61.png[/img]花大力气奔走在粮商与农夫之间，你收集到了整日山珍海味的贵族也会注目的食物。眼见储藏室被堆得满满当当，你随即为%companyname%举办了一场盛宴，请兄弟们吃个够。你的兄弟们立即投入‘战斗’。礼仪里缺了的就在饭量里补上。%randombrother%利用这个机会分享他对肉类的心得：%SPEECH_ON%这只野兽死的时候心里充满了喜悦，这就是为什么它如此嫩滑。%SPEECH_OFF%%strongest_brother%打了个雷鸣般的嗝，引来了他战友们的钦佩。%SPEECH_ON%这么说挺不好意思的，但我接下来只能喝水顺气，喝不下再多酒了。%SPEECH_OFF%在这之后，说话的声音少了许多，但油腻的胡子和饱满的肚子保证了下次遭遇敌人时兄弟们能士气高昂。",
     "stage": 1,
     "context": "this.m.SuccessText = \"[img]gfx/ui/events/event_61.png[/img]Having put in the legwork chasing down provisioners and haggling with farmers, you assemble a selection of foodstuffs that would catch the eye of even the most jaded nobleman. With the larder full, you call a feast for the %companyname% and invite every man to eat his fill. Your brothers waste no time. What they lack in manners, they make up in appetite. %randombrother% uses the opportunity to share his knowledge on meat.%SPEECH_ON%This beast died with joy in its heart, that's why it is so tender.%SPEECH_OFF%To the admiration of his comrades, %strongest_brother% gives a thunderous belch.%SPEECH_ON%I am ashamed to say it, but I must wash this down with water, not more grog.%SPEECH_OFF%After this, there is not much in the way of talk, but greasy beards and full bellies guarantee the men will be in good spirits for your next encounter.\""
   },
@@ -171,7 +171,7 @@
     "ID": 293403453,
     "key": "\n- Rice",
     "original": "\n- Rice",
-    "translation": "- 大米",
+    "translation": "\n- 大米",
     "stage": 1,
     "context": "ret = ret + '\n- Rice'"
   },

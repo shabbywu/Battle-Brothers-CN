@@ -3,7 +3,7 @@
     "ID": 293403499,
     "key": "A respectable company is recognized by their equipment. We should head out\nand claim either a famed weapon, shield, armor or helmet to increase our renown.",
     "original": "A respectable company is recognized by their equipment. We should head out\nand claim either a famed weapon, shield, armor or helmet to increase our renown.",
-    "translation": "受人尊敬的战团会因其装备而得到认可。我们应该去获\n取一件著名武器、盾牌、盔甲或头盔，提高我们的名望。",
+    "translation": "看装备就知道一支战团值不值得尊敬。咱们去\n弄件著名武器、盾牌、盔甲或头盔，提高战团的名望！",
     "stage": 1,
     "context": "this.m.ButtonText = 'A respectable company is recognized by their equipment. We should head out\nand claim either a famed weapon, shield, armor or helmet to increase our renown.'"
   },

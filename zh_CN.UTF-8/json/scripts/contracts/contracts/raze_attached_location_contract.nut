@@ -99,7 +99,7 @@
     "ID": 293409711,
     "key": " near ",
     "original": " near ",
-    "translation": "附近",
+    "translation": "，位置靠近",
     "stage": 2,
     "context": "'Raze ' + this.Flags.get('DestinationName') + ' near ' + this.Flags.get('SettlementName')"
   },

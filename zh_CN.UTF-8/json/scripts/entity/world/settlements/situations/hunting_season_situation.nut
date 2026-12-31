@@ -19,7 +19,7 @@
     "ID": 293411766,
     "key": "Hunting outside the season might get you your hands cut right off! Doesn't matter, though, as the season will start any day now in the forests over by %settlement%.",
     "original": "Hunting outside the season might get you your hands cut right off! Doesn't matter, though, as the season will start any day now in the forests over by %settlement%.",
-    "translation": "在这个季节之外打猎可能会让你的手马上被砍掉！不过，没关系，因为这个季节随时都会在附近的森林里开始，那里是 %settlement%。",
+    "translation": "没到狩猎季就去打猎，小心让人把手砍了！不过也不用等多久，%settlement%附近的林子随时都可能开猎。",
     "stage": 1,
     "context": "\"Hunting outside the season might get you your hands cut right off! Doesn't matter, though, as the season will start any day now in the forests over by %settlement%.\""
   },

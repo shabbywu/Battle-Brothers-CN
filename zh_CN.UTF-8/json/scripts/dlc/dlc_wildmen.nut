@@ -91,7 +91,7 @@
     "ID": 293410226,
     "key": "Northern warhounds are sturdier than southern wardogs, but not as quick and agile.",
     "original": "Northern warhounds are sturdier than southern wardogs, but not as quick and agile.",
-    "translation": "比起南方战犬，北方的战獒强壮更甚但敏捷不足。",
+    "translation": "北方战獒比南方战犬更结实，但速度和灵活性都稍逊一筹。",
     "stage": 1,
     "context": "'Northern warhounds are sturdier than southern wardogs, but not as quick and agile.'"
   },

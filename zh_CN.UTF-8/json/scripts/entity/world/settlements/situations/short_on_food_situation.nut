@@ -27,7 +27,7 @@
     "ID": 293411877,
     "key": "Some farmer just arrived today from %settlement%. Told stories of slain cattle, burned fields and empty larders. Looked like a damn walking skeleton himself!",
     "original": "Some farmer just arrived today from %settlement%. Told stories of slain cattle, burned fields and empty larders. Looked like a damn walking skeleton himself!",
-    "translation": "有个农夫今天刚从 %settlement% 来。讲述了被杀的牛，被烧毁的田地和空荡荡的储藏室的故事。他自己看起来就像个活骷髅！",
+    "translation": "今天刚有个农夫从%settlement%过来，说那边牛被宰了，地被烧了，粮仓也空了。他自己就瘦得跟具活骷髅似的！",
     "stage": 1,
     "context": "'Some farmer just arrived today from %settlement%. Told stories of slain cattle, burned fields and empty larders. Looked like a damn walking skeleton himself!'"
   },

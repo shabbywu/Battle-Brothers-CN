@@ -35,7 +35,7 @@
     "ID": 293411849,
     "key": "With the war raging, a constant stream of refugees is pouring into this settlement. It puts a strain on local economy, but it also means cheap recruits for anyone that can offer work.",
     "original": "With the war raging, a constant stream of refugees is pouring into this settlement. It puts a strain on local economy, but it also means cheap recruits for anyone that can offer work.",
-    "translation": "随着战争的爆发，源源不断的难民涌入这个定居点。这给当地经济带来了压力，但也意味着为任何能提供工作的人提供廉价的招聘机会。",
+    "translation": "战火纷飞，难民不断涌入这座定居点。当地经济承受着压力，但谁能提供活计，谁就能以低价招到人手。",
     "stage": 1,
     "context": "this.m.Description = 'With the war raging, a constant stream of refugees is pouring into this settlement. It puts a strain on local economy, but it also means cheap recruits for anyone that can offer work.'"
   },
@@ -51,7 +51,7 @@
     "ID": 293411851,
     "key": "Come morning I'll head out to %settlement%. Word is a large group of refugees just arrived and I need more hands for my farm.",
     "original": "Come morning I'll head out to %settlement%. Word is a large group of refugees just arrived and I need more hands for my farm.",
-    "translation": "早上好，我要去 %settlement%。听说有一大群难民刚到，我的农场需要更多的人手。",
+    "translation": "等天一亮我就去%settlement%。听说有一大群难民刚到，我的农场需要更多的人手。",
     "stage": 1,
     "context": "\"Come morning I'll head out to %settlement%. Word is a large group of refugees just arrived and I need more hands for my farm.\""
   }

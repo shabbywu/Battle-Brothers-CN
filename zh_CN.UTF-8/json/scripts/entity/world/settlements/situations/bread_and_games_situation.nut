@@ -19,7 +19,7 @@
     "ID": 293411685,
     "key": "Bread and Games",
     "original": "Bread and Games",
-    "translation": "面包和游戏",
+    "translation": "面包与竞技",
     "stage": 1,
     "context": "this.m.Name = 'Bread and Games'"
   },
@@ -43,7 +43,7 @@
     "ID": 293411688,
     "key": "The city council ordered a time of food, drink and games for everyone to keep the population happy. Food and drink are easy to come by, gladiators are flocking to the city, and arena fights pay more than usual.",
     "original": "The city council ordered a time of food, drink and games for everyone to keep the population happy. Food and drink are easy to come by, gladiators are flocking to the city, and arena fights pay more than usual.",
-    "translation": "市议会为每个人安排了一个吃喝玩乐的时间，以使人民高兴。食物和饮料很容易获得，角斗士们蜂拥而至，竞技场上的战斗比平时酬劳更多。",
+    "translation": "为了取悦民众，城邦议会下令大摆酒食，举办竞技盛会。吃喝随处可得，角斗士纷纷涌入城中，在竞技场参战的报酬也比平时更高。",
     "stage": 1,
     "context": "this.m.Description = 'The city council ordered a time of food, drink and games for everyone to keep the population happy. Food and drink are easy to come by, gladiators are flocking to the city, and arena fights pay more than usual.'"
   },

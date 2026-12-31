@@ -851,7 +851,7 @@
     "ID": 293405742,
     "key": "Dry Steppe",
     "original": "Dry Steppe",
-    "translation": "旱草地",
+    "translation": "干燥草地",
     "stage": 1,
     "context": "'Dry Steppe'"
   },

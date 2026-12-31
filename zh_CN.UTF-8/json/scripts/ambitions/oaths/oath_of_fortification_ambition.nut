@@ -83,7 +83,7 @@
     "ID": 293403658,
     "key": "Your men build up [color=",
     "original": "Your men build up [color=",
-    "translation": "你的所有战团成员中使用盾牌技能时减少 [color=",
+    "translation": "队员使用盾牌技能时减少 [color=",
     "stage": 1,
     "context": "this.m.OathBoonText = 'Your men build up [color=' + this.Const.UI.Color.NegativeValue + \"]25%[/color] less Fatigue when using shield skills. The 'Shield Wall' skill now grants an additional [color=\" + this.Const.UI.Color.PositiveValue + ']+5[/color] Melee Defense and [color=' + this.Const.UI.Color.PositiveValue + \"]+5[/color] Ranged Defense. The 'Knock Back' skill now staggers targets on hit.\""
   },
