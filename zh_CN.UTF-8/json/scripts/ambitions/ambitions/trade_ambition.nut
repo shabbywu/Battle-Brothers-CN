@@ -3,7 +3,7 @@
     "ID": 293403554,
     "key": "That's the bottom line.",
     "original": "That's the bottom line.",
-    "translation": "这已经是底线了。",
+    "translation": "说到底就是这笔账。",
     "stage": 1,
     "context": "this.m.SuccessButtonText = \"That's the bottom line.\""
   },

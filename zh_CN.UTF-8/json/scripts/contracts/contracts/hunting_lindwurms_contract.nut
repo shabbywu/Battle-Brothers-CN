@@ -11,8 +11,8 @@
     "ID": 293409106,
     "key": "Lindwurms",
     "original": "Lindwurms",
-    "translation": "林德蠕龙",
-    "stage": 5,
+    "translation": "",
+    "stage": 9,
     "context": "_combatID != 'Lindwurms'"
   },
   {

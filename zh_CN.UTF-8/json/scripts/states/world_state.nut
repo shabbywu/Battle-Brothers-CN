@@ -155,8 +155,8 @@
     "ID": 293422893,
     "key": "instance",
     "original": "instance",
-    "translation": "实例",
-    "stage": 5,
+    "translation": "",
+    "stage": 9,
     "context": "typeof _e == 'instance'"
   },
   {

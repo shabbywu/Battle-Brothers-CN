@@ -99,7 +99,7 @@
     "ID": 293415595,
     "key": "Inspired by ",
     "original": "Inspired by ",
-    "translation": "灵感来自",
+    "translation": "深受鼓舞，多亏了",
     "stage": 1,
     "context": "bro.improveMood(1.0, 'Inspired by ' + _event.m.Monk.getName())"
   },

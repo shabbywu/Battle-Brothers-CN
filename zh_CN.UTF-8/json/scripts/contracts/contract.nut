@@ -43,8 +43,8 @@
     "ID": 293407740,
     "key": "instance",
     "original": "instance",
-    "translation": "instance",
-    "stage": 1,
+    "translation": "",
+    "stage": 9,
     "context": "typeof _id == 'table' || typeof _id == 'instance'"
   },
   {
@@ -83,8 +83,8 @@
     "ID": 293407745,
     "key": "string",
     "original": "string",
-    "translation": "string",
-    "stage": 1,
+    "translation": "",
+    "stage": 9,
     "context": "typeof _state == 'string'"
   },
   {
@@ -123,8 +123,8 @@
     "ID": 293407750,
     "key": "table",
     "original": "table",
-    "translation": "table",
-    "stage": 1,
+    "translation": "",
+    "stage": 9,
     "context": "typeof _id == 'table' || typeof _id == 'instance'"
   },
   {

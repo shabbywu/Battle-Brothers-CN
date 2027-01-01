@@ -499,7 +499,7 @@
     "ID": 293403840,
     "key": "the Silver Mace",
     "original": "the Silver Mace",
-    "translation": "·银棍",
+    "translation": "·银锤",
     "stage": 1,
     "context": "'the Silver Mace'"
   },
@@ -923,7 +923,7 @@
     "ID": 293403893,
     "key": "Blot Kakok",
     "original": "Blot Kakok",
-    "translation": "印迹卡库克",
+    "translation": "布洛特卡库克",
     "stage": 1,
     "context": "'Blot Kakok'"
   },
@@ -6035,7 +6035,7 @@
     "ID": 293404532,
     "key": "%randomsouthernname% the Sandviper",
     "original": "%randomsouthernname% the Sandviper",
-    "translation": "蝮蛇%randomsouthernname%",
+    "translation": "沙蝰蛇%randomsouthernname%",
     "stage": 1,
     "context": "'%randomsouthernname% the Sandviper'"
   },
@@ -7683,7 +7683,7 @@
     "ID": 293404738,
     "key": "the Menace",
     "original": "the Menace",
-    "translation": "·恫吓",
+    "translation": "·煞星",
     "stage": 1,
     "context": "'the Menace'"
   },

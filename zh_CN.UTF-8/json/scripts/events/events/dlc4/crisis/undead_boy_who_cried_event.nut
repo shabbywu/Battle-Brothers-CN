@@ -51,8 +51,8 @@
     "ID": 293414148,
     "key": "Refuse",
     "original": "Refuse",
-    "translation": "拒绝",
-    "stage": 1,
+    "translation": "",
+    "stage": 9,
     "context": "return 'Refuse' + _event.m.Refusals;"
   },
   {
@@ -107,8 +107,8 @@
     "ID": 293414155,
     "key": "Accept",
     "original": "Accept",
-    "translation": "接受",
-    "stage": 1,
+    "translation": "",
+    "stage": 9,
     "context": "return 'Accept' + _event.m.Refusals + 'B';"
   },
   {

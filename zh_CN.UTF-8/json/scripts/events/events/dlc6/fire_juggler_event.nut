@@ -163,8 +163,8 @@
     "ID": 293414721,
     "key": "firejuggler",
     "original": "firejuggler",
-    "translation": "firejuggler",
-    "stage": 1,
+    "translation": "",
+    "stage": 9,
     "context": "_vars.push(['firejuggler',this.m.Dude != null ? this.m.Dude.getNameOnly() : ''])"
   },
   {

@@ -3,7 +3,7 @@
     "ID": 293403592,
     "key": "Let us seek fame and fortune fighting before crowds that chant our names.\nWe'll draw blood in the arenas of the south!",
     "original": "Let us seek fame and fortune fighting before crowds that chant our names.\nWe'll draw blood in the arenas of the south!",
-    "translation": "让人们高呼着我们的名字，给我们带来名声\n和财富。我们要在南方的竞技场上挥洒鲜血！",
+    "translation": "让我们在高呼我们名字的人群前战斗，追寻名声\n与财富。我们要在南方的竞技场上搏杀见血！",
     "stage": 1,
     "context": "this.m.ButtonText = \"Let us seek fame and fortune fighting before crowds that chant our names.\nWe'll draw blood in the arenas of the south!\""
   },

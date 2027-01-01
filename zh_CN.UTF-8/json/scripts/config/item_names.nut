@@ -259,7 +259,7 @@
     "ID": 293404901,
     "key": "Estoc",
     "original": "Estoc",
-    "translation": "剔骨刀",
+    "translation": "穿甲剑",
     "stage": 1,
     "context": "'Estoc'"
   },
@@ -1939,7 +1939,7 @@
     "ID": 293405111,
     "key": "Lance",
     "original": "Lance",
-    "translation": "投枪",
+    "translation": "骑枪",
     "stage": 1,
     "context": "'Lance'"
   },
@@ -1955,7 +1955,7 @@
     "ID": 293405113,
     "key": "Battle-scarred",
     "original": "Battle-scarred",
-    "translation": "历经百战的",
+    "translation": "战痕累累的",
     "stage": 1,
     "context": "'Battle-scarred'"
   },
@@ -2627,7 +2627,7 @@
     "ID": 293405197,
     "key": "Cover",
     "original": "Cover",
-    "translation": "覆盖",
+    "translation": "掩护",
     "stage": 1,
     "context": "'Cover'"
   },
@@ -2755,7 +2755,7 @@
     "ID": 293405213,
     "key": "Spit",
     "original": "Spit",
-    "translation": "唾刺者",
+    "translation": "刺矛",
     "stage": 1,
     "context": "'Spit'"
   },
@@ -3099,7 +3099,7 @@
     "ID": 293405256,
     "key": "Battle-hardened",
     "original": "Battle-hardened",
-    "translation": "战痕累累的",
+    "translation": "久经沙场的",
     "stage": 1,
     "context": "'Battle-hardened'"
   },

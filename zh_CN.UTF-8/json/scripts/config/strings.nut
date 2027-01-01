@@ -1371,7 +1371,7 @@
     "ID": 293405807,
     "key": "Hogfolk",
     "original": "Hogfolk",
-    "translation": "山民野",
+    "translation": "猪民野",
     "stage": 1,
     "context": "'Hogfolk'"
   },
@@ -3675,7 +3675,7 @@
     "ID": 293406095,
     "key": "Yawning Gaps",
     "original": "Yawning Gaps",
-    "translation": "哈欠口",
+    "translation": "大裂口",
     "stage": 1,
     "context": "'Yawning Gaps'"
   },
@@ -6795,7 +6795,7 @@
     "ID": 293406485,
     "key": "Make them scatter and flee! Any attack that inflicts at least 1 point of damage to hitpoints triggers a morale check for the opponent with a penalty equal to [color=",
     "original": "Make them scatter and flee! Any attack that inflicts at least 1 point of damage to hitpoints triggers a morale check for the opponent with a penalty equal to [color=",
-    "translation": "打得他们四散奔逃！任何攻击，只要造成了至少1点伤害，就会触发对手的士气检查，并施以[color=",
+    "translation": "打得他们四散奔逃！任何攻击，只要造成了至少1点生命值伤害，就会触发对手的士气检查，并施以[color=",
     "stage": 1,
     "context": "Fearsome = 'Make them scatter and flee! Any attack that inflicts at least 1 point of damage to hitpoints triggers a morale check for the opponent with a penalty equal to [color=' + this.Const.UI.Color.NegativeValue + ']20%[/color] of your Resolve - 10, as opposed to with no penalty and only if at or above 15 points of damage.'"
   },
@@ -7339,7 +7339,7 @@
     "ID": 293406553,
     "key": "]25%[/color] less Fatigue.\n\nSpearwall is no longer disabled once an opponent manages to overcome it. Instead, Spearwall can still be used and continues to give free attacks on any further opponent attempting to enter the Zone of Control.\n\nThe Spetum and W",
     "original": "]25%[/color] less Fatigue.\n\nSpearwall is no longer disabled once an opponent manages to overcome it. Instead, Spearwall can still be used and continues to give free attacks on any further opponent attempting to enter the Zone of Control.\n\nThe Spetum and Warfork no longer have a penalty for attacking targets directly adjacent.",
-    "translation": "]25%[/color]\n\n“矛墙”不再因敌人成功进入控制区而立即失效并继续对其他试图进入控制区的敌人发动免费攻击。此外，“矛墙”仍可主动启用。\n\n使用三叉矛和战叉攻击近身敌人不再有命中率惩罚。",
+    "translation": "]25%[/color]。\n\n即使有敌人成功突入控制区，“矛墙”也不会失效，仍可继续对随后试图进入控制区的敌人发动免费攻击。此外，“矛墙”仍可主动启用。\n\n使用三叉矛和战叉攻击近身敌人不再有命中率惩罚。",
     "stage": 1,
     "context": "SpecSpear = 'Master fighting with spears and keeping the enemy at bay. Skills build up [color=' + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nSpearwall is no longer disabled once an opponent manages to overcome it. Instead, Spearwall can still be used and continues to give free attacks on any further opponent attempting to enter the Zone of Control.\n\nThe Spetum and Warfork no longer have a penalty for attacking targets directly adjacent.'"
   },
@@ -8363,7 +8363,7 @@
     "ID": 293406681,
     "key": "Wolves",
     "original": "Wolves",
-    "translation": "狼队",
+    "translation": "狼",
     "stage": 1,
     "context": "'Wolves'"
   },
@@ -9139,7 +9139,7 @@
     "ID": 293406778,
     "key": "]+5[/color], up to a maximum of 5 stacks, until this character's next turn. A single attack hitting multiple targets can add several stacks at once.\n\nIf you put away your weapon, you lose all stacks.",
     "original": "]+5[/color], up to a maximum of 5 stacks, until this character's next turn. A single attack hitting multiple targets can add several stacks at once.\n\nIf you put away your weapon, you lose all stacks.",
-    "translation": "]+5[/color]，最多叠加5层，效果持续到该角色的下个回合。一次攻击多个目标可以叠加多层。\n\n收起武器会失去所有加成。",
+    "translation": "]+5[/color]，最多叠加5层，效果持续到该角色的下个回合。一次攻击命中多个目标可同时获得多层。\n\n收起武器会失去所有加成。",
     "stage": 1,
     "context": "ReachAdvantage = 'Learn to use the superior reach of large weapons to keep the enemy from getting close enough to land a good hit.\n\nEach hit with a two-handed melee weapon adds a stack of Reach Advantage that increases your Melee Defense by [color=' + this.Const.UI.Color.PositiveValue + \"]+5[/color], up to a maximum of 5 stacks, until this character's next turn. A single attack hitting multiple targets can add several stacks at once.\n\nIf you put away your weapon, you lose all stacks.\""
   },

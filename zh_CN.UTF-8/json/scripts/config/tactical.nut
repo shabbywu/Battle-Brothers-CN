@@ -3,8 +3,8 @@
     "ID": 293406853,
     "key": "Default",
     "original": "Default",
-    "translation": "Default",
-    "stage": 1,
+    "translation": "",
+    "stage": 9,
     "context": "CombatID = 'Default'"
   },
   {
