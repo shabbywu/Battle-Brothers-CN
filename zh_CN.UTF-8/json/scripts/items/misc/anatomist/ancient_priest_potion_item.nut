@@ -19,7 +19,7 @@
     "ID": 293418405,
     "key": "This potion will turn into even the most yellow-bellied of men into a veritable font of courage. No matter the odds or the foe, they shall remain dauntless! Side effects may include loss of life due to being unable to back down when the situation calls fo",
     "original": "This potion will turn into even the most yellow-bellied of men into a veritable font of courage. No matter the odds or the foe, they shall remain dauntless! Side effects may include loss of life due to being unable to back down when the situation calls for it.",
-    "translation": "就算是胆小如鼠的怂比，喝下这瓶药剂也会变成真正的勇士。无论遇到什么困难或敌人，他们都将不屈不挠！副作用可能包括在情况必要时无法退缩而导致的生命丧失。",
+    "translation": "再胆小如鼠的人喝下这瓶药剂，也会勇气倍增。不论敌人是谁、胜算如何，都将无所畏惧！可能的副作用包括该退时死不肯退，最后把命搭进去。",
     "stage": 1,
     "context": "this.m.Description = 'This potion will turn into even the most yellow-bellied of men into a veritable font of courage. No matter the odds or the foe, they shall remain dauntless! Side effects may include loss of life due to being unable to back down when the situation calls for it.'"
   },

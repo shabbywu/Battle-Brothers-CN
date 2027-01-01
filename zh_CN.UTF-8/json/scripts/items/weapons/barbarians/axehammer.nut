@@ -19,7 +19,7 @@
     "ID": 293419052,
     "key": "A massive, rusty hybrid of hammer and axe. Due to its blunt edge more of the former than the latter.",
     "original": "A massive, rusty hybrid of hammer and axe. Due to its blunt edge more of the former than the latter.",
-    "translation": "一把生锈的大块头锤斧混合体。鉴于其锋利程度，称为前者更为合适。",
+    "translation": "一把锈迹斑斑的巨型锤斧。斧刃钝得厉害，用起来更像把锤子。",
     "stage": 1,
     "context": "this.m.Description = 'A massive, rusty hybrid of hammer and axe. Due to its blunt edge more of the former than the latter.'"
   }

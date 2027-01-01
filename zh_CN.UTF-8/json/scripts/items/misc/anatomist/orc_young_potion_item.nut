@@ -19,7 +19,7 @@
     "ID": 293418525,
     "key": "]+10%[/color] effectiveness against armor",
     "original": "]+10%[/color] effectiveness against armor",
-    "translation": "]+10%[/color] 抗甲效果",
+    "translation": "]+10%[/color] 的对甲伤害加成",
     "stage": 1,
     "context": "text = 'Attacks have [color=' + this.Const.UI.Color.PositiveValue + ']+10%[/color] effectiveness against armor'"
   },

@@ -19,7 +19,7 @@
     "ID": 293418211,
     "key": "A masterfully crafted helmet in the fashion of the steppe folks. Decorated with gold applications and equipped with additional cheek guards.",
     "original": "A masterfully crafted helmet in the fashion of the steppe folks. Decorated with gold applications and equipped with additional cheek guards.",
-    "translation": "一顶匠心独运的草原风头盔。头盔上饰有金漆，加装护颊。",
+    "translation": "一顶做工精湛的草原式头盔，缀有金饰，另配护颊。",
     "stage": 1,
     "context": "this.m.Description = 'A masterfully crafted helmet in the fashion of the steppe folks. Decorated with gold applications and equipped with additional cheek guards.'"
   },

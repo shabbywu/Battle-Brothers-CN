@@ -3,7 +3,7 @@
     "ID": 293417823,
     "key": "A long and heavy mail shirt with a thickly padded coat.",
     "original": "A long and heavy mail shirt with a thickly padded coat.",
-    "translation": "一件带有厚实填充大衣的长而重的链甲衫。",
+    "translation": "一件厚重的长身链甲衫，配有衬垫厚实的外衣。",
     "stage": 1,
     "context": "this.m.Description = 'A long and heavy mail shirt with a thickly padded coat.'"
   },

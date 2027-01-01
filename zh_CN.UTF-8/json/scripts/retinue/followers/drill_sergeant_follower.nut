@@ -19,7 +19,7 @@
     "ID": 293419579,
     "key": "Makes your men gain 20% more experience at level 1, with 2% less at each further level",
     "original": "Makes your men gain 20% more experience at level 1, with 2% less at each further level",
-    "translation": "使你的人获得更多的经验，1级时为20%，每提高一级就减少2%",
+    "translation": "1级队员额外获得20%的经验，此后每升一级，额外所得就减少基础经验的2%",
     "stage": 1,
     "context": "'Makes your men gain 20% more experience at level 1, with 2% less at each further level'"
   },

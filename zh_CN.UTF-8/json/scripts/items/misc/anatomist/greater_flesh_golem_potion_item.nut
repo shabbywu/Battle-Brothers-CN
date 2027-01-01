@@ -35,7 +35,7 @@
     "ID": 629144023,
     "key": "This serum, extracted from the bone marrow of the so-called 'greater' flesh golems, can fashion even the most infirm into the pinnacle of physical health. Behold, the twisted vision of the Grand Diviner, untangled and made reality!",
     "original": "This serum, extracted from the bone marrow of the so-called 'greater' flesh golems, can fashion even the most infirm into the pinnacle of physical health. Behold, the twisted vision of the Grand Diviner, untangled and made reality!",
-    "translation": "这种血清提取自所谓“更伟大”的血肉魔像的骨髓之中，只要有了它，再虚弱的人也能重返体能巅峰。看啊，大先知的扭曲愿景，已经突破了束缚，成为了现实！",
+    "translation": "这种血清提取自所谓的“大型血肉魔像”的骨髓之中，只要有了它，再虚弱的人也能拥有巅峰体魄。看啊，大先知的扭曲愿景，已经突破了束缚，成为了现实！",
     "stage": 1,
     "context": "this.m.Description = \"This serum, extracted from the bone marrow of the so-called 'greater' flesh golems, can fashion even the most infirm into the pinnacle of physical health. Behold, the twisted vision of the Grand Diviner, untangled and made reality!\""
   }

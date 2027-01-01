@@ -27,7 +27,7 @@
     "ID": 293417470,
     "key": "Be brave as a lion! This potion inhibits fear and promotes courage, up to and including the gross overestimation of one's own abilities. Drink responsibly. Lasts for the next battle.",
     "original": "Be brave as a lion! This potion inhibits fear and promotes courage, up to and including the gross overestimation of one's own abilities. Drink responsibly. Lasts for the next battle.",
-    "translation": "勇敢如狮！这种药水能抑制恐惧，增进勇气，直到对自我能力的严重高估的程度。谨慎服用。效果持续到下一场战斗。",
+    "translation": "勇敢如狮！这种药剂能抑制恐惧、激发勇气，甚至让人高估自己的本事，到了离谱的地步。请谨慎服用。效果持续整个下一场战斗。",
     "stage": 1,
     "context": "this.m.Description = \"Be brave as a lion! This potion inhibits fear and promotes courage, up to and including the gross overestimation of one's own abilities. Drink responsibly. Lasts for the next battle.\""
   },

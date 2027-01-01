@@ -3,7 +3,7 @@
     "ID": 293419544,
     "key": "The Alchemist is knowledgeable in crafting all kinds of mysterious contraptions and concoctions from exotic ingredients when given access to taxidermist equipment, and uses less material to do so.",
     "original": "The Alchemist is knowledgeable in crafting all kinds of mysterious contraptions and concoctions from exotic ingredients when given access to taxidermist equipment, and uses less material to do so.",
-    "translation": "炼金术士拥有丰富的，用珍奇材料制造装置和合剂的知识，只要能拿到剥制设备，他就能用更少材料做出成品。",
+    "translation": "炼金术士精通用珍奇材料制作神秘器具和调配合剂的技艺。只要能用上剥制屋的设备，他就能省下不少材料。",
     "stage": 1,
     "context": "this.m.Description = 'The Alchemist is knowledgeable in crafting all kinds of mysterious contraptions and concoctions from exotic ingredients when given access to taxidermist equipment, and uses less material to do so.'"
   },

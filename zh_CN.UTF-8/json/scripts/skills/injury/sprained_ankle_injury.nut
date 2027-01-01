@@ -11,7 +11,7 @@
     "ID": 293422077,
     "key": "A sprained ankle makes even the quickest man hobble across the battlefield.",
     "original": "A sprained ankle makes even the quickest man hobble across the battlefield.",
-    "translation": "战场上，只要扭伤了脚，再快的人也得拖着走。",
+    "translation": "脚踝一扭伤，再快的人在战场上也只能一瘸一拐地走。",
     "stage": 1,
     "context": "this.m.Description = 'A sprained ankle makes even the quickest man hobble across the battlefield.'"
   },

@@ -11,7 +11,7 @@
     "ID": 293417968,
     "key": "This armor is close to falling apart. Negligence and long use have left it in a sad state long beyond repairability.",
     "original": "This armor is close to falling apart. Negligence and long use have left it in a sad state long beyond repairability.",
-    "translation": "这件盔甲快散架了。长期使用，疏于维护，使它处于一副远不能完全修复的惨状。",
+    "translation": "这件盔甲快散架了。长期使用又疏于维护，早已破烂得没法修了。",
     "stage": 1,
     "context": "this.m.ArmorDescription = 'This armor is close to falling apart. Negligence and long use have left it in a sad state long beyond repairability.'"
   },

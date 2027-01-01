@@ -59,7 +59,7 @@
     "ID": 293414250,
     "key": " before he volunteered to join your company.",
     "original": " before he volunteered to join your company.",
-    "translation": "一起，逃离了军团，自愿加入了你的战团。",
+    "translation": "一起逃离了军团，随后自愿加入你的战团。",
     "stage": 1,
     "context": "_event.m.Dude2.getBackground().m.RawDescription = '%name% deserted an army regiment together with ' + _event.m.Dude1.getNameOnly() + ' before he volunteered to join your company.'"
   },
@@ -67,7 +67,7 @@
     "ID": 293414251,
     "key": "[img]gfx/ui/events/event_88.png[/img]{A pair of men looking disheveled and weary emerge from some bushes beside the road. They hold their hands up as if they'd come to surrender themselves.%SPEECH_ON%Are ye the %companyname%? We'd heard you were a band of",
     "original": "[img]gfx/ui/events/event_88.png[/img]{A pair of men looking disheveled and weary emerge from some bushes beside the road. They hold their hands up as if they'd come to surrender themselves.%SPEECH_ON%Are ye the %companyname%? We'd heard you were a band of deserters. And I don't mean that as an insult. We're runners, too, but we got nowhere else to go. Everywhere we turn there are bounty hunters and executioners. Let us fight for you. It ain't the fight that ever scared us, we swears by that.%SPEECH_OFF%}",
-    "translation": "[img]gfx/ui/events/event_88.png[/img]{两个看起来衣衫不整、疲倦的人从路旁的一些树丛里冒了出来。 他们举起了他们的手，好像他们是过来投降的。%SPEECH_ON%你们是 %companyname%？我们已经听说了，你们是逃兵们组成的战团。 我这不是一种侮辱。 我们也是逃兵，但是我们无路可走了。 我们去的每一处都是赏金猎人和行刑者。 让我们为你而战吧。 战斗从来就吓不倒我们。%SPEECH_OFF%}",
+    "translation": "[img]gfx/ui/events/event_88.png[/img]{两个看起来衣衫不整、疲倦的人从路旁的一些树丛里冒了出来。 他们举起了他们的手，好像他们是过来投降的。%SPEECH_ON%你们是 %companyname%？我们已经听说了，你们是逃兵们组成的战团。 我可没想冒犯你们。 我们也是逃兵，但是我们无路可走了。 走到哪儿都有赏金猎人和刽子手。 让我们为你而战吧。 我们发誓，打仗从来就吓不倒我们。%SPEECH_OFF%}",
     "stage": 1,
     "context": "Text = \"[img]gfx/ui/events/event_88.png[/img]{A pair of men looking disheveled and weary emerge from some bushes beside the road. They hold their hands up as if they'd come to surrender themselves.%SPEECH_ON%Are ye the %companyname%? We'd heard you were a band of deserters. And I don't mean that as an insult. We're runners, too, but we got nowhere else to go. Everywhere we turn there are bounty hunters and executioners. Let us fight for you. It ain't the fight that ever scared us, we swears by that.%SPEECH_OFF%}\""
   },
@@ -83,7 +83,7 @@
     "ID": 293414253,
     "key": "[img]gfx/ui/events/event_88.png[/img]{It would be almost satisfyingly ironic to string these men up and hang them for what they'd done, but you are not about to set that tone for the company. You welcome them to the band, sending them forth to the invento",
     "original": "[img]gfx/ui/events/event_88.png[/img]{It would be almost satisfyingly ironic to string these men up and hang them for what they'd done, but you are not about to set that tone for the company. You welcome them to the band, sending them forth to the inventory. %victim% keeps an eye on them for a time, but he reports that the men are true to their word and will fight.}",
-    "translation": "[img]gfx/ui/events/event_88.png[/img]{如果把他们用绳子挂起来并且吊死他们，因他们所做的那些事，那一定会及其的讽刺，但是你不打算让战团保持在那种氛围中。 你欢迎他们加入团队，并让他们接近物资。%victim% 盯着他们看了好一会儿，然后他报告说那些人说的是实话，他们将会为你战斗。}",
+    "translation": "[img]gfx/ui/events/event_88.png[/img]{要是因为当逃兵就把这两人绞死，倒真是讽刺得叫人痛快。不过你可不想给战团开这个先例。你欢迎他们加入战团，让他们去存放物资的地方。%victim% 盯着他们看了好一会儿，然后他报告说那些人说的是实话，他们将会为你战斗。}",
     "stage": 1,
     "context": "Text = \"[img]gfx/ui/events/event_88.png[/img]{It would be almost satisfyingly ironic to string these men up and hang them for what they'd done, but you are not about to set that tone for the company. You welcome them to the band, sending them forth to the inventory. %victim% keeps an eye on them for a time, but he reports that the men are true to their word and will fight.}\""
   },
@@ -123,7 +123,7 @@
     "ID": 293414258,
     "key": "[img]gfx/ui/events/event_05.png[/img]{It would be almost satisfyingly ironic to string these men up and hang them for what they'd done, but you are not about to set that tone for the company. You welcome them to the band, sending them forth to the invento",
     "original": "[img]gfx/ui/events/event_05.png[/img]{It would be almost satisfyingly ironic to string these men up and hang them for what they'd done, but you are not about to set that tone for the company. You welcome them to the band, sending them forth to the inventory with %victim% keeping an eye on them. Except you don't see your sellsword for a suspicious length of time. When you go looking, he's found knocked out on the ground and the inventory ransacked. The two men are nowhere to be seen!}",
-    "translation": "[img]gfx/ui/events/event_05.png[/img]{如果把他们用绳子挂起来并且吊死他们，因他们所做的那些事，那一定会及其的讽刺，但是你不打算让战团保持在那种氛围中。 你欢迎他们加入团队，并让他们接近物资，让 %victim% 盯着他们。 但你并没有保留一段用来怀疑的时间，并在这期间看住你的佣兵。 当你去看的时候，他被发现打昏在地上，物资都被洗劫了。 那两个人不知道去了哪里！}",
+    "translation": "[img]gfx/ui/events/event_05.png[/img]{要是因为当逃兵就把这两人绞死，倒真是讽刺得叫人痛快。不过你可不想给战团开这个先例。你欢迎他们加入战团，让他们去存放物资的地方，派%victim%盯着他们。可你手下这名佣兵迟迟不见回来，实在可疑。你去找他时，发现他已被打晕在地，物资也被洗劫一空。 那两个人不知道去了哪里！}",
     "stage": 1,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]{It would be almost satisfyingly ironic to string these men up and hang them for what they'd done, but you are not about to set that tone for the company. You welcome them to the band, sending them forth to the inventory with %victim% keeping an eye on them. Except you don't see your sellsword for a suspicious length of time. When you go looking, he's found knocked out on the ground and the inventory ransacked. The two men are nowhere to be seen!}\""
   },

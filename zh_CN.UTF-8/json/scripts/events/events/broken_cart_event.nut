@@ -91,7 +91,7 @@
     "ID": 293412761,
     "key": "[img]gfx/ui/events/event_55.png[/img]You order the men to search the cart and take what they can. %randombrother% draws his sword and looks ready to slay the donkey, the animal looking stupidly at its own mortality in the reflection of the blade. The merc",
     "original": "[img]gfx/ui/events/event_55.png[/img]You order the men to search the cart and take what they can. %randombrother% draws his sword and looks ready to slay the donkey, the animal looking stupidly at its own mortality in the reflection of the blade. The merchant cries out and you hold your hand out, staying the execution.%SPEECH_ON%Leave the draught animal where it stands.%SPEECH_OFF%The trader offers meager thanks as a line of your men walk behind him, his very goods in their hands.",
-    "translation": "[img]gfx/ui/events/event_55.png[/img]你命令队员们搜查货车，尽可能能拿走一切。%randombrother% 拔出他的剑，看起来准备杀死驴，动物愚蠢地在锋刃的反光中看着自己的死亡。 商人哭了出来，你伸出手，制止了对驴子的行刑。%SPEECH_ON%把这个拉稀的动物留在原地。%SPEECH_OFF%商人苦着脸表示了感谢，因为你的队员正排成队列走在他身后，手里拿着他最好的货物。",
+    "translation": "[img]gfx/ui/events/event_55.png[/img]你命令队员们搜查货车，尽可能把东西都拿走。%randombrother% 拔出他的剑，看起来准备杀死驴，动物愚蠢地在锋刃的反光中看着自己的死亡。 商人哭了出来，你伸出手，制止了对驴子的行刑。%SPEECH_ON%别动那头拉车的牲口。%SPEECH_OFF%商人苦着脸表示了感谢，因为你的队员正排成队列走在他身后，手里拿着他自己的货物。",
     "stage": 1,
     "context": "Text = '[img]gfx/ui/events/event_55.png[/img]You order the men to search the cart and take what they can. %randombrother% draws his sword and looks ready to slay the donkey, the animal looking stupidly at its own mortality in the reflection of the blade. The merchant cries out and you hold your hand out, staying the execution.%SPEECH_ON%Leave the draught animal where it stands.%SPEECH_OFF%The trader offers meager thanks as a line of your men walk behind him, his very goods in their hands.'"
   },
@@ -99,7 +99,7 @@
     "ID": 293412762,
     "key": "[img]gfx/ui/events/event_55.png[/img]You disarm the man from his fears and order a few of the %companyname%'s finest to get the wagon back on the road. They make short work of it, the trader looking rather impressed by their efficiency. With his wares bac",
     "original": "[img]gfx/ui/events/event_55.png[/img]You disarm the man from his fears and order a few of the %companyname%'s finest to get the wagon back on the road. They make short work of it, the trader looking rather impressed by their efficiency. With his wares back on the road, he offers a few tokens of gratitude right off the wagon itself. These provisions will be useful in the days to come.",
-    "translation": "[img]gfx/ui/events/event_55.png[/img]你消除了他的恐惧，并命令 %companyname% 中最好的队员让载重货车重新上路。 他们很快完成了，商人对他们的效率印象深刻。 随着他的财产重新回到道路上，他从载重货车里取出一些物品的作为感谢。 这些补给品在未来的日子里会很有用。",
+    "translation": "[img]gfx/ui/events/event_55.png[/img]你消除了他的恐惧，并命令 %companyname% 中最好的队员让载重货车重新上路。 他们很快完成了，商人对他们的效率印象深刻。 货物又能上路了，他从车上拿了几样东西作为谢礼。 这些补给品在未来的日子里会很有用。",
     "stage": 1,
     "context": "Text = \"[img]gfx/ui/events/event_55.png[/img]You disarm the man from his fears and order a few of the %companyname%'s finest to get the wagon back on the road. They make short work of it, the trader looking rather impressed by their efficiency. With his wares back on the road, he offers a few tokens of gratitude right off the wagon itself. These provisions will be useful in the days to come.\""
   },
@@ -115,7 +115,7 @@
     "ID": 293412764,
     "key": "[img]gfx/ui/events/event_55.png[/img]The merchant is scared in your presence, but you quickly disarm him of his fears. A few brothers are ordered to get the cart back onto the path. They do it as fast as hardy men can, but when it's over one of them cries",
     "original": "[img]gfx/ui/events/event_55.png[/img]The merchant is scared in your presence, but you quickly disarm him of his fears. A few brothers are ordered to get the cart back onto the path. They do it as fast as hardy men can, but when it's over one of them cries out and doubles over.\n\nThe trader, eyes wide with renewed horror, quickly offers you some provisions as a token of his gratitude. Maybe he thinks you'll punish him for the injuries? Regardless, the supplies will be a welcome addition for the days to come.",
-    "translation": "[img]gfx/ui/events/event_55.png[/img]商人在你面前很害怕，但你很快消除了他的恐惧。 几个队员奉命把货车拉回到小路上。 这些吃苦耐劳的人尽可能快的去完成，但是当快要完事的时候，他们中的一个人大声惨叫而且声音越来越大。\n\n商人瞪大了眼睛，眼中充满了新的恐惧，他迅速地给你提供了一些补给品，以表示他的感激之情。 也许他认为你会因为队员受伤而惩罚他？ 无论如何，在未来的日子里，这些补给品将是一个很好的补充。",
+    "translation": "[img]gfx/ui/events/event_55.png[/img]商人在你面前很害怕，但你很快消除了他的恐惧。 几个队员奉命把货车拉回到小路上。 这几个壮汉很快就干完了，可刚一完事，其中一人就惨叫一声，痛得弯下腰去。\n\n商人瞪大了眼睛，眼中充满了新的恐惧，他迅速地给你提供了一些补给品，以表示他的感激之情。 也许他认为你会因为队员受伤而惩罚他？ 无论如何，在未来的日子里，这些补给品将是一个很好的补充。",
     "stage": 1,
     "context": "Text = \"[img]gfx/ui/events/event_55.png[/img]The merchant is scared in your presence, but you quickly disarm him of his fears. A few brothers are ordered to get the cart back onto the path. They do it as fast as hardy men can, but when it's over one of them cries out and doubles over.\n\nThe trader, eyes wide with renewed horror, quickly offers you some provisions as a token of his gratitude. Maybe he thinks you'll punish him for the injuries? Regardless, the supplies will be a welcome addition for the days to come.\""
   },

@@ -131,7 +131,7 @@
     "ID": 293422969,
     "key": "Medical supplies consist of bandages, herbs, salves and the like, and are used to heal the more severe injuries sustained by your men in battle. One point of medical supplies is required each day for every injury to improve and ultimately heal. Lost hitpo",
     "original": "Medical supplies consist of bandages, herbs, salves and the like, and are used to heal the more severe injuries sustained by your men in battle. One point of medical supplies is required each day for every injury to improve and ultimately heal. Lost hitpoints heal on their own.\n\nRunning out of medical supplies will leave your men unable to recover from severe injuries.",
-    "translation": "医疗用品由绷带、草药、药膏等组成，用于治疗你的人在战斗中遭受的较严重的伤害。 每个损伤每天需要1点医疗用品来改善和治愈。失去的生命值会自行恢复。\n\n医疗用品用完会使你的人无法从重伤中恢复。",
+    "translation": "医疗用品包括绷带、草药、药膏等，用于治疗队员在战斗中受到的较重创伤。每处创伤每天需要消耗1点医疗用品，才能逐渐好转，直至痊愈。损失的生命值会自行恢复。\n\n一旦耗尽医疗用品，队员的重伤就无法恢复。",
     "stage": 1,
     "context": "local desc = 'Medical supplies consist of bandages, herbs, salves and the like, and are used to heal the more severe injuries sustained by your men in battle. One point of medical supplies is required each day for every injury to improve and ultimately heal. Lost hitpoints heal on their own.\n\nRunning out of medical supplies will leave your men unable to recover from severe injuries.'"
   },
@@ -531,7 +531,7 @@
     "ID": 293423019,
     "key": "The amount of coin your mercenary company has. Used to pay every man daily at noon, as well as to hire new people and purchase equipment.\n\nYou currently don't pay anyone.",
     "original": "The amount of coin your mercenary company has. Used to pay every man daily at noon, as well as to hire new people and purchase equipment.\n\nYou currently don't pay anyone.",
-    "translation": "你的佣兵战团拥有的钱币数量。用于每天中午时支付日薪，或是雇佣新人、购买装备。\n\n你现在不给任何人付工资。",
+    "translation": "战团持有的克朗总数，用于每天中午发放日薪、雇佣新人和购买装备。\n\n你目前无需向任何人支付日薪。",
     "stage": 1,
     "context": "text = \"The amount of coin your mercenary company has. Used to pay every man daily at noon, as well as to hire new people and purchase equipment.\n\nYou currently don't pay anyone.\""
   },
@@ -555,7 +555,7 @@
     "ID": 293423022,
     "key": "The character's level measures experience in battle. Characters rise in levels as they gain experience and are able to increase their attributes and gain perks that make them better at the mercenary profession.\n\nBeyond the 11th character level, characters",
     "original": "The character's level measures experience in battle. Characters rise in levels as they gain experience and are able to increase their attributes and gain perks that make them better at the mercenary profession.\n\nBeyond the 11th character level, characters are veterans and will no longer gain perk points, but can still continue to improve.",
-    "translation": "角色的等级衡量了他的战斗经验。随着经验提升，其等级也会提高，并能提高属性、获得特技，更好的从事佣兵事业。\n\n角色在11级之后将成为老兵，不再获得特技点，但仍可有所提高。 ",
+    "translation": "角色等级反映了战斗经验。积累经验就能升级，提升属性并习得特技，成为更出色的佣兵。\n\n超过11级后，角色就成为老兵，升级时不再获得特技点，但仍能提高属性。",
     "stage": 1,
     "context": "text = \"The character's level measures experience in battle. Characters rise in levels as they gain experience and are able to increase their attributes and gain perks that make them better at the mercenary profession.\n\nBeyond the 11th character level, characters are veterans and will no longer gain perk points, but can still continue to improve.\""
   },
@@ -595,7 +595,7 @@
     "ID": 293423027,
     "key": "The total amount of provisions you carry. The average man requires 2 provisions per day and more on difficult terrain. Your men will eat the provisions closest to expiring first. Running out of provisions will lower morale and will eventually lead to your",
     "original": "The total amount of provisions you carry. The average man requires 2 provisions per day and more on difficult terrain. Your men will eat the provisions closest to expiring first. Running out of provisions will lower morale and will eventually lead to your people deserting you before dying of starvation.\n\nYou use [color=",
-    "translation": "你携带的食物总量。一般人每天需要2份食物，复杂地形上的需求量更大。你的人会先食用最接近过期的食物。食物短缺会降低士气，最终导致你的人在饿死之前抛弃你。\n\n你每天消耗[color=",
+    "translation": "战团携带的食物总量。通常每人每天需要2点食物，在难走的地形上消耗更多。队员会先吃最早到期的食物。断粮会降低士气，队员为了避免饿死，最终会离你而去。\n\n你每天消耗[color=",
     "stage": 1,
     "context": "text = 'The total amount of provisions you carry. The average man requires 2 provisions per day and more on difficult terrain. Your men will eat the provisions closest to expiring first. Running out of provisions will lower morale and will eventually lead to your people deserting you before dying of starvation.\n\nYou use [color=' + this.Const.UI.Color.PositiveValue + ']' + dailyFood + '[/color] provisions per day.\n\n[color=' + this.Const.UI.Color.NegativeValue + ']You have no more provisions to feed your men! Buy new provisions as fast as possible or your men will desert you one by one before they starve![/color]'"
   },
@@ -1179,7 +1179,7 @@
     "ID": 293423100,
     "key": "You'll face fewer and less challenging opponents, your men gain experience slightly faster, and retreating from battle is easier.\n\nYour men get a small bonus to hit chance, and the enemy gets a small penalty, to ease you into the game.\n\nRecommended for pl",
     "original": "You'll face fewer and less challenging opponents, your men gain experience slightly faster, and retreating from battle is easier.\n\nYour men get a small bonus to hit chance, and the enemy gets a small penalty, to ease you into the game.\n\nRecommended for players new to the game.",
-    "translation": "你将面对较少较弱的对手，你的人获得经验更快，更容易从战斗中撤退。\n\n你的人会有小额命中率加成，敌人则会有小额命中率惩罚，以便你逐步熟悉游戏。\n\n推荐给本游戏的新玩家。",
+    "translation": "你将面对较少较弱的对手，你的队员获得经验的速度略快，更容易从战斗中撤退。\n\n你的人会有小额命中率加成，敌人则会有小额命中率惩罚，以便你逐步熟悉游戏。\n\n推荐给本游戏的新玩家。",
     "stage": 1,
     "context": "text = \"You'll face fewer and less challenging opponents, your men gain experience slightly faster, and retreating from battle is easier.\n\nYour men get a small bonus to hit chance, and the enemy gets a small penalty, to ease you into the game.\n\nRecommended for players new to the game.\""
   },
@@ -1363,7 +1363,7 @@
     "ID": 293423123,
     "key": "Ironman mode disables manual saving. Only a single save will exist for the company, and the game is automatically saved during the game and on exiting it. Losing the whole company means losing the save. Recommended for the best experience once you've lear",
     "original": "Ironman mode disables manual saving. Only a single save will exist for the company, and the game is automatically saved during the game and on exiting it. Losing the whole company means losing the save. Recommended for the best experience once you've learned the game.\n\nNote that on weaker computers autosaves may result in the game pausing for a few seconds.",
-    "translation": "铁人模式将禁用手动保存。该战团将只有一个存档，游戏在游戏期间和退出时自动保存。失去战团意味着失去存档。建议在熟悉游戏后选择此模式以获得最佳体验。\n\n请注意，在性能较弱的计算机上，自动保存可能会导致游戏暂停数秒。",
+    "translation": "铁人模式下无法手动保存。每支战团只有一个存档，游玩期间和退出游戏时都会自动保存。战团全军覆没，存档也会随之消失。熟悉游戏后，推荐选择此模式以获得最佳体验。\n\n请注意，在配置较低的电脑上，自动保存可能会使游戏暂停几秒钟。",
     "stage": 1,
     "context": "text = \"Ironman mode disables manual saving. Only a single save will exist for the company, and the game is automatically saved during the game and on exiting it. Losing the whole company means losing the save. Recommended for the best experience once you've learned the game.\n\nNote that on weaker computers autosaves may result in the game pausing for a few seconds.\""
   },
@@ -1403,7 +1403,7 @@
     "ID": 293423128,
     "key": "Spend these points to increase any 3 out of 8 attributes per levelup by a random amount. A single attribute can only be increased once per levelup.\n\nStars mean that a character is especially talented with a specific attribute, resulting in consistently be",
     "original": "Spend these points to increase any 3 out of 8 attributes per levelup by a random amount. A single attribute can only be increased once per levelup.\n\nStars mean that a character is especially talented with a specific attribute, resulting in consistently better dice rolls.",
-    "translation": "花费该点数，能让你在8项属性中任意选择3项升级。每项属性的成长值在每次升级时随机骰出，且只能被提高一次。升级时可以获得该点数。\n\n星标意味角色在特定属性上天赋异禀，总能骰出更好的成长值。",
+    "translation": "每次升级时，可花费这些点数，从8项属性中任选3项提升。提升幅度由掷骰决定，同一属性每次升级只能提升一次。\n\n星标表示角色在该属性上特别有天赋，掷出的成长值通常更高。",
     "stage": 1,
     "context": "text = 'Spend these points to increase any 3 out of 8 attributes per levelup by a random amount. A single attribute can only be increased once per levelup.\n\nStars mean that a character is especially talented with a specific attribute, resulting in consistently better dice rolls.'"
   },
@@ -1923,7 +1923,7 @@
     "ID": 293423193,
     "key": "Morale is one of five states and represents the mental condition of combatants and their effectiveness in battle. At the lowest state, fleeing, a character will be outside your control - although they may eventually rally again. Morale changes as the batt",
     "original": "Morale is one of five states and represents the mental condition of combatants and their effectiveness in battle. At the lowest state, fleeing, a character will be outside your control - although they may eventually rally again. Morale changes as the battle unfolds, with characters that have high resolve less likely to fall to low morale states. Many of your opponents are affected by morale as well.\n\nMorale checks trigger on these occasions:\n- Killing an enemy\n- Seeing an enemy be killed\n- Seeing an ally be killed\n- Seeing an ally flee\n- Being hit for 15 or more damage to hitpoints\n- Being engaged by more than one opponent\n- Using certain skills, like 'Rally'",
-    "translation": "士气代表战斗人员的心理状态及其在战斗中的效能，有五个等级。士气的最低等级是溃逃，此状态下的角色将会脱离玩家控制，不过他们仍有可能重新集结。随着战斗展开，士气会发生变化，具有高决心的角色更不容易陷入士气低落状态。你的许多对手也受到士气的影响。\n\n士气检定在这些情况下触发：\n- 杀敌\n- 看到敌人被杀\n- 看到队友被杀\n- 看到队友逃跑\n- 受到15点或以上的生命值伤害\n- 面对一个以上的对手\n- 使用某些技能，例如“集结”",
+    "translation": "士气代表战斗人员的心理状态及其在战斗中的效能，有五个等级。士气的最低等级是溃逃，此状态下的角色将会脱离玩家控制，不过他们仍有可能重新集结。随着战斗展开，士气会发生变化，具有高决心的角色更不容易陷入士气低落状态。你的许多对手也受到士气的影响。\n\n士气检定在这些情况下触发：\n- 杀敌\n- 看到敌人被杀\n- 看到队友被杀\n- 看到队友溃逃\n- 受到15点或以上的生命值伤害\n- 同时被两名或更多对手缠住\n- 使用某些技能，例如“集结”",
     "stage": 1,
     "context": "text = \"Morale is one of five states and represents the mental condition of combatants and their effectiveness in battle. At the lowest state, fleeing, a character will be outside your control - although they may eventually rally again. Morale changes as the battle unfolds, with characters that have high resolve less likely to fall to low morale states. Many of your opponents are affected by morale as well.\n\nMorale checks trigger on these occasions:\n- Killing an enemy\n- Seeing an enemy be killed\n- Seeing an ally be killed\n- Seeing an ally flee\n- Being hit for 15 or more damage to hitpoints\n- Being engaged by more than one opponent\n- Using certain skills, like 'Rally'\""
   },
@@ -3307,7 +3307,7 @@
     "ID": 293423366,
     "key": "Characters gain experience as they or their allies slay enemies in battles. If a character has accumulated sufficient experience, he'll level up and be able to increase his attributes and pick a perk that grants a unique bonus.\n\nBeyond the 11th character ",
     "original": "Characters gain experience as they or their allies slay enemies in battles. If a character has accumulated sufficient experience, he'll level up and be able to increase his attributes and pick a perk that grants a unique bonus.\n\nBeyond the 11th character level, characters are veterans and will no longer gain perk points, but can still continue to improve.",
-    "translation": "角色能在自己或队友杀敌时获得经验。如果角色积累了足够经验，他会升级并提高自己的属性，还能选择一项能带来独特加成的特技。\n\n角色在11级之后将成为老兵，不再获得特技点，但仍可有所提高。",
+    "translation": "角色能在自己或队友杀敌时获得经验。如果角色积累了足够经验，他会升级并提高自己的属性，还能选择一项能带来独特加成的特技。\n\n超过11级后，角色就成为老兵，升级时不再获得特技点，但仍能提高属性。",
     "stage": 1,
     "context": "text = \"Characters gain experience as they or their allies slay enemies in battles. If a character has accumulated sufficient experience, he'll level up and be able to increase his attributes and pick a perk that grants a unique bonus.\n\nBeyond the 11th character level, characters are veterans and will no longer gain perk points, but can still continue to improve.\""
   },

@@ -19,7 +19,7 @@
     "ID": 293416571,
     "key": "[img]gfx/ui/events/event_04.png[/img]Over time, you've come to acquire a great deal of money. While you keep the war chest under lock and key, you can't help but notice a few brothers have gotten a bit greedier over the time they've spent in your company.",
     "original": "[img]gfx/ui/events/event_04.png[/img]Over time, you've come to acquire a great deal of money. While you keep the war chest under lock and key, you can't help but notice a few brothers have gotten a bit greedier over the time they've spent in your company. Now you hear rumors of the men demanding higher pay.",
-    "translation": "[img]gfx/ui/events/event_04.png[/img]一段时间之后，你挣了很大一笔钱。 虽然你仍然保持战利品箱妥善保管，但是你却注意到一些兄弟的贪婪心随着待在战团里的时间的延长而日益膨胀。 最近你开始听见一些关于伙计们要求涨薪的传言。",
+    "translation": "[img]gfx/ui/events/event_04.png[/img]一段时间之后，你挣了很大一笔钱。 虽然你把军费牢牢锁在箱子里，但是你却注意到一些兄弟的贪婪心随着待在战团里的时间的延长而日益膨胀。 最近你开始听见一些关于伙计们要求涨薪的传言。",
     "stage": 1,
     "context": "Text = \"[img]gfx/ui/events/event_04.png[/img]Over time, you've come to acquire a great deal of money. While you keep the war chest under lock and key, you can't help but notice a few brothers have gotten a bit greedier over the time they've spent in your company. Now you hear rumors of the men demanding higher pay.\""
   },
@@ -51,7 +51,7 @@
     "ID": 293416575,
     "key": "That's how it works with the %companyname%.",
     "original": "That's how it works with the %companyname%.",
-    "translation": "这就是运作的中的 %companyname%。",
+    "translation": "这就是 %companyname% 的规矩。",
     "stage": 1,
     "context": "Text = \"That's how it works with the %companyname%.\""
   },
@@ -67,7 +67,7 @@
     "ID": 293416577,
     "key": "[img]gfx/ui/events/event_05.png[/img]Before anyone gets any ideas, you step up before the whole company and announce that there will be no raises. As far as you are concerned, every man present signed the contract. Any prospect of earning more pay shall b",
     "original": "[img]gfx/ui/events/event_05.png[/img]Before anyone gets any ideas, you step up before the whole company and announce that there will be no raises. As far as you are concerned, every man present signed the contract. Any prospect of earning more pay shall be done by experience only, and that is only done by doing what sellswords do best: kill.",
-    "translation": "[img]gfx/ui/events/event_05.png[/img]在任何人发表意见的之前，你站到了战团面前，大声宣布不会有涨薪。 就你而言，在场的每个人都签了合同。 任何人对涨薪的要求只能基于他的资历，而这只能通过最适合佣兵来做的一件事来达成：杀戮。",
+    "translation": "[img]gfx/ui/events/event_05.png[/img]趁还没人动这个念头，你站到了战团面前，大声宣布不会有涨薪。 就你而言，在场的每个人都签了合同。 任何人对涨薪的要求只能基于他的资历，而这只能通过最适合佣兵来做的一件事来达成：杀戮。",
     "stage": 1,
     "context": "Text = '[img]gfx/ui/events/event_05.png[/img]Before anyone gets any ideas, you step up before the whole company and announce that there will be no raises. As far as you are concerned, every man present signed the contract. Any prospect of earning more pay shall be done by experience only, and that is only done by doing what sellswords do best: kill.'"
   },

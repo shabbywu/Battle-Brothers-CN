@@ -3,7 +3,7 @@
     "ID": 293417592,
     "key": "A reinforced animal hide armor fashioned from thick leather pieces with added mail and metal scales.",
     "original": "A reinforced animal hide armor fashioned from thick leather pieces with added mail and metal scales.",
-    "translation": "一件在厚皮革上加强有链甲和金属鳞片的兽皮甲。",
+    "translation": "一件用厚皮革拼制的兽皮甲，又加上链甲和金属鳞片以增强防护。",
     "stage": 1,
     "context": "this.m.Description = 'A reinforced animal hide armor fashioned from thick leather pieces with added mail and metal scales.'"
   },

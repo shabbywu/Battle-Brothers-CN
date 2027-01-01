@@ -3,7 +3,7 @@
     "ID": 293417904,
     "key": "This harness has metal armor pieces attached that provide additional protection.",
     "original": "This harness has metal armor pieces attached that provide additional protection.",
-    "translation": "这件盔甲安装了一块金属护甲片，提供了额外的防护。",
+    "translation": "这件盔甲装有多块金属护甲片，提供了额外的防护。",
     "stage": 1,
     "context": "this.m.ArmorDescription = 'This harness has metal armor pieces attached that provide additional protection.'"
   },

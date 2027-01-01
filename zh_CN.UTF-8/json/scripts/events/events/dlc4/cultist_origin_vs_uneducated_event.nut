@@ -27,7 +27,7 @@
     "ID": 293414234,
     "key": "Was denied the chance to convert ",
     "original": "Was denied the chance to convert ",
-    "translation": "被剥夺了转化他人为邪教徒的机会，本将转化",
+    "translation": "未获准劝化",
     "stage": 2,
     "context": "_event.m.Cultist.worsenMood(1.0, 'Was denied the chance to convert ' + _event.m.Uneducated.getName())"
   },

@@ -3,7 +3,7 @@
     "ID": 994901978,
     "key": "2aef3a9937a9e7cce7762c8b0b5024aa22e8845bd24b3c6c71d828b663c3e530",
     "original": "%[/color] chance to hit",
-    "translation": "%[/color] 命中几率",
+    "translation": "%[/color] 的命中率加成",
     "stage": 1,
     "context": "\"Has [color=\" + this.Const.UI.Color.PositiveValue + \"]+\" + this.getHitChanceModifier() + \"%[/color] chance to hit\""
   },
@@ -51,7 +51,7 @@
     "ID": 994901984,
     "key": "90411d14158c2cf942d68014e65329946ffb5d427d0350ec16e5e288ce90b72d",
     "original": "Performs an additional attack against staggered targets",
-    "translation": "对被趔趄的目标额外进行一次攻击",
+    "translation": "对处于趔趄状态的目标额外攻击一次",
     "stage": 1,
     "context": "text = \"Performs an additional attack against staggered targets\""
   },

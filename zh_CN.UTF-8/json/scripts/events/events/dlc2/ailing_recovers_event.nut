@@ -3,7 +3,7 @@
     "ID": 293413552,
     "key": "Feels the best he did in a long time",
     "original": "Feels the best he did in a long time",
-    "translation": "感觉他在很长一段时间内做得最好",
+    "translation": "好久没觉得身体这么舒坦了",
     "stage": 1,
     "context": "_event.m.Ailing.improveMood(1.5, 'Feels the best he did in a long time')"
   },

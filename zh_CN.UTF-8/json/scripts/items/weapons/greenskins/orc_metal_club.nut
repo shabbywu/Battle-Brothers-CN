@@ -11,7 +11,7 @@
     "ID": 293419180,
     "key": "A massive wooden club studded with metal plates. Not made for human hands.",
     "original": "A massive wooden club studded with metal plates. Not made for human hands.",
-    "translation": "一把嵌有金属板的大木棒。并非为人手所作。",
+    "translation": "一把嵌有金属板的大木棒。这不是给人类使的。",
     "stage": 1,
     "context": "this.m.Description = 'A massive wooden club studded with metal plates. Not made for human hands.'"
   },

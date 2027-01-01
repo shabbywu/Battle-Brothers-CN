@@ -11,7 +11,7 @@
     "ID": 293421730,
     "key": "Having raised the shield to a protective stance, this character gains increased defense.",
     "original": "Having raised the shield to a protective stance, this character gains increased defense.",
-    "translation": "将盾牌高举到防御架势，该角色获得了更高的防御。",
+    "translation": "该角色举盾摆出防御架势，防御能力随之提高。",
     "stage": 1,
     "context": "this.m.Description = 'Having raised the shield to a protective stance, this character gains increased defense.'"
   },

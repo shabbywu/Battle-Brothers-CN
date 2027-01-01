@@ -51,7 +51,7 @@
     "ID": 293418987,
     "key": "A net used to throw over a target in order to hamper their ability to move and defend themself effectively.",
     "original": "A net used to throw over a target in order to hamper their ability to move and defend themself effectively.",
-    "translation": "一张用来投向目标，通过阻止目标移动来有效保护自己的网。",
+    "translation": "一张投向目标的网，能限制目标移动，使其难以有效防御。",
     "stage": 1,
     "context": "this.m.Description = 'A net used to throw over a target in order to hamper their ability to move and defend themself effectively.'"
   },

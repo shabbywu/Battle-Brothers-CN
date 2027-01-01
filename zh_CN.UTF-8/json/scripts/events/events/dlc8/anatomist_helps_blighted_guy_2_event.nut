@@ -43,7 +43,7 @@
     "ID": 293415052,
     "key": "Recovered from the blight afflicting him",
     "original": "Recovered from the blight afflicting him",
-    "translation": "从影响他的瘟疫中恢复过来。",
+    "translation": "身上的疫病痊愈了",
     "stage": 1,
     "context": "_event.m.MilitiaCaptain.improveMood(1.0, 'Recovered from the blight afflicting him')"
   },
@@ -59,7 +59,7 @@
     "ID": 293415054,
     "key": "You found %name% being buried alive for carrying some unknown blight. The anatomists took interest in him and rescued him, nursing him back to health. Now, he fights for you, putting to use the skills that made him captain of the guard in a previous life.",
     "original": "You found %name% being buried alive for carrying some unknown blight. The anatomists took interest in him and rescued him, nursing him back to health. Now, he fights for you, putting to use the skills that made him captain of the guard in a previous life.",
-    "translation": "因为得了怪病，%name%被人活埋。解剖学家对他产生了兴趣，救了他，让他恢复了健康。他的本事不小，当上了卫兵队长，现在他用那些本领为你而战。",
+    "translation": "你发现%name%因染上怪病正遭人活埋。解剖学家们对他颇感兴趣，便救下他，一直照料到他康复。如今，他靠着当年让自己坐上卫队长位子的那身本事为你而战。",
     "stage": 1,
     "context": "_event.m.MilitiaCaptain.getBackground().m.RawDescription = 'You found %name% being buried alive for carrying some unknown blight. The anatomists took interest in him and rescued him, nursing him back to health. Now, he fights for you, putting to use the skills that made him captain of the guard in a previous life.'"
   },
@@ -99,7 +99,7 @@
     "ID": 293415059,
     "key": "[img]gfx/ui/events/event_58.png[/img]{The supposedly diseased man the anatomists had rescued from the literal grave comes forward. He's looking better than ever. He thanks the anatomists for their work, though they regard him with barely any notice at all",
     "original": "[img]gfx/ui/events/event_58.png[/img]{The supposedly diseased man the anatomists had rescued from the literal grave comes forward. He's looking better than ever. He thanks the anatomists for their work, though they regard him with barely any notice at all. It seems he was of more interest to them when he was ill, and they could poke and prod and learn from that which ailed him, and there was some unspoken hope that he would in fact die so they could learn even more. Seeing this, the man then turns to you.%SPEECH_ON%It's all much appreciated, I hope at least you know that. You don't know what hells I've been through with that lot who tried to bury me alive. I think they knew I wasn't no blight, they just wanted my property. See, I used to head the local militia, but that position comes with the weight of conspiracy and jealousy.%SPEECH_OFF%He rubs the back of his head, then comes out with it.%SPEECH_ON%I've nothing else after those gravediggers done taken it all so regardless of whether I'm alive or dead, I may well be of the latter. So, well, let me just say I'm glad to be fighting for you and making myself a new living out here.%SPEECH_OFF%}",
-    "translation": "[img]gfx/ui/events/event_58.png[/img]{那个解剖学家从字面上把他从坟墓中救出来的那个据说生病的人向前走了过来。他看上去比以往任何时候都要好。他感谢解剖学家的工作，尽管他们几乎没有注意到他。看起来他在生病时更能引起他们的兴趣，他们可以戳戳捏捏并从他的疾病中学到更多信息，还有一些未明言的希望他真的会死，以便他们可以学到更多。看到这一切，那个人就转向你。%SPEECH_ON%这一切都让我非常感激，我希望至少你知道这一点。你不知道我与那些试图活埋我的人一起经历了什么。我认为他们明白我不是什么瘟疫，他们只是想要我的财产。你看，我曾经领导过当地的民兵，但这个位置带来了阴谋和嫉妒的压力。%SPEECH_OFF%他揉了揉后脑勺，然后说出了实话。%SPEECH_ON%那些挖掘者把我所有的东西都拿走了，所以不管我是活是死，我都可能成为后者。所以，好吧，让我说我很高兴为你而战，为我自己在这里谋求新的生活。%SPEECH_OFF%}",
+    "translation": "[img]gfx/ui/events/event_58.png[/img]{那个据说染了瘟疫、真的被解剖学家们从坟墓里救出来的人走上前来。他看上去比以往任何时候都要好。他向解剖学家们道谢，他们却爱搭不理。看来他们还是对生病的他更感兴趣，东戳戳西捅捅就能研究他的病。他们嘴上不说，心里只怕还有点盼着他真病死，那样能学到的就更多了。看到这一切，那个人就转向你。%SPEECH_ON%这份恩情我铭记在心，至少希望你知道。你不知道那帮想活埋我的人让我吃了多少苦头。依我看，他们明知道我没染上什么瘟疫，就是想霸占我的家产。我以前是当地的民兵队长，坐上那个位子，免不了遭人嫉妒，招人算计。%SPEECH_OFF%他揉了揉后脑勺，干脆直说了。%SPEECH_ON%那帮掘墓的把我的家当洗劫一空，我什么都没了，活着和死了也没两样。所以，唉，我就是想说，能跟着你打仗，在这儿另谋条生路，我很高兴。%SPEECH_OFF%}",
     "stage": 1,
     "context": "Text = \"[img]gfx/ui/events/event_58.png[/img]{The supposedly diseased man the anatomists had rescued from the literal grave comes forward. He's looking better than ever. He thanks the anatomists for their work, though they regard him with barely any notice at all. It seems he was of more interest to them when he was ill, and they could poke and prod and learn from that which ailed him, and there was some unspoken hope that he would in fact die so they could learn even more. Seeing this, the man then turns to you.%SPEECH_ON%It's all much appreciated, I hope at least you know that. You don't know what hells I've been through with that lot who tried to bury me alive. I think they knew I wasn't no blight, they just wanted my property. See, I used to head the local militia, but that position comes with the weight of conspiracy and jealousy.%SPEECH_OFF%He rubs the back of his head, then comes out with it.%SPEECH_ON%I've nothing else after those gravediggers done taken it all so regardless of whether I'm alive or dead, I may well be of the latter. So, well, let me just say I'm glad to be fighting for you and making myself a new living out here.%SPEECH_OFF%}\""
   },

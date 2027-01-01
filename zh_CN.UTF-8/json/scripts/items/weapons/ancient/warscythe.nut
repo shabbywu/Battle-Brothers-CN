@@ -3,7 +3,7 @@
     "ID": 293419041,
     "key": "A long pole attached to a sharp curved blade, used to deliver deep sweeping strikes over some distance.",
     "original": "A long pole attached to a sharp curved blade, used to deliver deep sweeping strikes over some distance.",
-    "translation": "一条装有锋利弯刃的长杆，用于从远处横扫敌人的纵深。",
+    "translation": "一根装有锋利弯刃的长杆，能从远处横扫，给敌人留下深深的伤口。",
     "stage": 1,
     "context": "this.m.Description = 'A long pole attached to a sharp curved blade, used to deliver deep sweeping strikes over some distance.'"
   },

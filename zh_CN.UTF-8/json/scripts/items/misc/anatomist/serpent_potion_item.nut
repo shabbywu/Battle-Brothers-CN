@@ -19,7 +19,7 @@
     "ID": 293418613,
     "key": "Gain an additional [color=",
     "original": "Gain an additional [color=",
-    "translation": "每有一个邻近目标的盟友，将获得额外[color=",
+    "translation": "目标身边每有一名友军，你就能额外获得 [color=",
     "stage": 1,
     "context": "text = 'Gain an additional [color=' + this.Const.UI.Color.PositiveValue + ']+3%[/color] chance to hit in melee for every ally adjacent to your target'"
   },

@@ -27,7 +27,7 @@
     "ID": 293418625,
     "key": "Ignore the name, this potion will grant near immortality to whomever drinks it! That's right, just like the dreaded Unhold, any lucky enough to consume this will have their wounds close mere moments after opening! Take it! Quickly! Don't think, act!",
     "original": "Ignore the name, this potion will grant near immortality to whomever drinks it! That's right, just like the dreaded Unhold, any lucky enough to consume this will have their wounds close mere moments after opening! Take it! Quickly! Don't think, act!",
-    "translation": "不要在意名字这种小事，这种药剂将让任何喝下它的人近乎不朽！没错，就像那些可怕的巨魔一样，不管是哪位幸运儿，只要喝下它，你的伤口就会在产生的瞬间开始愈合！还不赶紧喝了它！麻溜的！搞快点！少动脑子多动手！",
+    "translation": "不要在意名字这种小事，这种药剂将让任何喝下它的人近乎不朽！没错，就像那些可怕的巨魔一样，只要你有幸喝下它，身上的伤口转眼就会愈合！还不赶紧喝了它！麻溜的！搞快点！少动脑子多动手！",
     "stage": 1,
     "context": "this.m.Description = \"Ignore the name, this potion will grant near immortality to whomever drinks it! That's right, just like the dreaded Unhold, any lucky enough to consume this will have their wounds close mere moments after opening! Take it! Quickly! Don't think, act!\""
   },

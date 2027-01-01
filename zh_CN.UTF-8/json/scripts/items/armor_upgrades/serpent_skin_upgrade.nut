@@ -43,7 +43,7 @@
     "ID": 293417988,
     "key": "A mantle crafted from the thin and shimmering scales of desert serpents, especially resistant to heat and flames.",
     "original": "A mantle crafted from the thin and shimmering scales of desert serpents, especially resistant to heat and flames.",
-    "translation": "一件用薄而闪亮的沙漠大蛇蛇皮制成的斗篷，尤其能经受高温和火烧。",
+    "translation": "一件用沙漠大蛇轻薄闪亮的鳞片制成的斗篷，尤其能经受高温和火烧。",
     "stage": 1,
     "context": "this.m.Description = 'A mantle crafted from the thin and shimmering scales of desert serpents, especially resistant to heat and flames.'"
   }

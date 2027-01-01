@@ -3,7 +3,7 @@
     "ID": 293417889,
     "key": "Crafted from strong but surprisingly light bones, these ornate platings make for an ablative armor to be worn ontop of regular armor.",
     "original": "Crafted from strong but surprisingly light bones, these ornate platings make for an ablative armor to be worn ontop of regular armor.",
-    "translation": "这层精巧的外板由强悍但异常轻质的骨头制成，作为穿戴在常规盔甲外的崩落装甲使用。",
+    "translation": "这些精美的骨板由异常轻巧却坚硬的骨骼制成，覆在普通盔甲外，能以自身破碎为代价吸收冲击。",
     "stage": 1,
     "context": "this.m.Description = 'Crafted from strong but surprisingly light bones, these ornate platings make for an ablative armor to be worn ontop of regular armor.'"
   },
@@ -35,7 +35,7 @@
     "ID": 293417893,
     "key": "Completely absorbs the first hit of every combat encounter which doesn't ignore armor",
     "original": "Completely absorbs the first hit of every combat encounter which doesn't ignore armor",
-    "translation": "完全吸收每场战斗中不能无视护甲的第一次命中伤害",
+    "translation": "每场战斗中，完全吸收首次命中躯干且未完全无视护甲的攻击伤害",
     "stage": 1,
     "context": "text = \"Completely absorbs the first hit of every combat encounter which doesn't ignore armor\""
   }

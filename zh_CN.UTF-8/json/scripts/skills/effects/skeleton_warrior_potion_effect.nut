@@ -3,7 +3,7 @@
     "ID": 293421734,
     "key": "Reduces the Fatigue cost of the 'Shieldwall' skill by [color=",
     "original": "Reduces the Fatigue cost of the 'Shieldwall' skill by [color=",
-    "translation": "减少“盾墙”技能疲劳值消耗[color=",
+    "translation": "使用“盾墙”产生的疲劳值减少 [color=",
     "stage": 1,
     "context": "text = \"Reduces the Fatigue cost of the 'Shieldwall' skill by [color=\" + this.Const.UI.Color.PositiveValue + ']' + 100 * 1 - this.Const.Combat.WeaponSpecFatigueMult + '%[/color]'"
   },
@@ -11,7 +11,7 @@
     "ID": 293421735,
     "key": "This character's body has mutated such that they can lock their limbs into certain positions almost indefinitely, allowing them to brace against blows while barely breaking a sweat.",
     "original": "This character's body has mutated such that they can lock their limbs into certain positions almost indefinitely, allowing them to brace against blows while barely breaking a sweat.",
-    "translation": "这个角色的身体发生变异，使他们能够将肢体无限期固定在某些位置上，这使他们能够轻松抵御攻击。",
+    "translation": "该角色的身体发生了突变，能让四肢长时间锁定在某个姿势，几乎不费力就能架住攻势。",
     "stage": 1,
     "context": "return \"This character's body has mutated such that they can lock their limbs into certain positions almost indefinitely, allowing them to brace against blows while barely breaking a sweat.\";"
   },

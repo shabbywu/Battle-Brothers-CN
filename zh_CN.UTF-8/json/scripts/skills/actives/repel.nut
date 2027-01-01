@@ -27,7 +27,7 @@
     "ID": 293420292,
     "key": "Poke and shove at a target in order to force it away from the user by one tile. Targets hit will be staggered and lose initiative, and may take damage if they are pushed down several levels of height. Shieldwall, Spearwall and Riposte will be canceled for",
     "original": "Poke and shove at a target in order to force it away from the user by one tile. Targets hit will be staggered and lose initiative, and may take damage if they are pushed down several levels of height. Shieldwall, Spearwall and Riposte will be canceled for a target that is successfully repelled. A rooted target can not be repelled.",
-    "translation": "戳推一个目标，以迫使它后退一格。被击中的目标会趔趄并降低主动值，如果被从多层高度推下还会受到伤害。成功的逼退将取消目标的盾墙，矛墙，还击技能，定身的目标不能被逼退。",
+    "translation": "推刺目标，迫使其后退1格。被命中的目标会陷入趔趄，主动值降低。若被推下多层高度，还可能受伤。成功逼退目标会解除其盾墙、矛墙和还击。被定身的目标无法被逼退。",
     "stage": 1,
     "context": "this.m.Description = 'Poke and shove at a target in order to force it away from the user by one tile. Targets hit will be staggered and lose initiative, and may take damage if they are pushed down several levels of height. Shieldwall, Spearwall and Riposte will be canceled for a target that is successfully repelled. A rooted target can not be repelled.'"
   },
@@ -99,7 +99,7 @@
     "ID": 881659000,
     "key": "2aef3a9937a9e7cce7762c8b0b5024aa22e8845bd24b3c6c71d828b663c3e530",
     "original": "%[/color] chance to hit",
-    "translation": "%[/color] 命中几率",
+    "translation": "%[/color] 的命中率加成",
     "stage": 1,
     "context": "\"Has [color=\" + this.Const.UI.Color.PositiveValue + \"]+\" + this.getHitChanceModifier() + \"%[/color] chance to hit\""
   }

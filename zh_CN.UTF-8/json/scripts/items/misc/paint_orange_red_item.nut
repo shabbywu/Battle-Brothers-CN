@@ -11,7 +11,7 @@
     "ID": 293418687,
     "key": "Buckets of yellow and red paint. Can be used to paint many common helmets.",
     "original": "Buckets of yellow and red paint. Can be used to paint many common helmets.",
-    "translation": "红色和黄色涂料。可以涂在常见的头盔上。",
+    "translation": "橙色和红色两桶涂料。可以涂在常见的头盔上。",
     "stage": 1,
     "context": "this.m.Description = 'Buckets of yellow and red paint. Can be used to paint many common helmets.'"
   },
@@ -19,7 +19,7 @@
     "ID": 293418688,
     "key": "Orange and Red Paint",
     "original": "Orange and Red Paint",
-    "translation": "橘红色涂料",
+    "translation": "橙红双色涂料",
     "stage": 1,
     "context": "this.m.Name = 'Orange and Red Paint'"
   }

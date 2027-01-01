@@ -19,7 +19,7 @@
     "ID": 293420835,
     "key": "As the company failed to achieve the success you had hoped for, many departed its ranks. The southern belly dancer %name% joined them. Unfortunately, he sought to ply his trade in the north, thinking he may be able to spread his culture there. The indigen",
     "original": "As the company failed to achieve the success you had hoped for, many departed its ranks. The southern belly dancer %name% joined them. Unfortunately, he sought to ply his trade in the north, thinking he may be able to spread his culture there. The indigenous population was quick to accuse him of 'unregulated body sorcery' and burn him at the stake.",
-    "translation": "战团不像你想象的那么成功，许多人离开了这支队伍。来自南方肚皮舞者%name%也加入了他们的行列。不幸的是，他想在北方做生意，借此传播他的文化。没多久，当地人就指控他使用“突破身体限制的巫术”，把他送上了火刑柱。",
+    "translation": "战团不像你想象的那么成功，许多人离开了这支队伍。来自南方的肚皮舞者%name%也加入了他们的行列。不幸的是，他想在北方靠跳舞谋生，借此传播他的文化。没多久，当地人就指控他使用“未经许可的肢体巫术”，把他送上了火刑柱。",
     "stage": 1,
     "context": "this.m.BadEnding = \"As the company failed to achieve the success you had hoped for, many departed its ranks. The southern belly dancer %name% joined them. Unfortunately, he sought to ply his trade in the north, thinking he may be able to spread his culture there. The indigenous population was quick to accuse him of 'unregulated body sorcery' and burn him at the stake.\""
   },

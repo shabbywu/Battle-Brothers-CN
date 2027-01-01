@@ -3,7 +3,7 @@
     "ID": 293421604,
     "key": "This character has had part of the Lorekeeper's skeleton fused into their body, and as a result possesses the ability to rapidly recover when delivered seemingly fatal wounds. Now if they could just make it through the night without screaming in their sle",
     "original": "This character has had part of the Lorekeeper's skeleton fused into their body, and as a result possesses the ability to rapidly recover when delivered seemingly fatal wounds. Now if they could just make it through the night without screaming in their sleep...",
-    "translation": "这个角色的身体里整合进了博学者的部分骨骼，结果是具备了在遭受看似致命的伤口时快速恢复的能力。如果他们能别在夜里尖叫就更好了……",
+    "translation": "该角色体内融合了博学者的一部分骨骼，即便受了看似致命的伤，也能很快恢复。要是他哪天夜里能睡个安稳觉，不再梦中尖叫就好了……",
     "stage": 1,
     "context": "return \"This character has had part of the Lorekeeper's skeleton fused into their body, and as a result possesses the ability to rapidly recover when delivered seemingly fatal wounds. Now if they could just make it through the night without screaming in their sleep...\";"
   },

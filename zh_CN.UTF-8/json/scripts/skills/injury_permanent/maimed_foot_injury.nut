@@ -11,7 +11,7 @@
     "ID": 293422106,
     "key": "An injury to the foot has never fully healed, making it hard to win any dancing competitions or otherwise move around quickly.",
     "original": "An injury to the foot has never fully healed, making it hard to win any dancing competitions or otherwise move around quickly.",
-    "translation": "脚上从未痊愈的伤口，使得诸如舞蹈比赛之类的快速移动难以完成。",
+    "translation": "脚伤一直没好利索。想赢下舞蹈比赛可就难了，平时要走快点也不容易。",
     "stage": 1,
     "context": "this.m.Description = 'An injury to the foot has never fully healed, making it hard to win any dancing competitions or otherwise move around quickly.'"
   },

@@ -19,7 +19,7 @@
     "ID": 293417482,
     "key": "The skull of Young Anselm, the first Oathtaker, worn alongside a reliquary containing his fractured jawbone. To enter battle adorned with such a powerful relic is to have complete assurance in victory, for who could be defeated with Young Anselm at their ",
     "original": "The skull of Young Anselm, the first Oathtaker, worn alongside a reliquary containing his fractured jawbone. To enter battle adorned with such a powerful relic is to have complete assurance in victory, for who could be defeated with Young Anselm at their side?",
-    "translation": "第一位执誓者，小安瑟姆的颅骨，和一件装有他折断下颌骨的圣骨匣。这件强大遗物的佩戴者必将无往不利，有小安瑟姆的护佑在身，谁又能被打败？",
+    "translation": "第一位执誓者小安瑟姆的颅骨，配有一只盛放他碎裂下颌骨的圣骨匣。这件强大遗物的佩戴者必将无往不利，有小安瑟姆的护佑在身，谁又能被打败？",
     "stage": 1,
     "context": "this.m.Description = 'The skull of Young Anselm, the first Oathtaker, worn alongside a reliquary containing his fractured jawbone. To enter battle adorned with such a powerful relic is to have complete assurance in victory, for who could be defeated with Young Anselm at their side?'"
   },

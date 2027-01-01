@@ -11,7 +11,7 @@
     "ID": 293414682,
     "key": "%terrainImage%{%brother% walks forward with his weapon in hand. The snake rears up and the man laughs and stabs down with his weapon. The snake deftly sidewinders around the steel and strikes up the shaft and nicks the man across his knuckles. Screaming, ",
     "original": "%terrainImage%{%brother% walks forward with his weapon in hand. The snake rears up and the man laughs and stabs down with his weapon. The snake deftly sidewinders around the steel and strikes up the shaft and nicks the man across his knuckles. Screaming, he falls backwards, and the men collect him and drag him off. Soon he is convulsing and frothing and his entire hand bulbs and spews pus.\n\nYou believe he'll survive, but it will be a great deal of time until he is ready to fight again. As for the treasure, it shifts in the sands and you can only watch as it slowly slips into the dune itself like a boat sinking into water. When you lean to see the last of it go, more black snakes emerge as if to warn you just who it belongs to: it's the desert's treasure now and forever.}",
-    "translation": "%terrainImage%{%brother% 拿着他的武器走上前。 蛇弓起身，他笑着用他的武器捅下去。 蛇蛇灵地侧爬上剑并咬向他抓着柄的指关节。 尖叫着，他往后退，人们接住他并把他拖开了。 很快他就开始抽搐口吐白沫还有他的手肿胀和化脓。\n\n你相信他会活下来的，只是会花很长时间才能再次战斗。 至于宝藏，它在沙中漂着而你只能看着它慢慢的像入水一样滑入沙丘。 当你探身来看最后一点都消失，更多的黑蛇出现，好似要告诫你这些宝藏的所属者：它现在而且永远的是沙漠的宝藏了。}",
+    "translation": "%terrainImage%{%brother% 拿着他的武器走上前。 蛇弓起身，他笑着用他的武器捅下去。 蛇灵巧地侧身绕过锋刃，顺着长柄向上一蹿，咬破了他的指关节。他惨叫着仰面倒下，队员们赶紧把他拖开。很快他就浑身抽搐，口吐白沫，整只手肿胀流脓。\n\n你相信他会活下来的，只是会花很长时间才能再次战斗。 至于宝藏，它在沙中移动，你只能眼看它像船沉入水中一般，慢慢陷进沙丘。你探身去看它彻底消失的那一刻，更多黑蛇钻了出来，仿佛在警告你，宝藏现在属于沙漠，永远都属于沙漠。}",
     "stage": 1,
     "context": "Text = \"%terrainImage%{%brother% walks forward with his weapon in hand. The snake rears up and the man laughs and stabs down with his weapon. The snake deftly sidewinders around the steel and strikes up the shaft and nicks the man across his knuckles. Screaming, he falls backwards, and the men collect him and drag him off. Soon he is convulsing and frothing and his entire hand bulbs and spews pus.\n\nYou believe he'll survive, but it will be a great deal of time until he is ready to fight again. As for the treasure, it shifts in the sands and you can only watch as it slowly slips into the dune itself like a boat sinking into water. When you lean to see the last of it go, more black snakes emerge as if to warn you just who it belongs to: it's the desert's treasure now and forever.}\""
   },
@@ -19,7 +19,7 @@
     "ID": 293414683,
     "key": "Applied his expertise on creatures",
     "original": "Applied his expertise on creatures",
-    "translation": "把他的专长应用在生物上",
+    "translation": "发挥了对付野兽的专长",
     "stage": 1,
     "context": "_event.m.Slayer.improveMood(1.0, 'Applied his expertise on creatures')"
   },
@@ -35,7 +35,7 @@
     "ID": 293414685,
     "key": "%terrainImage%{The desert is so awash in similarity that seeing a bit of greenery immediately draws the eye. Such is the magnetism of an oasis. You spot it at great distance, and upon approach you realize the green is not a tree at all, but a banner flyin",
     "original": "%terrainImage%{The desert is so awash in similarity that seeing a bit of greenery immediately draws the eye. Such is the magnetism of an oasis. You spot it at great distance, and upon approach you realize the green is not a tree at all, but a banner flying from the catch of a dead, dried tree. Around it are more dead trees, some having crumpled into the sands which eat at them from every side. And in the midst of this passed oasis sets a skeleton with its face down in a small bowl of earth where, perhaps, water once was. To the skeleton's side is a pile of treasures. All the crowns in the world, but not a single drop of water with which to spend it on.\n\n You move to get the gold, but the coins move with you, sliding apart as a black snake rises up and hisses at you. Green poisons slickly drip from its fangs.}",
-    "translation": "%terrainImage%{沙漠里的景象是如此的一致以至于绿色非常惹眼。 这就是绿洲的吸引力。 你很远就看到了它，而随着你靠近你意识到这个绿东西不是树，而是枯树上飘荡的旗帜。 在边上有更多枯树，有的陷入了沙漠，沙子从四面八方侵蚀着它。 在这个曾经的绿洲中央有一具面朝一片碗状土地的骷髅，或许这里曾经有过水。 骷髅边上是一堆宝藏。 满是克朗，但没有一滴水可以买。\n\n 你拿起金子，但硬币随你移动，滑开变成一条黑蛇，挺起身向你发出嘶嘶声。 绿色的毒液从它的獠牙上滴下。}",
+    "translation": "%terrainImage%{沙漠里的景象是如此的一致以至于绿色非常惹眼。 这就是绿洲的吸引力。 你很远就看到了它，而随着你靠近你意识到这个绿东西不是树，而是枯树上飘荡的旗帜。 在边上有更多枯树，有的陷入了沙漠，沙子从四面八方侵蚀着它。 在这个曾经的绿洲中央有一具脸埋在小土洼里的骷髅，或许这里曾经有过水。 骷髅边上是一堆宝藏。 满是克朗，但没有一滴水可以买。\n\n 你正要伸手取金子，钱币却也跟着动了，滑向两旁，一条黑蛇挺起身来冲你嘶嘶作响。 绿色的毒液从它的獠牙上滴下。}",
     "stage": 1,
     "context": "Text = \"%terrainImage%{The desert is so awash in similarity that seeing a bit of greenery immediately draws the eye. Such is the magnetism of an oasis. You spot it at great distance, and upon approach you realize the green is not a tree at all, but a banner flying from the catch of a dead, dried tree. Around it are more dead trees, some having crumpled into the sands which eat at them from every side. And in the midst of this passed oasis sets a skeleton with its face down in a small bowl of earth where, perhaps, water once was. To the skeleton's side is a pile of treasures. All the crowns in the world, but not a single drop of water with which to spend it on.\n\n You move to get the gold, but the coins move with you, sliding apart as a black snake rises up and hisses at you. Green poisons slickly drip from its fangs.}\""
   },
@@ -59,7 +59,7 @@
     "ID": 293414688,
     "key": " is sick",
     "original": " is sick",
-    "translation": "是生病了",
+    "translation": "生病了",
     "stage": 1,
     "context": "text = _event.m.Dude.getName() + ' is sick'"
   },
@@ -83,7 +83,7 @@
     "ID": 293414691,
     "key": "Someone go fetch it!",
     "original": "Someone go fetch it!",
-    "translation": "来个人拿住它！",
+    "translation": "来个人把宝藏取回来！",
     "stage": 1,
     "context": "Text = 'Someone go fetch it!'"
   },
@@ -131,7 +131,7 @@
     "ID": 293414697,
     "key": "%terrainImage%{%brother% walks forward with his weapon in hand. The snake rears up and the man stabs it clean through, instantly killing the creature. He holds it up at the end of his steel, wriggling its flesh before tossing it aside.%SPEECH_ON%Easiest p",
     "original": "%terrainImage%{%brother% walks forward with his weapon in hand. The snake rears up and the man stabs it clean through, instantly killing the creature. He holds it up at the end of his steel, wriggling its flesh before tossing it aside.%SPEECH_ON%Easiest pay I've ever had.%SPEECH_OFF%He says as the treasure is taken into the company's inventory.}",
-    "translation": "%terrainImage%{%brother% 拿着他的武器走上前。 蛇弓起身然后他干净利落的捅过了它，瞬间杀死了这个生物。 他用剑的末端举起它，扭了一下后将它丢到一旁。%SPEECH_ON%我接过最轻松的活。%SPEECH_OFF%他说着这笔财富便被收入战团的仓库。}",
+    "translation": "%terrainImage%{%brother% 拿着他的武器走上前。 蛇刚弓起身，他就干净利落地将它刺了个对穿，当场毙命。 他用锋刃挑起蛇，抖了抖，甩到一旁。%SPEECH_ON%我还没这么轻松地赚过钱。%SPEECH_OFF%他说着这笔财富便被收入战团的仓库。}",
     "stage": 1,
     "context": "Text = \"%terrainImage%{%brother% walks forward with his weapon in hand. The snake rears up and the man stabs it clean through, instantly killing the creature. He holds it up at the end of his steel, wriggling its flesh before tossing it aside.%SPEECH_ON%Easiest pay I've ever had.%SPEECH_OFF%He says as the treasure is taken into the company's inventory.}\""
   },

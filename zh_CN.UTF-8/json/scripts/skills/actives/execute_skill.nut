@@ -51,7 +51,7 @@
     "ID": 994901997,
     "key": "ecd35685365fa0b8d254b409c1b5a9420148efb6ac2ec453f995ea62396dc91c",
     "original": "[/color] chance to hit the head",
-    "translation": "[/color] 几率命中头部",
+    "translation": "[/color] 的头部命中率加成",
     "stage": 1,
     "context": "\"Has a [color=\" + this.Const.UI.Color.PositiveValue + \"]+15%\" + \"[/color] chance to hit the head\""
   },

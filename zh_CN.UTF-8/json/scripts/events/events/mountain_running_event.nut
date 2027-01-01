@@ -19,7 +19,7 @@
     "ID": 293416408,
     "key": "[img]gfx/ui/events/event_42.png[/img]Climbing and barreling through the ups and downs of the mountain range has tested the men as well as any foe. While the company is a little worse for the wear, they have been made better by the rigors and trials of the",
     "original": "[img]gfx/ui/events/event_42.png[/img]Climbing and barreling through the ups and downs of the mountain range has tested the men as well as any foe. While the company is a little worse for the wear, they have been made better by the rigors and trials of the harsh landscape - %dude% most of all.",
-    "translation": "[img]gfx/ui/events/event_42.png[/img]在高低起伏的山脉中攀爬和急行军不仅是我们所有敌人的障碍也是对于团里面兄弟们身体素质的考验。 尽管团里面的人对于登山装备没有做好充足的准备，但是在严寒和恶劣的地形影响下他们逐渐适应这里的环境表现得比刚进山时候强－尤其是 %dude%。",
+    "translation": "[img]gfx/ui/events/event_42.png[/img]在起伏的群山间攀爬急行，对弟兄们的考验不亚于任何强敌。战团虽有些疲惫，但这片险恶地形带来的磨炼也让大家变得更强健，尤其是 %dude%。",
     "stage": 1,
     "context": "Text = '[img]gfx/ui/events/event_42.png[/img]Climbing and barreling through the ups and downs of the mountain range has tested the men as well as any foe. While the company is a little worse for the wear, they have been made better by the rigors and trials of the harsh landscape - %dude% most of all.'"
   },

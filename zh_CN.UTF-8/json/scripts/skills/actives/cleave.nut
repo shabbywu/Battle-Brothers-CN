@@ -35,7 +35,7 @@
     "ID": 293419866,
     "key": "A brute force cleaving attack that can inflict bleeding wounds if there is no armor absorbing the blow and if the target is able to bleed at all.",
     "original": "A brute force cleaving attack that can inflict bleeding wounds if there is no armor absorbing the blow and if the target is able to bleed at all.",
-    "translation": "一记暴力劈斩攻击，如果没有护甲吸收则会造成流血伤口，当然，前提是目标有血可流。",
+    "translation": "一记势大力沉的劈砍。若没有护甲吸收这一击，就有可能撕开流血的伤口。当然，前提是目标有血可流。",
     "stage": 1,
     "context": "this.m.Description = 'A brute force cleaving attack that can inflict bleeding wounds if there is no armor absorbing the blow and if the target is able to bleed at all.'"
   }

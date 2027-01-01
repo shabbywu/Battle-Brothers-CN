@@ -3,7 +3,7 @@
     "ID": 293417882,
     "key": "Has an armor attachment which can be replaced, but will be destroyed in the process",
     "original": "Has an armor attachment which can be replaced, but will be destroyed in the process",
-    "translation": "装有一件可替换的盔甲附件，替换附件会导该附件损毁",
+    "translation": "装有可替换的盔甲附件。替换时，原有附件将被销毁",
     "stage": 1,
     "context": "text = 'Has an armor attachment which can be replaced, but will be destroyed in the process'"
   },

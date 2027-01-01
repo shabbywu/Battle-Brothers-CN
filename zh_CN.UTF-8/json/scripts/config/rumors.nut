@@ -27,7 +27,7 @@
     "ID": 293405432,
     "key": "Somewhere %direction% of here be some goblins. The only reason I know it is because every swinging dick that comes this way talks about how they just barely got away with their life. One even claims he lost his mastercrafted shield when legging it.",
     "original": "Somewhere %direction% of here be some goblins. The only reason I know it is because every swinging dick that comes this way talks about how they just barely got away with their life. One even claims he lost his mastercrafted shield when legging it.",
-    "translation": "这的%direction%边住着一群地精。我能知道这事完全是因为那些吊儿郎当的主总会谈起他们是怎么逃出生天的。甚至还有人说他跑路的时候丢了一面精制盾牌呢。",
+    "translation": "从这儿往%direction%去，有个地方住着一群地精。我能知道这事完全是因为每个打这儿过的家伙都在说他们是怎么逃出生天的。甚至还有人说他跑路的时候丢了一面精制盾牌呢。",
     "stage": 1,
     "context": "'Somewhere %direction% of here be some goblins. The only reason I know it is because every swinging dick that comes this way talks about how they just barely got away with their life. One even claims he lost his mastercrafted shield when legging it.'"
   },
@@ -35,7 +35,7 @@
     "ID": 293405433,
     "key": "A farmer from up %direction% told me he saw some small, sinister creatures on his land carrying a large, shiny shield and making devilish noises. He says it was goblins, but I say he got pranked by some youngsters!",
     "original": "A farmer from up %direction% told me he saw some small, sinister creatures on his land carrying a large, shiny shield and making devilish noises. He says it was goblins, but I say he got pranked by some youngsters!",
-    "translation": "一位%direction%边来的农夫告诉我，他在地里看到了一些又矮又阴险的生物，拿着一件巨大的闪亮盾牌，还不时发出一些邪恶的声音。他说那些是地精，要我说，他肯定是被一群小孩儿给耍了！",
+    "translation": "一位%direction%边来的农夫告诉我，他在地里看到了一些又矮又阴险的生物，拿着一面又大又亮的盾牌，还不时发出一些邪恶的声音。他说那些是地精，要我说，他肯定是被一群小孩儿给耍了！",
     "stage": 1,
     "context": "'A farmer from up %direction% told me he saw some small, sinister creatures on his land carrying a large, shiny shield and making devilish noises. He says it was goblins, but I say he got pranked by some youngsters!'"
   },
@@ -43,7 +43,7 @@
     "ID": 293405434,
     "key": "Ghastly ghosts, empty graves, otherworldly mindless slaves!\nHave a glass, find a wench before your teeth will clench!\nKill the can, don't stay dry, three days until we die!",
     "original": "Ghastly ghosts, empty graves, otherworldly mindless slaves!\nHave a glass, find a wench before your teeth will clench!\nKill the can, don't stay dry, three days until we die!",
-    "translation": "空坟头，厉鬼游，失魂肉身冥界的喽！\n找个妞，来杯酒，别等打冷颤难张口！\n盏莫停，口莫干，喝饱了美酒上西天！",
+    "translation": "空坟头，厉鬼游，失魂走肉听差喽！\n找个妞，来杯酒，别等打冷颤难张口！\n盏莫停，口莫干，再过三天上西天！",
     "stage": 1,
     "context": "\"Ghastly ghosts, empty graves, otherworldly mindless slaves!\nHave a glass, find a wench before your teeth will clench!\nKill the can, don't stay dry, three days until we die!\""
   },
@@ -51,7 +51,7 @@
     "ID": 293405435,
     "key": "If you're looking to stack up on food and supplies head over to the market and look for %randomname%. He has the best quality and the lowest prices!",
     "original": "If you're looking to stack up on food and supplies head over to the market and look for %randomname%. He has the best quality and the lowest prices!",
-    "translation": "如果你想囤点食物，那就去市场找%randomname%啊。他那儿的东西又便宜又实惠。",
+    "translation": "如果你想囤点食物和补给，那就去市场找%randomname%啊。他那儿的东西质量最好，价钱还最低。",
     "stage": 1,
     "context": "\"If you're looking to stack up on food and supplies head over to the market and look for %randomname%. He has the best quality and the lowest prices!\""
   },
@@ -59,7 +59,7 @@
     "ID": 293405436,
     "key": "You heard of %location%? Ask anyone around here, it's been haunting %townname% since before I was born. Folks say some armor from the gods is sealed there for all time, back from when man first settled here.",
     "original": "You heard of %location%? Ask anyone around here, it's been haunting %townname% since before I was born. Folks say some armor from the gods is sealed there for all time, back from when man first settled here.",
-    "translation": "你听说过%location%吗？你到处打听打听，从我出生起%townname%就深受其害。人们都说，人类在这儿定居之前，就有一件诸神的盔甲被封印在那儿了。",
+    "translation": "你听说过%location%吗？你随便找个人打听打听，打我出生前，%townname%就深受其害。人们都说，人类刚在这儿定居的时候，就有一件诸神的盔甲被封印在那儿了。",
     "stage": 1,
     "context": "\"You heard of %location%? Ask anyone around here, it's been haunting %townname% since before I was born. Folks say some armor from the gods is sealed there for all time, back from when man first settled here.\""
   },
@@ -67,7 +67,7 @@
     "ID": 293405437,
     "key": "When I was moved to %townname% I never imagined life here to be so dull and hard. But still better than working the fields until your back snaps, I suppose...",
     "original": "When I was moved to %townname% I never imagined life here to be so dull and hard. But still better than working the fields until your back snaps, I suppose...",
-    "translation": "我搬到%townname%来的时候没想到生活会如此枯燥与艰苦。但我想这也总比在田里累的直不起腰来要好......",
+    "translation": "我搬到%townname%来的时候没想到生活会如此枯燥与艰苦。但我想这也总比在田里累得直不起腰来要好……",
     "stage": 1,
     "context": "'When I was moved to %townname% I never imagined life here to be so dull and hard. But still better than working the fields until your back snaps, I suppose...'"
   },
@@ -75,7 +75,7 @@
     "ID": 293405438,
     "key": "1st %townname% Company. Best lot of halfwits and scallywags I've ever served with. Wouldn't trade 'em for the world.",
     "original": "1st %townname% Company. Best lot of halfwits and scallywags I've ever served with. Wouldn't trade 'em for the world.",
-    "translation": "我当兵时候，数%townname%第一团这帮混球最好。我说什么也不会出卖他们。",
+    "translation": "我当兵时候，数%townname%第一团这帮混球最好。拿全世界来换我也舍不得。",
     "stage": 1,
     "context": "\"1st %townname% Company. Best lot of halfwits and scallywags I've ever served with. Wouldn't trade 'em for the world.\""
   },
@@ -83,7 +83,7 @@
     "ID": 293405439,
     "key": "%randomnoble% had his lunch come back from the dead. Was about to take a healthy bite of stuffed goose when the thing jumped from his plate and started flapping in circles. Sprayed baked apples across the living quarters. Must've been a sight to remember.",
     "original": "%randomnoble% had his lunch come back from the dead. Was about to take a healthy bite of stuffed goose when the thing jumped from his plate and started flapping in circles. Sprayed baked apples across the living quarters. Must've been a sight to remember.",
-    "translation": "%randomnoble%的午饭复活了！他正要美美地来上一口，只见那只催肥鹅一跃而起，扑腾着翅膀绕起圈来。把烤苹果撒得满客厅都是。那场面肯定是难忘极了。",
+    "translation": "%randomnoble%的午饭复活了！他正要美美地来上一口，只见那只填馅烤鹅一跃而起，扑腾着翅膀绕起圈来。把烤苹果撒得满屋子都是。那场面肯定是难忘极了。",
     "stage": 1,
     "context": "\"%randomnoble% had his lunch come back from the dead. Was about to take a healthy bite of stuffed goose when the thing jumped from his plate and started flapping in circles. Sprayed baked apples across the living quarters. Must've been a sight to remember.\""
   },
@@ -91,7 +91,7 @@
     "ID": 293405440,
     "key": "Big cocked adventurer with a pretty face came by here a few nights ago. He headed %direction% of here looking to slay some greenskins. Wore a fancy shield on his back, looked like some type o' knight, but told me he wasn't.",
     "original": "Big cocked adventurer with a pretty face came by here a few nights ago. He headed %direction% of here looking to slay some greenskins. Wore a fancy shield on his back, looked like some type o' knight, but told me he wasn't.",
-    "translation": "几天前的一个晚上，一个趾高气昂的英俊冒险者来过这里。他往%direction%去了，说是要去猎杀绿皮。他背着一面骑士样儿地盾牌，却说自己并不是骑士。",
+    "translation": "几天前的一个晚上，一个趾高气昂的英俊冒险者来过这里。他往%direction%去了，说是要去猎杀绿皮。他背着面华丽的盾牌，看着像个骑士，可他自己说不是。",
     "stage": 1,
     "context": "\"Big cocked adventurer with a pretty face came by here a few nights ago. He headed %direction% of here looking to slay some greenskins. Wore a fancy shield on his back, looked like some type o' knight, but told me he wasn't.\""
   },
@@ -107,7 +107,7 @@
     "ID": 293405442,
     "key": "Some nobleman's manor got raided by greenskins a few days ago. They made off with some famous shield or relic. Supposedly those greenskinned bastards are holed up somewhere %direction% of here.",
     "original": "Some nobleman's manor got raided by greenskins a few days ago. They made off with some famous shield or relic. Supposedly those greenskinned bastards are holed up somewhere %direction% of here.",
-    "translation": "几天前，有个贵族的庄园让绿皮给抢了。抢走了一些著名盾牌和遗物。据说这帮绿皮混蛋跑到%direction%边打洞去了。",
+    "translation": "几天前，有个贵族的庄园让绿皮给抢了。听说丢了面名盾，也可能是件遗物。据说这帮绿皮混蛋就躲在%direction%边的某个地方。",
     "stage": 1,
     "context": "\"Some nobleman's manor got raided by greenskins a few days ago. They made off with some famous shield or relic. Supposedly those greenskinned bastards are holed up somewhere %direction% of here.\""
   },
@@ -123,7 +123,7 @@
     "ID": 293405444,
     "key": "Traders don't come here often. Their large carriages tend to get stuck in the mud and guess who has to help them out once that happens...",
     "original": "Traders don't come here often. Their large carriages tend to get stuck in the mud and guess who has to help them out once that happens...",
-    "translation": "商人不常往这里来。他们的马车老是往泥里陷，你猜谁有本事救他们出来……",
+    "translation": "商人不常往这里来。他们的马车老是往泥里陷，你猜到头来还得谁去帮他们把车推出来……",
     "stage": 1,
     "context": "\"Traders don't come here often. Their large carriages tend to get stuck in the mud and guess who has to help them out once that happens...\""
   },
@@ -131,7 +131,7 @@
     "ID": 293405445,
     "key": "There once was a stone road leading here bringing traders, customers and all kinds of folk. One day it completely sunk into the swamp and look at this place now...",
     "original": "There once was a stone road leading here bringing traders, customers and all kinds of folk. One day it completely sunk into the swamp and look at this place now...",
-    "translation": "这地方曾经有一条石板路，商人，游客，各色人等络绎不绝。直到有一天，这条路彻底陷到沼泽里去了，看看这个破地方……",
+    "translation": "这地方曾经有一条石板路，商人、顾客，各色人等络绎不绝。直到有一天，这条路彻底陷到沼泽里去了，看看这个破地方……",
     "stage": 1,
     "context": "'There once was a stone road leading here bringing traders, customers and all kinds of folk. One day it completely sunk into the swamp and look at this place now...'"
   },
@@ -147,7 +147,7 @@
     "ID": 293405447,
     "key": "I've seen %randomnoble% at a tourney recently. Damn, what a sight, that man. The way he jousts, I mean. Took the prize and all the ladies loved him.",
     "original": "I've seen %randomnoble% at a tourney recently. Damn, what a sight, that man. The way he jousts, I mean. Took the prize and all the ladies loved him.",
-    "translation": "最近我看了一场%randomnoble%的巡回赛。天啊，多好啊，他……我是说他比赛的样子。拿到了大奖，所有的女人都在为他疯狂。",
+    "translation": "最近我在比武大会上见到了%randomnoble%。乖乖，那男人可真好看……我是说，他骑马挺枪比武的样子。他赢了头奖，姑娘们全都为他着了迷。",
     "stage": 1,
     "context": "\"I've seen %randomnoble% at a tourney recently. Damn, what a sight, that man. The way he jousts, I mean. Took the prize and all the ladies loved him.\""
   },
@@ -195,7 +195,7 @@
     "ID": 293405453,
     "key": "Ever fought goblins? Nastly little buggers, don't be fooled by their size. I'd take large kite shields to protect the men from their arrows. And a pack of wardogs to run them down as they scatter, if you can afford it.",
     "original": "Ever fought goblins? Nastly little buggers, don't be fooled by their size. I'd take large kite shields to protect the men from their arrows. And a pack of wardogs to run them down as they scatter, if you can afford it.",
-    "translation": "和地精打过没？这帮阴险的小杂种，可别让它们的小个子给唬住了。我会带上一面筝形盾，好挡住它们的箭。有钱的话最好再准备上战犬，免得他们四散开去到处射击。",
+    "translation": "和地精打过没？这帮阴险的小杂种，可别让它们的小个子给唬住了。换我就带上几面大筝形盾，替弟兄们挡箭。有钱的话最好再准备上战犬，等地精四散奔逃时放狗追杀。",
     "stage": 1,
     "context": "\"Ever fought goblins? Nastly little buggers, don't be fooled by their size. I'd take large kite shields to protect the men from their arrows. And a pack of wardogs to run them down as they scatter, if you can afford it.\""
   },
@@ -211,7 +211,7 @@
     "ID": 293405455,
     "key": "Don't take my word for it, but supposedly some big green oafs %direction% of here are toting around with an incredible shield simply called %item%. How they might've gotten it is beyond me.",
     "original": "Don't take my word for it, but supposedly some big green oafs %direction% of here are toting around with an incredible shield simply called %item%. How they might've gotten it is beyond me.",
-    "translation": "我就这么一说，你就这么一听，听说一群绿色的傻大个正带着一件叫%item%的著名盾牌在%direction%边瞎逛呢。真不知道它们怎么搞到的。",
+    "translation": "我就这么一说，你就这么一听，听说一群绿色的傻大个正带着一面叫%item%的著名盾牌在%direction%边瞎逛呢。真不知道它们怎么搞到的。",
     "stage": 1,
     "context": "\"Don't take my word for it, but supposedly some big green oafs %direction% of here are toting around with an incredible shield simply called %item%. How they might've gotten it is beyond me.\""
   },
@@ -227,7 +227,7 @@
     "ID": 293405457,
     "key": "The days here in the south are as bright as the nights are dark. I must have stumbled and lost my precious weapon %distance% to the %direction%, but I gave up looking for it.",
     "original": "The days here in the south are as bright as the nights are dark. I must have stumbled and lost my precious weapon %distance% to the %direction%, but I gave up looking for it.",
-    "translation": "南方白天有多亮，到了晚上就有多黑。我肯定是跌跌撞撞间把我的宝贝武器弄丢了，丢在了%direction%边%distance%处的某个地方，估计我是找不到它了。",
+    "translation": "南方白天有多亮，到了晚上就有多黑。我肯定是跌跌撞撞间把我的宝贝武器弄丢了，丢在了%direction%边%distance%处的某个地方，不过我已经放弃找它了。",
     "stage": 1,
     "context": "'The days here in the south are as bright as the nights are dark. I must have stumbled and lost my precious weapon %distance% to the %direction%, but I gave up looking for it.'"
   },
@@ -283,7 +283,7 @@
     "ID": 293405464,
     "key": "All are running from the greenskins but not me! I will stand my ground, club in one hand, pitcher in the other! Send them my way!",
     "original": "All are running from the greenskins but not me! I will stand my ground, club in one hand, pitcher in the other! Send them my way!",
-    "translation": "所有人都在逃离绿皮，但我不会！我会坚守阵地，一手拿棍棒，一手拿瓦罐！送他们上路！",
+    "translation": "所有人都在逃离绿皮，但我不会！我会坚守阵地，一手拿棍棒，一手提酒壶！让它们尽管冲我来！",
     "stage": 1,
     "context": "'All are running from the greenskins but not me! I will stand my ground, club in one hand, pitcher in the other! Send them my way!'"
   },
@@ -299,7 +299,7 @@
     "ID": 293405466,
     "key": "The biggest fish of my catch I always place in front of %randomfemalename%'s door to woo her. Some day I'm going to reveal myself as her secret admirer and ask for her hand!",
     "original": "The biggest fish of my catch I always place in front of %randomfemalename%'s door to woo her. Some day I'm going to reveal myself as her secret admirer and ask for her hand!",
-    "translation": "我总会把我抓来最大的鱼放在%randomfemalename%的门前，作为追求她的礼物。总有一天，我会揭开我神秘追求者的身份，直接向她求婚！",
+    "translation": "我总把每次捕到的最大那条鱼放在%randomfemalename%的门前，作为追求她的礼物。总有一天，我会告诉她，那个暗恋她的人就是我，直接向她求婚！",
     "stage": 1,
     "context": "\"The biggest fish of my catch I always place in front of %randomfemalename%'s door to woo her. Some day I'm going to reveal myself as her secret admirer and ask for her hand!\""
   },
@@ -323,7 +323,7 @@
     "ID": 293405469,
     "key": "A caravan transporting some valuable ceremonial weapon has been raided %direction% of here. Rumor is the victims had every single bone broken, and a terrible stench hangs in the air.",
     "original": "A caravan transporting some valuable ceremonial weapon has been raided %direction% of here. Rumor is the victims had every single bone broken, and a terrible stench hangs in the air.",
-    "translation": "一辆运送仪仗武器的马车，在这儿%direction%边被劫了。听说那些押车的倒霉蛋，一个个骨头被砸得粉碎，臭味隔了老远都能闻到。",
+    "translation": "一支运送贵重仪式兵器的商队，在这儿%direction%边被劫了。听说那些押车的倒霉蛋，一个个骨头被砸得粉碎，臭味隔了老远都能闻到。",
     "stage": 1,
     "context": "'A caravan transporting some valuable ceremonial weapon has been raided %direction% of here. Rumor is the victims had every single bone broken, and a terrible stench hangs in the air.'"
   },
@@ -403,7 +403,7 @@
     "ID": 293405479,
     "key": "There are tales of figures shifting in snowstorms and unearthly howls that mix with the winds... but I wouldn't want to unsettle you with the common folk's farytales.",
     "original": "There are tales of figures shifting in snowstorms and unearthly howls that mix with the winds... but I wouldn't want to unsettle you with the common folk's farytales.",
-    "translation": "有人说，暴风雪中有人影在若隐若现，也有人说，神秘的嚎叫会随风而至……希望你听了以后不要害怕。",
+    "translation": "有人说，暴风雪中有人影若隐若现，也有人说，神秘的嚎叫会随风而至……希望你听了以后不要害怕。",
     "stage": 1,
     "context": "\"There are tales of figures shifting in snowstorms and unearthly howls that mix with the winds... but I wouldn't want to unsettle you with the common folk's farytales.\""
   },
@@ -411,7 +411,7 @@
     "ID": 293405480,
     "key": "The other day my pickaxe broke while I was hammering away. Piece of it clipped my cheek. Not much and I'd be missing an eye!",
     "original": "The other day my pickaxe broke while I was hammering away. Piece of it clipped my cheek. Not much and I'd be missing an eye!",
-    "translation": "那天我正拿着锄头猛敲呢，结果那锄头竟然坏了。飞出来的碎片崩到了我脸上。差点没弄瞎我一只眼！",
+    "translation": "那天我正拿着矿镐猛敲呢，结果那矿镐竟然坏了。飞出来的碎片崩到了我脸上。差点没弄瞎我一只眼！",
     "stage": 1,
     "context": "\"The other day my pickaxe broke while I was hammering away. Piece of it clipped my cheek. Not much and I'd be missing an eye!\""
   },
@@ -427,7 +427,7 @@
     "ID": 293405482,
     "key": "Now, I don't want to start any rumors, but I saw a dead man walking around %direction% of here. His rotten hands clutched an extraordinary weapon but I'd never dare go there again in my life!",
     "original": "Now, I don't want to start any rumors, but I saw a dead man walking around %direction% of here. His rotten hands clutched an extraordinary weapon but I'd never dare go there again in my life!",
-    "translation": "听好了，我可不是在编故事，我亲眼看到了一只僵尸往%direction%边去了。他那烂手里还攥着一把精美异常的武器呢，可惜我这辈子再也没胆儿去那儿看看了。",
+    "translation": "听好了，我可不是在编故事，我亲眼看到了一只僵尸在%direction%边游荡。他那烂手里还攥着一把精美异常的武器呢，可惜我这辈子再也没胆儿去那儿看看了。",
     "stage": 1,
     "context": "\"Now, I don't want to start any rumors, but I saw a dead man walking around %direction% of here. His rotten hands clutched an extraordinary weapon but I'd never dare go there again in my life!\""
   },
@@ -475,7 +475,7 @@
     "ID": 293405488,
     "key": "The nomads take what they want and hide out in the desert. The guards have been looking for them %terrain% %direction% of here. I think they're %distance%.",
     "original": "The nomads take what they want and hide out in the desert. The guards have been looking for them %terrain% %direction% of here. I think they're %distance%.",
-    "translation": "游牧民抢走了他们想要的东西，躲进了沙漠里。卫兵曾经到%direction%边的%terrain%找过他们。我估计就在%distance%处。",
+    "translation": "游牧民抢走了他们想要的东西，躲进了沙漠里。卫兵一直在%direction%边的%terrain%搜寻他们。我估计就在%distance%处。",
     "stage": 1,
     "context": "\"The nomads take what they want and hide out in the desert. The guards have been looking for them %terrain% %direction% of here. I think they're %distance%.\""
   },
@@ -531,7 +531,7 @@
     "ID": 293405495,
     "key": "They found the best shieldmaker in the whole region dead with a dart sticking out of his neck %direction% of here. People said they saw little creatures running off with half his wares.",
     "original": "They found the best shieldmaker in the whole region dead with a dart sticking out of his neck %direction% of here. People said they saw little creatures running off with half his wares.",
-    "translation": "这地方最好的盾牌匠人脖子中镖，死了%direction%方。大伙都说他的货被一群小东西抢走了一半呢。",
+    "translation": "这地方最好的盾牌匠人脖子中镖，死在%direction%方。大伙都说他的货被一群小东西抢走了一半呢。",
     "stage": 1,
     "context": "'They found the best shieldmaker in the whole region dead with a dart sticking out of his neck %direction% of here. People said they saw little creatures running off with half his wares.'"
   },
@@ -563,7 +563,7 @@
     "ID": 293405499,
     "key": "They say that some famous shield, I forgot what it was called, once stopped a boulder from rolling down a hill and crushing a camp. Sounds like shite to me. Not that we'll ever find out if it's true that it's an orc war trophy now, hidden somewhere %dista",
     "original": "They say that some famous shield, I forgot what it was called, once stopped a boulder from rolling down a hill and crushing a camp. Sounds like shite to me. Not that we'll ever find out if it's true that it's an orc war trophy now, hidden somewhere %distance% to the %direction% of here.",
-    "translation": "他们说有个著名的盾牌，叫什么来着，挡住了一块从山坡滚下来的巨石，挽救了一整个营地。这不就是扯淡吗。不过现在也无从验证了，那玩意成了兽人的战利品，藏在%direction%边的%distance%处。",
+    "translation": "他们说有面著名的盾牌，叫什么来着，挡住了一块从山坡滚下来的巨石，挽救了一整个营地。这不就是扯淡吗。不过现在也无从验证了，那玩意成了兽人的战利品，藏在%direction%边的%distance%处。",
     "stage": 1,
     "context": "\"They say that some famous shield, I forgot what it was called, once stopped a boulder from rolling down a hill and crushing a camp. Sounds like shite to me. Not that we'll ever find out if it's true that it's an orc war trophy now, hidden somewhere %distance% to the %direction% of here.\""
   },
@@ -611,7 +611,7 @@
     "ID": 293405505,
     "key": "The most skilled armorsmith around, who happens to be a friend of mine, got tricked by those damned nomads and they made off with one of his prize armors. If you come across any nomads %direction% of here, search their bodies thoroughly!",
     "original": "The most skilled armorsmith around, who happens to be a friend of mine, got tricked by those damned nomads and they made off with one of his prize armors. If you come across any nomads %direction% of here, search their bodies thoroughly!",
-    "translation": "最熟练的盔甲师，碰巧是我的一个朋友，被那些该死的游牧民骗了，他们带走了他的一件珍贵的盔甲。如果你在这里的 %direction% 遇到任何游牧民，彻底搜查他们的尸体！",
+    "translation": "最熟练的盔甲师，碰巧是我的一个朋友，被那些该死的游牧民骗了，他们骗走了一件珍贵的盔甲。如果你在这里的 %direction% 遇到任何游牧民，可得仔细搜搜他们的尸体！",
     "stage": 1,
     "context": "'The most skilled armorsmith around, who happens to be a friend of mine, got tricked by those damned nomads and they made off with one of his prize armors. If you come across any nomads %direction% of here, search their bodies thoroughly!'"
   },
@@ -619,7 +619,7 @@
     "ID": 293405506,
     "key": "There are things in the forest... in the deep, dark parts, there are things. Nobody dares speak of them but trust me, those are no animals...",
     "original": "There are things in the forest... in the deep, dark parts, there are things. Nobody dares speak of them but trust me, those are no animals...",
-    "translation": "森林最深处存在着某种生物......没人敢与之对话，听我的，它们可不是寻常动物......",
+    "translation": "林子里有东西……就在林子又深又黑的地方，真有东西。没人敢提起它们。可你得信我，那些东西绝不是寻常野兽……",
     "stage": 1,
     "context": "'There are things in the forest... in the deep, dark parts, there are things. Nobody dares speak of them but trust me, those are no animals...'"
   },
@@ -635,7 +635,7 @@
     "ID": 293405508,
     "key": "A friend of a friend got robbed %direction% from here by a group of outlaws the other day. He claims the leader donned the most astonishing armor!",
     "original": "A friend of a friend got robbed %direction% from here by a group of outlaws the other day. He claims the leader donned the most astonishing armor!",
-    "translation": "我朋友的朋友在%direction%边被一伙强盗给抢了。它说那领头的穿着一件最惊世骇俗的盔甲。",
+    "translation": "我朋友的朋友在%direction%边被一伙强盗给抢了。他说那领头的穿着一件最惊世骇俗的盔甲。",
     "stage": 1,
     "context": "'A friend of a friend got robbed %direction% from here by a group of outlaws the other day. He claims the leader donned the most astonishing armor!'"
   },
@@ -651,7 +651,7 @@
     "ID": 293405510,
     "key": "When you head out %terrain% %direction%, keep your eyes peeled for a group of fierce wild men. They may lead you to their stash where a famed stolen weapon is said to be found.",
     "original": "When you head out %terrain% %direction%, keep your eyes peeled for a group of fierce wild men. They may lead you to their stash where a famed stolen weapon is said to be found.",
-    "translation": "你往%direction%边的%terrain%去的话，留意路上的凶猛野人，说不定能找到他们的藏身处，据说那儿有一件失窃的著名武器。",
+    "translation": "你往%direction%边的%terrain%去的话，留意路上的凶猛野人，跟着他们说不定能找到他们藏赃物的地方，据说那儿有一件失窃的著名武器。",
     "stage": 1,
     "context": "'When you head out %terrain% %direction%, keep your eyes peeled for a group of fierce wild men. They may lead you to their stash where a famed stolen weapon is said to be found.'"
   },
@@ -683,7 +683,7 @@
     "ID": 293405514,
     "key": "I've been told that a long time ago this land was all green with many proud castles and awe-inspiring towers. Most of them have crumbled to ruins by now and are covered with snow. But they'll have to be out there somewhere...",
     "original": "I've been told that a long time ago this land was all green with many proud castles and awe-inspiring towers. Most of them have crumbled to ruins by now and are covered with snow. But they'll have to be out there somewhere...",
-    "translation": "有人告诉我，很久以前，这片土地上绿树成荫，有许多振奋人心的城堡和望而生畏的塔楼。可现如今，它们大多已坍塌荒废，被白雪覆盖。但它们一定还在这里的某个地方......",
+    "translation": "有人告诉我，很久以前，这片土地上绿树成荫，有许多雄伟的城堡和望而生畏的塔楼。可现如今，它们大多已坍塌荒废，被白雪覆盖。但它们一定还在这里的某个地方……",
     "stage": 1,
     "context": "\"I've been told that a long time ago this land was all green with many proud castles and awe-inspiring towers. Most of them have crumbled to ruins by now and are covered with snow. But they'll have to be out there somewhere...\""
   },
@@ -691,7 +691,7 @@
     "ID": 293405515,
     "key": "Let me tell you, the southern wine is the best you can find in all the lands. But you better start bashing in some heads or whatever it is you do so you can afford the good stuff, because it doesn't come cheap.",
     "original": "Let me tell you, the southern wine is the best you can find in all the lands. But you better start bashing in some heads or whatever it is you do so you can afford the good stuff, because it doesn't come cheap.",
-    "translation": "我告诉你，南方的葡萄酒是世界上最好的。但你要是想拿它砸别人脑袋，我可要劝你考虑清楚，那可不是什么便宜货。",
+    "translation": "我告诉你，南方的葡萄酒是世界上最好的。不过，你最好赶紧去把谁的脑袋敲碎——或者干点你平时干的那类勾当——好让你能买得起那些好东西。那可不是什么便宜货。",
     "stage": 1,
     "context": "\"Let me tell you, the southern wine is the best you can find in all the lands. But you better start bashing in some heads or whatever it is you do so you can afford the good stuff, because it doesn't come cheap.\""
   },
@@ -723,7 +723,7 @@
     "ID": 293405519,
     "key": "We spotted something on our way here, hidden way off the road, %terrain% %distance% %direction% of %townname%. Don't know what the locals call it, or if they even know about it, but it might be worth it going back there.",
     "original": "We spotted something on our way here, hidden way off the road, %terrain% %distance% %direction% of %townname%. Don't know what the locals call it, or if they even know about it, but it might be worth it going back there.",
-    "translation": "我们在来这里的路上，发现远离大路的地方一些东西，就在%townname%%direction%边%distance%的%terrain%上。不知道当地人知不知道那地方叫什么，说不定他们根本就不知道有这么个地儿，但那儿肯定值得去一趟。",
+    "translation": "我们在来这里的路上，在离大路很远的地方发现了些东西，就在%townname%%direction%边%distance%的%terrain%。不知道当地人知不知道那地方叫什么，说不定他们根本就不知道有这么个地儿，但那儿说不定值得再去一趟。",
     "stage": 1,
     "context": "\"We spotted something on our way here, hidden way off the road, %terrain% %distance% %direction% of %townname%. Don't know what the locals call it, or if they even know about it, but it might be worth it going back there.\""
   },
@@ -747,7 +747,7 @@
     "ID": 293405522,
     "key": "You may be interested to learn that our old herbalist outside of town got robbed last night just as a wealthy knight payed him a visit. The assailants, he claims it was small creatures looking like deformed kids, killed the knight and made off to %terrain",
     "original": "You may be interested to learn that our old herbalist outside of town got robbed last night just as a wealthy knight payed him a visit. The assailants, he claims it was small creatures looking like deformed kids, killed the knight and made off to %terrain% in the %direction%.",
-    "translation": "说个你可能会感兴趣的消息，我们这儿的老草药师昨晚被抢了，正赶上有个富有的骑士来找他。凶手据他所说，是一种长得像畸形小孩的小生物，他们杀死了骑士，跑到了%direction%边的%terrain%。",
+    "translation": "说个你可能会感兴趣的消息，镇外的老草药师昨晚被抢了，正赶上有个富有的骑士来找他。据他说，凶手是一群长得像畸形小孩的小东西。它们杀死了骑士，跑到了%direction%边的%terrain%。",
     "stage": 1,
     "context": "'You may be interested to learn that our old herbalist outside of town got robbed last night just as a wealthy knight payed him a visit. The assailants, he claims it was small creatures looking like deformed kids, killed the knight and made off to %terrain% in the %direction%.'"
   },
@@ -795,7 +795,7 @@
     "ID": 293405528,
     "key": "Heard that some fancy fat merchant or so from %settlement% is looking to hire armed guards the other day. Well, I ain't going to die for him, no thanks. Have me my house and wife right here.",
     "original": "Heard that some fancy fat merchant or so from %settlement% is looking to hire armed guards the other day. Well, I ain't going to die for him, no thanks. Have me my house and wife right here.",
-    "translation": "听说前几天，从%settlement%来了一些珠光宝气的胖商人，正在寻雇武装护卫。不过我才不会为了那些人送命呢，我的老婆和房子都在这呢。",
+    "translation": "听说前几天，从%settlement%来了一些珠光宝气的胖商人，想雇几个武装护卫。不过我才不会为了他送命呢，我的老婆和房子都在这呢。",
     "stage": 1,
     "context": "\"Heard that some fancy fat merchant or so from %settlement% is looking to hire armed guards the other day. Well, I ain't going to die for him, no thanks. Have me my house and wife right here.\""
   },
@@ -859,7 +859,7 @@
     "ID": 293405536,
     "key": "They burned %randomfemalename% at the stake last week, some witchhunter did. Just appeared one day, accused her of sorcery and whatnot and had her burned. The council didn't object and that man just left soon after. Wish I knew who he was, really. Good th",
     "original": "They burned %randomfemalename% at the stake last week, some witchhunter did. Just appeared one day, accused her of sorcery and whatnot and had her burned. The council didn't object and that man just left soon after. Wish I knew who he was, really. Good thing he saved us from that witch, I suppose...",
-    "translation": "上星期，一名叫做%randomfemalename%的女人被女巫猎人烧死了。那人只来了一天，就指控她使用巫术，烧死了她。议会那边也没反对，之后那名女巫猎人很快就走了。要是知道他是谁就好了。幸亏他把我们从女巫手中救了出来……",
+    "translation": "上星期，一名叫做%randomfemalename%的女人被女巫猎人烧死了。那人有天突然冒了出来，指控她使用巫术，烧死了她。议会那边也没反对，之后那名女巫猎人很快就走了。要是知道他是谁就好了。我想，幸亏他把我们从女巫手中救了出来……",
     "stage": 1,
     "context": "\"They burned %randomfemalename% at the stake last week, some witchhunter did. Just appeared one day, accused her of sorcery and whatnot and had her burned. The council didn't object and that man just left soon after. Wish I knew who he was, really. Good thing he saved us from that witch, I suppose...\""
   },
@@ -907,7 +907,7 @@
     "ID": 293405542,
     "key": "Got wounded bad some months back in a skirmish 'gainst goblins. Couldn't feel me legs anymore, but the lads carried me all the way back to %townname%. Gods bless 'em.",
     "original": "Got wounded bad some months back in a skirmish 'gainst goblins. Couldn't feel me legs anymore, but the lads carried me all the way back to %townname%. Gods bless 'em.",
-    "translation": "几个月在，我在和地精的战斗中受了重伤。我的腿失去了知觉，但小伙子们硬是扛着我跑回了%townname%。愿上帝保佑他们。",
+    "translation": "几个月前，我在和地精的战斗中受了重伤。我的腿失去了知觉，但小伙子们硬是扛着我跑回了%townname%。愿诸神保佑他们。",
     "stage": 1,
     "context": "\"Got wounded bad some months back in a skirmish 'gainst goblins. Couldn't feel me legs anymore, but the lads carried me all the way back to %townname%. Gods bless 'em.\""
   },
@@ -955,7 +955,7 @@
     "ID": 293405548,
     "key": "A man was found dead on the road. He sat upright on a donkey cart, all dried up, like a puppet of skin, tendrils, and bone. The donkey too. 'Tis like the blood was sucked right out of 'em.",
     "original": "A man was found dead on the road. He sat upright on a donkey cart, all dried up, like a puppet of skin, tendrils, and bone. The donkey too. 'Tis like the blood was sucked right out of 'em.",
-    "translation": "一名男子死在了路上。他直挺挺地坐在一辆驴车上，全身干涸，就像一个由皮、毛发和骨头组成的木偶。驴也是。就好像他们的血被吸干了一样。",
+    "translation": "一名男子死在了路上。他直挺挺地坐在一辆驴车上，全身干涸，就像一个由皮、筋腱和骨头组成的木偶。驴也是。就好像他们的血被吸干了一样。",
     "stage": 1,
     "context": "\"A man was found dead on the road. He sat upright on a donkey cart, all dried up, like a puppet of skin, tendrils, and bone. The donkey too. 'Tis like the blood was sucked right out of 'em.\""
   },
@@ -963,7 +963,7 @@
     "ID": 293405549,
     "key": "You know that orcs make their armor out of what they strip from those who fall against them? Honest, I'm not making this up. They wear it as trophies or something. If you ever meet one of them large orcs, you'll see. They look like it's a knight or two wr",
     "original": "You know that orcs make their armor out of what they strip from those who fall against them? Honest, I'm not making this up. They wear it as trophies or something. If you ever meet one of them large orcs, you'll see. They look like it's a knight or two wrapped around them.",
-    "translation": "你知道吗，兽人喜欢把他们击败的敌人盔甲剥掉，做成自己的盔甲。说真的，这可不是在吹牛。他们把它当成战利品来穿。如果你看到过那些大个子兽人，你就会懂了。它们看起来就像一两个骑士的合体一样。",
+    "translation": "你知道吗，兽人喜欢把死在它们手下的敌人的盔甲剥下来，做成自己的盔甲。说真的，这可不是在吹牛。它们把这些当成战利品穿在身上。如果你看到过那些大个子兽人，你就会懂了。它们看起来就像把一两个骑士裹在了身上。",
     "stage": 1,
     "context": "\"You know that orcs make their armor out of what they strip from those who fall against them? Honest, I'm not making this up. They wear it as trophies or something. If you ever meet one of them large orcs, you'll see. They look like it's a knight or two wrapped around them.\""
   },
@@ -979,7 +979,7 @@
     "ID": 293405551,
     "key": "Been to %randomtown% not long ago and they told me about wolves as large as a man, with teeth as long as the fingers on my hand. Really don't want to meet one of those.",
     "original": "Been to %randomtown% not long ago and they told me about wolves as large as a man, with teeth as long as the fingers on my hand. Really don't want to meet one of those.",
-    "translation": "我不久前去过%randomtown%，那里的人告诉我，有一种像人一样高大的狼，牙齿有我的手指那么粗。真不想遇见它们。",
+    "translation": "我不久前去过%randomtown%，那里的人告诉我，有一种像人一样高大的狼，牙齿有我的手指那么长。真不想遇见它们。",
     "stage": 1,
     "context": "\"Been to %randomtown% not long ago and they told me about wolves as large as a man, with teeth as long as the fingers on my hand. Really don't want to meet one of those.\""
   },
@@ -995,7 +995,7 @@
     "ID": 293405553,
     "key": "A shield reflecting the sunlight like a mirror, more blinding than the midday in the desert! Where I saw that? Some Nomads had it in the %direction% %distance% from here, if I recall correctly.",
     "original": "A shield reflecting the sunlight like a mirror, more blinding than the midday in the desert! Where I saw that? Some Nomads had it in the %direction% %distance% from here, if I recall correctly.",
-    "translation": "有这么一面盾牌，它能像镜子一样反射阳光，比沙漠的正午还要刺眼！你问我在哪看到的？如果我没记错，他就在%direction%边%distance%处的游牧民手里。",
+    "translation": "有这么一面盾牌，它能像镜子一样反射阳光，比沙漠的正午还要刺眼！你问我在哪看到的？如果我没记错，它就在%direction%边%distance%处的游牧民手里。",
     "stage": 1,
     "context": "'A shield reflecting the sunlight like a mirror, more blinding than the midday in the desert! Where I saw that? Some Nomads had it in the %direction% %distance% from here, if I recall correctly.'"
   },
@@ -1075,7 +1075,7 @@
     "ID": 293405563,
     "key": "Some guy from %settlement% was here just the other day, wanted to hire strong lads for some problem they have over there. Don't think many went with him, though.",
     "original": "Some guy from %settlement% was here just the other day, wanted to hire strong lads for some problem they have over there. Don't think many went with him, though.",
-    "translation": "%settlement%的某些人前几天来过这里，想找些精壮的小伙子，帮他们解决他们的麻烦。不过我想他们没能带走几个人。",
+    "translation": "前几天有个从%settlement%来的人，想找几个精壮小伙子，去帮他们解决那边的麻烦。不过依我看，没几个人跟他走。",
     "stage": 1,
     "context": "\"Some guy from %settlement% was here just the other day, wanted to hire strong lads for some problem they have over there. Don't think many went with him, though.\""
   },
@@ -1083,7 +1083,7 @@
     "ID": 293405564,
     "key": "Ever fought an orc? It's said they're twice as tall and thrice as strong as a man, and that they can split us clean in half with a single strike!",
     "original": "Ever fought an orc? It's said they're twice as tall and thrice as strong as a man, and that they can split us clean in half with a single strike!",
-    "translation": "跟兽人交过手吗？据说它们有两人高，还比人类壮三倍，随手一击就能把人劈开两半！",
+    "translation": "跟兽人交过手吗？据说它们有两人高，力气足有常人的三倍，随手一击就能把人劈成两半！",
     "stage": 1,
     "context": "\"Ever fought an orc? It's said they're twice as tall and thrice as strong as a man, and that they can split us clean in half with a single strike!\""
   },
@@ -1091,7 +1091,7 @@
     "ID": 293405565,
     "key": "Word has it that a bunch of ne'er do wells %direction% from here got their hands on something real fancy and sharp through a brash heist.",
     "original": "Word has it that a bunch of ne'er do wells %direction% from here got their hands on something real fancy and sharp through a brash heist.",
-    "translation": "据说，一群不三不四的家伙从这儿%direction%边进行了一场肆无忌惮的抢劫，得到了一件神奇又锋利的武器。",
+    "translation": "据说，一群不三不四的家伙从这儿%direction%边进行了一场肆无忌惮的抢劫，得到了一件精美又锋利的武器。",
     "stage": 1,
     "context": "\"Word has it that a bunch of ne'er do wells %direction% from here got their hands on something real fancy and sharp through a brash heist.\""
   },
@@ -1107,7 +1107,7 @@
     "ID": 293405567,
     "key": "So I watched over the steward's books and came across old maps that depicted an ancient noble burial ground %terrain% %distance% from here. However, nobody was able to find it yet. Well, some things are just not meant to be found, I suppose.",
     "original": "So I watched over the steward's books and came across old maps that depicted an ancient noble burial ground %terrain% %distance% from here. However, nobody was able to find it yet. Well, some things are just not meant to be found, I suppose.",
-    "translation": "在我翻看管家的书籍时，偶然发现了一张陈旧的地图，上面描述了一个古老的贵族墓葬，就在%distance%边的%terrain%。不过，还没人找到过那墓穴。好吧，我想有些东西是注定找不到的。",
+    "translation": "我帮管家照看账簿时，偶然翻出了几张旧地图，上面标出了一个古老的贵族墓葬，就在%distance%边的%terrain%。不过，还没人找到过那墓穴。好吧，我想有些东西是注定找不到的。",
     "stage": 1,
     "context": "\"So I watched over the steward's books and came across old maps that depicted an ancient noble burial ground %terrain% %distance% from here. However, nobody was able to find it yet. Well, some things are just not meant to be found, I suppose.\""
   },
@@ -1115,7 +1115,7 @@
     "ID": 293405568,
     "key": "A nephew of mine got killed in the desert. Poor lad. Set out to protect the faith and was ran through with a spear for it. Bastard who did it is still alive. Make 'em pay for it, I say. Make the thrice cursed lot o'em pay!",
     "original": "A nephew of mine got killed in the desert. Poor lad. Set out to protect the faith and was ran through with a spear for it. Bastard who did it is still alive. Make 'em pay for it, I say. Make the thrice cursed lot o'em pay!",
-    "translation": "我的一个侄子战死在了沙漠里。可怜的小伙子，为了保卫信仰，被一支长矛刺穿。做这事的混蛋如今居然还逍遥法外。我要让他们为此付出代价。让这群死有余辜的人付出代价！",
+    "translation": "我的一个侄子战死在了沙漠里。可怜的小伙子，为了保卫信仰，被一支长矛刺穿。做这事的混蛋如今居然还逍遥法外。要我说，就该让他们为此付出代价。让这群死有余辜的人付出代价！",
     "stage": 1,
     "context": "\"A nephew of mine got killed in the desert. Poor lad. Set out to protect the faith and was ran through with a spear for it. Bastard who did it is still alive. Make 'em pay for it, I say. Make the thrice cursed lot o'em pay!\""
   },
@@ -1131,7 +1131,7 @@
     "ID": 293405570,
     "key": "Four winters. Four winters since I saw a chance for quick coin and raided a roadside chapel. Put the iron to a holy man that tried to hold me back; now no amount of crowns can repay the debt that my spirit owes.",
     "original": "Four winters. Four winters since I saw a chance for quick coin and raided a roadside chapel. Put the iron to a holy man that tried to hold me back; now no amount of crowns can repay the debt that my spirit owes.",
-    "translation": "四年了。四年前我看到了一个赚快钱的机会，袭击了路边的一个小教堂。把刀插进了一个试图阻止我的神职人员身上；现在，再多克朗也无法偿还我精神上欠下的债。",
+    "translation": "四年了。四年前我看到了一个赚快钱的机会，袭击了路边的一个小教堂。把刀插进了一个试图阻止我的神职人员身上；现在，再多克朗也还不清我灵魂欠下的债。",
     "stage": 1,
     "context": "'Four winters. Four winters since I saw a chance for quick coin and raided a roadside chapel. Put the iron to a holy man that tried to hold me back; now no amount of crowns can repay the debt that my spirit owes.'"
   },
@@ -1187,7 +1187,7 @@
     "ID": 293405577,
     "key": "Only a good defense allows for a strong offense they say. Rumors has it, a band of barbarians %distance% to the %direction% are in the possession of a famed shield...",
     "original": "Only a good defense allows for a strong offense they say. Rumors has it, a band of barbarians %distance% to the %direction% are in the possession of a famed shield...",
-    "translation": "俗话说，防守都守不好，怎么可能进攻得好。据说一群%direction%边%distance%处的野蛮人掌握着一面著名盾牌……",
+    "translation": "俗话说，防守都守不好，怎么可能进攻得好。据说在%direction%边%distance%处有一群野蛮人掌握着一面著名盾牌……",
     "stage": 1,
     "context": "'Only a good defense allows for a strong offense they say. Rumors has it, a band of barbarians %distance% to the %direction% are in the possession of a famed shield...'"
   },
@@ -1195,7 +1195,7 @@
     "ID": 293405578,
     "key": "Don't wander through the swamps at night! You might get lost, yes, but out in the swamp at night there's far worse things that can happen to a man. Just ask anyone around here.",
     "original": "Don't wander through the swamps at night! You might get lost, yes, but out in the swamp at night there's far worse things that can happen to a man. Just ask anyone around here.",
-    "translation": "晚上可别在沼泽旁边乱逛！你会迷路的，真的。而且沼泽里还有更恐怖的事情呢。你问问这儿的人就知道了。",
+    "translation": "晚上可别在沼泽里乱逛！你会迷路的，真的。而且沼泽里还有更恐怖的事情呢。你问问这儿的人就知道了。",
     "stage": 1,
     "context": "\"Don't wander through the swamps at night! You might get lost, yes, but out in the swamp at night there's far worse things that can happen to a man. Just ask anyone around here.\""
   },
@@ -1243,7 +1243,7 @@
     "ID": 293405584,
     "key": "The sea is a fickle mistress. One moment it is as calm as a mirror and the next you find yourself in a tempest fighting for your life.",
     "original": "The sea is a fickle mistress. One moment it is as calm as a mirror and the next you find yourself in a tempest fighting for your life.",
-    "translation": "大海就像一名喜怒无常的怨妇。前一秒还平静地像镜子一样，后一秒就能掀起暴风雨，要了你的命。",
+    "translation": "大海就像一名喜怒无常的怨妇。前一秒还平静如镜，后一秒就能掀起暴风雨，要了你的命。",
     "stage": 1,
     "context": "'The sea is a fickle mistress. One moment it is as calm as a mirror and the next you find yourself in a tempest fighting for your life.'"
   },
@@ -1267,7 +1267,7 @@
     "ID": 293405587,
     "key": "Nothing is holy to those barbarian brutes! A completely naked priest stumbled in here from %direction%. He was on the way to bring a revered relic to the temple but they took it from him.",
     "original": "Nothing is holy to those barbarian brutes! A completely naked priest stumbled in here from %direction%. He was on the way to bring a revered relic to the temple but they took it from him.",
-    "translation": "那些野蛮人，一点都不懂什么叫敬神礼佛！有个牧师从%direction%边一丝不挂地踉跄着来了，他原本正要把一件受人景仰的遗物带到神殿里去，那群野蛮人却把它抢走了。",
+    "translation": "那些野蛮人，压根儿就没有他们敬畏的神圣之物！有个牧师从%direction%边一丝不挂地踉跄着来了，他原本正要把一件受人景仰的遗物带到神殿里去，那群野蛮人却把它抢走了。",
     "stage": 1,
     "context": "'Nothing is holy to those barbarian brutes! A completely naked priest stumbled in here from %direction%. He was on the way to bring a revered relic to the temple but they took it from him.'"
   },
@@ -1323,7 +1323,7 @@
     "ID": 293405594,
     "key": "The nobles will take all your crowns, and your sons and husbands too, and burn them in their pointless struggles - a thousand curses 'pon them!",
     "original": "The nobles will take all your crowns, and your sons and husbands too, and burn them in their pointless struggles - a thousand curses 'pon them!",
-    "translation": "贵族们会带走你的钱，还有你的儿子和丈夫，把它们葬送在无谓的战火当中 —— 这群杀千刀的贼！",
+    "translation": "贵族们会带走你的钱，还有你的儿子和丈夫，把钱和人命全都葬送在无谓的争斗里 —— 这群杀千刀的贼！",
     "stage": 1,
     "context": "\"The nobles will take all your crowns, and your sons and husbands too, and burn them in their pointless struggles - a thousand curses 'pon them!\""
   },
@@ -1339,7 +1339,7 @@
     "ID": 293405596,
     "key": "The garrison commander fought in the Battle of Many Names. Claims large orcs just shrug off hits to the head with a waraxe, he does. Don't know what to make of this.",
     "original": "The garrison commander fought in the Battle of Many Names. Claims large orcs just shrug off hits to the head with a waraxe, he does. Don't know what to make of this.",
-    "translation": "这的驻军指挥官曾经参加过万名之战。他说他一战斧劈到兽人头上，那兽人就跟没事一样。真不知道他是怎么活下来的。",
+    "translation": "这儿的驻军指挥官曾经参加过万名之战。他硬说那些大块头兽人就算挨上一记战斧劈头，也跟没事一样。我都不知道该不该信。",
     "stage": 1,
     "context": "\"The garrison commander fought in the Battle of Many Names. Claims large orcs just shrug off hits to the head with a waraxe, he does. Don't know what to make of this.\""
   },
@@ -1387,7 +1387,7 @@
     "ID": 293405602,
     "key": "A really pissed-off nobleman told me the other day that some stunty greenskins made off with his family heirloom after poisoning his trusted guard dogs. He swears they hid %terrain% somewhere %distance% from here, but I don't think he ever convinced anyon",
     "original": "A really pissed-off nobleman told me the other day that some stunty greenskins made off with his family heirloom after poisoning his trusted guard dogs. He swears they hid %terrain% somewhere %distance% from here, but I don't think he ever convinced anyone to retrieve it for him. Certainly not me.",
-    "translation": "有一天，一位气头上的贵族告诉我，一群矮小的兽人毒死了他家的看门狗，偷走了他家的传家宝。他敢说，这帮家伙就躲到了%distance%处的%terrain%。但我猜没人会去给他找回来。至少我肯定不会。",
+    "translation": "有一天，一位气头上的贵族告诉我，一群矮小的绿皮毒死了他家的看门狗，偷走了他家的传家宝。他敢说，这帮家伙就躲到了%distance%处的%terrain%。但我猜没人会去给他找回来。至少我肯定不会。",
     "stage": 1,
     "context": "\"A really pissed-off nobleman told me the other day that some stunty greenskins made off with his family heirloom after poisoning his trusted guard dogs. He swears they hid %terrain% somewhere %distance% from here, but I don't think he ever convinced anyone to retrieve it for him. Certainly not me.\""
   },
@@ -1435,7 +1435,7 @@
     "ID": 293405608,
     "key": "So %terrain% %direction% of here is supposedly the last resting place of a mystical piece of armor. Don't know the name myself, I just know a lot of adventurers go there and don't come back. Dunno why I told you, really. I like your business.",
     "original": "So %terrain% %direction% of here is supposedly the last resting place of a mystical piece of armor. Don't know the name myself, I just know a lot of adventurers go there and don't come back. Dunno why I told you, really. I like your business.",
-    "translation": "有一件神秘的盔甲，流落到了%direction%边的%terrain%。我并不清楚那儿叫什么名字，只知道去那儿冒险的人都没有回来。不知道我为什么要告诉你这些，但我确实挺喜欢你们这行。",
+    "translation": "有一件神秘的盔甲，流落到了%direction%边的%terrain%。我并不清楚那儿叫什么名字，只知道去那儿冒险的人都没有回来。不知道我为什么要告诉你这些，我还挺喜欢你来照顾我生意的。",
     "stage": 1,
     "context": "\"So %terrain% %direction% of here is supposedly the last resting place of a mystical piece of armor. Don't know the name myself, I just know a lot of adventurers go there and don't come back. Dunno why I told you, really. I like your business.\""
   },
@@ -1539,7 +1539,7 @@
     "ID": 293405621,
     "key": "Word has it %randomnoble% got forever put to sleep by a band of greenskins %direction% of here. He was well known for abusing all his servants so you won't find anyone crying for him 'round here. Just a shame for the mastercrafted armor he used to boast, ",
     "original": "Word has it %randomnoble% got forever put to sleep by a band of greenskins %direction% of here. He was well known for abusing all his servants so you won't find anyone crying for him 'round here. Just a shame for the mastercrafted armor he used to boast, that one could buy us a lot of pigs and cows. And chickens!",
-    "translation": "据说%randomnoble%在%direction%边碰到了一群绿皮，永远地长眠在了那里。他虐待下人可是出了名的，我们这儿才没人给他哭灵呢。只是可惜了他整天显摆的那件盔甲，能换好多猪和牛。还有不少的鸡！",
+    "translation": "据说%randomnoble%在%direction%边碰到了一群绿皮，永远地长眠在了那里。他虐待下人可是出了名的，我们这儿才没人给他哭灵呢。只是可惜了他整天显摆的那件大师打造的盔甲，能换好多猪和牛。还有不少的鸡！",
     "stage": 1,
     "context": "\"Word has it %randomnoble% got forever put to sleep by a band of greenskins %direction% of here. He was well known for abusing all his servants so you won't find anyone crying for him 'round here. Just a shame for the mastercrafted armor he used to boast, that one could buy us a lot of pigs and cows. And chickens!\""
   },
@@ -1595,7 +1595,7 @@
     "ID": 293405628,
     "key": "You may think our land is barren and scant but once you live here you will learn to love it like no other!",
     "original": "You may think our land is barren and scant but once you live here you will learn to love it like no other!",
-    "translation": "你可能认为我们的土地即荒凉又贫瘠，但只要住上一住，你肯定会爱上它！",
+    "translation": "你可能认为我们的土地既荒凉又贫瘠，但只要住上一住，你肯定会爱上它！",
     "stage": 1,
     "context": "'You may think our land is barren and scant but once you live here you will learn to love it like no other!'"
   },
@@ -1611,7 +1611,7 @@
     "ID": 293405630,
     "key": "Came across %location% on your way here? Why, it's %terrain% to the %direction%. Someone should hire you to burn that thing to the ground. Nothing good's coming from there, that's for sure.",
     "original": "Came across %location% on your way here? Why, it's %terrain% to the %direction%. Someone should hire you to burn that thing to the ground. Nothing good's coming from there, that's for sure.",
-    "translation": "来的时候路过%location%了吗？你问我为什么这么说？那地方就在%direction%边的%terrain%上。会有人雇你把它烧成灰的。我敢肯定，那儿可没有好东西。",
+    "translation": "来的时候路过%location%了吗？喏，那地方就在%direction%边的%terrain%上。真该有人雇你把它烧成灰的。我敢肯定，那儿可没有好东西。",
     "stage": 1,
     "context": "\"Came across %location% on your way here? Why, it's %terrain% to the %direction%. Someone should hire you to burn that thing to the ground. Nothing good's coming from there, that's for sure.\""
   },
@@ -1627,7 +1627,7 @@
     "ID": 293405632,
     "key": "Oh, have you heard of %item%? It's said to have been stolen ages ago during the last orc invasion. There were sightings of it reported %direction% of here, but me, I don't know any details. I didn't mean to get your hopes up about it.",
     "original": "Oh, have you heard of %item%? It's said to have been stolen ages ago during the last orc invasion. There were sightings of it reported %direction% of here, but me, I don't know any details. I didn't mean to get your hopes up about it.",
-    "translation": "对了，你听说过%item%吗？据说在数世纪前的兽人入侵时期被偷了。有人说在%direction%边见过它，但是我可不了解具体是什么情况。希望你不要太抱希望了。",
+    "translation": "对了，你听说过%item%吗？据说很久以前，上回兽人入侵时它就被偷了。有人说在%direction%边见过它，但是我可不了解具体是什么情况。希望你不要太抱希望了。",
     "stage": 1,
     "context": "\"Oh, have you heard of %item%? It's said to have been stolen ages ago during the last orc invasion. There were sightings of it reported %direction% of here, but me, I don't know any details. I didn't mean to get your hopes up about it.\""
   },

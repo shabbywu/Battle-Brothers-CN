@@ -11,7 +11,7 @@
     "ID": 293422292,
     "key": "Did that shadow just move? The dim moon light makes it hard to see more than a few feet in front, reducing the view range and making the use of ranged weapons a bad proposition for anyone not able to see in the dark.",
     "original": "Did that shadow just move? The dim moon light makes it hard to see more than a few feet in front, reducing the view range and making the use of ranged weapons a bad proposition for anyone not able to see in the dark.",
-    "translation": "刚刚那影子是不是动了？昏暗的月光让人很难看清前方几英尺以外的地方，缩小了视野范围，对于那些在黑暗中看不见东西的人来说，使用远程武器是一个糟糕的提议。",
+    "translation": "刚才那道影子是不是动了？月光昏暗，几英尺外的东西就很难看清，视野也随之缩小。没有夜视能力的人这时候用远程武器可不明智。",
     "stage": 1,
     "context": "this.m.Description = 'Did that shadow just move? The dim moon light makes it hard to see more than a few feet in front, reducing the view range and making the use of ranged weapons a bad proposition for anyone not able to see in the dark.'"
   },

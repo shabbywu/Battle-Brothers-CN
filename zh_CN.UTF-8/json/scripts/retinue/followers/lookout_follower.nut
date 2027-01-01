@@ -27,7 +27,7 @@
     "ID": 293419585,
     "key": "Having a quick Lookout with sharp eyes travel in advance of the company can prove invaluable in being aware of dangers and points of interests before others become aware of the company.",
     "original": "Having a quick Lookout with sharp eyes travel in advance of the company can prove invaluable in being aware of dangers and points of interests before others become aware of the company.",
-    "translation": "无论回避危险还是发现胜地，一名行动迅速目光敏锐的哨兵都可谓是战团的无价之宝。",
+    "translation": "派个腿脚利索、眼神锐利的哨兵走在战团前头大有好处。旁人还没发现战团，他就能先一步发现险情和有价值的地点。",
     "stage": 1,
     "context": "this.m.Description = 'Having a quick Lookout with sharp eyes travel in advance of the company can prove invaluable in being aware of dangers and points of interests before others become aware of the company.'"
   },

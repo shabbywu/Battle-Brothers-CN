@@ -27,7 +27,7 @@
     "ID": 293421930,
     "key": "A deep cut at the abdomen has injured the muscle and makes it painful to move or even stand upright, reducing the constitution of this character.",
     "original": "A deep cut at the abdomen has injured the muscle and makes it painful to move or even stand upright, reducing the constitution of this character.",
-    "translation": "这个角色的腹部深深的挨上了一刀，伤到了许多肌肉，光是走路或站直都疼，体质也因此下降。",
+    "translation": "该角色腹部挨了深深一刀，伤及肌肉，动一动甚至站直身子都疼，体质也因此下降。",
     "stage": 1,
     "context": "this.m.Description = 'A deep cut at the abdomen has injured the muscle and makes it painful to move or even stand upright, reducing the constitution of this character.'"
   }

@@ -19,7 +19,7 @@
     "ID": 293417769,
     "key": "This armor is composed of a strange alloy, and well crafted for barbarian standards. A truly rare and remarkable piece.",
     "original": "This armor is composed of a strange alloy, and well crafted for barbarian standards. A truly rare and remarkable piece.",
-    "translation": "这件盔甲以野蛮人的精制标准，用奇异的合金锻打而成。一件稀有的杰作。",
+    "translation": "这件盔甲由一种奇异的合金打造，以野蛮人的标准来看，做工称得上精良。真是件难得一见的杰作。",
     "stage": 1,
     "context": "this.m.Description = 'This armor is composed of a strange alloy, and well crafted for barbarian standards. A truly rare and remarkable piece.'"
   },

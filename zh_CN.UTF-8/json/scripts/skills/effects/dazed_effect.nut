@@ -43,7 +43,7 @@
     "ID": 293421454,
     "key": "This character has received so heavy a blow that they are dazed, confused and gasping for air. Will wear off in [color=",
     "original": "This character has received so heavy a blow that they are dazed, confused and gasping for air. Will wear off in [color=",
-    "translation": "这个角色受到了相当沉重的打击，感到头晕目眩，气喘吁吁。会在 [color=",
+    "translation": "该角色遭到重击，陷入茫然，头昏脑涨，喘不过气来。效果将在 [color=",
     "stage": 1,
     "context": "return 'This character has received so heavy a blow that they are dazed, confused and gasping for air. Will wear off in [color=' + this.Const.UI.Color.NegativeValue + ']' + this.m.TurnsLeft + '[/color] turn(s).';"
   },

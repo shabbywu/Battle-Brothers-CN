@@ -3,7 +3,7 @@
     "ID": 293418774,
     "key": " is dazed by the Gilder's Embrace",
     "original": " is dazed by the Gilder's Embrace",
-    "translation": "被镀金者之拥茫然了",
+    "translation": "因镀金者之拥而陷入茫然",
     "stage": 1,
     "context": "this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(_attacker) + \" is dazed by the Gilder's Embrace\")"
   },
@@ -27,7 +27,7 @@
     "ID": 293418777,
     "key": "An ornate metal shield with a bright gilded shine that reflects even the tiniest ray of light with the power of the sun itself.",
     "original": "An ornate metal shield with a bright gilded shine that reflects even the tiniest ray of light with the power of the sun itself.",
-    "translation": "一面有着明亮镀金光泽的华丽金属盾牌，凭借着太阳的力量反射着最微弱的光线。",
+    "translation": "一面华丽的金属盾，镀金的盾面光辉耀目。哪怕只照上一缕微光，也能反射出烈日般的强光。",
     "stage": 1,
     "context": "this.m.Description = 'An ornate metal shield with a bright gilded shine that reflects even the tiniest ray of light with the power of the sun itself.'"
   },
@@ -35,7 +35,7 @@
     "ID": 293418778,
     "key": "Everyone striking this shield receives the 'Dazed' effect",
     "original": "Everyone striking this shield receives the 'Dazed' effect",
-    "translation": "攻击这面盾牌的人会被赋予“茫然”效果",
+    "translation": "凡是击中这面盾牌的人都会陷入“茫然”状态",
     "stage": 1,
     "context": "text = \"Everyone striking this shield receives the 'Dazed' effect\""
   },

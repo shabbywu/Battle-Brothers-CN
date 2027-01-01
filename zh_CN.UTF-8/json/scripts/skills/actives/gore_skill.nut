@@ -11,7 +11,7 @@
     "ID": 293420038,
     "key": " gores",
     "original": " gores",
-    "translation": "刺破(gores)",
+    "translation": "用角顶了过去",
     "stage": 1,
     "context": "this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(_entity) + ' gores')"
   },

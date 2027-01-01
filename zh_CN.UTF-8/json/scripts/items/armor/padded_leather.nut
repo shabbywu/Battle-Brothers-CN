@@ -3,7 +3,7 @@
     "ID": 293417831,
     "key": "A padded tunic reinforced with leather fittings for added protection.",
     "original": "A padded tunic reinforced with leather fittings for added protection.",
-    "translation": "一件加固有皮革配件，提高了防护能力的填充外套。",
+    "translation": "一件带衬垫的束腰外衣，另加皮革部件以增强防护。",
     "stage": 1,
     "context": "this.m.Description = 'A padded tunic reinforced with leather fittings for added protection.'"
   },

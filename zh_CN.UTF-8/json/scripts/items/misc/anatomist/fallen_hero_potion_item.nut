@@ -27,7 +27,7 @@
     "ID": 293418423,
     "key": "This serum, developed from a substance found within certain extraordinary specimens of Wiederganger, allows a living man to gain some of the indefatigable perseverance of the loathsome undead warriors - with no loss of life! Some minor joint stiffness is ",
     "original": "This serum, developed from a substance found within certain extraordinary specimens of Wiederganger, allows a living man to gain some of the indefatigable perseverance of the loathsome undead warriors - with no loss of life! Some minor joint stiffness is to be expected.",
-    "translation": "这种血清是用从某些特殊的僵尸样本中发现的一种物质研制而成的，它能让一个活生生的人获得和那些恶心巴拉的不死族一样不屈不挠的毅力——而且不用失去生命！只不过会导致轻微的关节僵硬而已。",
+    "translation": "这种血清是用从某些特殊的僵尸样本中发现的一种物质研制而成的，它能让一个活生生的人获得几分那些可憎的亡灵战士不知疲倦的韧劲——而且不用失去生命！只不过会导致轻微的关节僵硬而已。",
     "stage": 1,
     "context": "this.m.Description = 'This serum, developed from a substance found within certain extraordinary specimens of Wiederganger, allows a living man to gain some of the indefatigable perseverance of the loathsome undead warriors - with no loss of life! Some minor joint stiffness is to be expected.'"
   },

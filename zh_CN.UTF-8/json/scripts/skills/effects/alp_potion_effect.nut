@@ -19,7 +19,7 @@
     "ID": 293421402,
     "key": "This character's eyes have mutated to respond faster and more drastically to low light environments. As a result, they have night vision nearly on par with their sight during the day.",
     "original": "This character's eyes have mutated to respond faster and more drastically to low light environments. As a result, they have night vision nearly on par with their sight during the day.",
-    "translation": "这名角色的眼睛已经突变，可以更快、更剧烈地对低光环境做出反应。拜其所赐，他们夜间的视力可以与白天相当。",
+    "translation": "这名角色的眼睛已经突变，可以更快、更剧烈地对低光环境做出反应。因此，他在夜里的视力几乎能与白天媲美。",
     "stage": 1,
     "context": "return \"This character's eyes have mutated to respond faster and more drastically to low light environments. As a result, they have night vision nearly on par with their sight during the day.\";"
   },

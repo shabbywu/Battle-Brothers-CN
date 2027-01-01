@@ -19,7 +19,7 @@
     "ID": 293418166,
     "key": "This helmet must have once belonged to a daring and skilled hunter for it is covered in the scales of a dreaded Lindwurm. Not only do the scales deflect blows and hits, but they also remain unscathed by the acidic Lindwurm blood.",
     "original": "This helmet must have once belonged to a daring and skilled hunter for it is covered in the scales of a dreaded Lindwurm. Not only do the scales deflect blows and hits, but they also remain unscathed by the acidic Lindwurm blood.",
-    "translation": "其余其上覆盖着的可怖林德蠕龙鳞片，这顶头盔的原主人肯定是一位勇敢而熟练的猎人。鳞片不仅能抵御攻击，还能免受林德蠕龙酸性血液的腐蚀。",
+    "translation": "这顶头盔覆满了令人畏惧的林德蠕龙的鳞片，它的原主人想必是个胆识和身手都过人的猎人。鳞片不仅能抵御攻击，还能免受林德蠕龙酸性血液的腐蚀。",
     "stage": 1,
     "context": "this.m.Description = 'This helmet must have once belonged to a daring and skilled hunter for it is covered in the scales of a dreaded Lindwurm. Not only do the scales deflect blows and hits, but they also remain unscathed by the acidic Lindwurm blood.'"
   },

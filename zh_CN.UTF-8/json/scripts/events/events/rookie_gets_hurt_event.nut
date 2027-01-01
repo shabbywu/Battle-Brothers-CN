@@ -11,7 +11,7 @@
     "ID": 293416669,
     "key": "[img]gfx/ui/events/event_22.png[/img]The man looks around him, at the bodies, at the land, at the sky. He nods and gets to his feet. Before heading back to camp, he thanks you for your words.%SPEECH_ON%Thankee, captain. I'll do a better job of hiding my f",
     "original": "[img]gfx/ui/events/event_22.png[/img]The man looks around him, at the bodies, at the land, at the sky. He nods and gets to his feet. Before heading back to camp, he thanks you for your words.%SPEECH_ON%Thankee, captain. I'll do a better job of hiding my fears.%SPEECH_OFF%You nod back with a terse smile before putting your fist to your chest.%SPEECH_ON%Bottle it all up right here and don't let anybody else see it. Half of any battle is convincing your opponent that you're crazier than they are. Being fearless is impossible, but faking it for a time is not.%SPEECH_OFF%The man nods again and heads back to camp with his head held a little bit higher.",
-    "translation": "[img]gfx/ui/events/event_22.png[/img]他环顾四周，看着尸体，看着土地，看着天空。 他点头站了起来。 在回营地之前，他为你说的话向你表示感谢。%SPEECH_ON%谢谢你，队长。我会干得更好去隐藏我的恐惧的。%SPEECH_OFF%你点头回敬他一个简洁的微笑，然后把拳头放在胸前。%SPEECH_ON%把恐惧埋在心底，别让其他人发现。 战胜秘诀的一半就是让你的敌人以为你要比他们更加凶残。 没人能做到无所畏惧，但暂时假装英勇无畏并没有那么难。%SPEECH_OFF%他再次点头，然后转身回到营地，这次，他的头抬得比以前更高了。",
+    "translation": "[img]gfx/ui/events/event_22.png[/img]他环顾四周，看着尸体，看着土地，看着天空。 他点头站了起来。 在回营地之前，他为你说的话向你表示感谢。%SPEECH_ON%谢谢你，队长。我会把自己的恐惧藏得更好。%SPEECH_OFF%你点头回敬他一个简洁的微笑，然后把拳头放在胸前。%SPEECH_ON%把恐惧埋在心底，别让其他人发现。 能让敌人觉得你比他们还疯，这场仗就赢了一半。 没人能做到无所畏惧，但暂时假装英勇无畏并没有那么难。%SPEECH_OFF%他再次点头，然后转身回到营地，这次，他的头抬得比以前更高了。",
     "stage": 1,
     "context": "Text = \"[img]gfx/ui/events/event_22.png[/img]The man looks around him, at the bodies, at the land, at the sky. He nods and gets to his feet. Before heading back to camp, he thanks you for your words.%SPEECH_ON%Thankee, captain. I'll do a better job of hiding my fears.%SPEECH_OFF%You nod back with a terse smile before putting your fist to your chest.%SPEECH_ON%Bottle it all up right here and don't let anybody else see it. Half of any battle is convincing your opponent that you're crazier than they are. Being fearless is impossible, but faking it for a time is not.%SPEECH_OFF%The man nods again and heads back to camp with his head held a little bit higher.\""
   },
@@ -19,7 +19,7 @@
     "ID": 293416670,
     "key": "[img]gfx/ui/events/event_22.png[/img]After the battle is over, you find %noncombat% on his knees, his body swaying back and forth as he nurses a wound. You hear muffled cries in between all-too-loud moans. Approaching, you ask the man if he is alright. He",
     "original": "[img]gfx/ui/events/event_22.png[/img]After the battle is over, you find %noncombat% on his knees, his body swaying back and forth as he nurses a wound. You hear muffled cries in between all-too-loud moans. Approaching, you ask the man if he is alright. He shakes his head and explains that this was his first taste of real, vicious combat. It was not what he expected and isn't sure if he can continue.",
-    "translation": "[img]gfx/ui/events/event_22.png[/img]战斗结束后，你发现 %noncombat% 跪在地上，身体随着他护理自己的伤口而来回颤抖。 你听见一阵介于低沉抽泣与放声大哭之间的哭声。 你走近他，问他他还好吗。 他摇摇头，解释说这是他第一次经历真正的血腥搏杀。 这种事不是他所期望的，而他也不确定他能否继续坚持下去。",
+    "translation": "[img]gfx/ui/events/event_22.png[/img]战斗结束后，你发现 %noncombat% 跪在地上，身体随着他护理自己的伤口而来回颤抖。 你听见响亮的呻吟中夹杂着压抑的抽泣。 你走近他，问他还好吗。 他摇摇头，解释说这是他第一次经历真正的血腥搏杀。 这种事不是他所期望的，而他也不确定他能否继续坚持下去。",
     "stage": 1,
     "context": "Text = \"[img]gfx/ui/events/event_22.png[/img]After the battle is over, you find %noncombat% on his knees, his body swaying back and forth as he nurses a wound. You hear muffled cries in between all-too-loud moans. Approaching, you ask the man if he is alright. He shakes his head and explains that this was his first taste of real, vicious combat. It was not what he expected and isn't sure if he can continue.\""
   },
@@ -139,7 +139,7 @@
     "ID": 293416685,
     "key": "Iron sharpens iron.",
     "original": "Iron sharpens iron.",
-    "translation": "只有钢铁才能铸就钢铁。",
+    "translation": "铁磨铁，越磨越利。",
     "stage": 1,
     "context": "Text = 'Iron sharpens iron.'"
   },

@@ -35,7 +35,7 @@
     "ID": 293421473,
     "key": " regained his focus thanks to his unnatural physiology",
     "original": " regained his focus thanks to his unnatural physiology",
-    "translation": "靠他的后天生理机能恢复了集中",
+    "translation": "靠他的后天生理机能重新集中了注意力",
     "stage": 1,
     "context": "this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(actor) + ' regained his focus thanks to his unnatural physiology')"
   },

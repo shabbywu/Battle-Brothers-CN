@@ -3,7 +3,7 @@
     "ID": 293419669,
     "key": "{You saved %name%'s life in a battle against brigands, and he returned the favor in an alley ambush by thieves. Given that common criminals are a few levels beneath brigands, you often joke with him that he is still a little behind on the 'saving each oth",
     "original": "{You saved %name%'s life in a battle against brigands, and he returned the favor in an alley ambush by thieves. Given that common criminals are a few levels beneath brigands, you often joke with him that he is still a little behind on the 'saving each other's asses' debt.}",
-    "translation": "{你在与强盗的战斗中救了 %name%的命，而他之后在一场盗贼的埋伏中时报了恩。 考虑到普通罪犯比土匪低几级，你经常和他开玩笑说，他在“互相救屁股”的债务上还有些落后。}",
+    "translation": "{有回和强盗交手，你救了%name%一命。后来你在巷子里遭窃贼伏击，他也救了你一回。可普通毛贼比强盗差了好几个档次，你常拿这事打趣他，说算起互相救命这笔账，他还欠你那么一点儿。}",
     "stage": 1,
     "context": "bros[0].getBackground().m.RawDescription = \"{You saved %name%'s life in a battle against brigands, and he returned the favor in an alley ambush by thieves. Given that common criminals are a few levels beneath brigands, you often joke with him that he is still a little behind on the 'saving each other's asses' debt.}\""
   },
@@ -11,7 +11,7 @@
     "ID": 293419670,
     "key": "You crossed paths with %name% a number of times prior to his joining the company. First time you were both simple laborers. The second time you were sellswords. And now is the third go of it with him joining your company. If all goes well, he'll finally s",
     "original": "You crossed paths with %name% a number of times prior to his joining the company. First time you were both simple laborers. The second time you were sellswords. And now is the third go of it with him joining your company. If all goes well, he'll finally stick around this time and you'll both find the riches you seek.",
-    "translation": "在他加入战团之前，你曾多次与 %name% 有过交集。 第一次你们都是普通工人。 第二次你们是佣兵。 现在是第三次了，他加入了你的战团。 如果一切顺利的话，他这次会留下来，你们两个都会找到你们想要的财富。",
+    "translation": "早在%name%加入战团之前，你们就碰过几次面。头一回，你们都是干苦力的。第二回，你们都当了佣兵。如今是第三回，他加入了你的战团。但愿这次他终于能留下来，你俩也都能如愿发上一笔。",
     "stage": 1,
     "context": "bros[2].getBackground().m.RawDescription = \"You crossed paths with %name% a number of times prior to his joining the company. First time you were both simple laborers. The second time you were sellswords. And now is the third go of it with him joining your company. If all goes well, he'll finally stick around this time and you'll both find the riches you seek.\""
   },
@@ -27,7 +27,7 @@
     "ID": 293419672,
     "key": "{Whatever is wrong with %name% you hope he never fixes it. A character with a particular taste for battling, whoring, gambling, singing, dogfighting, skirt chasing, weirdly dish washing, vomiting and, of course, drinking, he has always been a gift to have",
     "original": "{Whatever is wrong with %name% you hope he never fixes it. A character with a particular taste for battling, whoring, gambling, singing, dogfighting, skirt chasing, weirdly dish washing, vomiting and, of course, drinking, he has always been a gift to have around. He also just happens to be an excellent fighter in his own right.}",
-    "translation": "{不管 %name% 出了什么问题，你希望他永远不会解决。 一个特别喜欢打架、嫖娼、赌博、唱歌、斗狗、追裙子、古怪地洗盘子、呕吐，当然还有喝酒的角色，他一直是身边的礼物。 他本身也是一个优秀的战士。}",
+    "translation": "{不管%name%这人哪儿不对劲，你都盼着他千万别改。他爱打架、嫖娼、赌博、唱歌、斗狗、追女人，说来也怪，还爱洗盘子、呕吐，当然也少不了喝酒。身边有这么个活宝，一向是你的福气。顺带一提，他还是个一等一的好手。}",
     "stage": 1,
     "context": "bros[1].getBackground().m.RawDescription = '{Whatever is wrong with %name% you hope he never fixes it. A character with a particular taste for battling, whoring, gambling, singing, dogfighting, skirt chasing, weirdly dish washing, vomiting and, of course, drinking, he has always been a gift to have around. He also just happens to be an excellent fighter in his own right.}'"
   },
@@ -43,7 +43,7 @@
     "ID": 293419674,
     "key": "[p=c][img]gfx/ui/events/event_80.png[/img][/p][p]After years of bloodying your sword for meager pay, you've saved enough crowns to start your very own mercenary company. With you are three experienced mercenaries with whom you've fought side by side in th",
     "original": "[p=c][img]gfx/ui/events/event_80.png[/img][/p][p]After years of bloodying your sword for meager pay, you've saved enough crowns to start your very own mercenary company. With you are three experienced mercenaries with whom you've fought side by side in the shieldwall before.\n\n[color=#bcad8c]A quick start into the world, without any particular advantages or disadvantages.[/color][/p]",
-    "translation": "[p=c][img]gfx/ui/events/event_80.png[/img][/p][p]多年来，你以微薄的报酬做着刀口舔血的工作，现在终于攒下来足够的克朗去组建一支你自己的佣兵战团了。 与你在一起的是三个经验丰富的佣兵，你以前曾与他们并肩战斗过。\n\n[color=#bcad8c]快速开始进入世界，没有任何特殊的优势或劣势。[/color][/p]",
+    "translation": "[p=c][img]gfx/ui/events/event_80.png[/img][/p][p]为了一点微薄的报酬，你过了多年刀口舔血的日子，如今终于攒够克朗，可以组建自己的佣兵战团了。跟着你的三名老佣兵，都曾与你并肩列成盾墙，浴血奋战。\n\n[color=#bcad8c]快速开局，没有特殊的优势或劣势。[/color][/p]",
     "stage": 1,
     "context": "this.m.Description = \"[p=c][img]gfx/ui/events/event_80.png[/img][/p][p]After years of bloodying your sword for meager pay, you've saved enough crowns to start your very own mercenary company. With you are three experienced mercenaries with whom you've fought side by side in the shieldwall before.\n\n[color=#bcad8c]A quick start into the world, without any particular advantages or disadvantages.[/color][/p]\""
   }

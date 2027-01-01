@@ -179,7 +179,7 @@
     "ID": 293418558,
     "key": "A treatise on the beasts of the world. Coded notes fill the margins in sections on the most interesting - and real - creatures.",
     "original": "A treatise on the beasts of the world. Coded notes fill the margins in sections on the most interesting - and real - creatures.",
-    "translation": "一篇关于世界上所存在的各种怪兽的论文。书中关于那些最有趣——而且确实存在的生物的段落附近所有的空白都被笔记和注释填满了。",
+    "translation": "一部论述世间各种怪兽的专著。写到那些最有意思、又确实存在的生物时，页边密密麻麻地写满了暗语笔记。",
     "stage": 1,
     "context": "this.m.Description = 'A treatise on the beasts of the world. Coded notes fill the margins in sections on the most interesting - and real - creatures.'"
   },

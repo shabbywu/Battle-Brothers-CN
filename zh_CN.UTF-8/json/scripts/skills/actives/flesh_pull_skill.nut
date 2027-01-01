@@ -11,7 +11,7 @@
     "ID": 629144304,
     "key": "Fleshy tentacles appear and drag in ",
     "original": "Fleshy tentacles appear and drag in ",
-    "translation": "肉质触手出现并拖拽",
+    "translation": "血肉触手冒了出来，一把卷住并拉近了",
     "stage": 1,
     "context": "\"Fleshy tentacles appear and drag in \" + this.Const.UI.getColorizedEntityName(_targetTile.getEntity()) + \"!\""
   }

@@ -35,7 +35,7 @@
     "ID": 293419212,
     "key": "The crepuscular sword bends purples and oranges until it seemingly carries twilight itself in its fuller. Held to the touch, one cannot tell if they are being burned or chilled. Magic or well-crafted, whatever the weapon is it vibrates as though it were f",
     "original": "The crepuscular sword bends purples and oranges until it seemingly carries twilight itself in its fuller. Held to the touch, one cannot tell if they are being burned or chilled. Magic or well-crafted, whatever the weapon is it vibrates as though it were fighting off power immense and you need only swing it to find the steel's true charge.",
-    "translation": "每当黄昏时分，这把剑都会吸引来黄紫色的光芒，直到它将来自黄昏的精华凝聚，自身的光芒到达巅峰为止。当你把它握在手中时，那种冰冷与灼热交织的触感让人难以分辨。且不管它是魔法淬炼的天地精华还是匠心独运的惊世巨作，这把武器总是在嗡鸣振动，抗拒着封印在其中的无穷能量，只消稍稍一挥，便能激发出剑身上的真正力量，释放出强大而纯粹的电流。",
+    "translation": "这把剑上，紫光与橙光交织流转，仿佛剑身的凹槽里盛着暮色。握住它，你分不清手上传来的是灼热还是冰寒。不知是魔法使然，还是匠人技艺高超，剑身一直嗡嗡震颤，仿佛在竭力压制一股巨力。你只消挥上一剑，就知道这钢铁之中蕴藏着多强的电光了。",
     "stage": 1,
     "context": "this.m.Description = \"The crepuscular sword bends purples and oranges until it seemingly carries twilight itself in its fuller. Held to the touch, one cannot tell if they are being burned or chilled. Magic or well-crafted, whatever the weapon is it vibrates as though it were fighting off power immense and you need only swing it to find the steel's true charge.\""
   },

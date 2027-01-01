@@ -11,7 +11,7 @@
     "ID": 293415772,
     "key": "Just don't try and throw them over your shoulder.",
     "original": "Just don't try and throw them over your shoulder.",
-    "translation": "只是不要尝试把它们丢到你的肩膀上。",
+    "translation": "可别想把人从肩头往身后甩。",
     "stage": 1,
     "context": "Text = \"Just don't try and throw them over your shoulder.\""
   },

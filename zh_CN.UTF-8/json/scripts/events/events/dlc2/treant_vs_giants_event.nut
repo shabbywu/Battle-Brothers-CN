@@ -27,7 +27,7 @@
     "ID": 293414065,
     "key": "On second thought, no.",
     "original": "On second thought, no.",
-    "translation": "再想一想，不对。",
+    "translation": "再想想，还是算了。",
     "stage": 1,
     "context": "Text = 'On second thought, no.'"
   },
@@ -35,7 +35,7 @@
     "ID": 293414066,
     "key": "[img]gfx/ui/events/event_107.png[/img]{You draw your sword, but %randombrother% puts his hand on your shoulder.%SPEECH_ON%Really, captain?%SPEECH_OFF%}",
     "original": "[img]gfx/ui/events/event_107.png[/img]{You draw your sword, but %randombrother% puts his hand on your shoulder.%SPEECH_ON%Really, captain?%SPEECH_OFF%}",
-    "translation": "[img]gfx/ui/events/event_107.png[/img]{你抽出了剑，但%randombrother%却把他的手搭在你的肩膀上。%SPEECH_ON%真的需要这样，队长吗？%SPEECH_OFF%}",
+    "translation": "[img]gfx/ui/events/event_107.png[/img]{你抽出了剑，但%randombrother%却把他的手搭在你的肩膀上。%SPEECH_ON%队长，您真打算动手？%SPEECH_OFF%}",
     "stage": 1,
     "context": "Text = '[img]gfx/ui/events/event_107.png[/img]{You draw your sword, but %randombrother% puts his hand on your shoulder.%SPEECH_ON%Really, captain?%SPEECH_OFF%}'"
   },
@@ -67,7 +67,7 @@
     "ID": 293414070,
     "key": "[img]gfx/ui/events/event_107.png[/img]{%randombrother% wrinkles his calf into a hole in the forest floor and curses with frustration.%SPEECH_ON%For farks sake as if my dogs weren't barking enough!%SPEECH_OFF%You turn to tell him to keep it quiet when sudd",
     "original": "[img]gfx/ui/events/event_107.png[/img]{%randombrother% wrinkles his calf into a hole in the forest floor and curses with frustration.%SPEECH_ON%For farks sake as if my dogs weren't barking enough!%SPEECH_OFF%You turn to tell him to keep it quiet when suddenly you see an unhold scrambling up the forested hillside the company just climbed. Whereas you all struggled to ascend, the giant is hurdling upward and scrambling the incline, leaving small landslides in its wake. Before you can call it out, an enormous tree swerves down from a crowd of its still brethren and clotheslines the giant. A ball of spit zips through the forest breaking branches and brush and the giant slams its back to the forest floor and even at this distance it rumbles the ground beneath your feet. You see more unhold giants coming and more schrats unweaving themselves from the camouflage of the forest to do battle with them. It's a schrat against unhold no holds barked brawl!}",
-    "translation": "[img]gfx/ui/events/event_107.png[/img]{%randombrother%在森林地面上一个坑中扭曲着小腿，愤怒地诅咒着。%SPEECH_ON%我该死的，就好像我的狗不够吵闹一样！%SPEECH_OFF%你转过身去告诉他安静点，突然你看到一个不死族乱爬上了战团刚刚攀登的小山坡。而你们都奋力攀爬，这个巨人却向上跳跃和抓住倾斜的斜坡，在其身后留下小的山崩。你还没来得及大声喊出来，一颗巨大的树从仍未移动的树冠群中掉下来，把巨人绞断了。一颗口水球呼啸着穿过森林，打破着树枝和灌木，巨人砸到了森林地面上，即使在这个距离下，也能感觉到地面在颤抖。你看到更多的不死族巨人出现了，更多的树魔鬼（schrats）脱离了森林中的伪装，准备与他们战斗。这是一场树魔鬼对抗不死族的大乱斗！}",
+    "translation": "[img]gfx/ui/events/event_107.png[/img]{%randombrother%一脚踩进林间的坑里，扭了小腿，愤怒地诅咒着。%SPEECH_ON%他娘的，嫌老子的脚还不够疼是吧！%SPEECH_OFF%你转过身去告诉他安静点，突然你看到一头巨魔正沿着战团刚刚爬过的林坡往上蹿。你们费尽力气才爬上来的陡坡，它几下就蹿了上来，身后土石纷纷滑落。你还没来得及大声喊出来，一棵巨树突然从静立的树群中探身横扫，正中巨魔的脖子。一团口水呼啸着穿过森林，砸断了树枝和灌木，巨魔仰面砸在林地上，即使在这个距离下，也能感觉到地面在颤抖。你看到更多的巨魔赶来，更多的树人卸下伪装，从林中现身迎战。这下树人和巨魔可要放开手脚，打他个树皮横飞了！}",
     "stage": 1,
     "context": "Text = \"[img]gfx/ui/events/event_107.png[/img]{%randombrother% wrinkles his calf into a hole in the forest floor and curses with frustration.%SPEECH_ON%For farks sake as if my dogs weren't barking enough!%SPEECH_OFF%You turn to tell him to keep it quiet when suddenly you see an unhold scrambling up the forested hillside the company just climbed. Whereas you all struggled to ascend, the giant is hurdling upward and scrambling the incline, leaving small landslides in its wake. Before you can call it out, an enormous tree swerves down from a crowd of its still brethren and clotheslines the giant. A ball of spit zips through the forest breaking branches and brush and the giant slams its back to the forest floor and even at this distance it rumbles the ground beneath your feet. You see more unhold giants coming and more schrats unweaving themselves from the camouflage of the forest to do battle with them. It's a schrat against unhold no holds barked brawl!}\""
   }

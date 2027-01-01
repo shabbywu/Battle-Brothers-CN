@@ -35,7 +35,7 @@
     "ID": 293419611,
     "key": "Increases the amount of medical supplies and tools you can carry by 50 each",
     "original": "Increases the amount of medical supplies and tools you can carry by 50 each",
-    "translation": "增加各50的医疗用品和工具补给携带量",
+    "translation": "“医疗用品”与“工具和补给”的携带上限各提高50单位",
     "stage": 1,
     "context": "'Increases the amount of medical supplies and tools you can carry by 50 each'"
   },

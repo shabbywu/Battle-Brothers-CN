@@ -3,7 +3,7 @@
     "ID": 293421582,
     "key": "This character's armor has been sprayed with a Lindwurm's acidic blood, which is now slowly eating away at it for another [color=",
     "original": "This character's armor has been sprayed with a Lindwurm's acidic blood, which is now slowly eating away at it for another [color=",
-    "translation": "这个角色的盔甲被喷溅了林德蠕龙的酸液，现在酸液正在慢慢地腐蚀盔甲。剩余 [color=",
+    "translation": "该角色的盔甲溅上了林德蠕龙的酸血，正逐渐遭受腐蚀。效果还将持续 [color=",
     "stage": 1,
     "context": "return \"This character's armor has been sprayed with a Lindwurm's acidic blood, which is now slowly eating away at it for another [color=\" + this.Const.UI.Color.NegativeValue + ']' + this.m.TurnsLeft + '[/color] turn(s).';"
   },

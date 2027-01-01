@@ -11,7 +11,7 @@
     "ID": 293419774,
     "key": "You found %name% being thrown out of a pub and at first glance was little more than a drunken miscreant. But you watched as he fought off three would-be muggers. They managed to take his boots in the end, sure, but they couldn't truly defeat his spirit. I",
     "original": "You found %name% being thrown out of a pub and at first glance was little more than a drunken miscreant. But you watched as he fought off three would-be muggers. They managed to take his boots in the end, sure, but they couldn't truly defeat his spirit. Impressed, you took him on as a caravan hand.",
-    "translation": "你发现 %name% 被扔出了一家酒吧，乍一看只不过是个醉酒的恶棍。 但你看到他击退了三个抢劫未遂者。 他们最终成功地夺走了他的靴子，当然，但他们无法真正打败他的精神。 印象深刻的是，你带走他成为了商队队员。",
+    "translation": "你撞见%name%被人扔出酒馆，乍看就是个喝醉的混账。可接着你亲眼见他以一敌三，打退了几个想抢劫他的家伙。没错，那些人最后还是抢走了他的靴子，可没能挫掉他的锐气。你很欣赏他，就雇他当了商队帮工。",
     "stage": 1,
     "context": "bros[1].getBackground().m.RawDescription = \"You found %name% being thrown out of a pub and at first glance was little more than a drunken miscreant. But you watched as he fought off three would-be muggers. They managed to take his boots in the end, sure, but they couldn't truly defeat his spirit. Impressed, you took him on as a caravan hand.\""
   },
@@ -19,7 +19,7 @@
     "ID": 293419775,
     "key": "Encountered another caravan slaughtered by greenskins",
     "original": "Encountered another caravan slaughtered by greenskins",
-    "translation": "遇到了另一个被绿皮屠杀的商队",
+    "translation": "遇见另一支惨遭绿皮屠戮的商队",
     "stage": 1,
     "context": "bro.worsenMood(0.5, 'Encountered another caravan slaughtered by greenskins')"
   },

@@ -11,7 +11,7 @@
     "ID": 293418483,
     "key": "Makes a character's blood burn with acid, damaging attackers in melee range whenever they deal hitpoint damage",
     "original": "Makes a character's blood burn with acid, damaging attackers in melee range whenever they deal hitpoint damage",
-    "translation": "使用者的血液将变为滚烫的酸液，并在承受生命值伤害时对近战范围内的攻击者施加“酸液腐蚀”状态",
+    "translation": "使用者的血液将变为滚烫的酸液，每当使用者受到生命值伤害时，就会对近战范围内的攻击者造成伤害",
     "stage": 1,
     "context": "text = \"Makes a character's blood burn with acid, damaging attackers in melee range whenever they deal hitpoint damage\""
   },
@@ -19,7 +19,7 @@
     "ID": 293418484,
     "key": "Feel your blood boil! Or, more to the point, don't! With this tincture, the burning blood of a lindwurm will flow through decidedly human veins, with the lucky subject none the wiser. Until they start bleeding, of course.",
     "original": "Feel your blood boil! Or, more to the point, don't! With this tincture, the burning blood of a lindwurm will flow through decidedly human veins, with the lucky subject none the wiser. Until they start bleeding, of course.",
-    "translation": "让你的血液沸腾起来吧！或者，更准确的形容是……算了不重要！有了这种药剂，林德蠕龙那滚烫的鲜血将流过人类的血管，幸运的受试者对此却毫不知情。当然，直到他们开始流血为止。",
+    "translation": "感受热血沸腾吧！说得更准确些，你其实什么也感觉不到！有了这种药剂，林德蠕龙那滚烫的鲜血将流过人类的血管，幸运的受试者对此却毫不知情。当然，直到他们开始流血为止。",
     "stage": 1,
     "context": "this.m.Description = \"Feel your blood boil! Or, more to the point, don't! With this tincture, the burning blood of a lindwurm will flow through decidedly human veins, with the lucky subject none the wiser. Until they start bleeding, of course.\""
   },

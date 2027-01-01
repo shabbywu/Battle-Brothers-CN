@@ -27,7 +27,7 @@
     "ID": 293418500,
     "key": "Of the many weapons at a man's disposal, the most deadly is surely his mind, and in no figure is this more apparent than the dreaded necromancer. With this mixture, that frightful intellect can descend to the grasp of even the common man!",
     "original": "Of the many weapons at a man's disposal, the most deadly is surely his mind, and in no figure is this more apparent than the dreaded necromancer. With this mixture, that frightful intellect can descend to the grasp of even the common man!",
-    "translation": "在一个人可以使用的众多武器中，最致命的无疑是他的头脑，而任何人在这一点上都比不过可怕的亡灵巫师。但有了这种药剂，这种可怕的智力甚至可以落到普通人的手里！",
+    "translation": "在一个人可以使用的众多武器中，最致命的无疑是他的头脑，可怕的死灵法师最能说明这一点。但有了这种药剂，就连普通人也能拥有如此惊人的才智！",
     "stage": 1,
     "context": "this.m.Description = \"Of the many weapons at a man's disposal, the most deadly is surely his mind, and in no figure is this more apparent than the dreaded necromancer. With this mixture, that frightful intellect can descend to the grasp of even the common man!\""
   },

@@ -3,7 +3,7 @@
     "ID": 293419619,
     "key": "Have a heart",
     "original": "Have a heart",
-    "translation": "有一颗心",
+    "translation": "心存怜悯",
     "stage": 1,
     "context": "Text = 'Have a heart'"
   },
@@ -27,7 +27,7 @@
     "ID": 293419622,
     "key": "Whether the son of one of your men or an urchin you took pity on, the Scavenger pulls his weight by collecting bits and pieces from every battlefield.",
     "original": "Whether the son of one of your men or an urchin you took pity on, the Scavenger pulls his weight by collecting bits and pieces from every battlefield.",
-    "translation": "无论是你某个伙计的儿子，还是你拽进来的野孩子，拾荒者通过从战场上收集零零碎碎拥有了一席之地。",
+    "translation": "这孩子也许是某个弟兄的儿子，也许是你一时心软收留的流浪儿。每次打完仗，拾荒者都靠捡回来的零碎东西为战团出一份力。",
     "stage": 1,
     "context": "this.m.Description = 'Whether the son of one of your men or an urchin you took pity on, the Scavenger pulls his weight by collecting bits and pieces from every battlefield.'"
   },

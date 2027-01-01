@@ -3,7 +3,7 @@
     "ID": 293418729,
     "key": "Giant Skull and Bones",
     "original": "Giant Skull and Bones",
-    "translation": "巨型颅骨",
+    "translation": "巨型颅骨与骸骨",
     "stage": 1,
     "context": "this.m.Name = 'Giant Skull and Bones'"
   },

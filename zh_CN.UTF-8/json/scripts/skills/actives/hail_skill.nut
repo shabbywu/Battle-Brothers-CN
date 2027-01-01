@@ -3,7 +3,7 @@
     "ID": 293420048,
     "key": "Aim for an opponent's head. Each striking head can hit or miss on its own for one third of the weapon's damage, and will strike over or around shield cover.",
     "original": "Aim for an opponent's head. Each striking head can hit or miss on its own for one third of the weapon's damage, and will strike over or around shield cover.",
-    "translation": "瞄准对手的头。三个头的每一个都可以单独命中并造成武器伤害的三分之一，并能绕过盾牌的掩护。",
+    "translation": "瞄准对手的头部。三颗锤头分别判定是否命中，每颗命中时造成武器伤害的三分之一，并能越过或绕开盾牌的掩护。",
     "stage": 1,
     "context": "this.m.Description = \"Aim for an opponent's head. Each striking head can hit or miss on its own for one third of the weapon's damage, and will strike over or around shield cover.\""
   },
@@ -19,7 +19,7 @@
     "ID": 293420050,
     "key": "]100%[/color] chance to hit the head",
     "original": "]100%[/color] chance to hit the head",
-    "translation": "]100%[/color] 几率命中头部'",
+    "translation": "]100%[/color] 几率命中头部",
     "stage": 1,
     "context": "text = 'Has a [color=' + this.Const.UI.Color.PositiveValue + ']100%[/color] chance to hit the head'"
   },

@@ -19,7 +19,7 @@
     "ID": 293422068,
     "key": "A sharp cut split the hand right down the middle. Until healed, it can barely be used anymore.",
     "original": "A sharp cut split the hand right down the middle. Until healed, it can barely be used anymore.",
-    "translation": "一记锋利的斩击将手从中间劈开。愈合之前不能再使用了。",
+    "translation": "一记锋利的斩击将手从中间劈开。伤口愈合前，这只手几乎派不上用场。",
     "stage": 1,
     "context": "this.m.Description = 'A sharp cut split the hand right down the middle. Until healed, it can barely be used anymore.'"
   },

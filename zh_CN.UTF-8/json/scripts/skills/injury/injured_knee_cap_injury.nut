@@ -11,7 +11,7 @@
     "ID": 293421990,
     "key": "The sensitive knee cap has been injured, resulting in pain with every movement and severely limiting the mobility of this character.",
     "original": "The sensitive knee cap has been injured, resulting in pain with every movement and severely limiting the mobility of this character.",
-    "translation": "敏感的膝盖受伤了，使得每次行动都十分痛苦，极大的限制了这个角色的活动能力。",
+    "translation": "膝盖骨十分敏感，受伤后每动一下都疼，大大限制了该角色的行动能力。",
     "stage": 1,
     "context": "this.m.Description = 'The sensitive knee cap has been injured, resulting in pain with every movement and severely limiting the mobility of this character.'"
   },

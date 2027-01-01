@@ -27,7 +27,7 @@
     "ID": 293422087,
     "key": "A hard hit to the head shook some things up and didn't exactly benefit this character's cognitive skills. On the bright side, he may now be just too stupid to realize when it's time to run.",
     "original": "A hard hit to the head shook some things up and didn't exactly benefit this character's cognitive skills. On the bright side, he may now be just too stupid to realize when it's time to run.",
-    "translation": "这个角色头部受到过的重击把里面的东西震到了，确切的说是震坏了，降低了他的认知能力。从好的方面来说，他可能蠢到想不起来逃跑了。",
+    "translation": "头上挨的那记重击把脑袋里的东西震得够呛，反正没让该角色变得更聪明。好处是，他如今也许已经蠢到不知道什么时候该逃命了。",
     "stage": 1,
     "context": "this.m.Description = \"A hard hit to the head shook some things up and didn't exactly benefit this character's cognitive skills. On the bright side, he may now be just too stupid to realize when it's time to run.\""
   },

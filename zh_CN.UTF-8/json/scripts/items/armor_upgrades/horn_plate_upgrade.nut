@@ -3,7 +3,7 @@
     "ID": 293417914,
     "key": "Reduces any melee damage to the body by [color=",
     "original": "Reduces any melee damage to the body by [color=",
-    "translation": "减少对身体的任何近战伤害 [color=",
+    "translation": "躯干受到的近战伤害 [color=",
     "stage": 1,
     "context": "text = 'Reduces any melee damage to the body by [color=' + this.Const.UI.Color.NegativeValue + ']-10%[/color]'"
   },

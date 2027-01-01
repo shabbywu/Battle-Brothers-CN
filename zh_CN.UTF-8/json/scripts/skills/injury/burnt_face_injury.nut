@@ -3,7 +3,7 @@
     "ID": 293421877,
     "key": "Burned patches over the face and eyes make it harder to see and focus on a target.",
     "original": "Burned patches over the face and eyes make it harder to see and focus on a target.",
-    "translation": "脸部和眼睛上的烧伤结痂导致难以看到和聚焦目标。",
+    "translation": "脸部和眼部多处烧伤，让人难以看清目标、集中注意力。",
     "stage": 1,
     "context": "this.m.Description = 'Burned patches over the face and eyes make it harder to see and focus on a target.'"
   },

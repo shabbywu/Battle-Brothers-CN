@@ -3,7 +3,7 @@
     "ID": 293417933,
     "key": "Studded leather shoulderguards can help in making even light armors a little bit more resilient.",
     "original": "Studded leather shoulderguards can help in making even light armors a little bit more resilient.",
-    "translation": "一对镶钉皮护肩能让轻甲在内的盔甲更容易从形变中恢复。",
+    "translation": "镶钉皮护肩能让盔甲更耐用，哪怕是轻甲也能受益。",
     "stage": 1,
     "context": "this.m.Description = 'Studded leather shoulderguards can help in making even light armors a little bit more resilient.'"
   },

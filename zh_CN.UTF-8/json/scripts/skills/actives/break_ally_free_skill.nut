@@ -27,7 +27,7 @@
     "ID": 293419835,
     "key": "%[/color] chance to succeed, based on Melee Skill, or higher if there's been attempts to free the ally before.",
     "original": "%[/color] chance to succeed, based on Melee Skill, or higher if there's been attempts to free the ally before.",
-    "translation": "%[/color] 。如果已经尝试过解救盟友则会更高。",
+    "translation": "%[/color]。若此前已尝试解救该盟友，成功率还会更高。",
     "stage": 1,
     "context": "text = 'Has a [color=' + this.Const.UI.Color.PositiveValue + ']' + chance + \"%[/color] chance to succeed, based on Melee Skill, or higher if there's been attempts to free the ally before.\""
   }

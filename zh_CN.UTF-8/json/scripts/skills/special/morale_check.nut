@@ -51,7 +51,7 @@
     "ID": 293422272,
     "key": "Uh oh. This character is wavering and unsure if the battle will turn out to his advantage.",
     "original": "Uh oh. This character is wavering and unsure if the battle will turn out to his advantage.",
-    "translation": "呃，哦。这个角色摇摆不定，不确定是否能赢。",
+    "translation": "呃，糟了。该角色的士气开始动摇，拿不准这场仗能不能打赢。",
     "stage": 1,
     "context": "text = 'Uh oh. This character is wavering and unsure if the battle will turn out to his advantage.'"
   },

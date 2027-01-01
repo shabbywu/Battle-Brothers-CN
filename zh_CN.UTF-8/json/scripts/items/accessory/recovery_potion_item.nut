@@ -3,7 +3,7 @@
     "ID": 293417490,
     "key": "A fatigued fighter is a dead fighter. This concoction of adrenaline and plant-based stimulants can be used to go the extra mile. Lasts for the next battle.",
     "original": "A fatigued fighter is a dead fighter. This concoction of adrenaline and plant-based stimulants can be used to go the extra mile. Lasts for the next battle.",
-    "translation": "疲劳的战士跟死了没什么区别。这种肾上腺素和植物性兴奋剂的混合物可以让你走得更远。效果持续到下一场战斗。",
+    "translation": "疲劳的战士跟死了没什么区别。这种肾上腺素和植物性兴奋剂的混合物能让你在精疲力竭时再撑上一阵。效果持续整个下一场战斗。",
     "stage": 1,
     "context": "this.m.Description = 'A fatigued fighter is a dead fighter. This concoction of adrenaline and plant-based stimulants can be used to go the extra mile. Lasts for the next battle.'"
   },

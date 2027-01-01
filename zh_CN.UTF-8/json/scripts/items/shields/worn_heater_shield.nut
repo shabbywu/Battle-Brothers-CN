@@ -11,7 +11,7 @@
     "ID": 293418832,
     "key": "A rotten triangular wooden shield covered with leather, canvas and moss.",
     "original": "A rotten triangular wooden shield covered with leather, canvas and moss.",
-    "translation": "一面蒙着皮革、帆布的苔藓的朽坏三角形木制盾牌。",
+    "translation": "一面腐朽的三角形木盾，外面蒙着皮革和帆布，长满了苔藓。",
     "stage": 1,
     "context": "this.m.Description = 'A rotten triangular wooden shield covered with leather, canvas and moss.'"
   }
