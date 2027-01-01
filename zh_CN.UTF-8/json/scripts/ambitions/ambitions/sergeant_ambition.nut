@@ -59,8 +59,8 @@
     "ID": 293403547,
     "key": "Have at least one man with the 'Rally the Troops' perk. You'll also need space enough in your inventory for a new item.",
     "original": "Have at least one man with the 'Rally the Troops' perk. You'll also need space enough in your inventory for a new item.",
-    "translation": "至少为一人点出“集结部队”特技。你还需要在仓库中留出存放一件新物品的空间。 ",
-    "stage": 1,
+    "translation": "至少为一人点出“集结部队”特技。你还需要在仓库中留出存放一件新物品的空间。",
+    "stage": 5,
     "context": "this.m.TooltipText = \"Have at least one man with the 'Rally the Troops' perk. You'll also need space enough in your inventory for a new item.\""
   },
   {

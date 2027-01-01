@@ -11,8 +11,8 @@
     "ID": 293415137,
     "key": "Had his clubfoot cured",
     "original": "Had his clubfoot cured",
-    "translation": "他的畸形脚被治愈了。",
-    "stage": 1,
+    "translation": "他的畸形足被治愈了。",
+    "stage": 5,
     "context": "_event.m.Clubfooted.improveMood(1.0, 'Had his clubfoot cured')"
   },
   {

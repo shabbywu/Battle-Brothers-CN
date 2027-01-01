@@ -267,8 +267,8 @@
     "ID": 293411443,
     "key": "A medium sized village covered in snow throughout most of the year.",
     "original": "A medium sized village covered in snow throughout most of the year.",
-    "translation": "全年大部分时间被雪覆盖的中型村庄.",
-    "stage": 1,
+    "translation": "全年大部分时间被雪覆盖的中型村庄。",
+    "stage": 5,
     "context": "this.m.Description = 'A medium sized village covered in snow throughout most of the year.'"
   },
   {

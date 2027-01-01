@@ -19,8 +19,8 @@
     "ID": 293416750,
     "key": "For gold, glory, and Young Anselm!",
     "original": "For gold, glory, and Young Anselm!",
-    "translation": "为了财富、荣誉、和小安瑟姆！",
-    "stage": 1,
+    "translation": "为了财富、荣誉和小安瑟姆！",
+    "stage": 5,
     "context": "Text = 'For gold, glory, and Young Anselm!'"
   }
 ]

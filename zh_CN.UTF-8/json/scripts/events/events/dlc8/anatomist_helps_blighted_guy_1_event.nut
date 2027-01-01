@@ -27,8 +27,8 @@
     "ID": 293415029,
     "key": "Good luck to you as well.",
     "original": "Good luck to you as well.",
-    "translation": "祝你好运。",
-    "stage": 1,
+    "translation": "也祝你好运。",
+    "stage": 5,
     "context": "Text = 'Good luck to you as well.'"
   },
   {

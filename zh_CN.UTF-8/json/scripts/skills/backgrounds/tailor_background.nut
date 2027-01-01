@@ -59,8 +59,8 @@
     "ID": 293421340,
     "key": "What was a tailor doing in a mercenary company? A good question, but %name% certainly answered it well by killing so many enemies they could've made an epic tapestry out of story. After a few good years in the company, he eventually left to start up a bus",
     "original": "What was a tailor doing in a mercenary company? A good question, but %name% certainly answered it well by killing so many enemies they could've made an epic tapestry out of story. After a few good years in the company, he eventually left to start up a business creating clothes for nobility. His name is world-renowned, well, the known-world-renowned, and he gets so much business he's making a very different killing these days.",
-    "translation": "一名裁缝身在佣兵战团能做什么？问得好，但%name%杀够了一条史诗挂毯都织不尽的敌人，很好地回答了这个问题。在战团度过了几年好时光后，他最终离开，创业为贵族制作服装。他世界闻名，至少是在已知的世界上闻名，他现在的生意很好，赚了一大笔钱。",
-    "stage": 1,
+    "translation": "一名裁缝身在佣兵战团能做什么？问得好，%name%很好地回答了这个问题。他杀敌无数，战绩足够织成一幅史诗般的挂毯。在战团度过了几年好时光后，他最终离开，创业为贵族制作服装。他世界闻名，至少是在已知的世界上闻名，他现在的生意很好，赚了一大笔钱。",
+    "stage": 5,
     "context": "this.m.GoodEnding = \"What was a tailor doing in a mercenary company? A good question, but %name% certainly answered it well by killing so many enemies they could've made an epic tapestry out of story. After a few good years in the company, he eventually left to start up a business creating clothes for nobility. His name is world-renowned, well, the known-world-renowned, and he gets so much business he's making a very different killing these days.\""
   },
   {

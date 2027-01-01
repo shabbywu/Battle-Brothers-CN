@@ -19,8 +19,8 @@
     "ID": 293421695,
     "key": "[/color] more turn(s), and unable to act.",
     "original": "[/color] more turn(s), and unable to act.",
-    "translation": "[/color] 回合, 期间无法行动。",
-    "stage": 1,
+    "translation": "[/color] 回合，期间无法行动。",
+    "stage": 5,
     "context": "return \"This character's flesh is reforming and they are temporarily incapacitated for [color=\" + this.Const.UI.Color.NegativeValue + ']' + this.m.TurnsLeft + '[/color] more turn(s), and unable to act.';"
   }
 ]

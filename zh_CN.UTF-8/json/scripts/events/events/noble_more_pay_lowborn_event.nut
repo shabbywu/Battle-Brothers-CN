@@ -11,8 +11,8 @@
     "ID": 293416424,
     "key": "I will see to it you are paid no less than him.",
     "original": "I will see to it you are paid no less than him.",
-    "translation": "我保证你的工资不低于他。",
-    "stage": 1,
+    "translation": "我保证你的工资不低于他的。",
+    "stage": 5,
     "context": "Text = 'I will see to it you are paid no less than him.'"
   },
   {
@@ -35,16 +35,16 @@
     "ID": 293416427,
     "key": "[img]gfx/ui/events/event_64.png[/img]You don't necessarily agree with him, but at the same time you can see that denying this request may cause some heretofore unseen problems. With a few dashes of your quill pen across the roster scroll, you assign %nobl",
     "original": "[img]gfx/ui/events/event_64.png[/img]You don't necessarily agree with him, but at the same time you can see that denying this request may cause some heretofore unseen problems. With a few dashes of your quill pen across the roster scroll, you assign %noble% a higher salary and tell him to expect a heavier purse come next payday. The man finally looks at you and bows from the waist.%SPEECH_ON%You've made the good and proper decision.%SPEECH_OFF%He turns on his heels and marches back out with as much gusto as he did coming in.",
-    "translation": "[img]gfx/ui/events/event_64.png[/img]你不一定同意他的看法，但同时你也能看到拒绝这个请求可能会导致一些前所未见的问题。在花名册上划上几笔，你给 %noble% 分配了更高的工资，并告诉他下一个发薪日将会提高他的工资。 那个人终于将眼睛转向你并且向你深深的鞠了一躬。%SPEECH_ON%你做了一个正确的决定。%SPEECH_OFF%他转过身来保持着那副高傲的身姿大步走了出去。",
-    "stage": 1,
+    "translation": "[img]gfx/ui/events/event_64.png[/img]你不一定同意他的看法，但同时你也能看到拒绝这个请求可能会导致一些前所未见的问题。在花名册上划上几笔，你给 %noble% 分配了更高的工资，并告诉他下次发薪时他的钱袋会更沉些。 那个人终于将眼睛转向你并且向你深深地鞠了一躬。%SPEECH_ON%你做了一个正确的决定。%SPEECH_OFF%他转过身来保持着那副高傲的身姿大步走了出去。",
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_64.png[/img]You don't necessarily agree with him, but at the same time you can see that denying this request may cause some heretofore unseen problems. With a few dashes of your quill pen across the roster scroll, you assign %noble% a higher salary and tell him to expect a heavier purse come next payday. The man finally looks at you and bows from the waist.%SPEECH_ON%You've made the good and proper decision.%SPEECH_OFF%He turns on his heels and marches back out with as much gusto as he did coming in.\""
   },
   {
     "ID": 293416428,
     "key": "[img]gfx/ui/events/event_64.png[/img]You tell the man to look at you. He slowly shifts his eyes to yours. Having his attention, you explain how it is around here.%SPEECH_ON%I pay on seniority and veterancy, not who you were before you signed the dotted li",
     "original": "[img]gfx/ui/events/event_64.png[/img]You tell the man to look at you. He slowly shifts his eyes to yours. Having his attention, you explain how it is around here.%SPEECH_ON%I pay on seniority and veterancy, not who you were before you signed the dotted line. You could be a goatfarmer for all I care, if you can swing a sword you'll get paid, and if you can swing it better than the next man then I'll be damned, you'll be getting paid more than the next man! Anything in that you don't understand?%SPEECH_OFF%%noble%'s jowls quiver as he bottles a sudden spurt of rage. He speaks through clenched teeth.%SPEECH_ON%No, sir.%SPEECH_OFF%With a flick of a wrist, you tell him to get out of your sight. He leaves in a hurry, his upright stance falling into a seething slouch.",
-    "translation": "[img]gfx/ui/events/event_64.png[/img]你叫那个人看着你。 他慢慢与你对视。 在他的注视下，你解释了现在的情况。%SPEECH_ON%我按资历和实战经验发薪，而不是你在签署合同之前的身份。 我不在意你之前是个牧羊人还是其他什么的，只要你会挥剑战斗我就给你报酬，要是你剑使得比别人好，我敢保证，你绝对会比别人得到的更多！ 你还有什么不明白的地方？%SPEECH_OFF%%noble% 强压着怒火，脸颊不断抽动。 他咬着牙说。%SPEECH_ON%没有，先生。%SPEECH_OFF%你挥了挥手腕，示意让他离开。 他匆忙地离开了，他原本笔直的站姿瞬间就垮了下来。",
-    "stage": 1,
+    "translation": "[img]gfx/ui/events/event_64.png[/img]你叫那个人看着你。 他慢慢与你对视。 在他的注视下，你解释了现在的情况。%SPEECH_ON%我按资历和实战经验发薪，而不是你在签署合同之前的身份。 我不在意你之前是个牧羊人还是其他什么的，只要你会挥剑战斗，我就给你报酬，要是你剑使得比别人好，我敢保证，你绝对会比别人挣得更多！ 你还有什么不明白的地方？%SPEECH_OFF%%noble% 强压着怒火，脸颊不断抽动。 他咬着牙说。%SPEECH_ON%没有，先生。%SPEECH_OFF%你挥了挥手腕，示意让他离开。 他匆忙地离开了，他原本笔直的站姿瞬间就垮了下来。",
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_64.png[/img]You tell the man to look at you. He slowly shifts his eyes to yours. Having his attention, you explain how it is around here.%SPEECH_ON%I pay on seniority and veterancy, not who you were before you signed the dotted line. You could be a goatfarmer for all I care, if you can swing a sword you'll get paid, and if you can swing it better than the next man then I'll be damned, you'll be getting paid more than the next man! Anything in that you don't understand?%SPEECH_OFF%%noble%'s jowls quiver as he bottles a sudden spurt of rage. He speaks through clenched teeth.%SPEECH_ON%No, sir.%SPEECH_OFF%With a flick of a wrist, you tell him to get out of your sight. He leaves in a hurry, his upright stance falling into a seething slouch.\""
   },
   {

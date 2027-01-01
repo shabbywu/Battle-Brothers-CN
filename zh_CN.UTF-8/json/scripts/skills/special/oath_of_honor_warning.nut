@@ -3,8 +3,8 @@
     "ID": 293422300,
     "key": "Honorable Combat!",
     "original": "Honorable Combat!",
-    "translation": "堂堂正正!",
-    "stage": 1,
+    "translation": "堂堂正正！",
+    "stage": 5,
     "context": "this.m.Name = 'Honorable Combat!'"
   },
   {

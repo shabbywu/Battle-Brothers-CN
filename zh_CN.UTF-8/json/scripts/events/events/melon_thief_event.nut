@@ -27,16 +27,16 @@
     "ID": 293416307,
     "key": "Satisfied his needs with a melon",
     "original": "Satisfied his needs with a melon",
-    "translation": "用甜瓜满足他的需要",
-    "stage": 1,
+    "translation": "用瓜满足了自己的需要",
+    "stage": 5,
     "context": "_event.m.Dude.improveMood(1.0, 'Satisfied his needs with a melon')"
   },
   {
     "ID": 293416308,
     "key": "Almost got tarred and feathered",
     "original": "Almost got tarred and feathered",
-    "translation": "差点被涂上沥青和羽毛",
-    "stage": 1,
+    "translation": "差点被浇上沥青、粘满羽毛",
+    "stage": 5,
     "context": "_event.m.Dude.worsenMood(0.5, 'Almost got tarred and feathered')"
   },
   {
@@ -75,8 +75,8 @@
     "ID": 293416313,
     "key": "[img]gfx/ui/events/event_43.png[/img]You ask the man atop the tree what he has to say, if anything. He shrugs and speaks.%SPEECH_ON%Look, what happens between a man and a melon is their business and their business alone. No harm, no foul.%SPEECH_OFF%The s",
     "original": "[img]gfx/ui/events/event_43.png[/img]You ask the man atop the tree what he has to say, if anything. He shrugs and speaks.%SPEECH_ON%Look, what happens between a man and a melon is their business and their business alone. No harm, no foul.%SPEECH_OFF%The stooge cracks the man with a stick.%SPEECH_ON%Naw, you tell this fella straight, tell 'im what ya did!%SPEECH_OFF%Sighing, the melon man nods.%SPEECH_ON%Well alright then, if that's the end of them negotiations, and things being what they is with me up here and the smell of tar in the air, I'll speak truthfully to the matter at hand. I fucked that melon and I enjoyed myself.%SPEECH_OFF%The crowd hisses and boos as your men laugh amongst themselves.",
-    "translation": "[img]gfx/ui/events/event_43.png[/img]你问那个被绑在树上的男人有什么想要说的，如果有的话。 他耸耸肩说。%SPEECH_ON%一个男人和一个瓜之间发生的事是他们的事情和别人无关。 没有伤害，没有违法。%SPEECH_OFF%那个汉子用棍子狠狠的抽打了那个人。%SPEECH_ON%别胡扯，直接告诉这个家伙，告诉他你干了什么！%SPEECH_OFF%瓜人叹了口气，点了点头。%SPEECH_ON%好吧，既然没得谈了，我又被架在这上头，连沥青味儿都闻着了，那我就实话实说好了。 我上了一个瓜并且真的很舒服。%SPEECH_OFF%人群中发出骂声和嘘声而你的士兵们却在彼此之间开怀大笑。",
-    "stage": 1,
+    "translation": "[img]gfx/ui/events/event_43.png[/img]你问那个被绑在树上的男人有什么想要说的，如果有的话。 他耸耸肩说。%SPEECH_ON%一个男人和一个瓜之间发生的事是他们的事情，和别人无关。 没有伤害，没有违法。%SPEECH_OFF%那个汉子用棍子狠狠地抽打了那个人。%SPEECH_ON%别胡扯，直接告诉这个家伙，告诉他你干了什么！%SPEECH_OFF%瓜人叹了口气，点了点头。%SPEECH_ON%好吧，既然没得谈了，我又被架在这上头，连沥青味儿都闻着了，那我就实话实说好了。 我上了一个瓜并且真的很舒服。%SPEECH_OFF%人群中发出骂声和嘘声，而你的士兵们却在彼此之间开怀大笑。",
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_43.png[/img]You ask the man atop the tree what he has to say, if anything. He shrugs and speaks.%SPEECH_ON%Look, what happens between a man and a melon is their business and their business alone. No harm, no foul.%SPEECH_OFF%The stooge cracks the man with a stick.%SPEECH_ON%Naw, you tell this fella straight, tell 'im what ya did!%SPEECH_OFF%Sighing, the melon man nods.%SPEECH_ON%Well alright then, if that's the end of them negotiations, and things being what they is with me up here and the smell of tar in the air, I'll speak truthfully to the matter at hand. I fucked that melon and I enjoyed myself.%SPEECH_OFF%The crowd hisses and boos as your men laugh amongst themselves.\""
   },
   {
@@ -147,8 +147,8 @@
     "ID": 293416322,
     "key": "[img]gfx/ui/events/event_43.png[/img]You eye a large group of screaming villagers. They're drunkenly carrying a felled tree like a throng of ants would a beetle. There's a blindfolded and shackled man astride the wood. As the crowd draws near, the pungenc",
     "original": "[img]gfx/ui/events/event_43.png[/img]You eye a large group of screaming villagers. They're drunkenly carrying a felled tree like a throng of ants would a beetle. There's a blindfolded and shackled man astride the wood. As the crowd draws near, the pungency of alcohol emanates from the mob like miasma from a particularly angry swamp.\n\n %otherbro% asks the riffraff where they're off to. A bearded stooge swerves forward, braking on a heel and toe tip at the same time like an unpracticed puppet.%SPEECH_ON%Oy! We off to tar and feather this, this, uh...%SPEECH_OFF%Someone yells out 'fruit philanderer!' from the crowd. The stooge snaps his fingers.%SPEECH_ON%Right! This melon mugger is getting what's, er, coming... to him.%SPEECH_OFF%",
-    "translation": "[img]gfx/ui/events/event_43.png[/img]你看见了一群闹哄哄的村民从前方走来。 他们一群人抬着棵倒下的树木就像一群蚂蚁抬着和它们身形相差巨大的甲虫。 一个蒙着眼、戴着镣铐的男人跨坐在树干上。 当人群慢慢靠近，浓烈的酒味从那些村民身上传来，那感觉就和直面从不断翻滚的沼泽冲出来的臭气一般。\n\n %otherbro% 询问这乱哄哄的人群他们要去哪里。 一个蓄着胡须的汉子突然转向你们，脚跟和脚尖同时行动就像一个不协调的木偶。%SPEECH_ON%哦！我们要去给他浇沥青、粘羽毛，就是这个，这个，呃…%SPEECH_OFF%那闹哄哄的人群里面有人大喊着“偷水果的色鬼！”。 那大汉打了个响指。%SPEECH_ON%没错！这个偷瓜贼就要受到，呃……应有的惩罚了。%SPEECH_OFF%",
-    "stage": 1,
+    "translation": "[img]gfx/ui/events/event_43.png[/img]你看见了一群闹哄哄的村民从前方走来。 他们醉醺醺地抬着一棵砍倒的树，就像一群蚂蚁抬着和它们身形相差巨大的甲虫。 一个蒙着眼、戴着镣铐的男人跨坐在树干上。 当人群慢慢靠近，浓烈的酒味从那些村民身上传来，那感觉就和直面从不断翻滚的沼泽冲出来的臭气一般。\n\n %otherbro% 询问这乱哄哄的人群他们要去哪里。 一个蓄着胡须的汉子突然转向你们，脚跟和脚尖同时着地，猛地刹住脚步，就像一个不协调的木偶。%SPEECH_ON%哦！我们要去给他浇沥青、粘羽毛，就是这个，这个，呃…%SPEECH_OFF%那闹哄哄的人群里面有人大喊着“偷水果的色鬼！”。 那大汉打了个响指。%SPEECH_ON%没错！这个偷瓜贼就要受到，呃……应有的惩罚了。%SPEECH_OFF%",
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_43.png[/img]You eye a large group of screaming villagers. They're drunkenly carrying a felled tree like a throng of ants would a beetle. There's a blindfolded and shackled man astride the wood. As the crowd draws near, the pungency of alcohol emanates from the mob like miasma from a particularly angry swamp.\n\n %otherbro% asks the riffraff where they're off to. A bearded stooge swerves forward, braking on a heel and toe tip at the same time like an unpracticed puppet.%SPEECH_ON%Oy! We off to tar and feather this, this, uh...%SPEECH_OFF%Someone yells out 'fruit philanderer!' from the crowd. The stooge snaps his fingers.%SPEECH_ON%Right! This melon mugger is getting what's, er, coming... to him.%SPEECH_OFF%\""
   },
   {

@@ -43,8 +43,8 @@
     "ID": 293415677,
     "key": "Oathtakers!",
     "original": "Oathtakers!",
-    "translation": "执誓者!",
-    "stage": 1,
+    "translation": "执誓者！",
+    "stage": 5,
     "context": "Text = 'Oathtakers!'"
   },
   {
@@ -83,8 +83,8 @@
     "ID": 293415682,
     "key": "[img]gfx/ui/events/event_97.png[/img]{You order the %companyname% to assault the fort. Unable to climb the tree under threat of rocks and slingshots, you have the men build ladders and throw up ropes of their own. The kids scream and throw down sticks and",
     "original": "[img]gfx/ui/events/event_97.png[/img]{You order the %companyname% to assault the fort. Unable to climb the tree under threat of rocks and slingshots, you have the men build ladders and throw up ropes of their own. The kids scream and throw down sticks and stones, dishing out an unignorable amount of pain, but not nearly as much as the words they call you, awful things like birdwatchers and pig dicks, the mean little bastards. A few manage to cut the ropes as the men are climbing up, leading to even more injuries. But eventually the sellswords roost the kids out, throwing the children out of the tree with great fervor. No surprise to you, your intuition was entirely correct: the kids had stowed away a few armaments and were stockpiling them in the tree fort. You take the goods and have the fort and the tree it rests on burned.}",
-    "translation": "[img]gfx/ui/events/event_97.png[/img]{你命令%companyname%攻打这座堡垒，无法在被岩石和弹弓威胁下爬上树干，你让士兵们搭起梯子、把自己的绳索抛上去。孩子们尖叫着，抛下棍棒和石头，给士兵们造成了不少疼痛，但他们骂你的话更伤人，比如说你是个观鸟者或者猪鸡巴之类的。这些小鬼很毒，其中几个人还切断了士兵们攀爬时的绳索，导致更多的受伤。但最终雇佣军把孩子们赶了出来，兴冲冲地把他们从树上扔了下去。果然，你的直觉没错，孩子们在树屋里藏了几件武器。你把这些武器拿走了，下令把树屋连同底下那棵树一起烧了。}",
-    "stage": 1,
+    "translation": "[img]gfx/ui/events/event_97.png[/img]{你命令%companyname%攻打这座堡垒。石头和弹弓让人没法爬上树干，你便让士兵们搭起梯子、把自己的绳索抛上去。孩子们尖叫着，抛下棍棒和石头，给士兵们造成了不少疼痛，但他们骂你的话更伤人，比如说你是个观鸟者或者猪鸡巴之类的。这些小鬼很毒，其中几个人还切断了士兵们攀爬时的绳索，导致更多人受伤。但最终雇佣军把孩子们赶了出来，兴冲冲地把他们从树上扔了下去。果然，你的直觉没错，孩子们在树屋里藏了几件武器。你把这些武器拿走了，下令把树屋连同底下那棵树一起烧了。}",
+    "stage": 5,
     "context": "Text = '[img]gfx/ui/events/event_97.png[/img]{You order the %companyname% to assault the fort. Unable to climb the tree under threat of rocks and slingshots, you have the men build ladders and throw up ropes of their own. The kids scream and throw down sticks and stones, dishing out an unignorable amount of pain, but not nearly as much as the words they call you, awful things like birdwatchers and pig dicks, the mean little bastards. A few manage to cut the ropes as the men are climbing up, leading to even more injuries. But eventually the sellswords roost the kids out, throwing the children out of the tree with great fervor. No surprise to you, your intuition was entirely correct: the kids had stowed away a few armaments and were stockpiling them in the tree fort. You take the goods and have the fort and the tree it rests on burned.}'"
   },
   {
@@ -107,8 +107,8 @@
     "ID": 293415685,
     "key": "Let's get back on the road.",
     "original": "Let's get back on the road.",
-    "translation": "让我们回到路上.",
-    "stage": 1,
+    "translation": "让我们回到路上。",
+    "stage": 5,
     "context": "Text = \"Let's get back on the road.\""
   }
 ]

@@ -51,8 +51,8 @@
     "ID": 293419842,
     "key": "%[/color] chance to succeed, based on Melee Skill. Each failed attempt will increase the chance to succeed for subsequent attempts.",
     "original": "%[/color] chance to succeed, based on Melee Skill. Each failed attempt will increase the chance to succeed for subsequent attempts.",
-    "translation": "%[/color] 。每次失败尝试都将提高后续成功率。",
-    "stage": 1,
+    "translation": "%[/color]。每次失败尝试都将提高后续成功率。",
+    "stage": 5,
     "context": "text = 'Has a [color=' + this.Const.UI.Color.PositiveValue + ']' + chance + '%[/color] chance to succeed, based on Melee Skill. Each failed attempt will increase the chance to succeed for subsequent attempts.'"
   }
 ]

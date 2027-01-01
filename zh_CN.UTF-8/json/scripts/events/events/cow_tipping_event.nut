@@ -11,8 +11,8 @@
     "ID": 293412947,
     "key": "Leave that cow alone.",
     "original": "Leave that cow alone.",
-    "translation": "不要打那头母牛。",
-    "stage": 1,
+    "translation": "别去招惹那头母牛。",
+    "stage": 5,
     "context": "Text = 'Leave that cow alone.'"
   },
   {

@@ -67,8 +67,8 @@
     "ID": 293403314,
     "key": "Gather the amount of 2,000 crowns or more, so that you can afford to have a battle standard made for the company. You can make money by completing contracts, looting camps and ruins, or trading. You'll also need space enough in your inventory for a new it",
     "original": "Gather the amount of 2,000 crowns or more, so that you can afford to have a battle standard made for the company. You can make money by completing contracts, looting camps and ruins, or trading. You'll also need space enough in your inventory for a new item.",
-    "translation": "收集2000以上的克朗，以便请人为战团打造战旗。你可以通过完成合同、掠夺废墟或营地、进行贸易等方式赚钱。当然，你还需要在仓库中留出足够存放一件新物品的空间。",
-    "stage": 1,
+    "translation": "收集2000克朗或更多，以便请人为战团打造战旗。你可以通过完成合同、掠夺废墟或营地、进行贸易等方式赚钱。当然，你还需要在仓库中留出足够存放一件新物品的空间。",
+    "stage": 5,
     "context": "this.m.TooltipText = \"Gather the amount of 2,000 crowns or more, so that you can afford to have a battle standard made for the company. You can make money by completing contracts, looting camps and ruins, or trading. You'll also need space enough in your inventory for a new item.\""
   }
 ]

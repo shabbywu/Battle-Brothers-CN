@@ -83,8 +83,8 @@
     "ID": 293413468,
     "key": "[img]gfx/ui/events/event_03.png[/img] The way things are going, you've hardly a man to spare. Just as fists are about to start flying, you step in between the two men and put an end to it. You tell %oldgods% he is better than this, and you tell %cultist% ",
     "original": "[img]gfx/ui/events/event_03.png[/img] The way things are going, you've hardly a man to spare. Just as fists are about to start flying, you step in between the two men and put an end to it. You tell %oldgods% he is better than this, and you tell %cultist% nothing, for the cultist is almost bowled over in fits of laughter. He points, grinning madly.%SPEECH_ON%The light steps in, but darkness is patient. Davkul awaits you all.%SPEECH_OFF%",
-    "translation": "[img]gfx/ui/events/event_03.png[/img] 照目前的情况看，你几乎没有多余的人可用。 就在他们准备挥拳相向的时候，你走入这两个人之间，结束了他们的争吵。 你告诉 %oldgods% 他不该跟人一般见识，对 %cultist% 什么都没有说，因为邪教徒几乎被一阵阵的笑声击倒。 他指着我们，疯狂地笑着。%SPEECH_ON%光明来了，但黑暗正耐心等待。 达库尔在等着你们所有人。%SPEECH_OFF%",
-    "stage": 1,
+    "translation": "[img]gfx/ui/events/event_03.png[/img] 照目前的情况看，你几乎没有多余的人可用。 就在他们准备挥拳相向的时候，你走入这两个人之间，结束了他们的争吵。 你告诉 %oldgods% 他不该跟人一般见识，对 %cultist% 什么都没有说，因为邪教徒几乎被一阵阵的笑声击倒。 他伸手一指，咧嘴狂笑。%SPEECH_ON%光明来了，但黑暗正耐心等待。 达库尔在等着你们所有人。%SPEECH_OFF%",
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_03.png[/img] The way things are going, you've hardly a man to spare. Just as fists are about to start flying, you step in between the two men and put an end to it. You tell %oldgods% he is better than this, and you tell %cultist% nothing, for the cultist is almost bowled over in fits of laughter. He points, grinning madly.%SPEECH_ON%The light steps in, but darkness is patient. Davkul awaits you all.%SPEECH_OFF%\""
   },
   {

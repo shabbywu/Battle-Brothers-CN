@@ -27,8 +27,8 @@
     "ID": 293411679,
     "key": "When I was younger, I served in %randomnoble%'s army. The worst was a siege we partook in, it lasted for months. A shame that it is happening again right now in %settlement%.",
     "original": "When I was younger, I served in %randomnoble%'s army. The worst was a siege we partook in, it lasted for months. A shame that it is happening again right now in %settlement%.",
-    "translation": "我年轻时曾在 %randomnoble%的军队服役。最惨的是我们参加过的一场围城战，一打就是几个月。很遗憾现在%settlement%又发生了这种事。",
-    "stage": 1,
+    "translation": "我年轻时曾在%randomnoble%的军队服役。最惨的是我们参加过的一场围城战，一打就是几个月。很遗憾现在%settlement%又发生了这种事。",
+    "stage": 5,
     "context": "\"When I was younger, I served in %randomnoble%'s army. The worst was a siege we partook in, it lasted for months. A shame that it is happening again right now in %settlement%.\""
   },
   {
@@ -51,8 +51,8 @@
     "ID": 293411682,
     "key": "Rocks and fire arrows flying, hot oil being poured, people starving and dying - that is a siege. You can head over to %settlement% and get a good close look yourself.",
     "original": "Rocks and fire arrows flying, hot oil being poured, people starving and dying - that is a siege. You can head over to %settlement% and get a good close look yourself.",
-    "translation": "岩石和火箭掠过天空，燃烧的热油飞溅，饿殍遍地－这就是围城。你可以去 %settlement% 看个仔细。",
-    "stage": 1,
+    "translation": "岩石和火箭掠过天空，燃烧的热油飞溅，饿殍遍地——这就是围城。你可以去 %settlement% 看个仔细。",
+    "stage": 5,
     "context": "'Rocks and fire arrows flying, hot oil being poured, people starving and dying - that is a siege. You can head over to %settlement% and get a good close look yourself.'"
   }
 ]

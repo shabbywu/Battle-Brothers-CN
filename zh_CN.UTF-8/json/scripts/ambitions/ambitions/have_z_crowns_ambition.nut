@@ -27,8 +27,8 @@
     "ID": 293403479,
     "key": "Crowns mean power and influence, and we can never have enough of either.\nLet us gather 50,000 crowns and earn our seat amongst noblemen and kings!",
     "original": "Crowns mean power and influence, and we can never have enough of either.\nLet us gather 50,000 crowns and earn our seat amongst noblemen and kings!",
-    "translation": "克朗意味着权力和影响力，有多少我们都不嫌多。让\n我们攒起50000克朗，在国王和贵族们间争得一席之地！",
-    "stage": 1,
+    "translation": "克朗意味着权力和影响力，有多少我们都不嫌多。\n让我们攒起50000克朗，在国王和贵族们间争得一席之地！",
+    "stage": 5,
     "context": "this.m.ButtonText = 'Crowns mean power and influence, and we can never have enough of either.\nLet us gather 50,000 crowns and earn our seat amongst noblemen and kings!'"
   },
   {

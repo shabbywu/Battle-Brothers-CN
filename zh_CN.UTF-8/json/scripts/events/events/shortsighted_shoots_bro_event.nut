@@ -51,8 +51,8 @@
     "ID": 293416854,
     "key": "Get that wound looked at, %shortsightedtargetshort%.",
     "original": "Get that wound looked at, %shortsightedtargetshort%.",
-    "translation": "检查一下你的伤，%shortsightedtargetshort%。",
-    "stage": 1,
+    "translation": "去找人看看你的伤，%shortsightedtargetshort%。",
+    "stage": 5,
     "context": "Text = 'Get that wound looked at, %shortsightedtargetshort%.'"
   }
 ]

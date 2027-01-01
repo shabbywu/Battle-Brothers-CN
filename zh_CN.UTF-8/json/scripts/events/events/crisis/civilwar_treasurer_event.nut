@@ -51,8 +51,8 @@
     "ID": 293413182,
     "key": "[img]gfx/ui/events/event_72.png[/img]Although morality has little play in the game of war, you can't help but think this poor farmer's done nothing wrong. You grab the treasurer by his shirt and press him against a farmhouse. His eyes go wide, as though y",
     "original": "[img]gfx/ui/events/event_72.png[/img]Although morality has little play in the game of war, you can't help but think this poor farmer's done nothing wrong. You grab the treasurer by his shirt and press him against a farmhouse. His eyes go wide, as though you just pierced some veil of invincibility.%SPEECH_ON%Just what do you think you're doing?%SPEECH_OFF%You loosen your grab, because while this man may not be invincible, his name does have the backing of one.%SPEECH_ON%Tell your men that this farmer had nothing to offer. Crops were bad this season, got it?%SPEECH_OFF%You put one hand on the pommel of your sword. The man glances at it, then quickly nods.%SPEECH_ON%Alright, I got it.%SPEECH_OFF%The farmer thanks you from the bottom of his heart, and also a little by the bottom of his food stores, rewarding you with a few sacks of grains for your help.",
-    "translation": "[img]gfx/ui/events/event_72.png[/img]虽然道德在战争中没有什么用，但你认为这个贫穷的农夫并没有做错什么。 你抓住司库的衬衫，把他按在农舍的墙上。 他的眼睛睁得大大的，好像你刚刚刺破了某种不可战胜的面纱。%SPEECH_ON%你知道你在做什么吗？%SPEECH_OFF%你松开了手，因为此人虽非不可战胜，背后却有惹不起的人撑腰。%SPEECH_ON%告诉你的人，这个农夫已经没有什么可给的了。 这个季节庄稼欠收，知道吗？%SPEECH_OFF%你把一只手放在剑柄上。 男人瞥了它一眼，然后迅速点头。%SPEECH_ON%我会的，我照做！%SPEECH_OFF%农夫从心底感谢你，还从粮仓底下挤出几袋谷物当作谢礼。",
-    "stage": 1,
+    "translation": "[img]gfx/ui/events/event_72.png[/img]虽然道德在战争中没有什么用，但你认为这个贫穷的农夫并没有做错什么。 你抓住司库的衬衫，把他按在农舍的墙上。 他的眼睛睁得大大的，好像你刚刚刺破了某种不可战胜的面纱。%SPEECH_ON%你知道你在做什么吗？%SPEECH_OFF%你松开了手，因为此人虽非不可战胜，背后却有惹不起的人撑腰。%SPEECH_ON%告诉你的人，这个农夫已经没有什么可给的了。 这个季节庄稼歉收，知道吗？%SPEECH_OFF%你把一只手放在剑柄上。 男人瞥了它一眼，然后迅速点头。%SPEECH_ON%我会的，我照做！%SPEECH_OFF%农夫从心底感谢你，还从粮仓底下挤出几袋谷物当作谢礼。",
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_72.png[/img]Although morality has little play in the game of war, you can't help but think this poor farmer's done nothing wrong. You grab the treasurer by his shirt and press him against a farmhouse. His eyes go wide, as though you just pierced some veil of invincibility.%SPEECH_ON%Just what do you think you're doing?%SPEECH_OFF%You loosen your grab, because while this man may not be invincible, his name does have the backing of one.%SPEECH_ON%Tell your men that this farmer had nothing to offer. Crops were bad this season, got it?%SPEECH_OFF%You put one hand on the pommel of your sword. The man glances at it, then quickly nods.%SPEECH_ON%Alright, I got it.%SPEECH_OFF%The farmer thanks you from the bottom of his heart, and also a little by the bottom of his food stores, rewarding you with a few sacks of grains for your help.\""
   },
   {
@@ -91,8 +91,8 @@
     "ID": 293413187,
     "key": "Out of the way, both of you. This food is now ours!",
     "original": "Out of the way, both of you. This food is now ours!",
-    "translation": "你们两个都给我让开。 这些粮食归我了！",
-    "stage": 1,
+    "translation": "你们两个都给我让开。这些粮食归我们了！",
+    "stage": 5,
     "context": "Text = 'Out of the way, both of you. This food is now ours!'"
   },
   {

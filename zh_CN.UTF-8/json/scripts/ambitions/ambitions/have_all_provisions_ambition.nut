@@ -75,8 +75,8 @@
     "ID": 293403441,
     "key": "\n- Ground Grains",
     "original": "\n- Ground Grains",
-    "translation": "\n- 谷物",
-    "stage": 1,
+    "translation": "\n- 谷粉",
+    "stage": 5,
     "context": "ret = ret + '\n- Ground Grains'"
   },
   {

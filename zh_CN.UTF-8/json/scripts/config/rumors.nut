@@ -395,8 +395,8 @@
     "ID": 293405478,
     "key": "Fourteen. That's how many men I've killed. Women I count extra, three so far. What about you?",
     "original": "Fourteen. That's how many men I've killed. Women I count extra, three so far. What about you?",
-    "translation": "十四个。我一共杀了十四个人，男人。女人另算，一共三个。你呢",
-    "stage": 1,
+    "translation": "十四个。我一共杀了十四个人，男人。女人另算，一共三个。你呢？",
+    "stage": 5,
     "context": "\"Fourteen. That's how many men I've killed. Women I count extra, three so far. What about you?\""
   },
   {
@@ -467,8 +467,8 @@
     "ID": 293405487,
     "key": "You know of... gosh, what was it called again? To the %direction% %distance% from here, %terrain%. Can't for the life of me remember what we used to call it...",
     "original": "You know of... gosh, what was it called again? To the %direction% %distance% from here, %terrain%. Can't for the life of me remember what we used to call it...",
-    "translation": "你知道……天哪，叫什么来着？就在这%direction%边%distance%处的%terrain%。我怎么就想不起来那儿叫什么了呢......",
-    "stage": 1,
+    "translation": "你知道……天哪，叫什么来着？就在这%direction%边%distance%处的%terrain%。我怎么就想不起来那儿叫什么了呢……",
+    "stage": 5,
     "context": "\"You know of... gosh, what was it called again? To the %direction% %distance% from here, %terrain%. Can't for the life of me remember what we used to call it...\""
   },
   {
@@ -611,8 +611,8 @@
     "ID": 293405505,
     "key": "The most skilled armorsmith around, who happens to be a friend of mine, got tricked by those damned nomads and they made off with one of his prize armors. If you come across any nomads %direction% of here, search their bodies thoroughly!",
     "original": "The most skilled armorsmith around, who happens to be a friend of mine, got tricked by those damned nomads and they made off with one of his prize armors. If you come across any nomads %direction% of here, search their bodies thoroughly!",
-    "translation": "最熟练的盔甲师，碰巧是我的一个朋友，被那些该死的游牧民骗了，他们骗走了一件珍贵的盔甲。如果你在这里的 %direction% 遇到任何游牧民，可得仔细搜搜他们的尸体！",
-    "stage": 1,
+    "translation": "最熟练的盔甲师，碰巧是我的一个朋友，被那些该死的游牧民骗了，他们骗走了一件珍贵的盔甲。如果你在这里的%direction%边遇到任何游牧民，可得仔细搜搜他们的尸体！",
+    "stage": 5,
     "context": "'The most skilled armorsmith around, who happens to be a friend of mine, got tricked by those damned nomads and they made off with one of his prize armors. If you come across any nomads %direction% of here, search their bodies thoroughly!'"
   },
   {
@@ -667,8 +667,8 @@
     "ID": 293405512,
     "key": "I've heard the council of %settlement% is looking to hire mercenaries. Don't know what for.",
     "original": "I've heard the council of %settlement% is looking to hire mercenaries. Don't know what for.",
-    "translation": "我听说%settlement%的议会正在招募佣兵, 只是不知道是为了何事。",
-    "stage": 1,
+    "translation": "我听说%settlement%的议会正在招募佣兵，只是不知道是为了何事。",
+    "stage": 5,
     "context": "\"I've heard the council of %settlement% is looking to hire mercenaries. Don't know what for.\""
   },
   {
@@ -795,8 +795,8 @@
     "ID": 293405528,
     "key": "Heard that some fancy fat merchant or so from %settlement% is looking to hire armed guards the other day. Well, I ain't going to die for him, no thanks. Have me my house and wife right here.",
     "original": "Heard that some fancy fat merchant or so from %settlement% is looking to hire armed guards the other day. Well, I ain't going to die for him, no thanks. Have me my house and wife right here.",
-    "translation": "听说前几天，从%settlement%来了一些珠光宝气的胖商人，想雇几个武装护卫。不过我才不会为了他送命呢，我的老婆和房子都在这呢。",
-    "stage": 1,
+    "translation": "听说前几天，从%settlement%来了个珠光宝气的胖商人，想雇几个武装护卫。不过我才不会为了他送命呢，我的老婆和房子都在这呢。",
+    "stage": 5,
     "context": "\"Heard that some fancy fat merchant or so from %settlement% is looking to hire armed guards the other day. Well, I ain't going to die for him, no thanks. Have me my house and wife right here.\""
   },
   {
@@ -1091,8 +1091,8 @@
     "ID": 293405565,
     "key": "Word has it that a bunch of ne'er do wells %direction% from here got their hands on something real fancy and sharp through a brash heist.",
     "original": "Word has it that a bunch of ne'er do wells %direction% from here got their hands on something real fancy and sharp through a brash heist.",
-    "translation": "据说，一群不三不四的家伙从这儿%direction%边进行了一场肆无忌惮的抢劫，得到了一件精美又锋利的武器。",
-    "stage": 1,
+    "translation": "据说，一群不三不四的家伙在这儿%direction%边进行了一场肆无忌惮的抢劫，得到了一件精美又锋利的武器。",
+    "stage": 5,
     "context": "\"Word has it that a bunch of ne'er do wells %direction% from here got their hands on something real fancy and sharp through a brash heist.\""
   },
   {

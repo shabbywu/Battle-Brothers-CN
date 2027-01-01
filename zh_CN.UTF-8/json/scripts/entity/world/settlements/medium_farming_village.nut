@@ -27,8 +27,8 @@
     "ID": 293411190,
     "key": "A prospering village surrounded by fertile land. The market is usually filled with all kinds of fresh food.",
     "original": "A prospering village surrounded by fertile land. The market is usually filled with all kinds of fresh food.",
-    "translation": "富饶的土地环绕的繁荣的村庄. 市场上通常摆满了各种新鲜食品。",
-    "stage": 1,
+    "translation": "富饶的土地环绕的繁荣的村庄。市场上通常摆满了各种新鲜食品。",
+    "stage": 5,
     "context": "this.m.Description = 'A prospering village surrounded by fertile land. The market is usually filled with all kinds of fresh food.'"
   },
   {

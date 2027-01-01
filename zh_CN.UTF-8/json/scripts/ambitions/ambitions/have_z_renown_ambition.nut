@@ -11,8 +11,8 @@
     "ID": 293403481,
     "key": "There were few legendary mercenary companies throughout history.\nWe are close to having our name become immortal and be counted among them!",
     "original": "There were few legendary mercenary companies throughout history.\nWe are close to having our name become immortal and be counted among them!",
-    "translation": "历史上少有传奇雇佣兵战团。我\n们的名字将列入其中，成为不朽！",
-    "stage": 1,
+    "translation": "历史上少有传奇雇佣兵战团。\n我们的名字将列入其中，成为不朽！",
+    "stage": 5,
     "context": "this.m.ButtonText = 'There were few legendary mercenary companies throughout history.\nWe are close to having our name become immortal and be counted among them!'"
   },
   {

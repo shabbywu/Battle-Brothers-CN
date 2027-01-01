@@ -67,8 +67,8 @@
     "ID": 293416775,
     "key": "[img]gfx/ui/events/event_42.png[/img]You step forward and explain the reality of the situation.%SPEECH_ON%Good... sir. What bird takes flight from such great heights? Does not a bird simply propel itself upward with the thrust of its wings? You're going t",
     "original": "[img]gfx/ui/events/event_42.png[/img]You step forward and explain the reality of the situation.%SPEECH_ON%Good... sir. What bird takes flight from such great heights? Does not a bird simply propel itself upward with the thrust of its wings? You're going to throw yourself off this cliff in the hopes that your machine will work, knowing deep in your heart that it will not.%SPEECH_OFF%The haggard looking mountain scientist looks at his feet. He nods solemnly.%SPEECH_ON%It could use some tinkering, I suppose. You have an avian eye, good sir. And you also have my thanks. I shall tell people of your great wisdom!%SPEECH_OFF%",
-    "translation": "[img]gfx/ui/events/event_42.png[/img]你向前一步，说明这件事的本质。%SPEECH_ON%好吧…先生。什么鸟能从这么高的地方飞起来？ 鸟不是简单地用翅膀推动自己向上飞吗？ 你打算从这儿跳下去，指望这台机器能飞起来，可你心里清楚得很，它飞不起来。%SPEECH_OFF%面容憔悴的山区科学家看着他的脚。他郑重地点头。%SPEECH_ON%可以做些修改，我想。 先生，您真有一双鹰眼。 我还要谢谢你。 我将告诉人们你的伟大智慧！%SPEECH_OFF%",
-    "stage": 1,
+    "translation": "[img]gfx/ui/events/event_42.png[/img]你向前一步，说明这件事的本质。%SPEECH_ON%好吧…先生。什么鸟非得从这么高的地方起飞？ 鸟不是简单地用翅膀推动自己向上飞吗？ 你打算从这儿跳下去，指望这台机器能飞起来，可你心里清楚得很，它飞不起来。%SPEECH_OFF%面容憔悴的山区科学家看着他的脚。他郑重地点头。%SPEECH_ON%可以做些修改，我想。 先生，您真有一双鹰眼。 我还要谢谢你。 我将告诉人们你的伟大智慧！%SPEECH_OFF%",
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_42.png[/img]You step forward and explain the reality of the situation.%SPEECH_ON%Good... sir. What bird takes flight from such great heights? Does not a bird simply propel itself upward with the thrust of its wings? You're going to throw yourself off this cliff in the hopes that your machine will work, knowing deep in your heart that it will not.%SPEECH_OFF%The haggard looking mountain scientist looks at his feet. He nods solemnly.%SPEECH_ON%It could use some tinkering, I suppose. You have an avian eye, good sir. And you also have my thanks. I shall tell people of your great wisdom!%SPEECH_OFF%\""
   },
   {

@@ -27,8 +27,8 @@
     "ID": 293416828,
     "key": "Alright, fine.",
     "original": "Alright, fine.",
-    "translation": "好吧，很好。",
-    "stage": 1,
+    "translation": "好吧，随你们。",
+    "stage": 5,
     "context": "Text = 'Alright, fine.'"
   },
   {

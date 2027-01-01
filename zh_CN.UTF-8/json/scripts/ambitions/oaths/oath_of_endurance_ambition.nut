@@ -67,8 +67,8 @@
     "ID": 293403646,
     "key": "]10[/color] men into battle.",
     "original": "]10[/color] men into battle.",
-    "translation": "]10[/color] 人.",
-    "stage": 1,
+    "translation": "]10[/color] 人。",
+    "stage": 5,
     "context": "this.m.OathBurdenText = 'You can only take up to [color=' + this.Const.UI.Color.NegativeValue + ']10[/color] men into battle.'"
   },
   {

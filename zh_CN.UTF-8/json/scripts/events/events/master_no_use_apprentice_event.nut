@@ -19,8 +19,8 @@
     "ID": 293416301,
     "key": "An impatient student of a fencing and swordmaster, %name% didn't have the mental aptitude to stick with the trials and tribulations of becoming a master of the blade himself. But what he lacks in mental fortitude he more than makes up for in effort. You '",
     "original": "An impatient student of a fencing and swordmaster, %name% didn't have the mental aptitude to stick with the trials and tribulations of becoming a master of the blade himself. But what he lacks in mental fortitude he more than makes up for in effort. You 'hired' him simply by taking him off the old man's hands.",
-    "translation": "%name%师从一位剑术大师，是个不耐烦的学生，精神毅力不足以面对大师之路上的考验和磨练。但他付出的筋骨之劳远远足以补心志之苦。你和他的“雇佣关系”更像是你从那老人手上接过了他。",
-    "stage": 1,
+    "translation": "%name%师从一位剑术大师，是个不耐烦的学生，精神毅力不足以面对大师之路上的考验和磨练。但他付出的努力足以弥补意志上的不足，还有富余。你和他的“雇佣关系”更像是你从那老人手上接过了他。",
+    "stage": 5,
     "context": "_event.m.Dude.getBackground().m.RawDescription = \"An impatient student of a fencing and swordmaster, %name% didn't have the mental aptitude to stick with the trials and tribulations of becoming a master of the blade himself. But what he lacks in mental fortitude he more than makes up for in effort. You 'hired' him simply by taking him off the old man's hands.\""
   },
   {

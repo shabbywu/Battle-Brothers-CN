@@ -19,8 +19,8 @@
     "ID": 293421710,
     "key": "]10[/color] hitpoints.",
     "original": "]10[/color] hitpoints.",
-    "translation": "]10[/color] 点生命值",
-    "stage": 1,
+    "translation": "]10[/color] 点生命值。",
+    "stage": 5,
     "context": "this.m.Description = 'This character is entangled in a giant serpent. Each turn, the serpent threatens to crush them by gripping ever tighter, resulting in the loss of [color=' + this.Const.UI.Color.NegativeValue + ']10[/color] hitpoints.'"
   },
   {

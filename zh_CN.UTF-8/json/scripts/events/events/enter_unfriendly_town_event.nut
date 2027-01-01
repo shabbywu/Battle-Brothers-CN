@@ -11,8 +11,8 @@
     "ID": 293415760,
     "key": "I can't stand this town.",
     "original": "I can't stand this town.",
-    "translation": "我不能在这里待下去了。",
-    "stage": 1,
+    "translation": "我受不了这座镇子。",
+    "stage": 5,
     "context": "Text = \"I can't stand this town.\""
   },
   {

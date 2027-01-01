@@ -59,8 +59,8 @@
     "ID": 293412613,
     "key": "This isn't going to happen.",
     "original": "This isn't going to happen.",
-    "translation": "这不会发生的。",
-    "stage": 1,
+    "translation": "绝不可能。",
+    "stage": 5,
     "context": "Text = \"This isn't going to happen.\""
   },
   {
@@ -91,8 +91,8 @@
     "ID": 293412617,
     "key": "That should put an end to this.",
     "original": "That should put an end to this.",
-    "translation": "那个事就应该这样收场。",
-    "stage": 1,
+    "translation": "这下应该能了结此事了。",
+    "stage": 5,
     "context": "Text = 'That should put an end to this.'"
   },
   {

@@ -51,8 +51,8 @@
     "ID": 293419666,
     "key": "Was dragged from one bloody battle to the next",
     "original": "Was dragged from one bloody battle to the next",
-    "translation": "从一场血战拖到下一场",
-    "stage": 1,
+    "translation": "被拖着打完一场血战又打下一场",
+    "stage": 5,
     "context": "_bro.worsenMood(1.0, 'Was dragged from one bloody battle to the next')"
   },
   {

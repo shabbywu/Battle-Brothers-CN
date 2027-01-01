@@ -35,8 +35,8 @@
     "ID": 293414334,
     "key": "%terrainImage%{You pat the man on his head, but tell him it's already over. He nods.%SPEECH_ON%Speak. For. Yourself. Mercenary.%SPEECH_OFF%He smiles again, but this time it does release. It sticks. Literally. And he leans forward and his eyes are open and",
     "original": "%terrainImage%{You pat the man on his head, but tell him it's already over. He nods.%SPEECH_ON%Speak. For. Yourself. Mercenary.%SPEECH_OFF%He smiles again, but this time it does release. It sticks. Literally. And he leans forward and his eyes are open and do not blink and in this state he is gone. You get the men back on the road, or what one can make of a road in these snowed stretches.}",
-    "translation": "%terrainImage%{你拍了拍他的头，但告诉他一切都结束了。他点头。%SPEECH_ON%这话。留给。你自己。佣兵。%SPEECH_OFF%他又笑了，这一回像是终于解脱了。笑容凝住了。真的冻住了。他身子前倾，双眼圆睁，一眨也不眨，就这样死了。 你让士兵们回到道路上，或者说这片雪原上勉强算得上路的地方。}",
-    "stage": 1,
+    "translation": "%terrainImage%{你拍了拍他的头，但告诉他一切都结束了。他点头。%SPEECH_ON%这话。留给。你自己。佣兵。%SPEECH_OFF%他又笑了，这一回像是终于解脱了。笑容凝住了。真的冻住了。他身子前倾，双眼圆睁，一眨也不眨，就这样死了。你让队员们回到道路上，或者说这片雪原上勉强算得上路的地方。}",
+    "stage": 5,
     "context": "Text = \"%terrainImage%{You pat the man on his head, but tell him it's already over. He nods.%SPEECH_ON%Speak. For. Yourself. Mercenary.%SPEECH_OFF%He smiles again, but this time it does release. It sticks. Literally. And he leans forward and his eyes are open and do not blink and in this state he is gone. You get the men back on the road, or what one can make of a road in these snowed stretches.}\""
   },
   {

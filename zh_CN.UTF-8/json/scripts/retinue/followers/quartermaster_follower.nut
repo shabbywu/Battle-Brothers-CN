@@ -43,8 +43,8 @@
     "ID": 293419612,
     "key": "Increases the amount of ammunition you can carry by 100",
     "original": "Increases the amount of ammunition you can carry by 100",
-    "translation": "增加100的弹药携带量",
-    "stage": 1,
+    "translation": "弹药携带上限提高100单位",
+    "stage": 5,
     "context": "'Increases the amount of ammunition you can carry by 100'"
   }
 ]

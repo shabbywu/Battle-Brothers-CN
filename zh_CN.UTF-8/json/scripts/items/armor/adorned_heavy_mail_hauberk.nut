@@ -3,8 +3,8 @@
     "ID": 293417551,
     "key": "A heavy chainmail hauberk worn under a thick riveted jacket and reinforced with vambraces. Adorned with trophies and lovingly maintained despite its extensive use, this is the armor of a true questing knight.",
     "original": "A heavy chainmail hauberk worn under a thick riveted jacket and reinforced with vambraces. Adorned with trophies and lovingly maintained despite its extensive use, this is the armor of a true questing knight.",
-    "translation": "一件加强有臂甲，外部铆接了厚重夹克的重型链甲。虽然使用频繁，却受到了精心维护和装饰，这才是真正的冒险骑士应穿的铠甲。",
-    "stage": 1,
+    "translation": "一件配有护臂、外罩厚实铆钉夹克的重型链甲。虽然使用频繁，却饰有战利品，维护得十分精心，这才是真正的冒险骑士应穿的铠甲。",
+    "stage": 5,
     "context": "this.m.Description = 'A heavy chainmail hauberk worn under a thick riveted jacket and reinforced with vambraces. Adorned with trophies and lovingly maintained despite its extensive use, this is the armor of a true questing knight.'"
   },
   {

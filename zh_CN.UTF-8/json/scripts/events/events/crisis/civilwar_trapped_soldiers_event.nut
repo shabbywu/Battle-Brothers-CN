@@ -11,8 +11,8 @@
     "ID": 293413161,
     "key": "[img]gfx/ui/events/event_43.png[/img]There's no reason soldiers should be lynched like this. Or, for some reason, the sudden pang of justice in your side says so. With a loud voice, you announce yourself as a neutral third party here to mediate the ongoin",
     "original": "[img]gfx/ui/events/event_43.png[/img]There's no reason soldiers should be lynched like this. Or, for some reason, the sudden pang of justice in your side says so. With a loud voice, you announce yourself as a neutral third party here to mediate the ongoings. The cordial proceedings last for all over one second before the peasants, more shrill and hysterical than ever, announce that you are but more soldiers from %noblehouse%. You raise your hands to explain, but a melee breaks out.\n\n You can only grimace as you watch your men cut the peasants down one by one, like strong-armed farmers scything through the freshest of wheat fields. It is a gruesome sight and a few bystanders look on in horror before running off, surely to tell others of what you have done here. The soldiers, conversely, thank your bloodied and gore covered men.",
-    "translation": "[img]gfx/ui/events/event_43.png[/img]没有理由让士兵像这样被私刑处置。或者，因为你内心突然拥有了正义感而这么认为。你大声喊道，表明自己是一个中立的第三方，来调解这件事。这场客气的交涉只持续了一秒，农民们更加尖锐和歇斯底里，宣称你们不过是%noblehouse%派来的又一批士兵。你举起手来解释，然而一场肉搏战爆发了。 \n\n你只能面露愁容地看着你的士兵一个接一个地杀死农民，就像强壮的农民在收割着最新鲜的小麦田一样。这是一个可怕的景象，一些旁观者惊恐地看着，然后逃走了，肯定会告诉别人你在这里做了什么。相反，士兵们却感谢你那已经染满鲜血和尸液的士兵们。",
-    "stage": 1,
+    "translation": "[img]gfx/ui/events/event_43.png[/img]没有理由让士兵像这样被私刑处置。或者，因为你内心突然拥有了正义感而这么认为。你大声喊道，表明自己是一个中立的第三方，来调解这件事。这场客气的交涉只持续了一秒，农民们更加尖锐和歇斯底里，宣称你们不过是%noblehouse%派来的又一批士兵。你举起手来解释，然而一场肉搏战爆发了。 \n\n你只能面露愁容地看着你的手下一个接一个地杀死农民，就像强壮的农民在收割着最新鲜的小麦田一样。这是一个可怕的景象，一些旁观者惊恐地看着，然后逃走了，肯定会告诉别人你在这里做了什么。相反，士兵们却感谢你那已经染满鲜血和血污的手下们。",
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_43.png[/img]There's no reason soldiers should be lynched like this. Or, for some reason, the sudden pang of justice in your side says so. With a loud voice, you announce yourself as a neutral third party here to mediate the ongoings. The cordial proceedings last for all over one second before the peasants, more shrill and hysterical than ever, announce that you are but more soldiers from %noblehouse%. You raise your hands to explain, but a melee breaks out.\n\n You can only grimace as you watch your men cut the peasants down one by one, like strong-armed farmers scything through the freshest of wheat fields. It is a gruesome sight and a few bystanders look on in horror before running off, surely to tell others of what you have done here. The soldiers, conversely, thank your bloodied and gore covered men.\""
   },
   {
@@ -91,8 +91,8 @@
     "ID": 293413171,
     "key": "Not sure what I expected.",
     "original": "Not sure what I expected.",
-    "translation": "不知道我期望什么。",
-    "stage": 1,
+    "translation": "不知道我原本指望什么。",
+    "stage": 5,
     "context": "Text = 'Not sure what I expected.'"
   },
   {

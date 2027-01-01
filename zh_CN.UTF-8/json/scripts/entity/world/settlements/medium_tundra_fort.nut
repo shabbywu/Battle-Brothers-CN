@@ -83,8 +83,8 @@
     "ID": 293411584,
     "key": "A stone keep that is the seat of power in the surrounding tundra. It acts as a base of operations for a decently sized garrison.",
     "original": "A stone keep that is the seat of power in the surrounding tundra. It acts as a base of operations for a decently sized garrison.",
-    "translation": "一座石堡，它是周围冻土带的权力所在地。它是一个规模可观的驻军的行动基地。",
-    "stage": 1,
+    "translation": "这座石堡是周围冻土带的权力所在地。它是一支规模可观的驻军的行动基地。",
+    "stage": 5,
     "context": "this.m.Description = 'A stone keep that is the seat of power in the surrounding tundra. It acts as a base of operations for a decently sized garrison.'"
   },
   {

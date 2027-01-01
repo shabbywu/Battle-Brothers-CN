@@ -43,8 +43,8 @@
     "ID": 293412819,
     "key": "Accidentally shot a little girl's pet cat",
     "original": "Accidentally shot a little girl's pet cat",
-    "translation": "不小心射中了一只小女孩的宠物猫",
-    "stage": 1,
+    "translation": "不小心射中了一个小女孩的宠物猫",
+    "stage": 5,
     "context": "_event.m.Archer.worsenMood(1.0, \"Accidentally shot a little girl's pet cat\")"
   },
   {

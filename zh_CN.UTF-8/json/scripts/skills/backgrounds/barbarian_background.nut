@@ -11,8 +11,8 @@
     "ID": 293420795,
     "key": "With things the way they were, %name% departed. Last you heard he was traveling north. Penniless with little to his name but an axe, and not looking anything like the natives or speaking their tongue, you figure the barbarian did not get far. Based upon w",
     "original": "With things the way they were, %name% departed. Last you heard he was traveling north. Penniless with little to his name but an axe, and not looking anything like the natives or speaking their tongue, you figure the barbarian did not get far. Based upon what you've seen happen to his ilk, he's either been killed already or captured as a slave.",
-    "translation": "鉴于事态的变化，%name%离开了。最后，你听说他在向北旅行。他身无分文，只有一把斧头，长得不像当地人，更不会说他们的语言，你认为这个野蛮人走不远。根据你见过他同类的遭遇来看，他要么被杀身死，要么沦为奴隶。",
-    "stage": 1,
+    "translation": "鉴于事态的变化，%name%离开了。最后，你听说他在向北旅行。他身无分文，只有一把斧头，长得不像当地人，更不会说他们的语言，你认为这个野蛮人走不远。从你见过的其他野蛮人的遭遇来看，他要么已经被杀，要么沦为奴隶。",
+    "stage": 5,
     "context": "this.m.BadEnding = \"With things the way they were, %name% departed. Last you heard he was traveling north. Penniless with little to his name but an axe, and not looking anything like the natives or speaking their tongue, you figure the barbarian did not get far. Based upon what you've seen happen to his ilk, he's either been killed already or captured as a slave.\""
   },
   {

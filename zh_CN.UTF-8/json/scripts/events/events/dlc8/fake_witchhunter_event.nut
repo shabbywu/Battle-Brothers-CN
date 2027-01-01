@@ -83,8 +83,8 @@
     "ID": 293415376,
     "key": "Let's get back on the road.",
     "original": "Let's get back on the road.",
-    "translation": "让我们回到路上.",
-    "stage": 1,
+    "translation": "让我们回到路上。",
+    "stage": 5,
     "context": "Text = \"Let's get back on the road.\""
   },
   {

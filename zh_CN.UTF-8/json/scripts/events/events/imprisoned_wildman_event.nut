@@ -179,8 +179,8 @@
     "ID": 293416102,
     "key": "Leave them.",
     "original": "Leave them.",
-    "translation": "别管他们。",
-    "stage": 1,
+    "translation": "别管它们。",
+    "stage": 5,
     "context": "Text = 'Leave them.'"
   },
   {

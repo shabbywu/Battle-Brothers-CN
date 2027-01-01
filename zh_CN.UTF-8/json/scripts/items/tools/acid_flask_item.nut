@@ -67,8 +67,8 @@
     "ID": 293418927,
     "key": "]20%[/color] each turn for 3 turns",
     "original": "]20%[/color] each turn for 3 turns",
-    "translation": "]20%[/color] ，持续3回合。",
-    "stage": 1,
+    "translation": "]20%[/color]，持续3回合。",
+    "stage": 5,
     "context": "text = \"Reduces the target's armor by [color=\" + this.Const.UI.Color.DamageValue + ']20%[/color] each turn for 3 turns'"
   },
   {

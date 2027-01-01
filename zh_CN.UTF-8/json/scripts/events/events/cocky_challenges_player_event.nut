@@ -19,8 +19,8 @@
     "ID": 293412861,
     "key": "That went pretty well, no?",
     "original": "That went pretty well, no?",
-    "translation": "情况变得很好了，不是么？",
-    "stage": 1,
+    "translation": "刚才进行得挺顺利，不是么？",
+    "stage": 5,
     "context": "Text = 'That went pretty well, no?'"
   },
   {

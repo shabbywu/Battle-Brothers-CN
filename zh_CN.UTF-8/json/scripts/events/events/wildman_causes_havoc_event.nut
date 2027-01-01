@@ -99,8 +99,8 @@
     "ID": 293417243,
     "key": "You refused to pay for damages caused by one of your men",
     "original": "You refused to pay for damages caused by one of your men",
-    "translation": "你拒绝支付由你的一个战士造成的损害赔偿款。",
-    "stage": 1,
+    "translation": "你拒绝赔偿一名手下造成的损失",
+    "stage": 5,
     "context": "this.World.FactionManager.getFaction(_event.m.Town.getFactions()[0]).addPlayerRelation(this.Const.World.Assets.RelationCivilianContractFail, 'You refused to pay for damages caused by one of your men')"
   },
   {
@@ -147,8 +147,8 @@
     "ID": 293417249,
     "key": "%townImage%Civilization is no place for a wildman like %wildman% and he quickly proves it.\n\nApparently, the damned man went crazy while in a shop and trashed the whole place. As the story goes, he just walked in and started taking things, not quite unders",
     "original": "%townImage%Civilization is no place for a wildman like %wildman% and he quickly proves it.\n\nApparently, the damned man went crazy while in a shop and trashed the whole place. As the story goes, he just walked in and started taking things, not quite understanding the social norms of paying for goods. The shop owner then came after him with a broom, trying to shoo the man out of his store. Believing the broom a monster, the wildman proceeded to go completely crazy. Judging by the reports, it was quite the commotion, up to and including shite throwing.\n\nNow the shop owner is in your face demanding compensation for the damage done. Apparently he's wanting %compensation% crowns. Behind him, a few town militia stand with very watchful eyes.",
-    "translation": "%townImage%文明社会可不适合 %wildman% 这样的野人，他很快就证明了这一点。\n\n显然，那该死的乡巴佬在商店里发疯了，他把整个地方弄得乱七八糟。 据说，他只是走进来，开始拿东西，却不太了解购买商品的社会规矩。 店主拿着扫帚追赶他，想把他赶出商店。 野人把扫帚当成了怪物，这下彻底发了疯。 从报告来看，当时相当混乱，包括野人把屎扔得满天飞。\n\n现在店主当着你的面要求赔偿所造成的损失。 很明显，他想要 %compensation% 克朗的赔偿。 在他身后，有几个城镇的民兵站在那里，个个眼里闪着警觉的光芒。",
-    "stage": 1,
+    "translation": "%townImage%文明社会可不适合 %wildman% 这样的野人，他很快就证明了这一点。\n\n显然，那该死的乡巴佬在商店里发疯了，他把整个地方弄得乱七八糟。 据说，他只是走进来，开始拿东西，却不太懂拿了货物要付钱的规矩。 店主拿着扫帚追赶他，想把他赶出商店。 野人把扫帚当成了怪物，这下彻底发了疯。 从报告来看，当时相当混乱，包括野人把屎扔得满天飞。\n\n现在店主当着你的面要求赔偿所造成的损失。 很明显，他想要 %compensation% 克朗的赔偿。 在他身后，有几个城镇的民兵站在那里，个个眼里闪着警觉的光芒。",
+    "stage": 5,
     "context": "Text = \"%townImage%Civilization is no place for a wildman like %wildman% and he quickly proves it.\n\nApparently, the damned man went crazy while in a shop and trashed the whole place. As the story goes, he just walked in and started taking things, not quite understanding the social norms of paying for goods. The shop owner then came after him with a broom, trying to shoo the man out of his store. Believing the broom a monster, the wildman proceeded to go completely crazy. Judging by the reports, it was quite the commotion, up to and including shite throwing.\n\nNow the shop owner is in your face demanding compensation for the damage done. Apparently he's wanting %compensation% crowns. Behind him, a few town militia stand with very watchful eyes.\""
   },
   {
@@ -163,8 +163,8 @@
     "ID": 293417251,
     "key": "[/color] crowns a day",
     "original": "[/color] crowns a day",
-    "translation": "[/color] 克朗每天",
-    "stage": 1,
+    "translation": "[/color] 克朗",
+    "stage": 5,
     "context": "text = _event.m.Wildman.getName() + ' is now paid [color=' + this.Const.UI.Color.NegativeEventValue + ']' + _event.m.Wildman.getDailyCost() + '[/color] crowns a day'"
   },
   {

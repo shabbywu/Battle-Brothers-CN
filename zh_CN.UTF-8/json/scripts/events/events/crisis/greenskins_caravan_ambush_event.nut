@@ -27,16 +27,16 @@
     "ID": 293413207,
     "key": "[img]gfx/ui/events/event_75.png[/img]{One way or another, this isn't your problem. You quietly leave the scene, though a few brothers are rather disturbed that you left those poor peasants to such a gruesome fate, particularly when the whole realm is tryi",
     "original": "[img]gfx/ui/events/event_75.png[/img]{One way or another, this isn't your problem. You quietly leave the scene, though a few brothers are rather disturbed that you left those poor peasants to such a gruesome fate, particularly when the whole realm is trying to survive these green savages.}",
-    "translation": "[img]gfx/ui/events/event_75.png[/img]{无论如何，这事情都与你无关。 你悄悄离开了现场，虽然有几个兄弟很不安，你让那些贫苦的农民遭受了如此可怕的命运，尤其是当整个王国都在试图在这些绿色野蛮人下生存的时候。}",
-    "stage": 1,
+    "translation": "[img]gfx/ui/events/event_75.png[/img]{无论如何，这事情都与你无关。 你悄悄离开了现场，不过有几个兄弟对你让那些贫苦的农民遭受如此可怕的命运感到很不安，尤其是当整个王国都在试图从这些绿色野蛮人手中求生的时候。}",
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_75.png[/img]{One way or another, this isn't your problem. You quietly leave the scene, though a few brothers are rather disturbed that you left those poor peasants to such a gruesome fate, particularly when the whole realm is trying to survive these green savages.}\""
   },
   {
     "ID": 293413208,
     "key": "[img]gfx/ui/events/event_48.png[/img]{You won't sacrifice these innocent people for tactical advantage! You order the men to attack now. The goblins immediately hear you come and turn face. In the distance, the peasants clear out, seeing the danger ahead.",
     "original": "[img]gfx/ui/events/event_48.png[/img]{You won't sacrifice these innocent people for tactical advantage! You order the men to attack now. The goblins immediately hear you come and turn face. In the distance, the peasants clear out, seeing the danger ahead. It appears you've saved them, but now you'll have to face the goblins in whole!}",
-    "translation": "[img]gfx/ui/events/event_48.png[/img]{你不会为了战术上的优势而牺牲这些无辜的人！ 你命令士兵现在就进攻。 地精一听到声音就转过身来。 在远处，农民们看到前方的危险，纷纷撤离。 看来你已经救了他们，但现在你必须面对整个地精军团！}",
-    "stage": 1,
+    "translation": "[img]gfx/ui/events/event_48.png[/img]{你不会为了战术上的优势而牺牲这些无辜的人！ 你命令士兵现在就进攻。 地精一听到声音就转过身来。 在远处，农民们看到前方的危险，纷纷撤离。 看来你已经救了他们，但现在你必须面对整群地精！}",
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_48.png[/img]{You won't sacrifice these innocent people for tactical advantage! You order the men to attack now. The goblins immediately hear you come and turn face. In the distance, the peasants clear out, seeing the danger ahead. It appears you've saved them, but now you'll have to face the goblins in whole!}\""
   },
   {
@@ -59,8 +59,8 @@
     "ID": 293413211,
     "key": "Get over it.",
     "original": "Get over it.",
-    "translation": "没事的。",
-    "stage": 1,
+    "translation": "别往心里去了。",
+    "stage": 5,
     "context": "Text = 'Get over it.'"
   },
   {
@@ -83,8 +83,8 @@
     "ID": 293413214,
     "key": "You gain a ",
     "original": "You gain a ",
-    "translation": "你获得了一个 ",
-    "stage": 1,
+    "translation": "你获得了一个",
+    "stage": 5,
     "context": "text = 'You gain a ' + item.getName()"
   },
   {
@@ -131,8 +131,8 @@
     "ID": 293413220,
     "key": "Disappointed that you avoided battle and let peasants die",
     "original": "Disappointed that you avoided battle and let peasants die",
-    "translation": "对你逃避战争让农民死去感到失望",
-    "stage": 1,
+    "translation": "对你逃避战斗让农民死去感到失望",
+    "stage": 5,
     "context": "bro.worsenMood(1.0, 'Disappointed that you avoided battle and let peasants die')"
   },
   {

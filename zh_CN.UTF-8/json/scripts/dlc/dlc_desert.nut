@@ -67,8 +67,8 @@
     "ID": 293410164,
     "key": "Mortars of the city states can only fire if an engineer is next to them to operate them.",
     "original": "Mortars of the city states can only fire if an engineer is next to them to operate them.",
-    "translation": "城邦的臼炮必须有火炮技师在旁操作才能开火。",
-    "stage": 1,
+    "translation": "城邦的臼炮必须有工程师在旁操作才能开火。",
+    "stage": 5,
     "context": "'Mortars of the city states can only fire if an engineer is next to them to operate them.'"
   },
   {

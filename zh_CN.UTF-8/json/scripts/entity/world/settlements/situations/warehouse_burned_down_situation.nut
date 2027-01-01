@@ -19,8 +19,8 @@
     "ID": 293411920,
     "key": " has ",
     "original": " has ",
-    "translation": "处于",
-    "stage": 1,
+    "translation": "发生了",
+    "stage": 5,
     "context": "return _s + ' has ' + this.m.Name;"
   },
   {

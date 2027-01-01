@@ -19,8 +19,8 @@
     "ID": 293421538,
     "key": "Damage received from the Bleeding status effect is reduced by [color=",
     "original": "Damage received from the Bleeding status effect is reduced by [color=",
-    "translation": "受到的流血伤害减少  [color=",
-    "stage": 1,
+    "translation": "受到的流血伤害减少 [color=",
+    "stage": 5,
     "context": "text = 'Damage received from the Bleeding status effect is reduced by [color=' + this.Const.UI.Color.NegativeValue + ']50%[/color]'"
   },
   {

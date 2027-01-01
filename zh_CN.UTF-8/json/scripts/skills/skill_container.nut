@@ -27,8 +27,8 @@
     "ID": 293422240,
     "key": "# Showing skills of ",
     "original": "# Showing skills of ",
-    "translation": "# 显示的技能 ",
-    "stage": 1,
+    "translation": "# 显示技能，所属角色为 ",
+    "stage": 5,
     "context": "this.logDebug('# Showing skills of ' + this.getActor().getName())"
   }
 ]

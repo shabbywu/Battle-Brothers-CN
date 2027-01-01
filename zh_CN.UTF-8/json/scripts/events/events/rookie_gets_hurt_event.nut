@@ -19,8 +19,8 @@
     "ID": 293416670,
     "key": "[img]gfx/ui/events/event_22.png[/img]After the battle is over, you find %noncombat% on his knees, his body swaying back and forth as he nurses a wound. You hear muffled cries in between all-too-loud moans. Approaching, you ask the man if he is alright. He",
     "original": "[img]gfx/ui/events/event_22.png[/img]After the battle is over, you find %noncombat% on his knees, his body swaying back and forth as he nurses a wound. You hear muffled cries in between all-too-loud moans. Approaching, you ask the man if he is alright. He shakes his head and explains that this was his first taste of real, vicious combat. It was not what he expected and isn't sure if he can continue.",
-    "translation": "[img]gfx/ui/events/event_22.png[/img]战斗结束后，你发现 %noncombat% 跪在地上，身体随着他护理自己的伤口而来回颤抖。 你听见响亮的呻吟中夹杂着压抑的抽泣。 你走近他，问他还好吗。 他摇摇头，解释说这是他第一次经历真正的血腥搏杀。 这种事不是他所期望的，而他也不确定他能否继续坚持下去。",
-    "stage": 1,
+    "translation": "[img]gfx/ui/events/event_22.png[/img]战斗结束后，你发现 %noncombat% 跪在地上，身体随着他护理自己的伤口而来回颤抖。 你听见响亮的呻吟中夹杂着压抑的抽泣。 你走近他，问他还好吗。 他摇摇头，解释说这是他第一次经历真正的血腥搏杀。 这和他预想的不一样，而他也不确定他能否继续坚持下去。",
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_22.png[/img]After the battle is over, you find %noncombat% on his knees, his body swaying back and forth as he nurses a wound. You hear muffled cries in between all-too-loud moans. Approaching, you ask the man if he is alright. He shakes his head and explains that this was his first taste of real, vicious combat. It was not what he expected and isn't sure if he can continue.\""
   },
   {
@@ -99,8 +99,8 @@
     "ID": 293416680,
     "key": "Suck it up!",
     "original": "Suck it up!",
-    "translation": "别在那抱怨了！",
-    "stage": 1,
+    "translation": "忍着点！",
+    "stage": 5,
     "context": "Text = 'Suck it up!'"
   },
   {
@@ -123,8 +123,8 @@
     "ID": 293416683,
     "key": "[img]gfx/ui/events/event_22.png[/img]The man turns to you, tears cutting through the crusts of blood on his cheeks. He shakes his head and asks how is it that he's the only one out here crying. You shrug and ask the man if he wishes to leave the company. ",
     "original": "[img]gfx/ui/events/event_22.png[/img]The man turns to you, tears cutting through the crusts of blood on his cheeks. He shakes his head and asks how is it that he's the only one out here crying. You shrug and ask the man if he wishes to leave the company. He shakes his head again.%SPEECH_ON%I'll get better. I just.. I just need some time to do it, that's all.%SPEECH_OFF%",
-    "translation": "[img]gfx/ui/events/event_22.png[/img]那人转向你，泪水划开了他脸颊上的血迹。 他摇摇头，问为什么只有他在外面哭。 你耸耸肩，问他是否想要离开战团。 他又摇了摇头。%SPEECH_ON%我会做得更好的。我只是…我只是需要些时间，就这样。%SPEECH_OFF%",
-    "stage": 1,
+    "translation": "[img]gfx/ui/events/event_22.png[/img]那人转向你，泪水划开了他脸颊上的血迹。 他摇摇头，问为什么在场的人里只有他在哭。 你耸耸肩，问他是否想要离开战团。 他又摇了摇头。%SPEECH_ON%我会做得更好的。我只是…我只是需要些时间，就这样。%SPEECH_OFF%",
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_22.png[/img]The man turns to you, tears cutting through the crusts of blood on his cheeks. He shakes his head and asks how is it that he's the only one out here crying. You shrug and ask the man if he wishes to leave the company. He shakes his head again.%SPEECH_ON%I'll get better. I just.. I just need some time to do it, that's all.%SPEECH_OFF%\""
   },
   {
@@ -147,8 +147,8 @@
     "ID": 293416686,
     "key": "[img]gfx/ui/events/event_22.png[/img]You tell the mercenary to man up. When he pauses, stifling a cry, you tell him again. This time, he brings a leg out and plants a foot, steadying himself. With true grit, he manages to get himself standing again. His s",
     "original": "[img]gfx/ui/events/event_22.png[/img]You tell the mercenary to man up. When he pauses, stifling a cry, you tell him again. This time, he brings a leg out and plants a foot, steadying himself. With true grit, he manages to get himself standing again. His shirt is bloodslaked, his face covered in mud and crimson and other viscera battle makes of the living. But his eyes show a sign of resolve they did not before. He nods at you before walking back to join the rest of the men.",
-    "translation": "[img]gfx/ui/events/event_22.png[/img]你告诉那名雇佣兵像个爷们一样振作起来。 当他停下来，忍住哭泣时，你第二次向他说了同样的话。 这一次，他伸出一条腿，迈出一只脚，稳住了自己。 凭着发自内心的勇气，他设法重新站了起来。 他的衣服上沾满了血，脸上全是泥巴和血污，还有一场血战会在人身上留下的其他东西。 但他的眼中显露出了他以前没有的决心。 他向你点头，然后走回去和其他人会合。",
-    "stage": 1,
+    "translation": "[img]gfx/ui/events/event_22.png[/img]你告诉那名雇佣兵像个爷们一样振作起来。 当他停下来，忍住哭泣时，你第二次向他说了同样的话。 这一次，他伸出一条腿，迈出一只脚，稳住了自己。 凭着发自内心的勇气，他设法重新站了起来。 他的衣服上沾满了血，脸上全是泥巴和血污，还有战斗中溅上来的内脏碎块。 但他的眼中显露出了他以前没有的决心。 他向你点头，然后走回去和其他人会合。",
+    "stage": 5,
     "context": "Text = '[img]gfx/ui/events/event_22.png[/img]You tell the mercenary to man up. When he pauses, stifling a cry, you tell him again. This time, he brings a leg out and plants a foot, steadying himself. With true grit, he manages to get himself standing again. His shirt is bloodslaked, his face covered in mud and crimson and other viscera battle makes of the living. But his eyes show a sign of resolve they did not before. He nods at you before walking back to join the rest of the men.'"
   }
 ]

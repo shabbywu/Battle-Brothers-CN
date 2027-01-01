@@ -42,8 +42,8 @@
     "ID": 994902023,
     "key": "d1c564bcbb17bfe2d7adeb8e9b2c1d8a6c7be676030081f2484bcaa543f3d7fd",
     "original": "His skill with the headsman's blade sharpened further by combat, %name% left the company and resumed work as an executioner. The townsfolk found little spectacle in his efficiency, however, and he was soon replaced with a more crowd-pleasing amateur. Left destitute, it wasn't long before the man was found hanging from a tree outside of town.",
-    "translation": "战场的磨砺让他的斩首刀法更加纯熟，%name%离开战团后重操旧业。然而镇民们觉得他下手太过利落，少了些观赏性，很快便被一个更能取悦观众的业余者取代。落得身无分文的他，不久便被人发现吊死在城外的树上。",
-    "stage": 1,
+    "translation": "战场的磨砺让他的斩首刀法更加纯熟，%name%离开战团后重操旧业。然而镇民们觉得他下手太过利落，少了些观赏性，他很快便被一个更能取悦观众的业余者取代。落得身无分文的他，不久便被人发现吊死在城外的树上。",
+    "stage": 5,
     "context": "this.m.BadEnding = \"His skill with the headsman's blade sharpened further by combat, %name% left the company and resumed work as an executioner. The townsfolk found little spectacle in his efficiency, however, and he was soon replaced with a more crowd-pleasing amateur. Left destitute, it wasn't long before the man was found hanging from a tree outside of town.\""
   },
   {

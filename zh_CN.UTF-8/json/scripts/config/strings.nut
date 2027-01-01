@@ -363,8 +363,8 @@
     "ID": 293405681,
     "key": "A great leader of men inspires his followers to overcome their limits. Allies start every battle at confident morale unless prohibited by character traits.",
     "original": "A great leader of men inspires his followers to overcome their limits. Allies start every battle at confident morale unless prohibited by character traits.",
-    "translation": "伟大的领袖能激励他追随者去突破极限。每场战斗中，队友都会以自信士气开始战斗，受角色特性限制时除外。",
-    "stage": 1,
+    "translation": "伟大的领袖能激励他的追随者去突破极限。每场战斗中，队友都会以自信士气开始战斗，受角色特性限制时除外。",
+    "stage": 5,
     "context": "InspiringPresence = 'A great leader of men inspires his followers to overcome their limits. Allies start every battle at confident morale unless prohibited by character traits.'"
   },
   {
@@ -1227,8 +1227,8 @@
     "ID": 293405789,
     "key": "]-1[/color] per tile.",
     "original": "]-1[/color] per tile.",
-    "translation": "]-1[/color]",
-    "stage": 1,
+    "translation": "]-1[/color]。",
+    "stage": 5,
     "context": "Ballistics = 'The range penalty to hitchance is reduced by [color=' + this.Const.UI.Color.NegativeValue + ']-1[/color] per tile.'"
   },
   {
@@ -1323,8 +1323,8 @@
     "ID": 293405801,
     "key": "]+10%[/color] for each ally surrounding and distracting your target.",
     "original": "]+10%[/color] for each ally surrounding and distracting your target.",
-    "translation": "]10%[/color] 。",
-    "stage": 1,
+    "translation": "]10%[/color]。",
+    "stage": 5,
     "context": "Backstabber = \"Honor doesn't win you fights, stabbing the enemy where it hurts does. The bonus to hitchance in melee is doubled to [color=\" + this.Const.UI.Color.PositiveValue + ']+10%[/color] for each ally surrounding and distracting your target.'"
   },
   {
@@ -1611,8 +1611,8 @@
     "ID": 293405837,
     "key": "]+5%[/color] chance to hit.",
     "original": "]+5%[/color] chance to hit.",
-    "translation": "]5%[/color] 。",
-    "stage": 1,
+    "translation": "]5%[/color]。",
+    "stage": 5,
     "context": "SpecSword = \"Master the art of swordfighting and using your opponent's mistakes to your advantage. Skills build up [color=\" + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nRiposte no longer has a penalty to hitchance.\n\nGash has a [color=' + this.Const.UI.Color.NegativeValue + ']50%[/color] lower threshold to inflict injuries.\n\nSplit and Swing no longer have a penalty to hitchance and gain [color=' + this.Const.UI.Color.PositiveValue + ']+5%[/color] chance to hit.'"
   },
   {
@@ -1939,8 +1939,8 @@
     "ID": 293405878,
     "key": "Nightmare",
     "original": "Nightmare",
-    "translation": "恶梦",
-    "stage": 1,
+    "translation": "噩梦",
+    "stage": 5,
     "context": "'Nightmare'"
   },
   {
@@ -2187,8 +2187,8 @@
     "ID": 293405909,
     "key": "Sergeants",
     "original": "Sergeants",
-    "translation": "中士",
-    "stage": 1,
+    "translation": "军士",
+    "stage": 5,
     "context": "'Sergeants'"
   },
   {
@@ -2427,8 +2427,8 @@
     "ID": 293405939,
     "key": "Unlocks the 'Indomitable' skill which grants a [color=",
     "original": "Unlocks the 'Indomitable' skill which grants a [color=",
-    "translation": "解锁 “不屈” 技能，该技能提供[color=",
-    "stage": 1,
+    "translation": "解锁“不屈”技能，该技能提供[color=",
+    "stage": 5,
     "context": "Indomitable = \"Unlocks the 'Indomitable' skill which grants a [color=\" + this.Const.UI.Color.PositiveValue + ']50%[/color] damage reduction and immunity to being stunned, knocked back or grabbed for one turn.'"
   },
   {
@@ -3139,8 +3139,8 @@
     "ID": 293406028,
     "key": "]33%[/color] more damage against armor.\n\nShatter gains [color=",
     "original": "]33%[/color] more damage against armor.\n\nShatter gains [color=",
-    "translation": "]33%[/color]\n\n“震碎”的命中率提高 [color=",
-    "stage": 1,
+    "translation": "]33%[/color]。\n\n“震碎”的命中率提高 [color=",
+    "stage": 5,
     "context": "SpecHammer = 'Master hammers and fighting against heavily armored opponents. Skills build up [color=' + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nDestroy Armor and Demolish Armor inflict [color=' + this.Const.UI.Color.PositiveValue + ']33%[/color] more damage against armor.\n\nShatter gains [color=' + this.Const.UI.Color.PositiveValue + ']+5%[/color] chance to hit.\n\nThe Polehammer no longer has a penalty for attacking targets directly adjacent.'"
   },
   {
@@ -4171,8 +4171,8 @@
     "ID": 293406157,
     "key": "]25%[/color] less Fatigue.\n\nPolearm skills have their Action Point cost reduced to [color=",
     "original": "]25%[/color] less Fatigue.\n\nPolearm skills have their Action Point cost reduced to [color=",
-    "translation": "]25%[/color]\n\n长柄武器技能的行动点消耗降低至 [color=",
-    "stage": 1,
+    "translation": "]25%[/color]。\n\n长柄武器技能的行动点消耗降低至 [color=",
+    "stage": 5,
     "context": "SpecPolearm = 'Master polearms and keeping the enemy at bay. Skills build up [color=' + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nPolearm skills have their Action Point cost reduced to [color=' + this.Const.UI.Color.NegativeValue + ']5[/color], and no longer have a penalty for attacking targets directly adjacent.'"
   },
   {
@@ -4355,8 +4355,8 @@
     "ID": 293406180,
     "key": "]1 + 10% of your base Ranged Defense[/color] as additional Ranged Defense per tile that the attacker is away, and always at least [color=",
     "original": "]1 + 10% of your base Ranged Defense[/color] as additional Ranged Defense per tile that the attacker is away, and always at least [color=",
-    "translation": "]1+ 10%基础远程防御[/color]的额外远程防御，至少获得[color=",
-    "stage": 1,
+    "translation": "]1 + 10%基础远程防御[/color]的额外远程防御，至少获得[color=",
+    "stage": 5,
     "context": "Anticipation = 'When being attacked with ranged weapons, gain [color=' + this.Const.UI.Color.PositiveValue + ']1 + 10% of your base Ranged Defense[/color] as additional Ranged Defense per tile that the attacker is away, and always at least [color=' + this.Const.UI.Color.PositiveValue + ']+10[/color] to Ranged Defense.'"
   },
   {
@@ -4595,8 +4595,8 @@
     "ID": 293406210,
     "key": "Learn to take advantage of your high Initiative and prevent the enemy from attacking effectively by overwhelming them with your attacks!\n\nWith every attack, hit or miss, against an opponent that acts after you in the current round, inflict the 'Overwhelme",
     "original": "Learn to take advantage of your high Initiative and prevent the enemy from attacking effectively by overwhelming them with your attacks!\n\nWith every attack, hit or miss, against an opponent that acts after you in the current round, inflict the 'Overwhelmed' status effect which lowers both Melee Skill and Ranged Skill by [color=",
-    "translation": "利用你的高主动，用攻击压制敌人的攻击！\n\n无论命中与否，只要敌人在本轮中的行动顺序排在你之后，你的每次攻击都会使其陷入“被压制”状态，令其近战技能和远程技能都降低[color=",
-    "stage": 1,
+    "translation": "利用你的高主动值，用攻击压制敌人的攻击！\n\n无论命中与否，只要敌人在本轮中的行动顺序排在你之后，你的每次攻击都会使其陷入“被压制”状态，令其近战技能和远程技能都降低[color=",
+    "stage": 5,
     "context": "Overwhelm = \"Learn to take advantage of your high Initiative and prevent the enemy from attacking effectively by overwhelming them with your attacks!\n\nWith every attack, hit or miss, against an opponent that acts after you in the current round, inflict the 'Overwhelmed' status effect which lowers both Melee Skill and Ranged Skill by [color=\" + this.Const.UI.Color.NegativeValue + ']10%[/color] for one turn.\n\nThe effect stacks with each attack, and can be applied to multiple targets at once with a single attack.'"
   },
   {
@@ -5515,8 +5515,8 @@
     "ID": 293406325,
     "key": "Learn to move on difficult terrain. Action Point costs for movement on all terrain is reduced by [color=",
     "original": "Learn to move on difficult terrain. Action Point costs for movement on all terrain is reduced by [color=",
-    "translation": "学会在复杂地形上移动。 所有地形上的移动行动点消耗减少[color=",
-    "stage": 1,
+    "translation": "学会在复杂地形上移动。所有地形上的移动行动点消耗减少[color=",
+    "stage": 5,
     "context": "Pathfinder = 'Learn to move on difficult terrain. Action Point costs for movement on all terrain is reduced by [color=' + this.Const.UI.Color.NegativeValue + ']-1[/color] to a minimum of 2 Action Points per tile, and Fatigue cost is reduced to half. Changing height levels also has no additional Action Point cost anymore.'"
   },
   {
@@ -6155,8 +6155,8 @@
     "ID": 293406405,
     "key": "]15%[/color] of this character's Resolve as a bonus added to their own, up to a maximum of this character's Resolve.\n\nDoes not stack; the sergeant with the highest Resolve will apply the bonus.",
     "original": "]15%[/color] of this character's Resolve as a bonus added to their own, up to a maximum of this character's Resolve.\n\nDoes not stack; the sergeant with the highest Resolve will apply the bonus.",
-    "translation": "]15%[/color] 的决心加成，但加成后的最大值不会超过这个角色的决心。\n\n不叠加, 范围内有多个角色具有该特技时, 取最大决心值。",
-    "stage": 1,
+    "translation": "]15%[/color]的决心加成，但加成后的最大值不会超过这个角色的决心。\n\n不叠加，范围内有多个角色具有该特技时，取最大决心值。",
+    "stage": 5,
     "context": "Captain = 'Use a sergeant on the battlefield as an extension of your leadership and to keep everyone in line. Allies at a range of 5 tiles or less will get [color=' + this.Const.UI.Color.PositiveValue + \"]15%[/color] of this character's Resolve as a bonus added to their own, up to a maximum of this character's Resolve.\n\nDoes not stack; the sergeant with the highest Resolve will apply the bonus.\""
   },
   {
@@ -6267,8 +6267,8 @@
     "ID": 293406419,
     "key": "Keep it together! Any negative status effect with a finite duration (e.g. Bleeding, Charmed) has its duration reduced to [color=",
     "original": "Keep it together! Any negative status effect with a finite duration (e.g. Bleeding, Charmed) has its duration reduced to [color=",
-    "translation": "挺住! 任何具有有限持续时间的负面状态效果（例如流血、魅惑）的持续时间减少到[color=",
-    "stage": 1,
+    "translation": "挺住！任何具有有限持续时间的负面状态效果（例如流血、魅惑）的持续时间减少到[color=",
+    "stage": 5,
     "context": "HoldOut = 'Keep it together! Any negative status effect with a finite duration (e.g. Bleeding, Charmed) has its duration reduced to [color=' + this.Const.UI.Color.NegativeValue + ']1[/color] turn. Status effects that have their effects grow weaker over several turns (e.g. Goblin Poison) are at their weakest state from the start.'"
   },
   {
@@ -6467,8 +6467,8 @@
     "ID": 293406444,
     "key": "]10[/color] Fatigue in addition to its normal effect, and costs 10 Fatigue less to use.",
     "original": "]10[/color] Fatigue in addition to its normal effect, and costs 10 Fatigue less to use.",
-    "translation": "]10[/color]点疲劳值。同时, “击退”技能的疲劳值消耗减少10。",
-    "stage": 1,
+    "translation": "]10[/color]点疲劳值。同时，“击退”技能的疲劳值消耗减少10。",
+    "stage": 5,
     "context": "ShieldBash = 'The Knock Back skill now also inflicts [color=' + this.Const.UI.Color.DamageValue + ']10 - 25[/color] Damage (50% effective against armor) and [color=' + this.Const.UI.Color.DamageValue + ']10[/color] Fatigue in addition to its normal effect, and costs 10 Fatigue less to use.'"
   },
   {
@@ -7819,8 +7819,8 @@
     "ID": 293406613,
     "key": "]25%[/color] less Fatigue.\n\nView range and maximum firing range with bows is increased by [color=",
     "original": "]25%[/color] less Fatigue.\n\nView range and maximum firing range with bows is increased by [color=",
-    "translation": "]25%[/color]\n\n视野和使用弓的最大射程增加 [color=",
-    "stage": 1,
+    "translation": "]25%[/color]。\n\n视野和使用弓的最大射程增加 [color=",
+    "stage": 5,
     "context": "SpecBow = 'Master the art of archery and pelting your opponents with arrows from afar. Skills build up [color=' + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nView range and maximum firing range with bows is increased by [color=' + this.Const.UI.Color.PositiveValue + ']+1[/color].'"
   },
   {
@@ -8227,8 +8227,8 @@
     "ID": 293406664,
     "key": "]25%[/color] less Fatigue.\n\nBleeding damage inflicted by cleavers and whips is doubled to [color=",
     "original": "]25%[/color] less Fatigue.\n\nBleeding damage inflicted by cleavers and whips is doubled to [color=",
-    "translation": "]25%[/color]\n\n使用砍刀和鞭子造成的每回合流血伤害分别加倍至 [color=",
-    "stage": 1,
+    "translation": "]25%[/color]。\n\n使用砍刀和鞭子造成的每回合流血伤害分别加倍至 [color=",
+    "stage": 5,
     "context": "SpecCleaver = 'Master cleavers to inflict gruesome wounds. Skills build up [color=' + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nBleeding damage inflicted by cleavers and whips is doubled to [color=' + this.Const.UI.Color.PositiveValue + ']10[/color] and [color=' + this.Const.UI.Color.PositiveValue + ']20[/color] per turn, respectively.\n\nDisarm only has half the penalty to hit.'"
   },
   {
@@ -8275,8 +8275,8 @@
     "ID": 293406670,
     "key": "Azim Shab",
     "original": "Azim Shab",
-    "translation": "阿齐姆 沙布",
-    "stage": 1,
+    "translation": "阿齐姆·沙布",
+    "stage": 5,
     "context": "'Azim Shab'"
   },
   {
@@ -8987,8 +8987,8 @@
     "ID": 293406759,
     "key": "Screaming Skull",
     "original": "Screaming Skull",
-    "translation": "尖叫骷髅",
-    "stage": 1,
+    "translation": "尖啸颅骨",
+    "stage": 5,
     "context": "'Screaming Skull'"
   },
   {
@@ -9131,8 +9131,8 @@
     "ID": 293406777,
     "key": "Specialize in light armor! By nimbly dodging or deflecting blows, convert any hits to glancing hits. Hitpoint damage taken is reduced by up to [color=",
     "original": "Specialize in light armor! By nimbly dodging or deflecting blows, convert any hits to glancing hits. Hitpoint damage taken is reduced by up to [color=",
-    "translation": "轻甲专精！通过灵活闪避和偏转攻击，避免受到直接攻击。减少所受伤害，最多减少[color=",
-    "stage": 1,
+    "translation": "轻甲专精！通过灵活闪避和偏转攻击，避免受到直接攻击。减少所受生命值伤害，最多减少[color=",
+    "stage": 5,
     "context": "Nimble = 'Specialize in light armor! By nimbly dodging or deflecting blows, convert any hits to glancing hits. Hitpoint damage taken is reduced by up to [color=' + this.Const.UI.Color.PositiveValue + ']60%[/color], but lowered exponentially by the total penalty to Maximum Fatigue from body and head armor above [color=' + this.Const.UI.Color.PositiveValue + ']15[/color]. The lighter your armor and helmet, the more you benefit.\n\nBrawny does not affect this perk.\n\nDoes not affect damage from mental attacks or status effects, but can help to avoid receiving them.'"
   },
   {
@@ -9387,8 +9387,8 @@
     "ID": 293406809,
     "key": "Shrubbery",
     "original": "Shrubbery",
-    "translation": "灌木",
-    "stage": 1,
+    "translation": "灌木丛",
+    "stage": 5,
     "context": "Shrubbery = 'Shrubbery'"
   },
   {
@@ -9555,8 +9555,8 @@
     "ID": 293406830,
     "key": "Don't slow down! At all times your Initiative is reduced only by [color=",
     "original": "Don't slow down! At all times your Initiative is reduced only by [color=",
-    "translation": "别减速! 在任何时候，你的主动值都只减少累积疲劳值的[color=",
-    "stage": 1,
+    "translation": "别减速！在任何时候，你的主动值都只减少累积疲劳值的[color=",
+    "stage": 5,
     "context": "Relentless = \"Don't slow down! At all times your Initiative is reduced only by [color=\" + this.Const.UI.Color.NegativeValue + \"]50%[/color] of your accumulated Fatigue, instead of all of it. In addition, using the 'Wait' command will no longer give you a penalty to Initiative in the next round.\""
   },
   {

@@ -43,8 +43,8 @@
     "ID": 293421577,
     "key": "]10[/color] hitpoints.",
     "original": "]10[/color] hitpoints.",
-    "translation": "]10[/color] 点生命值",
-    "stage": 1,
+    "translation": "]10[/color] 点生命值。",
+    "stage": 5,
     "context": "text = this.m.Mode == 0 ? this.getDescription() : 'This character is entangled in a giant tentacle, drawing them ever closer to a gaping maw that threatens to devour them whole. Each turn, the tentacle threatens to crush them by gripping ever tighter, resulting in the loss of [color=' + this.Const.UI.Color.NegativeValue + ']10[/color] hitpoints.'"
   }
 ]

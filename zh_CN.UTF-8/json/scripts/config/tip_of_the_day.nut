@@ -27,8 +27,8 @@
     "ID": 293406860,
     "key": "Surrounding an opponent from multiple sides makes it easier to score a hit.",
     "original": "Surrounding an opponent from multiple sides makes it easier to score a hit.",
-    "translation": "被多面包围的对手更容易命中。",
-    "stage": 1,
+    "translation": "被多面包围的对手更容易被命中。",
+    "stage": 5,
     "context": "'Surrounding an opponent from multiple sides makes it easier to score a hit.'"
   },
   {
@@ -611,8 +611,8 @@
     "ID": 293406933,
     "key": "Dying is part of a mercenary's job description.",
     "original": "Dying is part of a mercenary's job description.",
-    "translation": "死亡是佣兵工作画像的一部分。",
-    "stage": 1,
+    "translation": "死亡是佣兵工作内容的一部分。",
+    "stage": 5,
     "context": "\"Dying is part of a mercenary's job description.\""
   },
   {

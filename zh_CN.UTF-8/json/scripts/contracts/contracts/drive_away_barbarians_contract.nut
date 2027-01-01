@@ -251,8 +251,8 @@
     "ID": 293408699,
     "key": "You saved ",
     "original": "You saved ",
-    "translation": "你从野蛮人的复仇中救下了%s",
-    "stage": 2,
+    "translation": "你从野蛮人的复仇中救下了",
+    "stage": 5,
     "context": "this.World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation(this.Const.World.Assets.RelationCivilianContractSuccess, 'You saved ' + this.Contract.m.Home.getName() + ' from barbarian revenge')"
   },
   {

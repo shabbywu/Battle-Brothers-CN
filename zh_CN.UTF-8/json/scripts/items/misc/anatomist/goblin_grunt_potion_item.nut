@@ -27,16 +27,16 @@
     "ID": 293418434,
     "key": "The Action Point costs of the Rotation and Footwork skills are reduced to [color=",
     "original": "The Action Point costs of the Rotation and Footwork skills are reduced to [color=",
-    "translation": "换位和步法技能的行动点消耗降低至  [color=",
-    "stage": 1,
+    "translation": "换位和步法技能的行动点消耗降低至 [color=",
+    "stage": 5,
     "context": "text = 'The Action Point costs of the Rotation and Footwork skills are reduced to [color=' + this.Const.UI.Color.PositiveValue + ']2[/color]'"
   },
   {
     "ID": 293418435,
     "key": "The Fatigue costs of the Rotation and Footwork skills are reduced by [color=",
     "original": "The Fatigue costs of the Rotation and Footwork skills are reduced by [color=",
-    "translation": "换位和步法技能的疲劳值产生量降低  [color=",
-    "stage": 1,
+    "translation": "换位和步法技能的疲劳值产生量降低 [color=",
+    "stage": 5,
     "context": "text = 'The Fatigue costs of the Rotation and Footwork skills are reduced by [color=' + this.Const.UI.Color.PositiveValue + ']50%[/color]'"
   },
   {

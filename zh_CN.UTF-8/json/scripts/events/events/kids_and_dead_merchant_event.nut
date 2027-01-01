@@ -43,8 +43,8 @@
     "ID": 293416206,
     "key": "[img]gfx/ui/events/event_97.png[/img]You find a kid wearing a rather opulent chain around his neck. It's so heavy his head is bent forward, but that minor struggle doesn't wipe the mile wide grin off his face. %randombrother% pushes the kid down and takes",
     "original": "[img]gfx/ui/events/event_97.png[/img]You find a kid wearing a rather opulent chain around his neck. It's so heavy his head is bent forward, but that minor struggle doesn't wipe the mile wide grin off his face. %randombrother% pushes the kid down and takes the necklace.%SPEECH_ON%Where did you get this?%SPEECH_OFF%The kid cries out, trying to grab his treasure back, but he's about three feet and a good jump too short.%SPEECH_ON%Hey, that's mine! Give it back!%SPEECH_OFF%Another kid comes over flashing a ring so large it's pinching two fingers at once. Alright. That's enough. The company fans out and eventually find a dead merchant in some tall grass beside a treeline. His face is purpled and jagged with broken bones. It appears he has been stoned to death.\n\n A group of about forty or fifty youngsters appear from the treeline, each juggling a stone in hand. Their leader, a little runt with red hair and sleeves of tattoos, asks what you want. You tell him that you'll be taking the merchant's goods. The leader laughs.%SPEECH_ON%Oy is that so? I'll give ya ten seconds to rethink that choice, oy that I will, mister!%SPEECH_OFF%",
-    "translation": "[img]gfx/ui/events/event_97.png[/img]你发现有个孩子脖子上戴着一个相当华丽的项链。 这个项链压得他头都抬不起来，但是这小小的不适并没有影响到他脸上的笑容。%randombrother% 将这个孩子推倒在地并且拿走了这个项链。%SPEECH_ON%小鬼，这项链你从哪儿弄来的？%SPEECH_OFF%小孩开始嚎啕大哭，并且不断尝试去拿回那条项链，但是他就算使劲跳起来也还差三英尺。%SPEECH_ON%嘿，那是我的！还给我！%SPEECH_OFF%另一个孩子走来，炫耀着大到能同时套住两根手指的戒指。 好的。已经足够了。战团分头搜寻，终于在林边的高草丛里发现了一名死去的商人。 他的脸因为骨折已经变得酱紫并且坑坑洼洼。 看样子他是被石头砸死的。\n\n 四五十个孩子从林边冒了出来，人人手里都掂着一块石头。领头的是个红头发、两臂刺满纹身的小矮子，他站出来问你们想干什么。 你告诉他你想要这个商人的货物。这个领头开始大笑。%SPEECH_ON%哦是这样吗？ 我给你十秒钟的时间重新考虑这个选择，说十秒就十秒，先生！%SPEECH_OFF%",
-    "stage": 1,
+    "translation": "[img]gfx/ui/events/event_97.png[/img]你发现有个孩子脖子上戴着一条相当华丽的项链。 这条项链压得他头都抬不起来，但是这小小的不适并没有影响到他脸上的笑容。%randombrother% 将这个孩子推倒在地并且拿走了这条项链。%SPEECH_ON%小鬼，这项链你从哪儿弄来的？%SPEECH_OFF%小孩开始嚎啕大哭，并且不断尝试去拿回那条项链，但是他就算使劲跳起来也还差三英尺。%SPEECH_ON%嘿，那是我的！还给我！%SPEECH_OFF%另一个孩子走来，炫耀着大到能同时套住两根手指的戒指。 好的。已经足够了。战团分头搜寻，终于在林边的高草丛里发现了一名死去的商人。 他的脸因为骨折已经变得酱紫并且坑坑洼洼。 看样子他是被石头砸死的。\n\n 四五十个孩子从林边冒了出来，人人手里都掂着一块石头。领头的是个红头发、两臂刺满纹身的小矮子，他站出来问你们想干什么。 你告诉他你想要这个商人的货物。这个领头开始大笑。%SPEECH_ON%哦是这样吗？ 我给你十秒钟的时间重新考虑这个选择，说十秒就十秒，先生！%SPEECH_OFF%",
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_97.png[/img]You find a kid wearing a rather opulent chain around his neck. It's so heavy his head is bent forward, but that minor struggle doesn't wipe the mile wide grin off his face. %randombrother% pushes the kid down and takes the necklace.%SPEECH_ON%Where did you get this?%SPEECH_OFF%The kid cries out, trying to grab his treasure back, but he's about three feet and a good jump too short.%SPEECH_ON%Hey, that's mine! Give it back!%SPEECH_OFF%Another kid comes over flashing a ring so large it's pinching two fingers at once. Alright. That's enough. The company fans out and eventually find a dead merchant in some tall grass beside a treeline. His face is purpled and jagged with broken bones. It appears he has been stoned to death.\n\n A group of about forty or fifty youngsters appear from the treeline, each juggling a stone in hand. Their leader, a little runt with red hair and sleeves of tattoos, asks what you want. You tell him that you'll be taking the merchant's goods. The leader laughs.%SPEECH_ON%Oy is that so? I'll give ya ten seconds to rethink that choice, oy that I will, mister!%SPEECH_OFF%\""
   },
   {
@@ -59,8 +59,8 @@
     "ID": 293416208,
     "key": "We're taking the goods.",
     "original": "We're taking the goods.",
-    "translation": "我们要拿回那些货物。",
-    "stage": 1,
+    "translation": "我们要拿走那些货物。",
+    "stage": 5,
     "context": "Text = \"We're taking the goods.\""
   },
   {

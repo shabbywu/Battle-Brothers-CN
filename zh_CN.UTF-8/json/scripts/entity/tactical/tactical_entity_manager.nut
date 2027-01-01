@@ -19,8 +19,8 @@
     "ID": 293410501,
     "key": " has risen from the dead",
     "original": " has risen from the dead",
-    "translation": " 从死亡中复活",
-    "stage": 1,
+    "translation": "从死亡中复活",
+    "stage": 5,
     "context": "this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(entity) + ' has risen from the dead')"
   }
 ]
