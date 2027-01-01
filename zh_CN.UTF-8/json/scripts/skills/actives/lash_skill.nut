@@ -27,7 +27,7 @@
     "ID": 293420158,
     "key": "Aim for an opponent's head. Somewhat unpredictable in damage, but able to strike over or around shield cover with a bit of luck.",
     "original": "Aim for an opponent's head. Somewhat unpredictable in damage, but able to strike over or around shield cover with a bit of luck.",
-    "translation": "朝着对手的脑袋攻击。其伤害不定，却可以从上方或侧方绕过盾牌的防御。",
+    "translation": "朝着对手的脑袋攻击。其伤害不定，运气好的话，可以从上方或侧方绕过盾牌的防御。",
     "stage": 1,
     "context": "this.m.Description = \"Aim for an opponent's head. Somewhat unpredictable in damage, but able to strike over or around shield cover with a bit of luck.\""
   },

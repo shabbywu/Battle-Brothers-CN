@@ -3,7 +3,7 @@
     "ID": 293421653,
     "key": "Using orc weapons no longer imposes additional fatigue costs",
     "original": "Using orc weapons no longer imposes additional fatigue costs",
-    "translation": "使用兽人武器不再产生疲劳值代价。",
+    "translation": "使用兽人武器时不再产生额外的疲劳值消耗",
     "stage": 1,
     "context": "text = 'Using orc weapons no longer imposes additional fatigue costs'"
   },
@@ -27,7 +27,7 @@
     "ID": 293421656,
     "key": "This character's limbic system has been altered with an additional substance that allows them to sustain particularly strenuous anaerobic activity for longer. Their skin seems vaguely greener than you remember, too, but you're sure that's a coincidence.",
     "original": "This character's limbic system has been altered with an additional substance that allows them to sustain particularly strenuous anaerobic activity for longer. Their skin seems vaguely greener than you remember, too, but you're sure that's a coincidence.",
-    "translation": "该角色的边缘系统被注入了额外的物质，使其能够进行持久而剧烈的无氧运动。他们的皮肤似乎比你记忆中的更绿一些，但你肯定那只是巧合。",
+    "translation": "一种额外的物质改变了该角色的边缘系统，让他能更长时间地进行高强度无氧运动。他的皮肤似乎也比你印象中绿了些，不过你确信这只是巧合。",
     "stage": 1,
     "context": "return \"This character's limbic system has been altered with an additional substance that allows them to sustain particularly strenuous anaerobic activity for longer. Their skin seems vaguely greener than you remember, too, but you're sure that's a coincidence.\";"
   }

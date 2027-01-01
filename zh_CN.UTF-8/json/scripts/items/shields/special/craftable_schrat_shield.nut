@@ -27,7 +27,7 @@
     "ID": 293418825,
     "key": "This shield carved out of the remains of a living tree slowly regrows if it sustains any damage. At a glance, it almost looks as if its grotesque face is still moving.",
     "original": "This shield carved out of the remains of a living tree slowly regrows if it sustains any damage. At a glance, it almost looks as if its grotesque face is still moving.",
-    "translation": "这面盾牌用一棵活树的遗骸加工而成，会在受伤时再生。乍看之下，那张怪脸似乎依然会动。",
+    "translation": "这面盾牌用一棵活树的遗骸加工而成，受损后会慢慢自行修复。乍看之下，那张怪脸似乎依然会动。",
     "stage": 1,
     "context": "this.m.Description = 'This shield carved out of the remains of a living tree slowly regrows if it sustains any damage. At a glance, it almost looks as if its grotesque face is still moving.'"
   }

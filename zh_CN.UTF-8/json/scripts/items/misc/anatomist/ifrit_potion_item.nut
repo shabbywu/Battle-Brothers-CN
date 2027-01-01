@@ -11,7 +11,7 @@
     "ID": 293418467,
     "key": "With this potion, a common man may take on the aspect of that most frightful of foes, the Ifrit of the southern deserts! Gain the devils' stone skin and laugh at your foes as they break their weapons upon you! Side effects may include itchiness.",
     "original": "With this potion, a common man may take on the aspect of that most frightful of foes, the Ifrit of the southern deserts! Gain the devils' stone skin and laugh at your foes as they break their weapons upon you! Side effects may include itchiness.",
-    "translation": "有了这种药剂，一个平平无奇普通人也可以变成南方沙漠的伊芙利特那般可怕的敌手！长出诡异的石头皮肤，笑看你敌人的武器在你身上磕出豁口的模样吧！副作用可能包括全身瘙痒。",
+    "translation": "有了这种药剂，一个平平无奇的普通人也可以变成南方沙漠的伊夫利特那般可怕的敌手！长出诡异的石头皮肤，笑看你敌人的武器在你身上磕出豁口的模样吧！副作用可能包括全身瘙痒。",
     "stage": 1,
     "context": "this.m.Description = \"With this potion, a common man may take on the aspect of that most frightful of foes, the Ifrit of the southern deserts! Gain the devils' stone skin and laugh at your foes as they break their weapons upon you! Side effects may include itchiness.\""
   },

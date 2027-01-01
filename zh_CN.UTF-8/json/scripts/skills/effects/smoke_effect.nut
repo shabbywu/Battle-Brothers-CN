@@ -27,7 +27,7 @@
     "ID": 293421746,
     "key": "This character is covered by dense layers of smoke. Slipping in and out of visibility, they can move freely and ignore any zones of control.",
     "original": "This character is covered by dense layers of smoke. Slipping in and out of visibility, they can move freely and ignore any zones of control.",
-    "translation": "这个角色被层层浓烟所笼罩。烟雾中的景象忽隐忽现，让他们有机会无视控制区域自由移动。",
+    "translation": "该角色笼罩在浓烟之中，身影若隐若现，可以无视一切控制区域，自由移动。",
     "stage": 1,
     "context": "return 'This character is covered by dense layers of smoke. Slipping in and out of visibility, they can move freely and ignore any zones of control.';"
   },

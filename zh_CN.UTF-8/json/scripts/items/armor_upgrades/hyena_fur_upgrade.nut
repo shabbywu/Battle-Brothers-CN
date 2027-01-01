@@ -19,7 +19,7 @@
     "ID": 293417921,
     "key": "Furs taken from ferocious hyenas, cured and sewn together to be worn as a beast hunter's trophy around the neck. Donning the skin of a beast like this bolsters one's drive to action.",
     "original": "Furs taken from ferocious hyenas, cured and sewn together to be worn as a beast hunter's trophy around the neck. Donning the skin of a beast like this bolsters one's drive to action.",
-    "translation": "由凶恶鬣狗经过鞣制的毛皮缝合而成，常被野兽猎手作为战利品戴在脖子上。穿上这样一件兽皮能让穿戴者充满干劲。",
+    "translation": "将凶猛鬣狗的毛皮鞣制后缝成斗篷，常被野兽猎手作为战利品戴在脖子上。穿上这样一件兽皮能让穿戴者充满干劲。",
     "stage": 1,
     "context": "this.m.Description = \"Furs taken from ferocious hyenas, cured and sewn together to be worn as a beast hunter's trophy around the neck. Donning the skin of a beast like this bolsters one's drive to action.\""
   },

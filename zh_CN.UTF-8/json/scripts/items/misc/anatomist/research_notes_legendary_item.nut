@@ -67,7 +67,7 @@
     "ID": 293418584,
     "key": "Potion of Inner Phylactery",
     "original": "Potion of Inner Phylactery",
-    "translation": "内部护符药水",
+    "translation": "内藏护命匣药剂",
     "stage": 1,
     "context": "potionName = 'Potion of Inner Phylactery'"
   },

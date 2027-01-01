@@ -27,7 +27,7 @@
     "ID": 293421407,
     "key": "This character's body has mutated in such a way that their fight-or-flight response is altered. In high stress situations, their limbic system is simply refused resources for flight, making them effectively unbreakable in the battle line.",
     "original": "This character's body has mutated in such a way that their fight-or-flight response is altered. In high stress situations, their limbic system is simply refused resources for flight, making them effectively unbreakable in the battle line.",
-    "translation": "这个角色的身体发生了变异，使得他们的战逃反应发生了改变。在高压情况下，他们的边缘系统遮断了逃跑的策略，使得他们在战线中是事实上的牢不可破。",
+    "translation": "该角色的身体发生突变，改变了他在危险面前战斗或逃跑的本能反应。即使压力再大，边缘系统也得不到发动逃跑反应所需的资源，所以他在阵线上几乎不会溃逃。",
     "stage": 1,
     "context": "return \"This character's body has mutated in such a way that their fight-or-flight response is altered. In high stress situations, their limbic system is simply refused resources for flight, making them effectively unbreakable in the battle line.\";"
   }

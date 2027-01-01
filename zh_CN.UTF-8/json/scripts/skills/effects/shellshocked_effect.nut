@@ -27,7 +27,7 @@
     "ID": 293421721,
     "key": "This character is shellshocked from being near a mortar explosion. Their ears are ringing, their vision is blurred and they're slightly disoriented. The effect will slowly wear off over [color=",
     "original": "This character is shellshocked from being near a mortar explosion. Their ears are ringing, their vision is blurred and they're slightly disoriented. The effect will slowly wear off over [color=",
-    "translation": "这个角色在附近的臼炮炮火中受到冲击。他们头晕耳鸣，他们视力模糊，他们有点找不着北。效果会在 [color=",
+    "translation": "一发臼炮弹在该角色附近爆炸，震得他耳鸣眼花，一时有些辨不清方向。效果会在 [color=",
     "stage": 1,
     "context": "return \"This character is shellshocked from being near a mortar explosion. Their ears are ringing, their vision is blurred and they're slightly disoriented. The effect will slowly wear off over [color=\" + this.Const.UI.Color.NegativeValue + ']' + this.m.TurnsLeft + '[/color] more turn(s).';"
   },

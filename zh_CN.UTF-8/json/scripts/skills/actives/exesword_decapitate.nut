@@ -3,7 +3,7 @@
     "ID": 994902001,
     "key": "d5800145abf7f9a8d8fe9378dfc5ea49827bad188cb0e6d84a02ab0206e7086a",
     "original": "A devastating blow aimed to decapitate the target on the spot. Does more damage to hitpoints, the more the target is already wounded. Killing the target will always decapitate it, if at all possible.",
-    "translation": "旨在当场将目标斩首的毁灭性打击。目标已经受到的伤害越大，对生命值造成的伤害就越大。如果可能的话，总是斩首杀死目标。",
+    "translation": "一记意在当场斩首的重击。目标伤势越重，这一击对其生命值造成的伤害就越高。若这一击杀死目标，只要目标能被斩首，就一定会将其斩首。",
     "stage": 1,
     "context": "this.m.Description = \"A devastating blow aimed to decapitate the target on the spot. Does more damage to hitpoints, the more the target is already wounded. Killing the target will always decapitate it, if at all possible.\""
   },

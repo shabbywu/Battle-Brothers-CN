@@ -19,7 +19,7 @@
     "ID": 293419881,
     "key": "A heavy strike to make the enemy formation crumble. It can cover the distance of 2 tiles and can be used from behind the frontline, outside the range of most other melee weapons.",
     "original": "A heavy strike to make the enemy formation crumble. It can cover the distance of 2 tiles and can be used from behind the frontline, outside the range of most other melee weapons.",
-    "translation": "能使敌人阵形崩裂的猛烈打击。它能覆盖2格距离，在大多数其他近战武器攻击不到的阵线后方使用。",
+    "translation": "一记足以击溃敌阵的重击，攻击距离达2格。你可以站在前排身后发动攻击，避开大多数其他近战武器的攻击范围。",
     "stage": 1,
     "context": "this.m.Description = 'A heavy strike to make the enemy formation crumble. It can cover the distance of 2 tiles and can be used from behind the frontline, outside the range of most other melee weapons.'"
   },

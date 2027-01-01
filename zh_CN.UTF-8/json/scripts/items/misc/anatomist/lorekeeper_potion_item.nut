@@ -19,7 +19,7 @@
     "ID": 293418489,
     "key": "Held within this vial is a powerful sedative that will induce a deep sleep, unbreakable by pain. This is needed to keep the subject under long enough to graft another row of ribs, the bones themselves recovered from one of the Lorekeeper's more ordinary p",
     "original": "Held within this vial is a powerful sedative that will induce a deep sleep, unbreakable by pain. This is needed to keep the subject under long enough to graft another row of ribs, the bones themselves recovered from one of the Lorekeeper's more ordinary phylacteries.",
-    "translation": "这个小瓶里装着一种强大的镇静剂，它会使人进入即使疼痛也无法打破的深度睡眠。这瓶药剂的实际作用是让受试者长时间处于麻醉状态，以便移植一排肋骨，这些骨骼本身是从“守密人”的一个命匣中抢救出来的。",
+    "translation": "这个小瓶里装着一种强大的镇静剂，它会使人进入即使疼痛也无法打破的深度睡眠。这瓶药剂的实际作用是让受试者长时间处于麻醉状态，以便再移植一排肋骨。这些骨头取自博学者的一个普通护命匣。",
     "stage": 1,
     "context": "this.m.Description = \"Held within this vial is a powerful sedative that will induce a deep sleep, unbreakable by pain. This is needed to keep the subject under long enough to graft another row of ribs, the bones themselves recovered from one of the Lorekeeper's more ordinary phylacteries.\""
   },

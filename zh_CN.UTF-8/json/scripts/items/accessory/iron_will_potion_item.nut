@@ -11,7 +11,7 @@
     "ID": 293417458,
     "key": "A drink to numb the pain and get the juices flowing. Expect a major burning sensation in your throat. Drink responsibly. Lasts for the next battle.",
     "original": "A drink to numb the pain and get the juices flowing. Expect a major burning sensation in your throat. Drink responsibly. Lasts for the next battle.",
-    "translation": "能让人感觉无视痛苦，充满力量的饮品。会带来严重的喉咙烧灼感。谨慎服用。效果持续到下一场战斗。",
+    "translation": "这种饮品能麻痹痛觉，让人精神振奋。喝下去时，嗓子眼儿会像火烧一样。请谨慎服用。效果持续整个下一场战斗。",
     "stage": 1,
     "context": "this.m.Description = 'A drink to numb the pain and get the juices flowing. Expect a major burning sensation in your throat. Drink responsibly. Lasts for the next battle.'"
   },

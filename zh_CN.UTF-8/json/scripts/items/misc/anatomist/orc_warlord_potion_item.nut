@@ -11,7 +11,7 @@
     "ID": 293418514,
     "key": "Many a general has wished orcs might be tamed, for if one could control the greenskins and direct their strength with the intellect of man, they would surely control an unstoppable force. With this, such fantasies are within reach!",
     "original": "Many a general has wished orcs might be tamed, for if one could control the greenskins and direct their strength with the intellect of man, they would surely control an unstoppable force. With this, such fantasies are within reach!",
-    "translation": "有许多军事家都希望兽人能被驯服，因为如果有人能控制绿皮，并用人类的智慧去引导他们的蛮力，那他们肯定会掌握一股不可阻挡的力量。只要吨了这瓶药，这样的幻想就触手可及了！",
+    "translation": "有许多军事家都希望兽人能被驯服，因为如果有人能控制绿皮，并用人类的智慧去引导他们的蛮力，那他们肯定会掌握一股不可阻挡的力量。只要喝下这瓶药，这样的幻想就触手可及了！",
     "stage": 1,
     "context": "this.m.Description = 'Many a general has wished orcs might be tamed, for if one could control the greenskins and direct their strength with the intellect of man, they would surely control an unstoppable force. With this, such fantasies are within reach!'"
   },

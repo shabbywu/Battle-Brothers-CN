@@ -27,7 +27,7 @@
     "ID": 293419543,
     "key": "The Agent has eyes and ears everywhere and knows where to go for current events to take advantage of and well-paying contracts both.",
     "original": "The Agent has eyes and ears everywhere and knows where to go for current events to take advantage of and well-paying contracts both.",
-    "translation": "事务官眼观六路，耳听八方，精通时事，既能用于利用各地事件，也更方便接到高薪合同。",
+    "translation": "事务官耳目遍布各地，知道哪里有机可乘，哪里又有报酬丰厚的合同可接。",
     "stage": 1,
     "context": "this.m.Description = 'The Agent has eyes and ears everywhere and knows where to go for current events to take advantage of and well-paying contracts both.'"
   }

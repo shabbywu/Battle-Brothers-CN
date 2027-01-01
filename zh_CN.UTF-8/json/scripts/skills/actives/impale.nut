@@ -67,7 +67,7 @@
     "ID": 881658997,
     "key": "2aef3a9937a9e7cce7762c8b0b5024aa22e8845bd24b3c6c71d828b663c3e530",
     "original": "%[/color] chance to hit",
-    "translation": "%[/color] 命中几率",
+    "translation": "%[/color] 的命中率加成",
     "stage": 1,
     "context": "\"Has [color=\" + this.Const.UI.Color.PositiveValue + \"]+\" + this.getHitChanceModifier() + \"%[/color] chance to hit\""
   }

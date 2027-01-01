@@ -51,7 +51,7 @@
     "ID": 293418233,
     "key": "This southern style helmet is not only richly decorated, but also well balanced and made from extremely high quality metals.",
     "original": "This southern style helmet is not only richly decorated, but also well balanced and made from extremely high quality metals.",
-    "translation": "这顶南方风头盔可不只是看着气派，其重量分布合理，所用材料更是优中选优。",
+    "translation": "这顶南方风头盔可不只是看着气派，它配重得当，用的更是上等金属。",
     "stage": 1,
     "context": "this.m.Description = 'This southern style helmet is not only richly decorated, but also well balanced and made from extremely high quality metals.'"
   }

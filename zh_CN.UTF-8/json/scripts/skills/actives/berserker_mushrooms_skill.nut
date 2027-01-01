@@ -75,7 +75,7 @@
     "ID": 293419829,
     "key": "Give to an adjacent ally or eat yourself strange mushrooms to enter a state of trance-like rage with no regard for your safety. May result in sickness. The effect will slowly wear off over 4 turns. Can not be used while engaged in melee, and anyone receiv",
     "original": "Give to an adjacent ally or eat yourself strange mushrooms to enter a state of trance-like rage with no regard for your safety. May result in sickness. The effect will slowly wear off over 4 turns. Can not be used while engaged in melee, and anyone receiving the item needs to have a free bag slot.",
-    "translation": "吃下怪异蘑菇或递给接邻盟友。吃下会让人进入一种不顾自身安危的迷幻愤怒状态。可能导致疾病。效果会用4回合慢慢消退。陷入近战后无法使用，接受物品的人需要有一个空的背包栏位。",
+    "translation": "自己吃下怪异蘑菇，或递给相邻的盟友。食用后会陷入恍惚的狂怒状态，完全不顾自身安危，也可能因此生病。效果会在4回合内逐渐消退。陷入近战时无法使用，接收物品的人需要一个空的背包栏位。",
     "stage": 1,
     "context": "this.m.Description = 'Give to an adjacent ally or eat yourself strange mushrooms to enter a state of trance-like rage with no regard for your safety. May result in sickness. The effect will slowly wear off over 4 turns. Can not be used while engaged in melee, and anyone receiving the item needs to have a free bag slot.'"
   }

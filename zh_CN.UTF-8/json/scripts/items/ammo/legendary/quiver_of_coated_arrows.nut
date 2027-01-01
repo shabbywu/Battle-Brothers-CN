@@ -27,7 +27,7 @@
     "ID": 629143991,
     "key": "This strange quiver holds mundane arrows and is meant to be used with bows of all kinds. At the bottom is some sort of mechanism that releases a strange material from a hidden reservoir, coating arrowheads and causing them to inflict particularly grievous",
     "original": "This strange quiver holds mundane arrows and is meant to be used with bows of all kinds. At the bottom is some sort of mechanism that releases a strange material from a hidden reservoir, coating arrowheads and causing them to inflict particularly grievous serrations. Investigation reveals no obvious explanation to the coating's source, or a way to extract it without disassembling the quiver entirely. Is automatically refilled after each battle if you have enough ammunition.",
-    "translation": "这件奇异的箭筒不需要特制的箭，因而可以搭配各种弓使用。其底部藏着某种机关，会从隔舱里释放出某种奇异物质，将箭头浸润，使之能造成特别严重的撕裂伤。反复调查也没能发现涂层来源的明显解释，更找不到完全拆开箭筒以外的提取涂层的方法。弹药充足时，会在战斗后自动补充。",
+    "translation": "这件奇异的箭筒不需要特制的箭，因而可以搭配各种弓使用。其底部藏着某种机关，会从隔舱里释放出某种奇异物质，将箭头浸润，使之能造成特别严重的撕裂伤。反复查看也弄不清这种涂料从何而来。除非把箭筒整个拆开，恐怕没办法将它取出来。弹药充足时，会在战斗后自动补充。",
     "stage": 1,
     "context": "this.m.Description = \"This strange quiver holds mundane arrows and is meant to be used with bows of all kinds. At the bottom is some sort of mechanism that releases a strange material from a hidden reservoir, coating arrowheads and causing them to inflict particularly grievous serrations. Investigation reveals no obvious explanation to the coating's source, or a way to extract it without disassembling the quiver entirely. Is automatically refilled after each battle if you have enough ammunition.\""
   },

@@ -11,7 +11,7 @@
     "ID": 293417473,
     "key": "This elixir, when consumed, brightens up the night as if it were the mid of day. Drink responsibly. Lasts for the next battle.",
     "original": "This elixir, when consumed, brightens up the night as if it were the mid of day. Drink responsibly. Lasts for the next battle.",
-    "translation": "饮用这瓶药剂之后，连夜晚也亮如白昼。谨慎服用。效果持续到下一场战斗。",
+    "translation": "饮用这瓶药剂之后，连夜晚也亮如白昼。谨慎服用。效果持续整个下一场战斗。",
     "stage": 1,
     "context": "this.m.Description = 'This elixir, when consumed, brightens up the night as if it were the mid of day. Drink responsibly. Lasts for the next battle.'"
   },

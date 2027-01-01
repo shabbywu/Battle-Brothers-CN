@@ -3,7 +3,7 @@
     "ID": 293412744,
     "key": "You finally reached him.",
     "original": "You finally reached him.",
-    "translation": "你终于走近他了。",
+    "translation": "你总算让他听进去了。",
     "stage": 1,
     "context": "Text = 'You finally reached him.'"
   },
@@ -35,7 +35,7 @@
     "ID": 293412748,
     "key": "Bonded with ",
     "original": "Bonded with ",
-    "translation": "建立友谊与 ",
+    "translation": "结交了",
     "stage": 1,
     "context": "_event.m.Dumb.improveMood(1.0, 'Bonded with ' + _event.m.Bright.getName())"
   },

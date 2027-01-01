@@ -3,7 +3,7 @@
     "ID": 293419761,
     "key": "{%name% fell into poaching after a drought ravaged his farmstead. Like most poachers, he is not truly of the criminal mind. Long grouped together in the hunting gangs, %name% was quick to nominate you as captain of the new sellsword outfit.}",
     "original": "{%name% fell into poaching after a drought ravaged his farmstead. Like most poachers, he is not truly of the criminal mind. Long grouped together in the hunting gangs, %name% was quick to nominate you as captain of the new sellsword outfit.}",
-    "translation": "{%name% 的农场遭到干旱破坏后，他就开始偷猎。 像大多数偷猎者一样，他不是真正的罪犯。 长期以来，你都是狩猎团伙的一员，%name% 很快就提名你为新佣兵队伍的队长。}",
+    "translation": "{一场旱灾毁了%name%的农庄，他这才干起了偷猎。和大多数偷猎者一样，他本无意作奸犯科。你俩结伴狩猎多年，一说要组建佣兵战团，%name%立刻就推举你当队长。}",
     "stage": 1,
     "context": "bros[1].getBackground().m.RawDescription = '{%name% fell into poaching after a drought ravaged his farmstead. Like most poachers, he is not truly of the criminal mind. Long grouped together in the hunting gangs, %name% was quick to nominate you as captain of the new sellsword outfit.}'"
   },
@@ -11,7 +11,7 @@
     "ID": 293419762,
     "key": "{A former jester whose gag was to shoot three water jugs out of the sky. You don't know how he got into poaching, and in fact seems rather bitter about some jester-related drama, but he is an excellent archer. He also likes to remind you that he is a far ",
     "original": "{A former jester whose gag was to shoot three water jugs out of the sky. You don't know how he got into poaching, and in fact seems rather bitter about some jester-related drama, but he is an excellent archer. He also likes to remind you that he is a far better shot than you.}",
-    "translation": "{一个前小丑，他的噱头是从天上射三个水罐。 你不知道他是怎么开始偷猎的，事实上，他似乎对一些与小丑有关的戏剧很不满，但他是一个出色的弓箭手。 他还喜欢提醒你，他的射术比你高明得多。}",
+    "translation": "{这人以前是个弄臣，拿手好戏是射落三个抛到半空的水罐。你不知道他怎么干起了偷猎。他好像还在为当弄臣时的什么纠纷耿耿于怀。弓倒是使得极好，还特别爱提醒你，他射得可比你准多了。}",
     "stage": 1,
     "context": "bros[2].getBackground().m.RawDescription = \"{A former jester whose gag was to shoot three water jugs out of the sky. You don't know how he got into poaching, and in fact seems rather bitter about some jester-related drama, but he is an excellent archer. He also likes to remind you that he is a far better shot than you.}\""
   },
@@ -27,7 +27,7 @@
     "ID": 293419764,
     "key": "{A bit of a devious runt, though a good man at heart. %name% used to hunt for his local liege, but when the nobleman died falling into an unseen ravine the hunter was blamed and kicked out of court. With some guile, he turned his hunting talents into poac",
     "original": "{A bit of a devious runt, though a good man at heart. %name% used to hunt for his local liege, but when the nobleman died falling into an unseen ravine the hunter was blamed and kicked out of court. With some guile, he turned his hunting talents into poaching and fur trade. He is of a merchant's mind and was quick to engender the idea of mercenary work because of it.}",
-    "translation": "{有点像个狡猾的小矮子，虽然内心是个好人。%name% 曾经为他的当地君主狩猎，但当贵族掉进一个看不见的峡谷死亡时，猎人被指责并被踢出了法庭 带着一些诡计，他把他的狩猎天赋变成了偷猎和毛皮贸易。 他有商人的头脑，因此很快就产生了佣兵工作的想法。}",
+    "translation": "{这小个子有点狡猾，心眼倒不坏。%name%原先为当地领主打猎。有一回，那贵族没看见脚下的深沟，跌下去摔死了。罪过全算在猎人头上，他也被逐出了宫廷。他略施小计，靠一身打猎的本事干起了偷猎和毛皮买卖。这人有副生意头脑，没多久就想出了当佣兵的主意。}",
     "stage": 1,
     "context": "bros[0].getBackground().m.RawDescription = \"{A bit of a devious runt, though a good man at heart. %name% used to hunt for his local liege, but when the nobleman died falling into an unseen ravine the hunter was blamed and kicked out of court. With some guile, he turned his hunting talents into poaching and fur trade. He is of a merchant's mind and was quick to engender the idea of mercenary work because of it.}\""
   },

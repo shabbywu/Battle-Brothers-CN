@@ -11,7 +11,7 @@
     "ID": 293417958,
     "key": "Sturdy metal pauldrons that can be added to any armor for increased protection of the shoulders and upper body. Of course, it will also make the armor a bit heavier.",
     "original": "Sturdy metal pauldrons that can be added to any armor for increased protection of the shoulders and upper body. Of course, it will also make the armor a bit heavier.",
-    "translation": "可以安装到任何盔甲上，增强上身防护的坚固金属肩铠。当然了，这也会使盔甲稍有加重。",
+    "translation": "可以安装到任何盔甲上，增强肩部和上身防护的坚固金属肩铠。当然了，这也会使盔甲稍有加重。",
     "stage": 1,
     "context": "this.m.Description = 'Sturdy metal pauldrons that can be added to any armor for increased protection of the shoulders and upper body. Of course, it will also make the armor a bit heavier.'"
   },

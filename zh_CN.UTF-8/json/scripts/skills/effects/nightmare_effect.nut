@@ -35,7 +35,7 @@
     "ID": 293421637,
     "key": "This character is consumed by unnatural nightmares and is unable to act. As the horrors eat away at his sanity, he'll take [color=",
     "original": "This character is consumed by unnatural nightmares and is unable to act. As the horrors eat away at his sanity, he'll take [color=",
-    "translation": "这个角色被非自然的噩梦吞噬，无法行动。随着恐怖渐渐吞噬他的理智，基于决心值，每回合会受到 [color=",
+    "translation": "该角色深陷诡异的噩梦，无法行动。恐惧不断侵蚀他的理智，依其决心高低，每回合会受到 [color=",
     "stage": 1,
     "context": "return \"This character is consumed by unnatural nightmares and is unable to act. As the horrors eat away at his sanity, he'll take [color=\" + this.Const.UI.Color.PositiveValue + ']' + this.getDamage() + \"[/color] damage based on his resolve each turn. The character can be forcibly awoken from these nightmares by a nearby ally, but he won't wake up on his own.\";"
   }

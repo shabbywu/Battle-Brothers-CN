@@ -11,7 +11,7 @@
     "ID": 293419087,
     "key": "A large axe with a long head that can be brought down on the enemy with devastating effect.",
     "original": "A large axe with a long head that can be brought down on the enemy with devastating effect.",
-    "translation": "一柄长头大斧，它的长头被挥到哪里，毁灭就被带到哪里。",
+    "translation": "一把斧头狭长的大斧，迎头劈下，威力惊人。",
     "stage": 1,
     "context": "this.m.Description = 'A large axe with a long head that can be brought down on the enemy with devastating effect.'"
   },

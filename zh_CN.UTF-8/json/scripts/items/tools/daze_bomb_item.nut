@@ -43,7 +43,7 @@
     "ID": 293418934,
     "key": "]7[/color] targets the Dazed status effect for 2 turns",
     "original": "]7[/color] targets the Dazed status effect for 2 turns",
-    "translation": "]7[/color]个目标茫然2回合。",
+    "translation": "]7[/color] 个目标陷入“茫然”状态，持续 2 回合。",
     "stage": 1,
     "context": "text = 'Will give up to [color=' + this.Const.UI.Color.DamageValue + ']7[/color] targets the Dazed status effect for 2 turns'"
   },
@@ -51,7 +51,7 @@
     "ID": 293418935,
     "key": "A throwable pot filled with mysterious powders that react violently on impact to create a bright flash and loud bang. Will daze anyone close by.",
     "original": "A throwable pot filled with mysterious powders that react violently on impact to create a bright flash and loud bang. Will daze anyone close by.",
-    "translation": "一个装满神秘粉末的投掷用罐子。这些粉末受到冲击会剧烈反应，发出强烈闪光和巨大声响。使周围的人茫然。",
+    "translation": "一个装满神秘粉末的投掷用罐子。这些粉末受到冲击会剧烈反应，发出强烈闪光和巨大声响。使周围的人陷入“茫然”状态。",
     "stage": 1,
     "context": "this.m.Description = 'A throwable pot filled with mysterious powders that react violently on impact to create a bright flash and loud bang. Will daze anyone close by.'"
   },

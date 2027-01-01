@@ -35,7 +35,7 @@
     "ID": 293421501,
     "key": "This character's eyes have been permanently mutated and are now capable of detecting the subtlest movements of wind and air. While minor on its own, this allows them to better predict the trajectory of projectile attacks and better land hits on vulnerable",
     "original": "This character's eyes have been permanently mutated and are now capable of detecting the subtlest movements of wind and air. While minor on its own, this allows them to better predict the trajectory of projectile attacks and better land hits on vulnerable parts of a target.",
-    "translation": "该角色的眼睛已经永久性变异，现在能够感知风和空气的最微妙的移动。虽然这看似微不足道，但使他能够更好地预测投射攻击的轨迹，更好地攻击目标的防护薄弱部位。",
+    "translation": "该角色的双眼发生了永久性突变，连空气中最细微的流动也能察觉。看似不起眼的变化，却能帮他更准确地判断箭矢的飞行轨迹，更容易命中目标防护薄弱的部位。",
     "stage": 1,
     "context": "return \"This character's eyes have been permanently mutated and are now capable of detecting the subtlest movements of wind and air. While minor on its own, this allows them to better predict the trajectory of projectile attacks and better land hits on vulnerable parts of a target.\";"
   }

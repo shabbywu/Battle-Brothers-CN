@@ -43,7 +43,7 @@
     "ID": 293419593,
     "key": "A good song and story play a large part in creating the reputation of a company. The Minstrel is a master of these crafts and will help to spread the word about your deeds to all ears - willing to hear them or not.",
     "original": "A good song and story play a large part in creating the reputation of a company. The Minstrel is a master of these crafts and will help to spread the word about your deeds to all ears - willing to hear them or not.",
-    "translation": "好的歌曲和故事在塑造战团声誉的过程中扮演着重要角色。而吟游诗人正是这方面的行家，他能帮你把事迹传到所有人的耳朵里 —— 管它们愿不愿意呢。",
+    "translation": "好的歌曲和故事在塑造战团声誉的过程中扮演着重要角色。而吟游诗人正是这方面的行家，他能把你的事迹讲给所有人听，管他们愿不愿意听呢。",
     "stage": 1,
     "context": "this.m.Description = 'A good song and story play a large part in creating the reputation of a company. The Minstrel is a master of these crafts and will help to spread the word about your deeds to all ears - willing to hear them or not.'"
   }

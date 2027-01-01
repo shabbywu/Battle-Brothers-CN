@@ -3,7 +3,7 @@
     "ID": 994901939,
     "key": "37f2b539290763cc259befb9080d745cd34c9918d5749dad6bcf84b3560437f9",
     "original": "A large, rusted patch of mail has been added to this armor to further protect the most vulnerable areas.",
-    "translation": "这件盔甲上装有一块生锈的大型链甲护肩，以求对其弱点的进一步保护。",
+    "translation": "这件盔甲上装有一块生锈的大型链甲护肩，进一步保护容易受伤的部位。",
     "stage": 1,
     "context": "this.m.ArmorDescription = \"A large, rusted patch of mail has been added to this armor to further protect the most vulnerable areas.\""
   },

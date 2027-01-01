@@ -19,7 +19,7 @@
     "ID": 293418845,
     "key": "A leather water skin filled up with the liquid from under a bizarre human-shaped tree. It whispered in your head that you should drink it to heal.",
     "original": "A leather water skin filled up with the liquid from under a bizarre human-shaped tree. It whispered in your head that you should drink it to heal.",
-    "translation": "一个皮水袋，灌满了那棵奇异人形树下的液体。它常在脑海里低语，催促你饮水疗伤。",
+    "translation": "一个皮水袋，灌满了那棵奇异人形树下的液体。它曾在你脑海里低语，催促你饮水疗伤。",
     "stage": 1,
     "context": "this.m.Description = 'A leather water skin filled up with the liquid from under a bizarre human-shaped tree. It whispered in your head that you should drink it to heal.'"
   },

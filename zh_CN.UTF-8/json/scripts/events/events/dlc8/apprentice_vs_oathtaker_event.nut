@@ -43,7 +43,7 @@
     "ID": 293415243,
     "key": "Learned from ",
     "original": "Learned from ",
-    "translation": "学习 ",
+    "translation": "受教于",
     "stage": 1,
     "context": "_event.m.Apprentice.improveMood(1.0, 'Learned from ' + _event.m.Oathtaker.getName())"
   },
@@ -59,7 +59,7 @@
     "ID": 293415245,
     "key": "[img]gfx/ui/events/event_05.png[/img]{%apprentice% the apprentice is sitting beside the campfire when %oathtaker% the Oathtaker starts sizing him up. The apprentice returns a confused look.%SPEECH_ON%What is it?%SPEECH_OFF%The Oathtaker grins.%SPEECH_ON%Y",
     "original": "[img]gfx/ui/events/event_05.png[/img]{%apprentice% the apprentice is sitting beside the campfire when %oathtaker% the Oathtaker starts sizing him up. The apprentice returns a confused look.%SPEECH_ON%What is it?%SPEECH_OFF%The Oathtaker grins.%SPEECH_ON%Young Anselm, the First Oathtaker, was an apprentice much like you. He wandered the lands in seeking knowledge and finding himself the Final Path. You even look just like him.%SPEECH_OFF%The apprentice smiles warmly. It seems this notion of connectedness with the dead Oathtaker has emboldened the apprentice. But, as far as you're concerned, Young Anselm's skull looks absolutely nothing like %apprentice%. The nose is too big, the brow too ridged, and the First Oathtaker's teeth are impeccable while %apprentice% looks like he cleans his with a mallet. But maybe %apprentice% will look more the part when he is also a shiny skull cared for by an unwavering cult.}",
-    "translation": "[img]gfx/ui/events/event_05.png[/img]{%apprentice%学徒坐在篝火旁边，%oathtaker%誓言者开始审视他。学徒回以困惑的表情。%SPEECH_ON%怎么了？%SPEECH_OFF%誓言者咧嘴笑了。%SPEECH_ON%年轻的安瑟姆，第一位誓言者，就像你一样是一个学徒。他漫游四方，寻求知识，找到了最终之路。你甚至看起来和他一模一样。%SPEECH_OFF%学徒温暖地微笑着。看来这种与死去的誓言者有关的联结理论已经鼓舞了学徒。但就你而言，年轻的安瑟姆的头骨看起来和%apprentice%完全不一样。鼻子太大，额头太高，第一位誓言者的牙齿无懈可击，而%apprentice%看起来就像用大锤清洁牙齿一样。但也许当他也成为一个受到不动摇信仰的人关心的闪闪发光的头骨的时候，%apprentice%会更具备这一身份的特点。}",
+    "translation": "[img]gfx/ui/events/event_05.png[/img]{学徒%apprentice%坐在篝火旁边，执誓者%oathtaker%开始审视他。学徒回以困惑的表情。%SPEECH_ON%怎么了？%SPEECH_OFF%执誓者咧嘴笑了。%SPEECH_ON%小安瑟姆，初代执誓者，就像你一样是一个学徒。他漫游四方，寻求知识，找到了最终之路。你甚至看起来和他一模一样。%SPEECH_OFF%学徒温暖地微笑着。看来一想到自己和已故的执誓者有这层渊源，学徒就添了几分勇气。不过依你看，小安瑟姆的颅骨和%apprentice%一点也不像。鼻子太大，眉骨太突出。初代执誓者的牙齿完美无瑕，%apprentice%却像是拿木槌刷的牙。不过等到哪天%apprentice%也成了颗由一帮狂热信徒悉心照料的锃亮颅骨，兴许就更像了。}",
     "stage": 1,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]{%apprentice% the apprentice is sitting beside the campfire when %oathtaker% the Oathtaker starts sizing him up. The apprentice returns a confused look.%SPEECH_ON%What is it?%SPEECH_OFF%The Oathtaker grins.%SPEECH_ON%Young Anselm, the First Oathtaker, was an apprentice much like you. He wandered the lands in seeking knowledge and finding himself the Final Path. You even look just like him.%SPEECH_OFF%The apprentice smiles warmly. It seems this notion of connectedness with the dead Oathtaker has emboldened the apprentice. But, as far as you're concerned, Young Anselm's skull looks absolutely nothing like %apprentice%. The nose is too big, the brow too ridged, and the First Oathtaker's teeth are impeccable while %apprentice% looks like he cleans his with a mallet. But maybe %apprentice% will look more the part when he is also a shiny skull cared for by an unwavering cult.}\""
   }

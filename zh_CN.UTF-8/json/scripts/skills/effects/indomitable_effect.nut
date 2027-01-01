@@ -27,7 +27,7 @@
     "ID": 293421552,
     "key": "This character has gathered all their physical strength and willpower to become indomitable until their next turn.",
     "original": "This character has gathered all their physical strength and willpower to become indomitable until their next turn.",
-    "translation": "这个角色聚集了他所有的体力和意志，变得不屈不挠，直到下回合为止。",
+    "translation": "该角色凝聚了全身的力量和意志，进入“不屈”状态，持续到他下次行动时。",
     "stage": 1,
     "context": "return 'This character has gathered all their physical strength and willpower to become indomitable until their next turn.';"
   },

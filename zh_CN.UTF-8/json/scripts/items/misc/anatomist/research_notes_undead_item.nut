@@ -27,7 +27,7 @@
     "ID": 293418590,
     "key": "A ledger stuffed full of folktales, post-mortems, autopsy notes, and the mad scribblings of a supposed necromancer that collectively contain your knowledge of the undead.",
     "original": "A ledger stuffed full of folktales, post-mortems, autopsy notes, and the mad scribblings of a supposed necromancer that collectively contain your knowledge of the undead.",
-    "translation": "一本写满了民间故事、验尸记录、尸检笔记和一个所谓的亡灵巫师的疯狂涂鸦的笔记簿，你们对不死亡灵所知的一切尽数记载其中。",
+    "translation": "一本账簿，塞满了民间传说、验尸报告、解剖笔记，还有一个据说是死灵法师的人留下的疯癫涂鸦。你们关于亡灵的全部知识都记在了里面。",
     "stage": 1,
     "context": "this.m.Description = 'A ledger stuffed full of folktales, post-mortems, autopsy notes, and the mad scribblings of a supposed necromancer that collectively contain your knowledge of the undead.'"
   },
@@ -51,7 +51,7 @@
     "ID": 293418593,
     "key": "Tracks your findings on the undead",
     "original": "Tracks your findings on the undead",
-    "translation": "记录着战团对不死亡灵的研究成果",
+    "translation": "记录着战团对亡灵的研究成果",
     "stage": 1,
     "context": "text = 'Tracks your findings on the undead'"
   },

@@ -11,7 +11,7 @@
     "ID": 293414652,
     "key": "[img]gfx/ui/events/event_161.png[/img]{Marching through sand dunes for days has built up a lot of grit in the boots of the men. A few take pause, emptying out their shoes, while others reveal that their feet have been ground raw. This is a hellish landsca",
     "original": "[img]gfx/ui/events/event_161.png[/img]{Marching through sand dunes for days has built up a lot of grit in the boots of the men. A few take pause, emptying out their shoes, while others reveal that their feet have been ground raw. This is a hellish landscape, it seems, no matter if it's the sun above or the sands below, it's all out to get you.}",
-    "translation": "[img]gfx/ui/events/event_161.png[/img]{在沙丘间行军数日让手下们的靴子里钻进了不少砂砾。 几个人停下，清理他们的靴子，其他人显示出他们已经被磨得像地面一样粗糙的脚。 这看来可真是个地狱般的地形，不论是上面的太阳还是下面的沙地，都在给你带来麻烦。}",
+    "translation": "[img]gfx/ui/events/event_161.png[/img]{在沙丘间行军数日让手下们的靴子里钻进了不少砂砾。 几个人停下，清理他们的靴子，另一些人一脱靴才发现脚都磨破了。 这看来可真是个地狱般的地形，不论是上面的太阳还是下面的沙地，都在给你带来麻烦。}",
     "stage": 1,
     "context": "Text = \"[img]gfx/ui/events/event_161.png[/img]{Marching through sand dunes for days has built up a lot of grit in the boots of the men. A few take pause, emptying out their shoes, while others reveal that their feet have been ground raw. This is a hellish landscape, it seems, no matter if it's the sun above or the sands below, it's all out to get you.}\""
   },
@@ -19,7 +19,7 @@
     "ID": 293414653,
     "key": "Had his feet ground raw by desert sand",
     "original": "Had his feet ground raw by desert sand",
-    "translation": "他的脚被沙漠的沙子磨了",
+    "translation": "双脚被沙子磨破了皮",
     "stage": 1,
     "context": "bro.worsenMood(0.75, 'Had his feet ground raw by desert sand')"
   },

@@ -3,7 +3,7 @@
     "ID": 293419483,
     "key": "[/color] less fatigue",
     "original": "[/color] less fatigue",
-    "translation": "[/color] 更少疲劳值",
+    "translation": "[/color] 点疲劳值",
     "stage": 1,
     "context": "text = 'Weapon skills build up [color=' + this.Const.UI.Color.PositiveValue + ']' + this.m.FatigueOnSkillUse + '[/color] less fatigue'"
   },

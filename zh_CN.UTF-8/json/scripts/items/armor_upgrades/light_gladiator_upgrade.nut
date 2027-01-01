@@ -11,7 +11,7 @@
     "ID": 293417938,
     "key": "Padded armpieces that provides additional protection.",
     "original": "Padded armpieces that provides additional protection.",
-    "translation": "提供了额外防护的填充护甲片。",
+    "translation": "带衬垫的护臂，能提供额外防护。",
     "stage": 1,
     "context": "this.m.Description = 'Padded armpieces that provides additional protection.'"
   },
@@ -27,7 +27,7 @@
     "ID": 293417940,
     "key": "This harness has padded armpieces attached that provide additional protection.",
     "original": "This harness has padded armpieces attached that provide additional protection.",
-    "translation": "这件盔甲安装了一块填充护甲片，提供了额外的防护。",
+    "translation": "这件盔甲加装了带衬垫的护臂，能提供额外防护。",
     "stage": 1,
     "context": "this.m.ArmorDescription = 'This harness has padded armpieces attached that provide additional protection.'"
   },

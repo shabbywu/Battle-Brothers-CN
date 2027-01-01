@@ -11,7 +11,7 @@
     "ID": 293419084,
     "key": "A huge club fitted with a skull for good measure. Receiving a blow from this weapon will leave anyone dazed and gasping for air, no matter their armor.",
     "original": "A huge club fitted with a skull for good measure. Receiving a blow from this weapon will leave anyone dazed and gasping for air, no matter their armor.",
-    "translation": "一把饰有人头骨的大棒。不管穿了什么盔甲，挨上一下都会神志不清，陷入茫然。",
+    "translation": "一把饰有人头骨的大棒。不管穿了什么盔甲，挨上一下都会陷入茫然，喘不过气来。",
     "stage": 1,
     "context": "this.m.Description = 'A huge club fitted with a skull for good measure. Receiving a blow from this weapon will leave anyone dazed and gasping for air, no matter their armor.'"
   },

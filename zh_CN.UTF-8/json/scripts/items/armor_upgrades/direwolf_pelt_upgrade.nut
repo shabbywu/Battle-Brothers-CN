@@ -11,7 +11,7 @@
     "ID": 293417895,
     "key": "Reduces the Resolve of any opponent engaged in melee by [color=",
     "original": "Reduces the Resolve of any opponent engaged in melee by [color=",
-    "translation": "将所有近战对手的决心减少[color=",
+    "translation": "与穿戴者近战缠斗的所有敌人的决心 [color=",
     "stage": 1,
     "context": "text = 'Reduces the Resolve of any opponent engaged in melee by [color=' + this.Const.UI.Color.NegativeValue + ']-5[/color]'"
   },
@@ -19,7 +19,7 @@
     "ID": 293417896,
     "key": "Pelts taken from ferocious direwolves, cured and sewn together to be worn as a beast hunter's trophy around the neck. Donning the skin of a beast like this can turn one into an imposing figure.",
     "original": "Pelts taken from ferocious direwolves, cured and sewn together to be worn as a beast hunter's trophy around the neck. Donning the skin of a beast like this can turn one into an imposing figure.",
-    "translation": "由凶恶恐狼经过鞣制的毛皮缝合而成，常被野兽猎手作为战利品戴在脖子上。穿上这样一件兽皮显得穿戴者杀气腾腾。",
+    "translation": "将凶猛恐狼的毛皮鞣制后缝成斗篷，常被野兽猎手作为战利品戴在脖子上。穿上这样一件兽皮显得穿戴者杀气腾腾。",
     "stage": 1,
     "context": "this.m.Description = \"Pelts taken from ferocious direwolves, cured and sewn together to be worn as a beast hunter's trophy around the neck. Donning the skin of a beast like this can turn one into an imposing figure.\""
   },

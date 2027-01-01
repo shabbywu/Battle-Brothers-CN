@@ -11,7 +11,7 @@
     "ID": 293418255,
     "key": "A nordic helmet guarding face and neck with additional metal plates.",
     "original": "A nordic helmet guarding face and neck with additional metal plates.",
-    "translation": "一顶加装有金属板，加强了防护面颈部防护的北欧式头盔。",
+    "translation": "一顶加装金属板以增强面部和颈部防护的北欧式头盔。",
     "stage": 1,
     "context": "this.m.Description = 'A nordic helmet guarding face and neck with additional metal plates.'"
   }

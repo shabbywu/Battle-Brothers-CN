@@ -19,7 +19,7 @@
     "ID": 293419429,
     "key": "This well-crafted exotic blade from the south has a curved edge that allows it to cut deep wounds with ease, but makes it less suited for thrusting and penetrating armor. A rare find in these lands.",
     "original": "This well-crafted exotic blade from the south has a curved edge that allows it to cut deep wounds with ease, but makes it less suited for thrusting and penetrating armor. A rare find in these lands.",
-    "translation": "这把南方异域精制弯刀的弯曲刀刃，牺牲了一些刺击和穿甲，换来了割出深伤口的能力。是件这片大陆上少有的武器。",
+    "translation": "这把来自南方的异域弯刀做工精良。弧形刀刃很容易割出深深的伤口，却不太适合刺击和穿甲。这种刀在本地很少见。",
     "stage": 1,
     "context": "this.m.Description = 'This well-crafted exotic blade from the south has a curved edge that allows it to cut deep wounds with ease, but makes it less suited for thrusting and penetrating armor. A rare find in these lands.'"
   }

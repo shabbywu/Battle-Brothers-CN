@@ -83,7 +83,7 @@
     "ID": 293418336,
     "key": "# Showing inventory of ",
     "original": "# Showing inventory of ",
-    "translation": "# 展示库存",
+    "translation": "# 显示物品栏 · ",
     "stage": 1,
     "context": "this.logInfo('# Showing inventory of ' + this.getActor().getName())"
   },

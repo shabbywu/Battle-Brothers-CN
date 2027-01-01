@@ -59,7 +59,7 @@
     "ID": 293422048,
     "key": "A severe concussion makes it hard to focus, see or even walk straight. Not to mention the nausea and in some cases also amnesia.",
     "original": "A severe concussion makes it hard to focus, see or even walk straight. Not to mention the nausea and in some cases also amnesia.",
-    "translation": "重度脑震荡让人注意力涣散，视物困难，甚至走不了直线。更何况恶心和偶然出现的失忆症状。",
+    "translation": "重度脑震荡让人注意力涣散，视物困难，甚至走不了直线。此外还会感到恶心，有时甚至会失忆。",
     "stage": 1,
     "context": "this.m.Description = 'A severe concussion makes it hard to focus, see or even walk straight. Not to mention the nausea and in some cases also amnesia.'"
   }

@@ -3,7 +3,7 @@
     "ID": 293417477,
     "key": "The skull of Young Anselm, the first Oathtaker. Adorning oneself with such a priceless artifact would surely fill any man to the brim with honor and courage.",
     "original": "The skull of Young Anselm, the first Oathtaker. Adorning oneself with such a priceless artifact would surely fill any man to the brim with honor and courage.",
-    "translation": "第一位执誓者，小安瑟姆的颅骨。佩戴这样一件饰物，能让任何人充满荣誉和勇气。",
+    "translation": "第一位执誓者小安瑟姆的颅骨。佩戴这样一件无价的圣物，能让任何人充满荣誉和勇气。",
     "stage": 1,
     "context": "this.m.Description = 'The skull of Young Anselm, the first Oathtaker. Adorning oneself with such a priceless artifact would surely fill any man to the brim with honor and courage.'"
   },

@@ -19,7 +19,7 @@
     "ID": 293415875,
     "key": "Save it for battle.",
     "original": "Save it for battle.",
-    "translation": "都省点力气吧。",
+    "translation": "把力气留到上战场的时候吧。",
     "stage": 1,
     "context": "Text = 'Save it for battle.'"
   },

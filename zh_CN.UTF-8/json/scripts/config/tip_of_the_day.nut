@@ -11,7 +11,7 @@
     "ID": 293406858,
     "key": "The Billhook, Pike and Longaxe can attack over 2 tiles, unlike most other melee weapons.",
     "original": "The Billhook, Pike and Longaxe can attack over 2 tiles, unlike most other melee weapons.",
-    "translation": "与大多数其他近战武器不同，钩镰枪、长枪和长斧可以攻击2格距离。",
+    "translation": "与大多数其他近战武器不同，钩镰、长枪和长斧可以攻击2格外的目标。",
     "stage": 1,
     "context": "'The Billhook, Pike and Longaxe can attack over 2 tiles, unlike most other melee weapons.'"
   },
@@ -35,7 +35,7 @@
     "ID": 293406861,
     "key": "Orc Berserkers gain rage and get tougher to take down, the more blood they have drawn.",
     "original": "Orc Berserkers gain rage and get tougher to take down, the more blood they have drawn.",
-    "translation": "兽人狂战士获得的鲜血越多，就越为狂怒，越难击倒。",
+    "translation": "兽人狂战士让敌人流的血越多，就越狂怒，也越难击倒。",
     "stage": 1,
     "context": "'Orc Berserkers gain rage and get tougher to take down, the more blood they have drawn.'"
   },
@@ -171,7 +171,7 @@
     "ID": 293406878,
     "key": "Difficult terrain, such as mountains and swamp, has your men use more supplies on the worldmap.",
     "original": "Difficult terrain, such as mountains and swamp, has your men use more supplies on the worldmap.",
-    "translation": "在世界地图上，诸如高山沼泽等复杂地形，会提高你的人的食物消耗。",
+    "translation": "在世界地图上穿越山地、沼泽等复杂地形时，队员会消耗更多补给。",
     "stage": 1,
     "context": "'Difficult terrain, such as mountains and swamp, has your men use more supplies on the worldmap.'"
   },
@@ -403,7 +403,7 @@
     "ID": 293406907,
     "key": "Clubs and maces can stun or incapacitate targets.",
     "original": "Clubs and maces can stun or incapacitate targets.",
-    "translation": "棍和棒可以使目标昏迷或失能。",
+    "translation": "棍棒和骨朵可以使目标昏迷或失能。",
     "stage": 1,
     "context": "'Clubs and maces can stun or incapacitate targets.'"
   },
@@ -683,7 +683,7 @@
     "ID": 293406942,
     "key": "Characters can see farther, the higher they are positioned.",
     "original": "Characters can see farther, the higher they are positioned.",
-    "translation": "站得越高，看的越远。",
+    "translation": "站得越高，看得越远。",
     "stage": 1,
     "context": "'Characters can see farther, the higher they are positioned.'"
   },

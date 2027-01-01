@@ -43,7 +43,7 @@
     "ID": 293413410,
     "key": "[img]gfx/ui/events/event_59.png[/img]You come across a group of peasants sitting by the edge of the path. Men, women, children. Dirtied clothes, muddied boots, sores on their skin. A few carry wounds shaped like bitemarks. The eldest of the party speaks.%",
     "original": "[img]gfx/ui/events/event_59.png[/img]You come across a group of peasants sitting by the edge of the path. Men, women, children. Dirtied clothes, muddied boots, sores on their skin. A few carry wounds shaped like bitemarks. The eldest of the party speaks.%SPEECH_ON%Please, sir, do you have any food or water to give us?%SPEECH_OFF%He seems to see you eyeing the pustules and bitemarks. He shakes his head.%SPEECH_ON%Oh, don't mind those. Simple fox huntin' gone awry. We could just use a bit of help and then we can be on our way.%SPEECH_OFF%",
-    "translation": "[img]gfx/ui/events/event_59.png[/img]你偶然遇到一群坐在路边的农民。 男人，女人，孩子。衣服很脏，靴子满是泥泞，皮肤都溃烂了。 有些人带着像是咬痕的伤口。 队伍的长者说。%SPEECH_ON%拜托了，先生，你有吃的或水能给我们吗？%SPEECH_OFF%他似乎看到你在盯着脓疱和咬痕。他摇了摇头。%SPEECH_ON%噢，别介意那些。 仅仅是的猎狐出了点问题。 我们只需要一点点帮助，然后我们就可以自己走了。%SPEECH_OFF%",
+    "translation": "[img]gfx/ui/events/event_59.png[/img]你偶然遇到一群坐在路边的农民。 男人，女人，孩子。衣服很脏，靴子满是泥泞，皮肤都溃烂了。 有些人带着像是咬痕的伤口。 队伍的长者说。%SPEECH_ON%拜托了，先生，你有吃的或水能给我们吗？%SPEECH_OFF%他似乎看到你在盯着脓疱和咬痕。他摇了摇头。%SPEECH_ON%噢，别介意那些。 只是猎狐时出了点岔子。 我们只需要一点点帮助，然后我们就可以自己走了。%SPEECH_OFF%",
     "stage": 1,
     "context": "Text = \"[img]gfx/ui/events/event_59.png[/img]You come across a group of peasants sitting by the edge of the path. Men, women, children. Dirtied clothes, muddied boots, sores on their skin. A few carry wounds shaped like bitemarks. The eldest of the party speaks.%SPEECH_ON%Please, sir, do you have any food or water to give us?%SPEECH_OFF%He seems to see you eyeing the pustules and bitemarks. He shakes his head.%SPEECH_ON%Oh, don't mind those. Simple fox huntin' gone awry. We could just use a bit of help and then we can be on our way.%SPEECH_OFF%\""
   },
@@ -67,7 +67,7 @@
     "ID": 293413413,
     "key": "[img]gfx/ui/events/event_59.png[/img]You command these sickened souls to be well - by commanding your men to kill them all. The elder leads the women and children away while the men rise up to stand their ground. One, wavering on green and peeling legs, p",
     "original": "[img]gfx/ui/events/event_59.png[/img]You command these sickened souls to be well - by commanding your men to kill them all. The elder leads the women and children away while the men rise up to stand their ground. One, wavering on green and peeling legs, points at you.%SPEECH_ON%What a saint you are ya prick. I hope I do come back from the dead. I hope my corpse kills the lot of you ya farkin' savages.%SPEECH_OFF%",
-    "translation": "[img]gfx/ui/events/event_59.png[/img]你命令手下善待他们－通过把他们全部杀掉。 长者带着妇女和小孩离开，一边男人们从地上站了起来。 其中一个，摇晃着泛着碧绿色开始蜕皮的腿，指着你。%SPEECH_ON%你这混蛋可真是个大善人啊。 我真希望我会复活成亡灵。 这样我的尸体就能杀死你们这些该死的野蛮人。%SPEECH_OFF%",
+    "translation": "[img]gfx/ui/events/event_59.png[/img]你下令让这些染病的灵魂“痊愈”－方法是命令手下把他们全部杀掉。 长者带着妇女和小孩离开，男人们则起身准备抵抗。 其中一个，摇晃着泛着碧绿色开始蜕皮的腿，指着你。%SPEECH_ON%你这混蛋可真是个大善人啊。 我真希望我会复活成亡灵。 好让我的尸体杀光你们这帮该死的野蛮人。%SPEECH_OFF%",
     "stage": 1,
     "context": "Text = \"[img]gfx/ui/events/event_59.png[/img]You command these sickened souls to be well - by commanding your men to kill them all. The elder leads the women and children away while the men rise up to stand their ground. One, wavering on green and peeling legs, points at you.%SPEECH_ON%What a saint you are ya prick. I hope I do come back from the dead. I hope my corpse kills the lot of you ya farkin' savages.%SPEECH_OFF%\""
   },
@@ -75,7 +75,7 @@
     "ID": 293413414,
     "key": "[img]gfx/ui/events/event_59.png[/img]You tell %randombrother% to hand out some food and supplies. The elder thanks you and says he'll speak highly of the %companyname% wherever he goes. A few of the men seem relieved that you didn't ask something awful of",
     "original": "[img]gfx/ui/events/event_59.png[/img]You tell %randombrother% to hand out some food and supplies. The elder thanks you and says he'll speak highly of the %companyname% wherever he goes. A few of the men seem relieved that you didn't ask something awful of them.",
-    "translation": "[img]gfx/ui/events/event_59.png[/img]你让 %randombrother% 分发一些食物和用品。 长者一边感谢一边说，无论他走到哪里，他都会高度赞扬 %companyname%。 有几个人因为你没有做过分的事，似乎松了一口气。",
+    "translation": "[img]gfx/ui/events/event_59.png[/img]你让 %randombrother% 分发一些食物和用品。 长者一边感谢一边说，无论他走到哪里，他都会高度赞扬 %companyname%。 几个队员似乎松了口气，庆幸你没让他们干什么可怕的事。",
     "stage": 1,
     "context": "Text = \"[img]gfx/ui/events/event_59.png[/img]You tell %randombrother% to hand out some food and supplies. The elder thanks you and says he'll speak highly of the %companyname% wherever he goes. A few of the men seem relieved that you didn't ask something awful of them.\""
   },

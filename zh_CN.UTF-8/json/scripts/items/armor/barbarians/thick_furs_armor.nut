@@ -3,7 +3,7 @@
     "ID": 293417598,
     "key": "Thick furs that are crudely dried and tied together to protect from both the cold and any incoming blows.",
     "original": "Thick furs that are crudely dried and tied together to protect from both the cold and any incoming blows.",
-    "translation": "由脱水干燥的毛皮厚拼接而成，既能抵御寒冷，又能防护打击。",
+    "translation": "厚毛皮经过简单晾晒后捆扎在一起，既能御寒，也能抵挡攻击。",
     "stage": 1,
     "context": "this.m.Description = 'Thick furs that are crudely dried and tied together to protect from both the cold and any incoming blows.'"
   },

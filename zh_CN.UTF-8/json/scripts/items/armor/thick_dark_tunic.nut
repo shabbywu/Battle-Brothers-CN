@@ -3,7 +3,7 @@
     "ID": 293417857,
     "key": "A dark and thick cloth tunic consisting of multiple layers to protect against weather and scratches.",
     "original": "A dark and thick cloth tunic consisting of multiple layers to protect against weather and scratches.",
-    "translation": "一件多层黑色厚布束腰外衣，能抵御天气和擦伤。",
+    "translation": "一件多层黑色厚布束腰外衣，能遮风挡雨，防止擦伤。",
     "stage": 1,
     "context": "this.m.Description = 'A dark and thick cloth tunic consisting of multiple layers to protect against weather and scratches.'"
   },

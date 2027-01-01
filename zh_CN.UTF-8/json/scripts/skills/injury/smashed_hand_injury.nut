@@ -27,7 +27,7 @@
     "ID": 293422065,
     "key": "A hand smashed by blunt force makes it almost impossible to hold on to any kind of weapon.",
     "original": "A hand smashed by blunt force makes it almost impossible to hold on to any kind of weapon.",
-    "translation": "手部被蛮力砸的稀碎，丧失了握紧武器的可能。",
+    "translation": "这只手被重击砸得粉碎，几乎握不住任何武器。",
     "stage": 1,
     "context": "this.m.Description = 'A hand smashed by blunt force makes it almost impossible to hold on to any kind of weapon.'"
   }

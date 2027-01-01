@@ -11,7 +11,7 @@
     "ID": 293418095,
     "key": "A full mail coif, heavier and sturdier than most others of its kind. Decorated with a colorful plait.",
     "original": "A full mail coif, heavier and sturdier than most others of its kind. Decorated with a colorful plait.",
-    "translation": "一顶比大多同类重且坚固的完全版链甲头肩巾。饰有多彩绳辫。",
+    "translation": "一顶全覆式链甲头肩巾，比大多数同类更重，也更坚固。上面饰有彩色编绳。",
     "stage": 1,
     "context": "this.m.Description = 'A full mail coif, heavier and sturdier than most others of its kind. Decorated with a colorful plait.'"
   }

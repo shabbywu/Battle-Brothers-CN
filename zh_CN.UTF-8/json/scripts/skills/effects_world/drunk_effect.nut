@@ -19,7 +19,7 @@
     "ID": 293421823,
     "key": "Hicks. This character is intoxicated with alcoholic liquor to the point of impairment of physical and mental faculties.",
     "original": "Hicks. This character is intoxicated with alcoholic liquor to the point of impairment of physical and mental faculties.",
-    "translation": "嗝。这个人喝醉了，身心能力受损。",
+    "translation": "嗝。该角色喝得酩酊大醉，身手和头脑都不如平时灵光了。",
     "stage": 1,
     "context": "this.m.Description = 'Hicks. This character is intoxicated with alcoholic liquor to the point of impairment of physical and mental faculties.'"
   },
@@ -43,7 +43,7 @@
     "ID": 293421826,
     "key": "]50%[/color] chance to be followed by a hangover",
     "original": "]50%[/color] chance to be followed by a hangover",
-    "translation": "]50%[/color] 的几率会有宿醉的症状",
+    "translation": "]50%[/color] 的几率在酒醒后出现宿醉",
     "stage": 1,
     "context": "text = 'Has a [color=' + this.Const.UI.Color.NegativeValue + ']50%[/color] chance to be followed by a hangover'"
   },

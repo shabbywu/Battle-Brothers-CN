@@ -3,7 +3,7 @@
     "ID": 293422028,
     "key": "Punctured leg muscles make any attempts to do quick and sudden movements a painful experience, if not outright impossible.",
     "original": "Punctured leg muscles make any attempts to do quick and sudden movements a painful experience, if not outright impossible.",
-    "translation": "被刺穿的腿部肌肉使得突然快速行动即使可能，也会是一段痛苦的经历。",
+    "translation": "腿部肌肉被刺穿，想突然发力做个快速动作，即便勉强办得到，也会疼得要命。",
     "stage": 1,
     "context": "this.m.Description = 'Punctured leg muscles make any attempts to do quick and sudden movements a painful experience, if not outright impossible.'"
   },

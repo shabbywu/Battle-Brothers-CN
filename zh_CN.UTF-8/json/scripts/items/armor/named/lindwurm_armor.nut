@@ -59,7 +59,7 @@
     "ID": 293417762,
     "key": "Lindwurm Harness",
     "original": "Lindwurm Harness",
-    "translation": "林德蠕龙胄",
+    "translation": "林德蠕龙甲胄",
     "stage": 1,
     "context": "'Lindwurm Harness'"
   },

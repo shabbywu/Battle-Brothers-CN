@@ -35,7 +35,7 @@
     "ID": 293421717,
     "key": "This character's eyes are altered to more easily detect faults in a target's defenses. They also seem to very faintly hiss 's' sounds.",
     "original": "This character's eyes are altered to more easily detect faults in a target's defenses. They also seem to very faintly hiss 's' sounds.",
-    "translation": "这个角色的眼睛发生了突变，更容易发现目标的防御漏洞。它们似乎还会发出非常微弱的嘶嘶声。",
+    "translation": "这个角色的眼睛发生了突变，更容易发现目标的防御漏洞。他说话时，遇到“嘶”这个音似乎还会带上一丝极轻的蛇嘶声。",
     "stage": 1,
     "context": "return \"This character's eyes are altered to more easily detect faults in a target's defenses. They also seem to very faintly hiss 's' sounds.\";"
   }

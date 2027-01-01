@@ -11,7 +11,7 @@
     "ID": 293418473,
     "key": "The main label on this elixir is illegible, written in hastily scrawled sigils in some foreign or fake language. Underneath, written in a tidy, small script: 'SIDE EFFECTS: MANY'. Thrilling!",
     "original": "The main label on this elixir is illegible, written in hastily scrawled sigils in some foreign or fake language. Underneath, written in a tidy, small script: 'SIDE EFFECTS: MANY'. Thrilling!",
-    "translation": "这瓶灵药上的标签十分难以辨认，一些异域语言的文字和意义不明的鬼画符草草写在上边。下方则用整洁的小字写着：“副作用：很多”。好可怕呀！",
+    "translation": "这瓶灵药上的标签十分难以辨认，一些异域语言的文字和意义不明的鬼画符草草写在上边。下方则用整洁的小字写着：“副作用：很多”。真刺激！",
     "stage": 1,
     "context": "this.m.Description = \"The main label on this elixir is illegible, written in hastily scrawled sigils in some foreign or fake language. Underneath, written in a tidy, small script: 'SIDE EFFECTS: MANY'. Thrilling!\""
   },
@@ -19,7 +19,7 @@
     "ID": 293418474,
     "key": "]50%[/color] chance to resist any status effect, like Dazed or Stunned",
     "original": "]50%[/color] chance to resist any status effect, like Dazed or Stunned",
-    "translation": "有 ]50%[/color] 几率抵抗任何不良状态，例如茫然或昏迷",
+    "translation": "]50%[/color] 的几率抵抗任意状态效果，例如茫然或昏迷",
     "stage": 1,
     "context": "text = '[color=' + this.Const.UI.Color.PositiveValue + ']50%[/color] chance to resist any status effect, like Dazed or Stunned'"
   },

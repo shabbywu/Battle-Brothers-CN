@@ -19,7 +19,7 @@
     "ID": 293415308,
     "key": "I should be more careful what I say.",
     "original": "I should be more careful what I say.",
-    "translation": "我应该更加小心我说什么。",
+    "translation": "我说话得再小心点。",
     "stage": 1,
     "context": "Text = 'I should be more careful what I say.'"
   },
@@ -27,7 +27,7 @@
     "ID": 293415309,
     "key": "Pleased you slew an Oathbringer heretic",
     "original": "Pleased you slew an Oathbringer heretic",
-    "translation": "你击败一个誓约破坏者，我感到很高兴。",
+    "translation": "很高兴你杀死了一名渡誓者异端",
     "stage": 1,
     "context": "bro.improveMood(0.75, 'Pleased you slew an Oathbringer heretic')"
   },
@@ -59,7 +59,7 @@
     "ID": 293415313,
     "key": "{[img]gfx/ui/events/event_05.png[/img]{You tell the men to torture the man for information. If there's one thing every Oathbringer knows, it's where Young Anselm's jawbone is and that is something every Oathtaker wishes to find out. The man screams as he'",
     "original": "{[img]gfx/ui/events/event_05.png[/img]{You tell the men to torture the man for information. If there's one thing every Oathbringer knows, it's where Young Anselm's jawbone is and that is something every Oathtaker wishes to find out. The man screams as he's dragged away, and you retire to your tent to drown out the annoyances of things like shrieking and crying which really put a crimp on your mood. A moment later, %torturer% enters the tent, blood on his shirt. He looks to speak, then collapses to the ground. Another Oathtaker comes in saying the prisoner escaped, shanking his torturer before fleeing. You tell the men to help %torturer% before he bleeds out.%SPEECH_ON%Those damned Oathbringers have no honor! We'll find and kill him dead, so sayeth Young Anselm, so sayeth us all!%SPEECH_OFF%You speak with a clenched jaw, and an air of theatrics. The truth is the bastard got away and those Oathbringers are hard to catch, the rats that they are. You just hope that %torturer% survives.}",
-    "translation": "{[img]gfx/ui/events/event_05.png[/img]{你命令士兵折磨这个男人以获取信息。每个誓言者都知道的一件事就是年轻的安瑟姆下巴骨在哪里，这是每个誓言者都希望找到的。男人被拖走时惨叫声不断，你撤退到帐篷里淹没烦恼，像尖叫和哭声这样的事情真的会让你的心情受挫。片刻之后，%torturer%进入帐篷，衬衫沾血。他想说些什么，然后倒在地上。另一名誓言者进来说囚犯逃跑了，在逃跑前他连刺酷刑者一刀。你命令士兵帮助%torturer%在流血过多之前止住伤口。%SPEECH_ON%那些该死的誓言者没有荣誉！我们将找到并杀死他，按Young Anselm的说法，也按我们所有人的说法！%SPEECH_OFF%你咬紧牙关、满是戏剧化的气息。事实上，这个混蛋逃了，捕捉那些像老鼠一样的誓言者不容易。你只希望%torturer%能活下来。}",
+    "translation": "{[img]gfx/ui/events/event_05.png[/img]{你命人严刑逼供。要说有什么事每个渡誓者都知道，那就是小安瑟姆的下颌骨在哪儿，而这恰恰是每个执誓者都想知道的事。那人惨叫着被拖走了。你回帐篷里躲个清静，尖叫声和哭喊声实在叫人扫兴。没过多久，%torturer%就走进了帐篷，衬衫上沾着血。他似乎想说点什么，随即瘫倒在地。另一名执誓者进来说，俘虏捅了行刑人一刀，逃走了。你让弟兄们赶紧救治%torturer%，别让他的血流干了。%SPEECH_ON%那帮该死的渡誓者毫无荣誉可言！我们必将找到他，取他性命！小安瑟姆如是说，我等亦如是说！%SPEECH_OFF%你咬紧牙关，颇为夸张地演了一通。可那混蛋到底还是跑了，那帮渡誓者跟耗子似的，着实难抓。你只希望%torturer%能活下来。}",
     "stage": 1,
     "context": "Text = \"{[img]gfx/ui/events/event_05.png[/img]{You tell the men to torture the man for information. If there's one thing every Oathbringer knows, it's where Young Anselm's jawbone is and that is something every Oathtaker wishes to find out. The man screams as he's dragged away, and you retire to your tent to drown out the annoyances of things like shrieking and crying which really put a crimp on your mood. A moment later, %torturer% enters the tent, blood on his shirt. He looks to speak, then collapses to the ground. Another Oathtaker comes in saying the prisoner escaped, shanking his torturer before fleeing. You tell the men to help %torturer% before he bleeds out.%SPEECH_ON%Those damned Oathbringers have no honor! We'll find and kill him dead, so sayeth Young Anselm, so sayeth us all!%SPEECH_OFF%You speak with a clenched jaw, and an air of theatrics. The truth is the bastard got away and those Oathbringers are hard to catch, the rats that they are. You just hope that %torturer% survives.}\""
   },
@@ -67,7 +67,7 @@
     "ID": 293415314,
     "key": "{[img]gfx/ui/events/event_05.png[/img]{This man has nothing of value. You tell the men to cut him loose. They protest, saying that an Oathbringer has but one choice, to submit to the Oathtakers and to the true Final Path, or to die. There is also room for",
     "original": "{[img]gfx/ui/events/event_05.png[/img]{This man has nothing of value. You tell the men to cut him loose. They protest, saying that an Oathbringer has but one choice, to submit to the Oathtakers and to the true Final Path, or to die. There is also room for one who returns Young Anselm's jawbone, but the codes on how to treat an Oathbringer who does that have not yet been worked out. But, as far as this man is concerned, he is of no real use and you're in no mood for bloodspilling. Just as you reiterate to cut him loose, %randombrother% cuts the man's throat, much to the cheering of the others.%SPEECH_ON%You said cut him, right captain? Right?%SPEECH_OFF%You realize the Oathtaker is covering for you, and to keep denying that the Oathbringer had to die might put you in a prickly situation. You nod.%SPEECH_ON%Yes, of course, the little rat had to die, same as all the pathless Oathbringers! And die they all shall!%SPEECH_OFF%The men roar again though you have a feeling that a few will remember your ridiculous suggestion to let an Oathbringer walk.}",
-    "translation": "{[img]gfx/ui/events/event_05.png[/img]{这个人没有任何值钱的东西。你告诉士兵们把他放走。他们抗议说，一个誓言者只有一个选择，服从誓言者并走向真正的终极之路，否则就是死。还有一个人可以把年轻的安瑟姆的下颚骨还回来，但是如何对待一个这样做的誓言者的规则还没有制定出来。但是，就这个人而言，他并没有真正的用处，而你并不想流血。就在你重申要把他放走时，%randombrother%切断了这个人的喉咙，其他人也欢呼雀跃。%SPEECH_ON%你说要放他走，对吧，队长？对吧？%SPEECH_OFF%你意识到誓言者正在替你掩盖，否认誓言者必须死可能会让你陷入棘手的情况。于是你点了点头。%SPEECH_ON%是的，当然，这只小老鼠必须要死，就像所有没有走上终极之路的誓言者一样！他们都会死！%SPEECH_OFF%男人们再次欢呼，尽管你有一种几个人会记得你让誓言者走的荒谬建议。}",
+    "translation": "{[img]gfx/ui/events/event_05.png[/img]{从这人身上榨不出什么有用的东西。你叫弟兄们割开绳子放了他。他们纷纷抗议，说渡誓者只有一条出路，归顺执誓者，踏上真正的最终之路，否则就得死。若是有人归还小安瑟姆的下颌骨，倒也可以网开一面，只是该如何处置这样的渡誓者，规矩还没定下来。可眼前这人实在派不上什么用场，你也无心见血。你刚重申一遍“割开绳子放了他”，%randombrother%便割开了那人的喉咙，惹得其余人一片欢呼。%SPEECH_ON%你说的是割开他的喉咙，对吧，队长？对吧？%SPEECH_OFF%你意识到这名执誓者是在替你打圆场。再坚持说这个渡誓者不该死，怕是要惹麻烦。你点了点头。%SPEECH_ON%是啊，当然，这只小耗子必须死，所有背离正道的渡誓者都一样！他们统统都得死！%SPEECH_OFF%众人再次欢呼起来，可你觉得，总有几个人会记得你曾经荒唐地提议放走一名渡誓者。}",
     "stage": 1,
     "context": "Text = \"{[img]gfx/ui/events/event_05.png[/img]{This man has nothing of value. You tell the men to cut him loose. They protest, saying that an Oathbringer has but one choice, to submit to the Oathtakers and to the true Final Path, or to die. There is also room for one who returns Young Anselm's jawbone, but the codes on how to treat an Oathbringer who does that have not yet been worked out. But, as far as this man is concerned, he is of no real use and you're in no mood for bloodspilling. Just as you reiterate to cut him loose, %randombrother% cuts the man's throat, much to the cheering of the others.%SPEECH_ON%You said cut him, right captain? Right?%SPEECH_OFF%You realize the Oathtaker is covering for you, and to keep denying that the Oathbringer had to die might put you in a prickly situation. You nod.%SPEECH_ON%Yes, of course, the little rat had to die, same as all the pathless Oathbringers! And die they all shall!%SPEECH_OFF%The men roar again though you have a feeling that a few will remember your ridiculous suggestion to let an Oathbringer walk.}\""
   },
@@ -83,7 +83,7 @@
     "ID": 293415316,
     "key": "{[img]gfx/ui/events/event_05.png[/img]{You draw your sword and plunge it into the man's heart.%SPEECH_ON%Anselm will not await you in the next life, heretic.%SPEECH_OFF%The man's body sags around the steel, his eyes briefly wide before settling into a hal",
     "original": "{[img]gfx/ui/events/event_05.png[/img]{You draw your sword and plunge it into the man's heart.%SPEECH_ON%Anselm will not await you in the next life, heretic.%SPEECH_OFF%The man's body sags around the steel, his eyes briefly wide before settling into a half-lidded gaze at the ground. You draw out your sword and the %companyname% cheers.%SPEECH_ON%Death to all Oathbringers!%SPEECH_OFF%The Oathtakers draw out their swords and raise them to the skies as a ravenous mood sweeps over the company.}",
-    "translation": "{[img]gfx/ui/events/event_05.png[/img]{你拔出剑，刺入这个男人的心脏。%SPEECH_ON%安瑟姆不会等你到下一次生命中，异端。%SPEECH_OFF%这个男人的身体缓缓倒下，眼睛稍稍睁大，然后定格在半眯状态下看向地面。你拔出剑，%companyname%欢呼雀跃。%SPEECH_ON%死给所有的誓约者！%SPEECH_OFF%誓约者拔出剑，高举着，燃起了狂热的情绪。}",
+    "translation": "{[img]gfx/ui/events/event_05.png[/img]{你拔出剑，刺入这个男人的心脏。%SPEECH_ON%异端，安瑟姆不会在来世等你的。%SPEECH_OFF%那人身子一软，瘫在剑刃上。他双眼猛地睁大，随即半垂眼皮，呆望着地面。你拔出剑，%companyname%欢呼雀跃。%SPEECH_ON%杀光渡誓者！%SPEECH_OFF%执誓者们拔剑指天，狂热的杀意席卷了整个战团。}",
     "stage": 1,
     "context": "Text = \"{[img]gfx/ui/events/event_05.png[/img]{You draw your sword and plunge it into the man's heart.%SPEECH_ON%Anselm will not await you in the next life, heretic.%SPEECH_OFF%The man's body sags around the steel, his eyes briefly wide before settling into a half-lidded gaze at the ground. You draw out your sword and the %companyname% cheers.%SPEECH_ON%Death to all Oathbringers!%SPEECH_OFF%The Oathtakers draw out their swords and raise them to the skies as a ravenous mood sweeps over the company.}\""
   },
@@ -91,7 +91,7 @@
     "ID": 293415317,
     "key": "We'll find the jawbone yet.",
     "original": "We'll find the jawbone yet.",
-    "translation": "我们还会找到下颚骨的。",
+    "translation": "我们还会找到下颌骨的。",
     "stage": 1,
     "context": "Text = \"We'll find the jawbone yet.\""
   },
@@ -115,7 +115,7 @@
     "ID": 293415320,
     "key": "{[img]gfx/ui/events/event_05.png[/img]{You nod.%SPEECH_ON%Torture him until his tongue points us to Young Anselm's jaw. I don't care how you do it, just do it.%SPEECH_OFF%Turning away, the prisoner screams out that Anselm would not approve. He then just s",
     "original": "{[img]gfx/ui/events/event_05.png[/img]{You nod.%SPEECH_ON%Torture him until his tongue points us to Young Anselm's jaw. I don't care how you do it, just do it.%SPEECH_OFF%Turning away, the prisoner screams out that Anselm would not approve. He then just starts screaming indiscriminately and eventually shouting out things that don't make a whole lot of sense. You retire to your tent, bouncing your foot to the screams that now take a rhythmic sort of wailing. Eventually, %randombrother% reappears. He has with him some weapons and armor you know weren't in inventory.%SPEECH_ON%He led us to a location that had these hidden away, but Anselm's jawbone is still missing. I'm afraid the Oathbringers must have it in their own camp, but he wouldn't say where that was. We, uh, we had some difficulties communicating after we cut his tongue out.%SPEECH_OFF%Sighing, you ask where the prisoner is now. The man clears his throat.%SPEECH_ON%Oh he went all white and fell over. He's dead, sir.%SPEECH_OFF%We did right by Young Anselm, at least.}",
-    "translation": "{[img]gfx/ui/events/event_05.png[/img]{你点了点头。%SPEECH_ON%折磨他，直到他的舌头告诉我们年轻的安瑟姆在哪里。我不在乎你用什么方式，只要快点。%SPEECH_OFF%转身后，囚犯尖叫着说安瑟姆不会同意的事情。然后他开始毫无分别地尖叫，最终喊出一些毫无意义的话语。你退回帐篷，脚边还在跳动着那节奏感染的呻吟。最终，%randombrother% 出现了。他带着你知道库存中没有的一些武器和盔甲。%SPEECH_ON%他领我们到一个藏有这些东西的地方，但安瑟姆的下巴仍然失踪了，我怕是 忠诚誓言军团 把它带到他们的营地了，但他不会说具体位置。我们，在我们割掉他的舌头之后，有些沟通上的困难。%SPEECH_OFF%叹了口气，你问囚犯现在在哪里。那人清了清嗓子。%SPEECH_ON%哦，他脸色发白，倒了下去。他...死了，长官。%SPEECH_OFF%至少我们为年轻的安瑟姆做了正确的事情。}",
+    "translation": "{[img]gfx/ui/events/event_05.png[/img]{你点点头。%SPEECH_ON%给我用刑，直到他那条舌头吐出小安瑟姆下颌骨的下落。怎么做我不管，动手就是。%SPEECH_OFF%你转身离去，俘虏尖叫着说安瑟姆不会赞同这么做的。接着他只顾胡乱惨叫，最后喊出些不知所云的话来。你回到帐篷里，听那惨叫渐渐变成颇有节奏的哀号，脚也跟着打起了拍子。终于，%randombrother%又出现了，带来几件你知道仓库里原本没有的武器和盔甲。%SPEECH_ON%他领我们找到了藏这些东西的地方，可安瑟姆的下颌骨还是不见踪影。恐怕渡誓者们把它放在了自己的营地里，但他不肯说营地在哪儿。我们，呃，割掉他的舌头以后，沟通起来有点困难。%SPEECH_OFF%你叹了口气，问俘虏现在在哪儿。那人清了清嗓子。%SPEECH_ON%哦，他脸色煞白，倒了下去。他死了，长官。%SPEECH_OFF%至少咱们对得起小安瑟姆了。}",
     "stage": 1,
     "context": "Text = \"{[img]gfx/ui/events/event_05.png[/img]{You nod.%SPEECH_ON%Torture him until his tongue points us to Young Anselm's jaw. I don't care how you do it, just do it.%SPEECH_OFF%Turning away, the prisoner screams out that Anselm would not approve. He then just starts screaming indiscriminately and eventually shouting out things that don't make a whole lot of sense. You retire to your tent, bouncing your foot to the screams that now take a rhythmic sort of wailing. Eventually, %randombrother% reappears. He has with him some weapons and armor you know weren't in inventory.%SPEECH_ON%He led us to a location that had these hidden away, but Anselm's jawbone is still missing. I'm afraid the Oathbringers must have it in their own camp, but he wouldn't say where that was. We, uh, we had some difficulties communicating after we cut his tongue out.%SPEECH_OFF%Sighing, you ask where the prisoner is now. The man clears his throat.%SPEECH_ON%Oh he went all white and fell over. He's dead, sir.%SPEECH_OFF%We did right by Young Anselm, at least.}\""
   },
@@ -123,7 +123,7 @@
     "ID": 293415321,
     "key": "Damn Oathbringer scum.",
     "original": "Damn Oathbringer scum.",
-    "translation": "该死的誓言者( Oathbringer) 贱民。",
+    "translation": "该死的渡誓者杂种。",
     "stage": 1,
     "context": "Text = 'Damn Oathbringer scum.'"
   },
@@ -139,7 +139,7 @@
     "ID": 293415323,
     "key": "You almost let a captive Oathbringer roam free",
     "original": "You almost let a captive Oathbringer roam free",
-    "translation": "你差点让被俘的「誓言者」逃跑了。",
+    "translation": "你差点放走了一名被俘的渡誓者",
     "stage": 1,
     "context": "bro.worsenMood(0.75, 'You almost let a captive Oathbringer roam free')"
   },
@@ -163,7 +163,7 @@
     "ID": 293415326,
     "key": "{[img]gfx/ui/events/event_05.png[/img]{One of the men rushes into your tent exclaiming that someone has been caught sneaking into the camp. You ask if it's a thief. The man shakes his head.%SPEECH_ON%No, worse. He's an Oathbringer.%SPEECH_OFF%Sonuvabitch.",
     "original": "{[img]gfx/ui/events/event_05.png[/img]{One of the men rushes into your tent exclaiming that someone has been caught sneaking into the camp. You ask if it's a thief. The man shakes his head.%SPEECH_ON%No, worse. He's an Oathbringer.%SPEECH_OFF%Sonuvabitch. You jump to your feet and rush out, finding this interloper already tied up and being battered by the Oathtakers. You break it up, coming to stand before him.%SPEECH_ON%Oathbringer, where is Anselm's jaw?%SPEECH_OFF%The man spits on your boot and tells you he'd never give that up, and that the Oathtakers can go to the hells where they belong, and that Anselm himself would walk them there if he could. This blaspheming of Young Anselm's name draws gasps from you and your men. %randombrother% leans over.%SPEECH_ON%Just give the word, captain, and we'll show this Oathbringer the error of his ways.%SPEECH_OFF%}",
-    "translation": "{[img]gfx/ui/events/event_05.png[/img]{一个男人冲进你的帐篷，大声说有人偷偷溜进了营地。你问他是不是盗贼。男人摇了摇头。%SPEECH_ON%不是，比盗贼更糟，他是一名誓约者。%SPEECH_OFF%混账东西！你跳起身，冲出去，这个入侵者已经被捆绑起来，并被誓约守卫们殴打。你将他们隔开，站在他面前。%SPEECH_ON%誓约者，Anselm的下巴在哪里？%SPEECH_OFF%这个人朝你的靴子吐了口口水，并告诉你他永远不会告诉你，而且誓约守卫可以去地狱，他认为Anselm本人如果能的话也会亲自将他们带到地狱。他亵渎年轻的Anselm名字的言论引起了你和你的士兵们的轻蔑。%randombrother%低下头。%SPEECH_ON%队长，只要一声令下，我们就可以让该死的誓约者认清自己的错误。%SPEECH_OFF%}",
+    "translation": "{[img]gfx/ui/events/event_05.png[/img]{一个弟兄冲进你的帐篷，高喊着有人偷偷潜入营地，被当场抓住了。你问他是不是盗贼。那人摇了摇头。%SPEECH_ON%不是，比盗贼更糟，他是一名渡誓者。%SPEECH_OFF%混账东西！你跳起身，冲出去，发现这个入侵者已经被捆绑起来，正挨执誓者们殴打。你将他们隔开，站在他面前。%SPEECH_ON%渡誓者，安瑟姆的下颌骨在哪里？%SPEECH_OFF%这个人朝你的靴子吐了口唾沫，说他死也不会透露半个字，还说执誓者就该滚回地狱里去，安瑟姆要是能来，肯定会亲自领他们去。他这样亵渎小安瑟姆的名讳，你和弟兄们都倒吸了一口凉气。%randombrother%凑了过来。%SPEECH_ON%队长，只要一声令下，我们就可以让这个渡誓者认清自己的错误。%SPEECH_OFF%}",
     "stage": 1,
     "context": "Text = \"{[img]gfx/ui/events/event_05.png[/img]{One of the men rushes into your tent exclaiming that someone has been caught sneaking into the camp. You ask if it's a thief. The man shakes his head.%SPEECH_ON%No, worse. He's an Oathbringer.%SPEECH_OFF%Sonuvabitch. You jump to your feet and rush out, finding this interloper already tied up and being battered by the Oathtakers. You break it up, coming to stand before him.%SPEECH_ON%Oathbringer, where is Anselm's jaw?%SPEECH_OFF%The man spits on your boot and tells you he'd never give that up, and that the Oathtakers can go to the hells where they belong, and that Anselm himself would walk them there if he could. This blaspheming of Young Anselm's name draws gasps from you and your men. %randombrother% leans over.%SPEECH_ON%Just give the word, captain, and we'll show this Oathbringer the error of his ways.%SPEECH_OFF%}\""
   },
@@ -171,7 +171,7 @@
     "ID": 293415327,
     "key": "Tortured an Oathbringer heretic",
     "original": "Tortured an Oathbringer heretic",
-    "translation": "折磨了一个背离誓言者公司的异端人。",
+    "translation": "拷问了一名渡誓者异端",
     "stage": 1,
     "context": "bro.improveMood(1.25, 'Tortured an Oathbringer heretic')"
   }

@@ -67,7 +67,7 @@
     "ID": 293422254,
     "key": "Recent events have left this character in a state of euphoria, happy to spend his time in service of the company and sure of victory against any foe. It's bordering on the annoying, really.",
     "original": "Recent events have left this character in a state of euphoria, happy to spend his time in service of the company and sure of victory against any foe. It's bordering on the annoying, really.",
-    "translation": "最近的事件使这名角色处于一种兴奋状态，他为把时间花在战团里感到高兴，确信能战胜任何敌人。说真的，这样有点烦人。",
+    "translation": "最近发生的事让该角色欣喜若狂。他乐意为战团效力，坚信无论遇到什么敌人都能取胜。说真的，都快让人嫌烦了。",
     "stage": 1,
     "context": "text = \"Recent events have left this character in a state of euphoria, happy to spend his time in service of the company and sure of victory against any foe. It's bordering on the annoying, really.\""
   },

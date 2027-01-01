@@ -11,7 +11,7 @@
     "ID": 293418765,
     "key": "A wooden shield made by goblins. Light but also small, offering little protection against attacks for a human using it.",
     "original": "A wooden shield made by goblins. Light but also small, offering little protection against attacks for a human using it.",
-    "translation": "一面地精制作的木盾。轻便却太小，保护不了人类。",
+    "translation": "一面地精制作的木盾。盾身轻巧，可惜尺寸太小，人类用起来防护有限。",
     "stage": 1,
     "context": "this.m.Description = 'A wooden shield made by goblins. Light but also small, offering little protection against attacks for a human using it.'"
   }

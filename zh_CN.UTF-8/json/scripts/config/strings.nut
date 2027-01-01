@@ -363,7 +363,7 @@
     "ID": 293405681,
     "key": "A great leader of men inspires his followers to overcome their limits. Allies start every battle at confident morale unless prohibited by character traits.",
     "original": "A great leader of men inspires his followers to overcome their limits. Allies start every battle at confident morale unless prohibited by character traits.",
-    "translation": "伟大的领袖会激励他追随者去突破极限。每场战斗中，队友都会以自信士气开始战斗，性格禁止除外。",
+    "translation": "伟大的领袖能激励他追随者去突破极限。每场战斗中，队友都会以自信士气开始战斗，受角色特性限制时除外。",
     "stage": 1,
     "context": "InspiringPresence = 'A great leader of men inspires his followers to overcome their limits. Allies start every battle at confident morale unless prohibited by character traits.'"
   },
@@ -403,7 +403,7 @@
     "ID": 293405686,
     "key": "]-25%[/color] of the base maximum fatigue (before penalties due to armor are applied).",
     "original": "]-25%[/color] of the base maximum fatigue (before penalties due to armor are applied).",
-    "translation": "]25%[/color]的恢复疲劳值。",
+    "translation": "]25%[/color]消除疲劳。",
     "stage": 1,
     "context": "BattleFlow = 'Once per turn, killing an opponent reduces current fatigue by [color=' + this.Const.UI.Color.NegativeValue + ']-25%[/color] of the base maximum fatigue (before penalties due to armor are applied).'"
   },
@@ -763,7 +763,7 @@
     "ID": 293405731,
     "key": "The range penalty to hitchance is reduced by [color=",
     "original": "The range penalty to hitchance is reduced by [color=",
-    "translation": "命中率的距离惩罚每格减少[color=",
+    "translation": "命中率的距离惩罚每格调整[color=",
     "stage": 1,
     "context": "Ballistics = 'The range penalty to hitchance is reduced by [color=' + this.Const.UI.Color.NegativeValue + ']-1[/color] per tile.'"
   },
@@ -987,7 +987,7 @@
     "ID": 293405759,
     "key": "]20%[/color] of your Resolve - 10, as opposed to with no penalty and only if at or above 15 points of damage.",
     "original": "]20%[/color] of your Resolve - 10, as opposed to with no penalty and only if at or above 15 points of damage.",
-    "translation": "]你的决心*20%-10[/color]的士气惩罚，而非仅在造成15点或以上伤害时进行无惩罚的士气检查。",
+    "translation": "]你的决心*20%-10[/color]的士气惩罚，而非仅在造成15点或以上生命值伤害时进行无惩罚的士气检查。",
     "stage": 1,
     "context": "Fearsome = 'Make them scatter and flee! Any attack that inflicts at least 1 point of damage to hitpoints triggers a morale check for the opponent with a penalty equal to [color=' + this.Const.UI.Color.NegativeValue + ']20%[/color] of your Resolve - 10, as opposed to with no penalty and only if at or above 15 points of damage.'"
   },
@@ -1315,7 +1315,7 @@
     "ID": 293405800,
     "key": "]25%[/color] less Fatigue.\n\nRiposte no longer has a penalty to hitchance.\n\nGash has a [color=",
     "original": "]25%[/color] less Fatigue.\n\nRiposte no longer has a penalty to hitchance.\n\nGash has a [color=",
-    "translation": "]25%[/color]\n\n“还击”不再有命中率惩罚。\n\n“拖割”造成伤残的阈值降低 [color=",
+    "translation": "]25%[/color]\n\n“还击”不再有命中率惩罚。\n\n“拖割”造成创伤的阈值降低 [color=",
     "stage": 1,
     "context": "SpecSword = \"Master the art of swordfighting and using your opponent's mistakes to your advantage. Skills build up [color=\" + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nRiposte no longer has a penalty to hitchance.\n\nGash has a [color=' + this.Const.UI.Color.NegativeValue + ']50%[/color] lower threshold to inflict injuries.\n\nSplit and Swing no longer have a penalty to hitchance and gain [color=' + this.Const.UI.Color.PositiveValue + ']+5%[/color] chance to hit.'"
   },
@@ -1571,7 +1571,7 @@
     "ID": 293405832,
     "key": "You soak in the cool morning air. As the sun slowly rises, so does a new chapter in your life begin. After years of bloodying your sword for meager pay you've saved up enough crowns to start your very own mercenary company. With you are %allbrothers% with",
     "original": "You soak in the cool morning air. As the sun slowly rises, so does a new chapter in your life begin. After years of bloodying your sword for meager pay you've saved up enough crowns to start your very own mercenary company. With you are %allbrothers% with whom you've fought before side by side in the shieldwall. You are their commander now, the leader of the %companyname%.\n\nAs you travel the lands you should hire new men in the villages and cities to fill your ranks. Many who offer their services will have never picked up a real weapon before. Maybe they are desperate, maybe they are greedy for quick spoils of war. Most of them will die on the battlefield. But do not be discouraged. Such is the mercenary life, and the next village will always have new men eagerly looking for a new start in life.\n\nThe lands are dangerous these times. Robbers and pillagers lay in ambush by the roads, wild beasts roam the dark forests and orc tribes are restless in the swamps to the east. There are rumors even of dark magic being at work, the dead rising from their graves and walking again. There is plenty of opportunity to earn good money, whether by taking on contracts you can find in the villages, cities and strongholds all over the land, or by venturing out on your own to explore and raid.\n\nYour men look to you to give a command. They live and die for the %companyname% now.\n\n[color=#bd9d71]EARLY ACCESS DISCLAIMER: This version is still heavily work in progress and does not represent the final quality of the product. Features may be incomplete or missing, the UI is unskinned as of yet, there will be bugs, and the balancing and progression of the economy, resources and enemies may need tweaking and can be too challenging or easy occasionally. A lot of additional content will be added over the course of the Early Access, including more enemies, items, contracts, terrain types, unique locations, story events and other features.[/color]",
-    "translation": "你沐浴在凉爽的清晨之中。伴随着新升的太阳，你的生活也翻开了新的篇章。为一点微薄的薪水刀口舔血多年，你终于攒够了钱，创办了自己的佣兵战团。和你在一起的，是曾经盾墙里的战友%allbrothers%。你现在是他们的指挥官，是%companyname%的领导者。\n\n当你在这片土地上旅行时，你应该在村庄和城市雇佣新的人来填补你的队伍。许多提供服务的人以前从未拿起过真正的武器。也许他们绝望了，也许他们贪婪地快速获得战利品。他们中的大多数会死在战场上。但不要气馁。这就是佣兵的生活，下一个村庄总会有新人热切地寻找新的生活开始。\n\n现在的土地很危险。强盗和掠夺者埋伏在路边，野兽在黑暗的森林中游荡，兽人部落在东部的沼泽中躁动不安。甚至有传言说黑魔法在起作用，死者从坟墓中复活并再次行走。有很多赚钱的机会，无论是通过在全国各地的村庄、城市和要塞中找到的合同，还是通过自己冒险去探索和袭击。\n\n你的手下期待着你下达命令。他们现在为%companyname%生死存亡。\n\n[color=#bd9d71]抢先体验免责声明：此版本仍在大量工作中，并不代表产品的最终质量。功能可能不完整或缺失，UI 尚未剥皮，会有错误，经济、资源和敌人的平衡和进展可能需要调整，有时可能太具有挑战性或太容易。抢先体验期间将添加许多额外内容，包括更多敌人、物品、合同、地形类型、独特位置、故事事件和其他功能。[/color]",
+    "translation": "你沐浴在凉爽的清晨之中。伴随着新升的太阳，你的生活也翻开了新的篇章。为一点微薄的薪水刀口舔血多年，你终于攒够了钱，创办了自己的佣兵战团。和你在一起的，是曾经盾墙里的战友%allbrothers%。你现在是他们的指挥官，是%companyname%的领导者。\n\n当你在这片土地上旅行时，你应该在村庄和城市招募新人，充实队伍。许多前来应募的人以前从未拿起过真正的武器。他们或许是走投无路，或许是想赶紧捞到一笔战利品。他们中的大多数会死在战场上。但不要气馁。这就是佣兵的生活，下一个村庄总会有新人热切地寻找重新开始的机会。\n\n如今这片土地危机四伏。强盗和掠夺者埋伏在路边，野兽在黑暗的森林中游荡，兽人部落在东部的沼泽中躁动不安。甚至有传言说黑魔法在起作用，死者从坟墓中复活并再次行走。无论是在各地的村庄、城市和要塞接下合同，还是自行出外探险劫掠，都有大把的赚钱机会。\n\n你的手下期待着你下达命令。从今往后，他们将为%companyname%出生入死。\n\n[color=#bd9d71]抢先体验免责声明：此版本仍在开发中，并不代表产品的最终质量。功能可能不完整或缺失，界面尚未完成美术设计，游戏也难免存在错误。经济、资源和敌人强度随游戏进程的变化仍需平衡，有时难度可能过高或过低。抢先体验期间将添加许多额外内容，包括更多敌人、物品、合同、地形类型、独特位置、故事事件和其他功能。[/color]",
     "stage": 1,
     "context": "Introduction = \"You soak in the cool morning air. As the sun slowly rises, so does a new chapter in your life begin. After years of bloodying your sword for meager pay you've saved up enough crowns to start your very own mercenary company. With you are %allbrothers% with whom you've fought before side by side in the shieldwall. You are their commander now, the leader of the %companyname%.\n\nAs you travel the lands you should hire new men in the villages and cities to fill your ranks. Many who offer their services will have never picked up a real weapon before. Maybe they are desperate, maybe they are greedy for quick spoils of war. Most of them will die on the battlefield. But do not be discouraged. Such is the mercenary life, and the next village will always have new men eagerly looking for a new start in life.\n\nThe lands are dangerous these times. Robbers and pillagers lay in ambush by the roads, wild beasts roam the dark forests and orc tribes are restless in the swamps to the east. There are rumors even of dark magic being at work, the dead rising from their graves and walking again. There is plenty of opportunity to earn good money, whether by taking on contracts you can find in the villages, cities and strongholds all over the land, or by venturing out on your own to explore and raid.\n\nYour men look to you to give a command. They live and die for the %companyname% now.\n\n[color=#bd9d71]EARLY ACCESS DISCLAIMER: This version is still heavily work in progress and does not represent the final quality of the product. Features may be incomplete or missing, the UI is unskinned as of yet, there will be bugs, and the balancing and progression of the economy, resources and enemies may need tweaking and can be too challenging or easy occasionally. A lot of additional content will be added over the course of the Early Access, including more enemies, items, contracts, terrain types, unique locations, story events and other features.[/color]\""
   },
@@ -1787,7 +1787,7 @@
     "ID": 293405859,
     "key": "Hits to the head no longer cause critical damage to this character, which also lowers the risk of sustaining debilitating head injuries significantly.",
     "original": "Hits to the head no longer cause critical damage to this character, which also lowers the risk of sustaining debilitating head injuries significantly.",
-    "translation": "击中该角色头部的攻击不再造成暴击伤害，也有赖于此，显著降低了受头部创伤削弱的风险。",
+    "translation": "该角色头部受到攻击时不再承受暴击伤害，遭受严重头部创伤的风险也随之大幅降低。",
     "stage": 1,
     "context": "SteelBrow = 'Hits to the head no longer cause critical damage to this character, which also lowers the risk of sustaining debilitating head injuries significantly.'"
   },
@@ -2203,7 +2203,7 @@
     "ID": 293405911,
     "key": "]4[/color] Action Points are immediately regained. Characters can not regain more than their maximum Action Points and no more than 4 for a single attack.",
     "original": "]4[/color] Action Points are immediately regained. Characters can not regain more than their maximum Action Points and no more than 4 for a single attack.",
-    "translation": "]4[/color]行动点数。角色恢复的行动点数不能超过其行动点数上限，一次攻击击杀多名敌人也只恢复4行动点数。",
+    "translation": "]4[/color]行动点数。恢复后的行动点数不能超过角色的行动点数上限，一次攻击击杀多名敌人也只恢复4行动点数。",
     "stage": 1,
     "context": "Berserk = 'RAAARGH! Once per turn, upon killing an enemy, [color=' + this.Const.UI.Color.PositiveValue + ']4[/color] Action Points are immediately regained. Characters can not regain more than their maximum Action Points and no more than 4 for a single attack.'"
   },
@@ -2211,7 +2211,7 @@
     "ID": 293405912,
     "key": "Unlocks the 'Debilitate' skill which can prime your next attack to cripple a target for one turn, reducing their ability to inflict damage by [color=",
     "original": "Unlocks the 'Debilitate' skill which can prime your next attack to cripple a target for one turn, reducing their ability to inflict damage by [color=",
-    "translation": "解锁 “衰弱” 技能，该技能可以使你的下一次攻击瘫痪目标一回合，使其造成伤害的能力降低[color=",
+    "translation": "解锁“衰弱”技能。该技能可以使你的下一次攻击削弱目标一回合，使其伤害输出[color=",
     "stage": 1,
     "context": "Debilitate = \"Unlocks the 'Debilitate' skill which can prime your next attack to cripple a target for one turn, reducing their ability to inflict damage by [color=\" + this.Const.UI.Color.NegativeValue + ']-50%[/color].'"
   },
@@ -2379,7 +2379,7 @@
     "ID": 293405933,
     "key": "]50%[/color] of your accumulated Fatigue, instead of all of it. In addition, using the 'Wait' command will no longer give you a penalty to Initiative in the next round.",
     "original": "]50%[/color] of your accumulated Fatigue, instead of all of it. In addition, using the 'Wait' command will no longer give you a penalty to Initiative in the next round.",
-    "translation": "]50%[/color]，而不是通常的100%。此外，使用“等待”指令将不再使你在下回合受到主动值惩罚。",
+    "translation": "]50%[/color]，不再全额扣减。此外，使用“等待”指令将不再使你在下回合受到主动值惩罚。",
     "stage": 1,
     "context": "Relentless = \"Don't slow down! At all times your Initiative is reduced only by [color=\" + this.Const.UI.Color.NegativeValue + \"]50%[/color] of your accumulated Fatigue, instead of all of it. In addition, using the 'Wait' command will no longer give you a penalty to Initiative in the next round.\""
   },
@@ -2571,7 +2571,7 @@
     "ID": 293405957,
     "key": "Oathbringer",
     "original": "Oathbringer",
-    "translation": "守誓者",
+    "translation": "渡誓者",
     "stage": 1,
     "context": "'Oathbringer'"
   },
@@ -3843,7 +3843,7 @@
     "ID": 293406116,
     "key": "Unlocks the 'Rally' skill which can rally fleeing allies, and raise morale of all nearby allies to a steady level. The higher the Resolve of the character using the skill, the higher the chance to succeed.",
     "original": "Unlocks the 'Rally' skill which can rally fleeing allies, and raise morale of all nearby allies to a steady level. The higher the Resolve of the character using the skill, the higher the chance to succeed.",
-    "translation": "解锁“集结”技能，可以集结逃跑的队友，并将附近所有队友的士气到相对稳定的等级。使用技能的角色决心越高，成功的几率就越高。",
+    "translation": "解锁“集结”技能，可以召回溃逃的友军，并将附近所有友军的士气提升至稳定。使用者的决心越高，成功率就越高。",
     "stage": 1,
     "context": "RallyTheTroops = \"Unlocks the 'Rally' skill which can rally fleeing allies, and raise morale of all nearby allies to a steady level. The higher the Resolve of the character using the skill, the higher the chance to succeed.\""
   },
@@ -4131,7 +4131,7 @@
     "ID": 293406152,
     "key": "Honor doesn't win you fights, stabbing the enemy where it hurts does. The bonus to hitchance in melee is doubled to [color=",
     "original": "Honor doesn't win you fights, stabbing the enemy where it hurts does. The bonus to hitchance in melee is doubled to [color=",
-    "translation": "堂堂正正并不能带来胜利，而戳人痛处恰恰可以。在近战中，每有一个包围目标，吸引其注意力的盟友，你的命中率增加[color=",
+    "translation": "堂堂正正并不能带来胜利，而戳人痛处恰恰可以。在近战中，每名参与包围目标、分散其注意力的友军提供的命中率加成都翻倍至[color=",
     "stage": 1,
     "context": "Backstabber = \"Honor doesn't win you fights, stabbing the enemy where it hurts does. The bonus to hitchance in melee is doubled to [color=\" + this.Const.UI.Color.PositiveValue + ']+10%[/color] for each ally surrounding and distracting your target.'"
   },
@@ -4595,7 +4595,7 @@
     "ID": 293406210,
     "key": "Learn to take advantage of your high Initiative and prevent the enemy from attacking effectively by overwhelming them with your attacks!\n\nWith every attack, hit or miss, against an opponent that acts after you in the current round, inflict the 'Overwhelme",
     "original": "Learn to take advantage of your high Initiative and prevent the enemy from attacking effectively by overwhelming them with your attacks!\n\nWith every attack, hit or miss, against an opponent that acts after you in the current round, inflict the 'Overwhelmed' status effect which lowers both Melee Skill and Ranged Skill by [color=",
-    "translation": "利用你的高主动，用攻击压制敌人的攻击！\n\n无论命中与否，每次攻击都会对本轮中后行动的敌人造成“被压制”效果。使其近战技能和远程技能都降低[color=",
+    "translation": "利用你的高主动，用攻击压制敌人的攻击！\n\n无论命中与否，只要敌人在本轮中的行动顺序排在你之后，你的每次攻击都会使其陷入“被压制”状态，令其近战技能和远程技能都降低[color=",
     "stage": 1,
     "context": "Overwhelm = \"Learn to take advantage of your high Initiative and prevent the enemy from attacking effectively by overwhelming them with your attacks!\n\nWith every attack, hit or miss, against an opponent that acts after you in the current round, inflict the 'Overwhelmed' status effect which lowers both Melee Skill and Ranged Skill by [color=\" + this.Const.UI.Color.NegativeValue + ']10%[/color] for one turn.\n\nThe effect stacks with each attack, and can be applied to multiple targets at once with a single attack.'"
   },
@@ -4763,7 +4763,7 @@
     "ID": 293406231,
     "key": "Mercenary life comes easy when you're naturally gifted. Instantly gain a levelup to increase this character's attributes with maximum rolls, but without talents.",
     "original": "Mercenary life comes easy when you're naturally gifted. Instantly gain a levelup to increase this character's attributes with maximum rolls, but without talents.",
-    "translation": "当你天生就有天赋时，雇佣兵的生活会变得很容易。立即升级以增加此角色的属性，数值为最大掷骰值，但没有天赋加成。",
+    "translation": "天资过人，佣兵生涯也会轻松不少。立即获得一次提升属性的升级机会，各项属性的提升值均取最大值，不计天赋加成。",
     "stage": 1,
     "context": "Gifted = \"Mercenary life comes easy when you're naturally gifted. Instantly gain a levelup to increase this character's attributes with maximum rolls, but without talents.\""
   },
@@ -5083,7 +5083,7 @@
     "ID": 293406271,
     "key": "]50%[/color] when used with axes.\n\nRound Swing gains [color=",
     "original": "]50%[/color] when used with axes.\n\nRound Swing gains [color=",
-    "translation": "]50%[/color]\n\n“环劈”的命中率提高 [color=",
+    "translation": "]50%[/color]\n\n“回旋斩”的命中率提高 [color=",
     "stage": 1,
     "context": "SpecAxe = 'Master combat with axes and destroying shields. Skills build up [color=' + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nSplit Shield damage to shields is increased by [color=' + this.Const.UI.Color.PositiveValue + ']50%[/color] when used with axes.\n\nRound Swing gains [color=' + this.Const.UI.Color.PositiveValue + ']+5%[/color] chance to hit.\n\nThe Longaxe no longer has a penalty for attacking targets directly adjacent.'"
   },
@@ -5499,7 +5499,7 @@
     "ID": 293406323,
     "key": "Hard patches of earth completely dried out by sun and heat.",
     "original": "Hard patches of earth completely dried out by sun and heat.",
-    "translation": "坚硬的土块被太阳和热量完全干燥。",
+    "translation": "被烈日彻底晒干的坚硬土块。",
     "stage": 1,
     "context": "'Hard patches of earth completely dried out by sun and heat.'"
   },
@@ -5963,7 +5963,7 @@
     "ID": 293406381,
     "key": "Learn to use the superior reach of large weapons to keep the enemy from getting close enough to land a good hit.\n\nEach hit with a two-handed melee weapon adds a stack of Reach Advantage that increases your Melee Defense by [color=",
     "original": "Learn to use the superior reach of large weapons to keep the enemy from getting close enough to land a good hit.\n\nEach hit with a two-handed melee weapon adds a stack of Reach Advantage that increases your Melee Defense by [color=",
-    "translation": "学会利用大型武器的长度优势，防止敌人近身，进行有效打击。\n\n每次使用双手近战武器攻击都会使你的近战防御增加[color=",
+    "translation": "学会利用大型武器的长度优势，让敌人难以近身击中你。\n\n每用双手近战武器命中一个目标，就获得一层“双手优势”，使你的近战防御增加[color=",
     "stage": 1,
     "context": "ReachAdvantage = 'Learn to use the superior reach of large weapons to keep the enemy from getting close enough to land a good hit.\n\nEach hit with a two-handed melee weapon adds a stack of Reach Advantage that increases your Melee Defense by [color=' + this.Const.UI.Color.PositiveValue + \"]+5[/color], up to a maximum of 5 stacks, until this character's next turn. A single attack hitting multiple targets can add several stacks at once.\n\nIf you put away your weapon, you lose all stacks.\""
   },
@@ -5987,7 +5987,7 @@
     "ID": 293406384,
     "key": "Forest ground covered in a thick and soft mossy layer.",
     "original": "Forest ground covered in a thick and soft mossy layer.",
-    "translation": "森林地面覆盖着一层又厚又软的苔藓层。",
+    "translation": "森林地面覆盖着一层又厚又软的苔藓。",
     "stage": 1,
     "context": "'Forest ground covered in a thick and soft mossy layer.'"
   },
@@ -6083,7 +6083,7 @@
     "ID": 293406396,
     "key": "Fatigue costs for all two-handed weapon skills are reduced by [color=",
     "original": "Fatigue costs for all two-handed weapon skills are reduced by [color=",
-    "translation": "所有双手武器技能的疲劳值消耗降低 [color=",
+    "translation": "所有双手武器技能积累的疲劳值 [color=",
     "stage": 1,
     "context": "Zweihander = 'Fatigue costs for all two-handed weapon skills are reduced by [color=' + this.Const.UI.Color.NegativeValue + ']-20%[/color].'"
   },
@@ -6979,7 +6979,7 @@
     "ID": 293406508,
     "key": "Go for the head! Hitting the head of a target will give you a guaranteed hit to the head also with your next attack. Connecting with your hit will reset the effect.",
     "original": "Go for the head! Hitting the head of a target will give you a guaranteed hit to the head also with your next attack. Connecting with your hit will reset the effect.",
-    "translation": "照头打！击中目标头部将使确保下次命中时也能击中头部。效果会在命中后重置。",
+    "translation": "照头打！击中目标头部后，你下一次命中也必定击中头部。命中后效果重置。",
     "stage": 1,
     "context": "HeadHunter = 'Go for the head! Hitting the head of a target will give you a guaranteed hit to the head also with your next attack. Connecting with your hit will reset the effect.'"
   },
@@ -7035,7 +7035,7 @@
     "ID": 293406515,
     "key": "All damage inflicted is increased by [color=",
     "original": "All damage inflicted is increased by [color=",
-    "translation": "所有武器造成的所有伤害增加[color=",
+    "translation": "使用任意武器时，造成的伤害均提高[color=",
     "stage": 1,
     "context": "DevastatingStrikes = 'All damage inflicted is increased by [color=' + this.Const.UI.Color.PositiveValue + ']+20%[/color] for any weapon used. What could stand before you now?'"
   },
@@ -7339,7 +7339,7 @@
     "ID": 293406553,
     "key": "]25%[/color] less Fatigue.\n\nSpearwall is no longer disabled once an opponent manages to overcome it. Instead, Spearwall can still be used and continues to give free attacks on any further opponent attempting to enter the Zone of Control.\n\nThe Spetum and W",
     "original": "]25%[/color] less Fatigue.\n\nSpearwall is no longer disabled once an opponent manages to overcome it. Instead, Spearwall can still be used and continues to give free attacks on any further opponent attempting to enter the Zone of Control.\n\nThe Spetum and Warfork no longer have a penalty for attacking targets directly adjacent.",
-    "translation": "]25%[/color]\n\n“矛墙”不再因敌人成功进入控制区而立即失效。此外，“矛墙”仍可主动启用，并继续对其他试图进入控制区域的敌人进行自动攻击。\n\n使用三叉矛和战叉攻击近身敌人不再有命中率惩罚。",
+    "translation": "]25%[/color]\n\n“矛墙”不再因敌人成功进入控制区而立即失效并继续对其他试图进入控制区的敌人发动免费攻击。此外，“矛墙”仍可主动启用。\n\n使用三叉矛和战叉攻击近身敌人不再有命中率惩罚。",
     "stage": 1,
     "context": "SpecSpear = 'Master fighting with spears and keeping the enemy at bay. Skills build up [color=' + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nSpearwall is no longer disabled once an opponent manages to overcome it. Instead, Spearwall can still be used and continues to give free attacks on any further opponent attempting to enter the Zone of Control.\n\nThe Spetum and Warfork no longer have a penalty for attacking targets directly adjacent.'"
   },
@@ -7459,7 +7459,7 @@
     "ID": 293406568,
     "key": "Oathbringers",
     "original": "Oathbringers",
-    "translation": "誓约使者",
+    "translation": "渡誓者",
     "stage": 1,
     "context": "'Oathbringers'"
   },
@@ -7667,7 +7667,7 @@
     "ID": 293406594,
     "key": "Unlocks the 'Adrenaline' skill which puts you first in the turn order for the next round, to have another turn before your enemies do. Feel the adrenaline rushing through your veins!",
     "original": "Unlocks the 'Adrenaline' skill which puts you first in the turn order for the next round, to have another turn before your enemies do. Feel the adrenaline rushing through your veins!",
-    "translation": "解锁“肾上腺素”技能，让你在下一轮中最先行动，在敌人行动之前进行回合。感受肾上腺素在血管中奔涌！",
+    "translation": "解锁“肾上腺素”技能，让你在下一轮率先行动，抢在敌人之前再行动一次。感受肾上腺素在血管中奔涌！",
     "stage": 1,
     "context": "Adrenaline = \"Unlocks the 'Adrenaline' skill which puts you first in the turn order for the next round, to have another turn before your enemies do. Feel the adrenaline rushing through your veins!\""
   },
@@ -7691,7 +7691,7 @@
     "ID": 293406597,
     "key": "]10%[/color] for one turn.\n\nThe effect stacks with each attack, and can be applied to multiple targets at once with a single attack.",
     "original": "]10%[/color] for one turn.\n\nThe effect stacks with each attack, and can be applied to multiple targets at once with a single attack.",
-    "translation": "]10%[/color]。\n\n该效果在每次攻击中都会叠加，且可以通过一次攻击同时施加给多个目标。",
+    "translation": "]10%[/color]，持续一回合。\n\n该效果在每次攻击中都会叠加，且可以通过一次攻击同时施加给多个目标。",
     "stage": 1,
     "context": "Overwhelm = \"Learn to take advantage of your high Initiative and prevent the enemy from attacking effectively by overwhelming them with your attacks!\n\nWith every attack, hit or miss, against an opponent that acts after you in the current round, inflict the 'Overwhelmed' status effect which lowers both Melee Skill and Ranged Skill by [color=\" + this.Const.UI.Color.NegativeValue + ']10%[/color] for one turn.\n\nThe effect stacks with each attack, and can be applied to multiple targets at once with a single attack.'"
   },
@@ -7963,7 +7963,7 @@
     "ID": 293406631,
     "key": "]60%[/color], but lowered exponentially by the total penalty to Maximum Fatigue from body and head armor above [color=",
     "original": "]60%[/color], but lowered exponentially by the total penalty to Maximum Fatigue from body and head armor above [color=",
-    "translation": "]60%[/color]，当盔甲和头盔的疲劳值上限减益超过[color=",
+    "translation": "]60%[/color]，当盔甲和头盔对疲劳值上限的惩罚合计超过[color=",
     "stage": 1,
     "context": "Nimble = 'Specialize in light armor! By nimbly dodging or deflecting blows, convert any hits to glancing hits. Hitpoint damage taken is reduced by up to [color=' + this.Const.UI.Color.PositiveValue + ']60%[/color], but lowered exponentially by the total penalty to Maximum Fatigue from body and head armor above [color=' + this.Const.UI.Color.PositiveValue + ']15[/color]. The lighter your armor and helmet, the more you benefit.\n\nBrawny does not affect this perk.\n\nDoes not affect damage from mental attacks or status effects, but can help to avoid receiving them.'"
   },
@@ -8131,7 +8131,7 @@
     "ID": 293406652,
     "key": "All attacks cost [color=",
     "original": "All attacks cost [color=",
-    "translation": "所有攻击的疲劳值消耗减少[color=",
+    "translation": "所有攻击积累的疲劳值[color=",
     "stage": 1,
     "context": "Weaponmaster = 'All attacks cost [color=' + this.Const.UI.Color.NegativeValue + ']-20%[/color] Fatigue to use and weapon condition degrades only half as fast. Dance gracefully with your weapon and make every hit count. '"
   },
@@ -8179,7 +8179,7 @@
     "ID": 293406658,
     "key": "]-1[/color] to a minimum of 2 Action Points per tile, and Fatigue cost is reduced to half. Changing height levels also has no additional Action Point cost anymore.",
     "original": "]-1[/color] to a minimum of 2 Action Points per tile, and Fatigue cost is reduced to half. Changing height levels also has no additional Action Point cost anymore.",
-    "translation": "]1[/color]，最低不低于2，同时疲劳值积累减半。高度变化不再消耗额外的行动点数。",
+    "translation": "]1[/color]，每格最低消耗2点，同时疲劳值积累减半。高度变化不再消耗额外的行动点数。",
     "stage": 1,
     "context": "Pathfinder = 'Learn to move on difficult terrain. Action Point costs for movement on all terrain is reduced by [color=' + this.Const.UI.Color.NegativeValue + ']-1[/color] to a minimum of 2 Action Points per tile, and Fatigue cost is reduced to half. Changing height levels also has no additional Action Point cost anymore.'"
   },
@@ -8435,7 +8435,7 @@
     "ID": 293406690,
     "key": "]25%[/color] less Fatigue.\n\nKnock Out, Knock Over and Strike Down have a [color=",
     "original": "]25%[/color] less Fatigue.\n\nKnock Out, Knock Over and Strike Down have a [color=",
-    "translation": "]25%[/color]\n\n如果目标不免疫，“锤倒”、“撞倒”和“击倒”有 [color=",
+    "translation": "]25%[/color]\n\n如果目标不免疫，“锤倒”、“锤翻”和“击倒”有 [color=",
     "stage": 1,
     "context": "SpecMace = 'Master maces to beat your opponents into submission, armored or not. Skills build up [color=' + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nKnock Out, Knock Over and Strike Down have a [color=' + this.Const.UI.Color.PositiveValue + ']100%[/color] chance to stun the target if not immune.\n\nThe Polemace no longer has a penalty for attacking targets directly adjacent.'"
   },
@@ -9299,7 +9299,7 @@
     "ID": 293406798,
     "key": "]5%[/color] of the current total armor value of both body and head armor. The heavier your armor and helmet, the more you benefit.\n\nDoes not affect damage from mental attacks or status effects, but can help to avoid receiving them.",
     "original": "]5%[/color] of the current total armor value of both body and head armor. The heavier your armor and helmet, the more you benefit.\n\nDoes not affect damage from mental attacks or status effects, but can help to avoid receiving them.",
-    "translation": "]5%[/color]。你的盔甲和头盔越重，增益越高。\n\n不影响精神攻击和状态效果的伤害，但可以帮助避免受到它们。",
+    "translation": "]5%[/color]。你的盔甲和头盔越重，增益越高。\n\n无法减免精神攻击或状态效果造成的伤害，但有助于避免受到这类攻击或陷入这类状态。",
     "stage": 1,
     "context": "BattleForged = 'Specialize in heavy armor! Armor damage taken is reduced by a percentage equal to [color=' + this.Const.UI.Color.PositiveValue + ']5%[/color] of the current total armor value of both body and head armor. The heavier your armor and helmet, the more you benefit.\n\nDoes not affect damage from mental attacks or status effects, but can help to avoid receiving them.'"
   },
@@ -9475,7 +9475,7 @@
     "ID": 293406820,
     "key": "]10 - 25[/color] Damage (50% effective against armor) and [color=",
     "original": "]10 - 25[/color] Damage (50% effective against armor) and [color=",
-    "translation": "]10 ~ 25[/color]点伤害（50%破甲）并使对手累积[color=",
+    "translation": "]10 ~ 25[/color]点伤害（对护甲的伤害效率为50%）并使对手累积[color=",
     "stage": 1,
     "context": "ShieldBash = 'The Knock Back skill now also inflicts [color=' + this.Const.UI.Color.DamageValue + ']10 - 25[/color] Damage (50% effective against armor) and [color=' + this.Const.UI.Color.DamageValue + ']10[/color] Fatigue in addition to its normal effect, and costs 10 Fatigue less to use.'"
   },
@@ -9815,7 +9815,7 @@
     "ID": 629317901,
     "key": "51179067a25fa736caa6d6bde19e42db93d6f679a0b839b4b013d05a1afd85a5",
     "original": "]15%[/color] of your Resolve, as opposed to with no penalty and only if at or above 15 points of damage.",
-    "translation": "]你的决心*15%[/color]的士气惩罚，而非仅在造成15点或以上伤害时进行无惩罚的士气检查。",
+    "translation": "]你的决心*15%[/color]的士气惩罚，而非仅在造成15点或以上生命值伤害时进行无惩罚的士气检查。",
     "stage": 1,
     "context": "\"Make them scatter and flee! Any attack that inflicts at least 1 point of damage to hitpoints triggers a morale check for the opponent with a penalty equal to [color=\" + this.Const.UI.Color.NegativeValue + \"]15%[/color] of your Resolve, as opposed to with no penalty and only if at or above 15 points of damage.\""
   },
@@ -9866,7 +9866,7 @@
     "ID": 993341495,
     "key": "65b011f007e45822ef1438aa170f6dc042a3c3775ceb185a8425b783f3458017",
     "original": "]25%[/color] less Fatigue.\n\nStab, Puncture, Deathblow, Perforate, and Skewer have a reduced Action Point cost, potentially allowing for an additional attack each turn.",
-    "translation": "]25%[/color] 疲劳值积累\n\n“刺击”、“穿刺”、“致命一击”、“连环穿刺”和“洞穿”的行动点消耗降低1，从而可在每回合中额外攻击一次。",
+    "translation": "]25%[/color]。\n\n“刺击”、“穿刺”、“致命一击”、“连环穿刺”和“洞穿”的行动点消耗降低1，从而可在每回合中额外攻击一次。",
     "stage": 1,
     "context": "\"Master swift and deadly daggers. Skills build up [color=\" + this.Const.UI.Color.NegativeValue + \"]25%[/color] less Fatigue.\n\nStab, Puncture, Deathblow, Perforate, and Skewer have a reduced Action Point cost, potentially allowing for an additional attack each turn.\""
   }

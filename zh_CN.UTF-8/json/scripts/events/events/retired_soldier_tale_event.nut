@@ -19,7 +19,7 @@
     "ID": 293416664,
     "key": "Felt emboldened by ",
     "original": "Felt emboldened by ",
-    "translation": "感到振奋。",
+    "translation": "令他勇气倍增的是",
     "stage": 1,
     "context": "bro.improveMood(1.0, 'Felt emboldened by ' + _event.m.Soldier.getName() + \"'s war stories\")"
   },

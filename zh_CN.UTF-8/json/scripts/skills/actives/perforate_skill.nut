@@ -3,7 +3,7 @@
     "ID": 994902009,
     "key": "c9ff639224a3156e4951aaa7dce52d6c5d8bb8c05be8126cc879c270e27a1c46",
     "original": "A series of two or more thrusts made in quick succession, depending on how many injuries the opponent has suffered.",
-    "translation": "连续使出两次或更多次刺击，取决于敌人受到过的创伤数量。",
+    "translation": "连续使出两次或更多次刺击，取决于敌人身上现有的创伤数量。",
     "stage": 1,
     "context": "this.m.Description = \"A series of two or more thrusts made in quick succession, depending on how many injuries the opponent has suffered.\""
   },

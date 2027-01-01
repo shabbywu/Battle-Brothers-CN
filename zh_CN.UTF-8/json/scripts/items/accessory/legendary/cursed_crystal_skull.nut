@@ -27,7 +27,7 @@
     "ID": 293417465,
     "key": "Reduces the Resolve of any opponent engaged in melee by [color=",
     "original": "Reduces the Resolve of any opponent engaged in melee by [color=",
-    "translation": "将所有近战对手的决心减少[color=",
+    "translation": "与佩戴者近战缠斗的所有敌人的决心 [color=",
     "stage": 1,
     "context": "text = 'Reduces the Resolve of any opponent engaged in melee by [color=' + this.Const.UI.Color.NegativeValue + ']-10[/color]'"
   },

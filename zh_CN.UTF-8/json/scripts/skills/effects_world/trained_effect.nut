@@ -19,7 +19,7 @@
     "ID": 293421857,
     "key": "Having had the honor of training with and learning from experienced fighters recently, this character has soaked in knowledge and now needs to apply what he learned on the battlefield in order to fully grasp it and make it his own.",
     "original": "Having had the honor of training with and learning from experienced fighters recently, this character has soaked in knowledge and now needs to apply what he learned on the battlefield in order to fully grasp it and make it his own.",
-    "translation": "这个角色最近有幸与经验丰富的战士一起训练和学习，他已经浸透了知识，现在需要学以致用。",
+    "translation": "该角色最近有幸与经验丰富的战士一同训练，向他们学了不少本事。现在还得上战场实践一番，才能真正融会贯通，化为己用。",
     "stage": 1,
     "context": "this.m.Description = 'Having had the honor of training with and learning from experienced fighters recently, this character has soaked in knowledge and now needs to apply what he learned on the battlefield in order to fully grasp it and make it his own.'"
   }

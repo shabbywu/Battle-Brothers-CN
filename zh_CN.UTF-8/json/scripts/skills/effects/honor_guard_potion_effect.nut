@@ -27,7 +27,7 @@
     "ID": 293421530,
     "key": "This character takes between [color=",
     "original": "This character takes between [color=",
-    "translation": "每次遭受穿刺攻击（例如弓和矛）伤害时随机获得 [color=",
+    "translation": "受到弓箭、长矛等穿刺攻击时，根据攻击类型获得 [color=",
     "stage": 1,
     "context": "text = 'This character takes between [color=' + this.Const.UI.Color.PositiveValue + ']25%[/color] and [color=' + this.Const.UI.Color.PositiveValue + ']50%[/color] less damage from piercing attacks, such as those from bows or spears'"
   },
@@ -43,7 +43,7 @@
     "ID": 293421532,
     "key": "This character's skin and subdermal tissue has mutated and will rapidly stitch itself back together. The effect is most pronounced on small puncture wounds, where the flesh can seal the wound from all directions evenly.",
     "original": "This character's skin and subdermal tissue has mutated and will rapidly stitch itself back together. The effect is most pronounced on small puncture wounds, where the flesh can seal the wound from all directions evenly.",
-    "translation": "这个角色的皮肤和皮下组织已经突变，能够迅速自发地缝合在一起。这种效果在小的穿刺伤口上最为明显，因为那里的肉可以从各个方向均匀地封闭伤口。",
+    "translation": "该角色的皮肤和皮下组织发生了突变，能迅速自行缝合伤口。这种能力在细小的穿刺伤上最为明显，周围的血肉能从各个方向均匀地收拢，封住伤口。",
     "stage": 1,
     "context": "return \"This character's skin and subdermal tissue has mutated and will rapidly stitch itself back together. The effect is most pronounced on small puncture wounds, where the flesh can seal the wound from all directions evenly.\";"
   }

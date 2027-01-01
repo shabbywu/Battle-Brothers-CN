@@ -19,7 +19,7 @@
     "ID": 293419558,
     "key": "This colorful Bounty Hunter has a pocket full of contracts on the most dangerous individuals. He knows how to get them from hiding and will pay handsomely for any bounty fulfilled.",
     "original": "This colorful Bounty Hunter has a pocket full of contracts on the most dangerous individuals. He knows how to get them from hiding and will pay handsomely for any bounty fulfilled.",
-    "translation": "这位穿着花哨的赏金猎人有个专装合同的口袋，合同上尽是那些最危险的人。他知道如何找到他们的藏身处，还会为所有完成的悬赏付上一大笔钱。",
+    "translation": "这位引人注目的赏金猎人口袋里塞满了悬赏合同，通缉的尽是最危险的人物。他知道怎么把那些家伙引出藏身之处，每完成一项悬赏，他都会付上一大笔钱。",
     "stage": 1,
     "context": "this.m.Description = 'This colorful Bounty Hunter has a pocket full of contracts on the most dangerous individuals. He knows how to get them from hiding and will pay handsomely for any bounty fulfilled.'"
   },
@@ -43,7 +43,7 @@
     "ID": 293419561,
     "key": "Pays between 300 and 750 crowns for every champion slain",
     "original": "Pays between 300 and 750 crowns for every champion slain",
-    "translation": "为每一个被杀的冠军支付300到750克朗",
+    "translation": "每击杀一名冠军，你就能获得300到750克朗",
     "stage": 1,
     "context": "'Pays between 300 and 750 crowns for every champion slain'"
   }

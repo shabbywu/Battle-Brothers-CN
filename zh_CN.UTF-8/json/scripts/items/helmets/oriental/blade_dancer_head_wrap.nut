@@ -3,7 +3,7 @@
     "ID": 293418264,
     "key": "This distinct red and black head wrap is traditionally worn by the most skilled warriors of the nomad tribes.",
     "original": "This distinct red and black head wrap is traditionally worn by the most skilled warriors of the nomad tribes.",
-    "translation": "惹眼的红黑拼色头巾，传统上，游牧部落中最娴熟勇士才能佩戴。",
+    "translation": "这条红黑相间的头巾十分醒目。按传统，游牧部落中武艺最高强的战士才会佩戴它。",
     "stage": 1,
     "context": "this.m.Description = 'This distinct red and black head wrap is traditionally worn by the most skilled warriors of the nomad tribes.'"
   },

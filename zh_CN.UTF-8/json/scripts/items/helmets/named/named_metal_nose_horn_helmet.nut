@@ -11,7 +11,7 @@
     "ID": 293418188,
     "key": "This helmet must have belonged to a distinct warrior of the barbarians. Its size and design appear alien to all southern folks.",
     "original": "This helmet must have belonged to a distinct warrior of the barbarians. Its size and design appear alien to all southern folks.",
-    "translation": "这顶头盔一定是属于一个野蛮人的战士。 它的大小和设计对所有南方人来说都是陌生的。",
+    "translation": "这顶头盔想必曾属于一位出众的野蛮人战士。南方人很少见到如此尺寸和样式的头盔。",
     "stage": 1,
     "context": "this.m.Description = 'This helmet must have belonged to a distinct warrior of the barbarians. Its size and design appear alien to all southern folks.'"
   },

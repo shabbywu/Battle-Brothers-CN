@@ -35,7 +35,7 @@
     "ID": 293417545,
     "key": "A quiver of arrows, required to use bows of all kinds. Is automatically refilled after each battle if you have enough ammunition.",
     "original": "A quiver of arrows, required to use bows of all kinds. Is automatically refilled after each battle if you have enough ammunition.",
-    "translation": "一整袋箭支，适用于各式弓。弹药充足时，会在战斗后自动补充。",
+    "translation": "一筒箭矢，使用各式弓时必备。弹药充足时，会在战斗后自动补充。",
     "stage": 1,
     "context": "this.m.Description = 'A quiver of arrows, required to use bows of all kinds. Is automatically refilled after each battle if you have enough ammunition.'"
   }

@@ -27,7 +27,7 @@
     "ID": 293421129,
     "key": "%name% the miner never did return to the mines, thankfully. If there's one life that could be worse than that of fighting for a living, it very well may be digging into mountains for a living! Apparently, the miner built a home by the sea, spending the re",
     "original": "%name% the miner never did return to the mines, thankfully. If there's one life that could be worse than that of fighting for a living, it very well may be digging into mountains for a living! Apparently, the miner built a home by the sea, spending the rest of his days peacefully fishing for dinner and enjoying sunrises or some such sappy shite.",
-    "translation": "谢天谢地，矿工%name%从此再也没有回到矿井里。如果有一种生活比为生存而战斗更糟糕，那很可能就是为生存而挖山！据说，这位矿工在海边盖起了一座房子，余生平静地从事捕鱼工作，享受着日出等这些伤感的破玩意。",
+    "translation": "谢天谢地，矿工%name%从此再也没有回到矿井里。要说哪种日子比靠打仗糊口更苦，那多半就是靠挖山糊口了！据说，这位矿工在海边盖起了一座房子，余生过得平平静静，钓条鱼当晚餐，欣赏日出，诸如此类的酸溜溜的破事儿。",
     "stage": 1,
     "context": "this.m.GoodEnding = \"%name% the miner never did return to the mines, thankfully. If there's one life that could be worse than that of fighting for a living, it very well may be digging into mountains for a living! Apparently, the miner built a home by the sea, spending the rest of his days peacefully fishing for dinner and enjoying sunrises or some such sappy shite.\""
   },

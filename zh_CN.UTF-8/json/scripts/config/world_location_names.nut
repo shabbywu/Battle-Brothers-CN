@@ -27,7 +27,7 @@
     "ID": 293406986,
     "key": "Puppet Master's Cabinet",
     "original": "Puppet Master's Cabinet",
-    "translation": "傀儡大师的储藏处",
+    "translation": "傀儡师密室",
     "stage": 1,
     "context": "\"Puppet Master's Cabinet\""
   },
@@ -123,7 +123,7 @@
     "ID": 293406998,
     "key": "Retreat of the Wicked",
     "original": "Retreat of the Wicked",
-    "translation": "被诅咒者隐居地",
+    "translation": "恶徒隐居地",
     "stage": 1,
     "context": "'Retreat of the Wicked'"
   },
@@ -243,7 +243,7 @@
     "ID": 293407013,
     "key": "Disturbed Massgrave",
     "original": "Disturbed Massgrave",
-    "translation": "被惊扰的大墓地",
+    "translation": "被惊扰的乱葬坑",
     "stage": 1,
     "context": "'Disturbed Massgrave'"
   },
@@ -331,7 +331,7 @@
     "ID": 293407024,
     "key": "Crumbled Homestead",
     "original": "Crumbled Homestead",
-    "translation": "摇摇欲坠的住宅",
+    "translation": "坍塌的住宅",
     "stage": 1,
     "context": "'Crumbled Homestead'"
   },
@@ -451,7 +451,7 @@
     "ID": 293407039,
     "key": "Ruins of Ironheart Keep",
     "original": "Ruins of Ironheart Keep",
-    "translation": "钢铁雄心之塔遗迹",
+    "translation": "钢铁雄心要塞废墟",
     "stage": 1,
     "context": "'Ruins of Ironheart Keep'"
   },
@@ -491,7 +491,7 @@
     "ID": 293407044,
     "key": "Forsaken Ruins",
     "original": "Forsaken Ruins",
-    "translation": "沉沦的废墟",
+    "translation": "被遗弃的废墟",
     "stage": 1,
     "context": "'Forsaken Ruins'"
   },
@@ -499,7 +499,7 @@
     "ID": 293407045,
     "key": "Highwaymen's Hideout",
     "original": "Highwaymen's Hideout",
-    "translation": "公路人的藏身处",
+    "translation": "拦路强盗的藏身处",
     "stage": 1,
     "context": "\"Highwaymen's Hideout\""
   },
@@ -659,7 +659,7 @@
     "ID": 293407065,
     "key": "Dark Vault",
     "original": "Dark Vault",
-    "translation": "黑暗避难所",
+    "translation": "幽暗墓室",
     "stage": 1,
     "context": "'Dark Vault'"
   },
@@ -683,7 +683,7 @@
     "ID": 293407068,
     "key": "Walls under the Sands",
     "original": "Walls under the Sands",
-    "translation": "沙子下面的墙",
+    "translation": "沙中城",
     "stage": 1,
     "context": "'Walls under the Sands'"
   },
@@ -691,7 +691,7 @@
     "ID": 293407069,
     "key": "Lair of the Unspeakable",
     "original": "Lair of the Unspeakable",
-    "translation": "沉默者窝点",
+    "translation": "不可名状者的窝点",
     "stage": 1,
     "context": "'Lair of the Unspeakable'"
   },
@@ -859,7 +859,7 @@
     "ID": 293407090,
     "key": "Overgrown Stronghold",
     "original": "Overgrown Stronghold",
-    "translation": "崩毁的要塞",
+    "translation": "杂草丛生的要塞",
     "stage": 1,
     "context": "'Overgrown Stronghold'"
   },
@@ -891,7 +891,7 @@
     "ID": 293407094,
     "key": "Forsaken Hut",
     "original": "Forsaken Hut",
-    "translation": "沉沦的小屋",
+    "translation": "废弃的小屋",
     "stage": 1,
     "context": "'Forsaken Hut'"
   },
@@ -907,7 +907,7 @@
     "ID": 293407096,
     "key": "Overgrown Woodcutter's Hut",
     "original": "Overgrown Woodcutter's Hut",
-    "translation": "崩毁的伐木工小屋",
+    "translation": "杂草丛生的伐木工小屋",
     "stage": 1,
     "context": "\"Overgrown Woodcutter's Hut\""
   },
@@ -915,7 +915,7 @@
     "ID": 293407097,
     "key": "Rotting Cranks Camp",
     "original": "Rotting Cranks Camp",
-    "translation": "腐朽把柄营地",
+    "translation": "腐臭怪人营地",
     "stage": 1,
     "context": "'Rotting Cranks Camp'"
   },
@@ -1003,7 +1003,7 @@
     "ID": 293407108,
     "key": "Church of the Dark Priest",
     "original": "Church of the Dark Priest",
-    "translation": "黑暗祭司教会",
+    "translation": "黑暗祭司的教堂",
     "stage": 1,
     "context": "'Church of the Dark Priest'"
   },
@@ -1027,7 +1027,7 @@
     "ID": 293407111,
     "key": "Nocturnal Hunger's Crypt",
     "original": "Nocturnal Hunger's Crypt",
-    "translation": "不洁饥渴之墓",
+    "translation": "夜饥者之墓",
     "stage": 1,
     "context": "\"Nocturnal Hunger's Crypt\""
   },
@@ -1067,7 +1067,7 @@
     "ID": 293407116,
     "key": "Crumbling Tombstones",
     "original": "Crumbling Tombstones",
-    "translation": "破碎墓地",
+    "translation": "崩裂的墓碑",
     "stage": 1,
     "context": "'Crumbling Tombstones'"
   },
@@ -1091,7 +1091,7 @@
     "ID": 293407119,
     "key": "Mailcrunchers' Camp",
     "original": "Mailcrunchers' Camp",
-    "translation": "信使营地",
+    "translation": "碎甲者营地",
     "stage": 1,
     "context": "\"Mailcrunchers' Camp\""
   },
@@ -1219,7 +1219,7 @@
     "ID": 293407135,
     "key": "Thirty Axes Encampment",
     "original": "Thirty Axes Encampment",
-    "translation": "血斧营地",
+    "translation": "三十斧营地",
     "stage": 1,
     "context": "'Thirty Axes Encampment'"
   },
@@ -1267,7 +1267,7 @@
     "ID": 293407141,
     "key": "Crumbled Shelter",
     "original": "Crumbled Shelter",
-    "translation": "摇摇欲坠的掩体",
+    "translation": "坍塌的掩体",
     "stage": 1,
     "context": "'Crumbled Shelter'"
   },
@@ -1331,7 +1331,7 @@
     "ID": 293407149,
     "key": "Ruins of Stormwatch Keep",
     "original": "Ruins of Stormwatch Keep",
-    "translation": "风暴守卫之塔遗迹",
+    "translation": "风暴守卫要塞废墟",
     "stage": 1,
     "context": "'Ruins of Stormwatch Keep'"
   },
@@ -1355,7 +1355,7 @@
     "ID": 293407152,
     "key": "Ruins of Blackwatch Keep",
     "original": "Ruins of Blackwatch Keep",
-    "translation": "黑色守望之塔遗迹",
+    "translation": "黑色守望要塞废墟",
     "stage": 1,
     "context": "'Ruins of Blackwatch Keep'"
   },
@@ -1387,7 +1387,7 @@
     "ID": 293407156,
     "key": "Long Tusks Den",
     "original": "Long Tusks Den",
-    "translation": "象牙窝点",
+    "translation": "长獠牙巢穴",
     "stage": 1,
     "context": "'Long Tusks Den'"
   },
@@ -1699,7 +1699,7 @@
     "ID": 293407195,
     "key": "Reanimator's Abode",
     "original": "Reanimator's Abode",
-    "translation": "活死人居所",
+    "translation": "唤尸者居所",
     "stage": 1,
     "context": "\"Reanimator's Abode\""
   },
@@ -1859,7 +1859,7 @@
     "ID": 293407215,
     "key": "Overgrown Tombstones",
     "original": "Overgrown Tombstones",
-    "translation": "爆满的墓地",
+    "translation": "荒草丛生的墓碑",
     "stage": 1,
     "context": "'Overgrown Tombstones'"
   },
@@ -1899,7 +1899,7 @@
     "ID": 293407220,
     "key": "Tilted Gravemarkers",
     "original": "Tilted Gravemarkers",
-    "translation": "倾斜的墓园",
+    "translation": "歪斜的墓碑",
     "stage": 1,
     "context": "'Tilted Gravemarkers'"
   },
@@ -1955,7 +1955,7 @@
     "ID": 293407227,
     "key": "Sackcloth Garrison",
     "original": "Sackcloth Garrison",
-    "translation": "亚麻驻扎地",
+    "translation": "粗麻布驻地",
     "stage": 1,
     "context": "'Sackcloth Garrison'"
   },
@@ -1979,7 +1979,7 @@
     "ID": 293407230,
     "key": "Iron Shore Invaders Camp",
     "original": "Iron Shore Invaders Camp",
-    "translation": "铁腕入侵者营地",
+    "translation": "铁岸入侵者营地",
     "stage": 1,
     "context": "'Iron Shore Invaders Camp'"
   },
@@ -2019,7 +2019,7 @@
     "ID": 293407235,
     "key": "Shattering Roar Camp",
     "original": "Shattering Roar Camp",
-    "translation": "野猪碎尸营地",
+    "translation": "震天咆哮营地",
     "stage": 1,
     "context": "'Shattering Roar Camp'"
   },
@@ -2043,7 +2043,7 @@
     "ID": 293407238,
     "key": "Entombed Citadel",
     "original": "Entombed Citadel",
-    "translation": "化为坟墓的都市",
+    "translation": "深埋的要塞",
     "stage": 1,
     "context": "'Entombed Citadel'"
   },
@@ -2091,7 +2091,7 @@
     "ID": 293407244,
     "key": "Backstabbers' Ambush",
     "original": "Backstabbers' Ambush",
-    "translation": "背叛者的伏击",
+    "translation": "背刺者伏击点",
     "stage": 1,
     "context": "\"Backstabbers' Ambush\""
   },
@@ -2115,7 +2115,7 @@
     "ID": 293407247,
     "key": "Tilted Stones",
     "original": "Tilted Stones",
-    "translation": "倾斜的石屋",
+    "translation": "歪斜的巨石",
     "stage": 1,
     "context": "'Tilted Stones'"
   },
@@ -2123,7 +2123,7 @@
     "ID": 293407248,
     "key": "Barbarian Place of Power",
     "original": "Barbarian Place of Power",
-    "translation": "野蛮人的权力之地",
+    "translation": "野蛮人力量圣地",
     "stage": 1,
     "context": "'Barbarian Place of Power'"
   },
@@ -2555,7 +2555,7 @@
     "ID": 293407302,
     "key": "Forgotten Massgrave",
     "original": "Forgotten Massgrave",
-    "translation": "被遗忘的大墓地",
+    "translation": "被遗忘的乱葬坑",
     "stage": 1,
     "context": "'Forgotten Massgrave'"
   },
@@ -2675,7 +2675,7 @@
     "ID": 293407317,
     "key": "Crypt of Mourning",
     "original": "Crypt of Mourning",
-    "translation": "呢喃之墓",
+    "translation": "哀悼之墓",
     "stage": 1,
     "context": "'Crypt of Mourning'"
   },
@@ -2707,7 +2707,7 @@
     "ID": 293407321,
     "key": "Ten Tusks Camp",
     "original": "Ten Tusks Camp",
-    "translation": "十象牙营地",
+    "translation": "十獠牙营地",
     "stage": 1,
     "context": "'Ten Tusks Camp'"
   },
@@ -2827,7 +2827,7 @@
     "ID": 293407336,
     "key": "Worn down Fortress",
     "original": "Worn down Fortress",
-    "translation": "被摧毁的要塞",
+    "translation": "破败要塞",
     "stage": 1,
     "context": "'Worn down Fortress'"
   },
@@ -2955,7 +2955,7 @@
     "ID": 293407352,
     "key": "Overgrown Foundations",
     "original": "Overgrown Foundations",
-    "translation": "崩毁的地基",
+    "translation": "杂草丛生的地基",
     "stage": 1,
     "context": "'Overgrown Foundations'"
   },
@@ -3075,7 +3075,7 @@
     "ID": 293407367,
     "key": "Guardian's Keep",
     "original": "Guardian's Keep",
-    "translation": "守卫者塔楼",
+    "translation": "守护者要塞",
     "stage": 1,
     "context": "\"Guardian's Keep\""
   },
@@ -3243,7 +3243,7 @@
     "ID": 293407388,
     "key": "Nomad Conclave",
     "original": "Nomad Conclave",
-    "translation": "游牧仲裁院",
+    "translation": "游牧民集会地",
     "stage": 1,
     "context": "'Nomad Conclave'"
   },
@@ -3411,7 +3411,7 @@
     "ID": 293407409,
     "key": "Overgrown Homestead",
     "original": "Overgrown Homestead",
-    "translation": "崩毁的住宅",
+    "translation": "杂草丛生的住宅",
     "stage": 1,
     "context": "'Overgrown Homestead'"
   },
@@ -3531,7 +3531,7 @@
     "ID": 293407424,
     "key": "Sunken Walls of the Markgraf",
     "original": "Sunken Walls of the Markgraf",
-    "translation": "沉沦的边疆总督府",
+    "translation": "边境伯爵的沉陷城墙",
     "stage": 1,
     "context": "'Sunken Walls of the Markgraf'"
   },
@@ -3651,7 +3651,7 @@
     "ID": 293407439,
     "key": "Castle of the Wicked",
     "original": "Castle of the Wicked",
-    "translation": "被诅咒者的堡垒",
+    "translation": "恶徒城堡",
     "stage": 1,
     "context": "'Castle of the Wicked'"
   },
@@ -3691,7 +3691,7 @@
     "ID": 293407444,
     "key": "Cursed Citadel",
     "original": "Cursed Citadel",
-    "translation": "被诅咒的城市",
+    "translation": "被诅咒的要塞",
     "stage": 1,
     "context": "'Cursed Citadel'"
   },
@@ -3771,7 +3771,7 @@
     "ID": 293407454,
     "key": "Warleader's Encampment",
     "original": "Warleader's Encampment",
-    "translation": "求战者营地",
+    "translation": "战首营地",
     "stage": 1,
     "context": "\"Warleader's Encampment\""
   },
@@ -4003,7 +4003,7 @@
     "ID": 293407483,
     "key": "Fortified Barbarian Huts",
     "original": "Fortified Barbarian Huts",
-    "translation": "加强版野蛮人小屋",
+    "translation": "设防的野蛮人棚屋",
     "stage": 1,
     "context": "'Fortified Barbarian Huts'"
   },
@@ -4099,7 +4099,7 @@
     "ID": 293407495,
     "key": "Frenzied Axes Den",
     "original": "Frenzied Axes Den",
-    "translation": "冰斧窝点",
+    "translation": "狂斧窝点",
     "stage": 1,
     "context": "'Frenzied Axes Den'"
   },
@@ -4355,7 +4355,7 @@
     "ID": 293407527,
     "key": "City of Silence",
     "original": "City of Silence",
-    "translation": "沉没之城",
+    "translation": "寂静之城",
     "stage": 1,
     "context": "'City of Silence'"
   },
@@ -4411,7 +4411,7 @@
     "ID": 293407534,
     "key": "Necromancer's Hidden Chambers",
     "original": "Necromancer's Hidden Chambers",
-    "translation": "死灵法师的隐藏集会所",
+    "translation": "死灵法师的密室",
     "stage": 1,
     "context": "\"Necromancer's Hidden Chambers\""
   },
@@ -4419,7 +4419,7 @@
     "ID": 293407535,
     "key": "Puppet Master's Sanctum",
     "original": "Puppet Master's Sanctum",
-    "translation": "木偶大师圣殿",
+    "translation": "傀儡师圣殿",
     "stage": 1,
     "context": "\"Puppet Master's Sanctum\""
   },
@@ -4427,7 +4427,7 @@
     "ID": 293407536,
     "key": "Lair of the Power Hungry",
     "original": "Lair of the Power Hungry",
-    "translation": "饥渴力量窝点",
+    "translation": "渴求力量者的窝点",
     "stage": 1,
     "context": "'Lair of the Power Hungry'"
   },
@@ -4467,7 +4467,7 @@
     "ID": 293407541,
     "key": "Hope's Last Rest",
     "original": "Hope's Last Rest",
-    "translation": "希望的最后休息",
+    "translation": "希望的安息之地",
     "stage": 1,
     "context": "\"Hope's Last Rest\""
   },
@@ -4491,7 +4491,7 @@
     "ID": 293407544,
     "key": "Retreat of the Puppet Master",
     "original": "Retreat of the Puppet Master",
-    "translation": "木偶大师隐居地",
+    "translation": "傀儡师隐居地",
     "stage": 1,
     "context": "'Retreat of the Puppet Master'"
   },
@@ -4555,7 +4555,7 @@
     "ID": 293407552,
     "key": "Den of the Surgeon",
     "original": "Den of the Surgeon",
-    "translation": "手术家窝点",
+    "translation": "外科医生的巢穴",
     "stage": 1,
     "context": "'Den of the Surgeon'"
   },
@@ -4595,7 +4595,7 @@
     "ID": 293407557,
     "key": "Buried Citadel",
     "original": "Buried Citadel",
-    "translation": "被埋葬的城市",
+    "translation": "被掩埋的要塞",
     "stage": 1,
     "context": "'Buried Citadel'"
   },
@@ -4755,7 +4755,7 @@
     "ID": 293407577,
     "key": "Home of the Lost Throne",
     "original": "Home of the Lost Throne",
-    "translation": "失落的王冠之城",
+    "translation": "失落王座之城",
     "stage": 1,
     "context": "'Home of the Lost Throne'"
   },
@@ -4867,7 +4867,7 @@
     "ID": 293407591,
     "key": "Fragmented Stronghold",
     "original": "Fragmented Stronghold",
-    "translation": "被夷为平地的堡垒",
+    "translation": "残破的堡垒",
     "stage": 1,
     "context": "'Fragmented Stronghold'"
   },
@@ -5051,7 +5051,7 @@
     "ID": 293407614,
     "key": "Circle of the Moonlight Army",
     "original": "Circle of the Moonlight Army",
-    "translation": "暮光军团之环",
+    "translation": "月光军团之环",
     "stage": 1,
     "context": "'Circle of the Moonlight Army'"
   },
@@ -5235,7 +5235,7 @@
     "ID": 293407637,
     "key": "Stirring Crypt",
     "original": "Stirring Crypt",
-    "translation": "混乱陵寝",
+    "translation": "蠢动的墓穴",
     "stage": 1,
     "context": "'Stirring Crypt'"
   },
@@ -5299,7 +5299,7 @@
     "ID": 293407645,
     "key": "Labyrinth of the Dead",
     "original": "Labyrinth of the Dead",
-    "translation": "亡者摇篮",
+    "translation": "亡者迷宫",
     "stage": 1,
     "context": "'Labyrinth of the Dead'"
   },
@@ -5307,7 +5307,7 @@
     "ID": 293407646,
     "key": "Crumbled Farmstead",
     "original": "Crumbled Farmstead",
-    "translation": "摇摇欲坠的农庄",
+    "translation": "坍塌的农庄",
     "stage": 1,
     "context": "'Crumbled Farmstead'"
   },
@@ -5323,7 +5323,7 @@
     "ID": 293407648,
     "key": "Mossy Gravestones",
     "original": "Mossy Gravestones",
-    "translation": "长满苔藓的坟墓",
+    "translation": "长满苔藓的墓碑",
     "stage": 1,
     "context": "'Mossy Gravestones'"
   },
@@ -5363,7 +5363,7 @@
     "ID": 293407653,
     "key": "Tilted Tombstones",
     "original": "Tilted Tombstones",
-    "translation": "倾斜的墓地",
+    "translation": "歪斜的墓碑",
     "stage": 1,
     "context": "'Tilted Tombstones'"
   },
@@ -5427,7 +5427,7 @@
     "ID": 293407661,
     "key": "Sunken Tombstones",
     "original": "Sunken Tombstones",
-    "translation": "沉沦的墓地",
+    "translation": "下陷的墓碑",
     "stage": 1,
     "context": "'Sunken Tombstones'"
   },
@@ -5507,7 +5507,7 @@
     "ID": 293407671,
     "key": "Halls of the Wicked",
     "original": "Halls of the Wicked",
-    "translation": "被诅咒者的厅堂",
+    "translation": "恶徒大厅",
     "stage": 1,
     "context": "'Halls of the Wicked'"
   },
@@ -5643,7 +5643,7 @@
     "ID": 293407688,
     "key": "Devoured Settlement",
     "original": "Devoured Settlement",
-    "translation": "吞噬定居点",
+    "translation": "被吞噬的定居点",
     "stage": 1,
     "context": "'Devoured Settlement'"
   },
@@ -5811,7 +5811,7 @@
     "ID": 293407709,
     "key": "Crumbled Fortifications",
     "original": "Crumbled Fortifications",
-    "translation": "摇摇欲坠的防御工事",
+    "translation": "坍塌的防御工事",
     "stage": 1,
     "context": "'Crumbled Fortifications'"
   },
@@ -6011,7 +6011,7 @@
     "ID": 293407734,
     "key": "Overgrown Hideout",
     "original": "Overgrown Hideout",
-    "translation": "崩毁的藏身地",
+    "translation": "杂草丛生的藏身处",
     "stage": 1,
     "context": "'Overgrown Hideout'"
   },

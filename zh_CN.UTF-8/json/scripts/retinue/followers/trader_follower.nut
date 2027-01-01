@@ -35,7 +35,7 @@
     "ID": 293419640,
     "key": "Southern traders are renowned for their bartering skills. Lucky you that you could convince one such master of haggling to join your company. And at such a bargain!",
     "original": "Southern traders are renowned for their bartering skills. Lucky you that you could convince one such master of haggling to join your company. And at such a bargain!",
-    "translation": "南方商人以他们的易货技巧闻名。能说服这样一位讨价还价的高手加入你的战团，你肯定是捡了个大便宜。",
+    "translation": "南方商人以讨价还价的本事闻名。你竟能说动这么一位砍价高手加入战团，真够走运的。还只花了这么点钱！",
     "stage": 1,
     "context": "this.m.Description = 'Southern traders are renowned for their bartering skills. Lucky you that you could convince one such master of haggling to join your company. And at such a bargain!'"
   }

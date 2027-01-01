@@ -11,7 +11,7 @@
     "ID": 293421918,
     "key": "A cut into the muscles of the leg makes any quick and sudden movements impossible.",
     "original": "A cut into the muscles of the leg makes any quick and sudden movements impossible.",
-    "translation": "腿部肌肉上的一处割伤剥夺了突然快速行动的可能。",
+    "translation": "腿部肌肉被割伤，无法突然发力做出快速动作。",
     "stage": 1,
     "context": "this.m.Description = 'A cut into the muscles of the leg makes any quick and sudden movements impossible.'"
   },

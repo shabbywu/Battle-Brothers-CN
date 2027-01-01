@@ -3,7 +3,7 @@
     "ID": 293417989,
     "key": "A thick cloak made out of a Frost Unhold's majestic white fur. Can be worn atop any armor to make the wearer more resilient against ranged weapons.",
     "original": "A thick cloak made out of a Frost Unhold's majestic white fur. Can be worn atop any armor to make the wearer more resilient against ranged weapons.",
-    "translation": "一件用霜巨魔雄伟白色毛皮制成的厚斗篷。可穿在任何盔甲外，提高穿戴者的远程武器抗性。",
+    "translation": "一件用霜巨魔华美的白色毛皮制成的厚斗篷。可穿在任何盔甲外，提高穿戴者的远程武器抗性。",
     "stage": 1,
     "context": "this.m.Description = \"A thick cloak made out of a Frost Unhold's majestic white fur. Can be worn atop any armor to make the wearer more resilient against ranged weapons.\""
   },
@@ -27,7 +27,7 @@
     "ID": 293417992,
     "key": "Reduces any ranged damage to the body by [color=",
     "original": "Reduces any ranged damage to the body by [color=",
-    "translation": "减少对身体的远程伤害 [color=",
+    "translation": "躯干受到的远程伤害 [color=",
     "stage": 1,
     "context": "text = 'Reduces any ranged damage to the body by [color=' + this.Const.UI.Color.NegativeValue + ']-20%[/color]'"
   },

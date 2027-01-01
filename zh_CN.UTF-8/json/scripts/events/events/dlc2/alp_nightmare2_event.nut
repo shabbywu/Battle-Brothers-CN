@@ -19,7 +19,7 @@
     "ID": 293413595,
     "key": "Enough. I'll have this bloody demon whipped out of you!",
     "original": "Enough. I'll have this bloody demon whipped out of you!",
-    "translation": "够了。我要把这个该死的恶魔从你身上赶出来！",
+    "translation": "够了。我要用鞭子把这个该死的恶魔从你身上抽出去！",
     "stage": 1,
     "context": "Text = \"Enough. I'll have this bloody demon whipped out of you!\""
   },
@@ -43,7 +43,7 @@
     "ID": 293413598,
     "key": "[img]gfx/ui/events/event_39.png[/img]{You rush forward and go to lift the man's head up only for it to be a jug tied to a spear. Stepping back, you bump into %addict% who is sorting the inventory.%SPEECH_ON%Captain, you doing alright?%SPEECH_OFF%Nodding, ",
     "original": "[img]gfx/ui/events/event_39.png[/img]{You rush forward and go to lift the man's head up only for it to be a jug tied to a spear. Stepping back, you bump into %addict% who is sorting the inventory.%SPEECH_ON%Captain, you doing alright?%SPEECH_OFF%Nodding, you ask him how the stores of potions are doing. He grins.%SPEECH_ON%All accounted for. Should I count again?%SPEECH_OFF%You tell him to count something else and head to your tent for a drink. Turning around, a pale figure shifts away from one of the crates. You draw your sword and chase after it only to find a sheet billowing in the wind.}",
-    "translation": "[img]gfx/ui/events/event_39.png[/img]{你冲上前去，想抬起那个人的头，只发现那是一只系在长矛上的陶罐。退后一步，你撞到了%addict%，他正在整理库存。%SPEECH_ON%队长，你还好吧？%SPEECH_OFF%你点点头，询问他药水的存货情况。他笑了笑%。%SPEECH_ON%已经全都统计清楚了。我要再数一遍吗？%SPEECH_OFF%你叫他去数其他的东西，然后去帐篷里喝一杯。转身时，一道苍白的身影从箱子边上飘了出来。你拔出剑，追了过去，只发现是一张在风中飘荡的布片。}",
+    "translation": "[img]gfx/ui/events/event_39.png[/img]{你冲上前去，想抬起那个人的头，只发现那是一只系在长矛上的陶罐。退后一步，你撞到了%addict%，他正在整理库存。%SPEECH_ON%队长，你还好吧？%SPEECH_OFF%你点点头，询问他药剂的存货情况。他笑了笑。%SPEECH_ON%已经全都统计清楚了。我要再数一遍吗？%SPEECH_OFF%你叫他去数其他的东西，然后去帐篷里喝一杯。转身时，一道苍白的身影从箱子边上飘了出来。你拔出剑，追了过去，只发现是一张在风中飘荡的布片。}",
     "stage": 1,
     "context": "Text = \"[img]gfx/ui/events/event_39.png[/img]{You rush forward and go to lift the man's head up only for it to be a jug tied to a spear. Stepping back, you bump into %addict% who is sorting the inventory.%SPEECH_ON%Captain, you doing alright?%SPEECH_OFF%Nodding, you ask him how the stores of potions are doing. He grins.%SPEECH_ON%All accounted for. Should I count again?%SPEECH_OFF%You tell him to count something else and head to your tent for a drink. Turning around, a pale figure shifts away from one of the crates. You draw your sword and chase after it only to find a sheet billowing in the wind.}\""
   },
@@ -67,7 +67,7 @@
     "ID": 293413601,
     "key": "[img]gfx/ui/events/event_05.png[/img]{You go to check the inventory only to find %addict% splayed half-assed into a barrel, all four limbs hanging over the lip. There's a number of vials collected onto his belly. He stares at you with dim, reddened eyes, ",
     "original": "[img]gfx/ui/events/event_05.png[/img]{You go to check the inventory only to find %addict% splayed half-assed into a barrel, all four limbs hanging over the lip. There's a number of vials collected onto his belly. He stares at you with dim, reddened eyes, and the sockets holding them are purple as though all the blood had rushed there. You ask what the hell is going on and %addict% only smiles.%SPEECH_ON%Do, uh, do what you must. Er, captain. For I have already won.%SPEECH_OFF%}",
-    "translation": "[img]gfx/ui/events/event_05.png[/img]{你去查看库存，却发现%addict%半垂不挂地躺在一个桶里，四肢悬在桶外，他的肚子上收集了许多小瓶。他用昏暗、红肿的眼睛盯着你，抱着他的眼窝，就像所有的血液都涌到那里一样。你问他到底发生了什么，%addict%只是微笑着说。%SPEECH_ON%做吧，队长，做你必须做的事情。因为我已经赢了。%SPEECH_OFF%}",
+    "translation": "[img]gfx/ui/events/event_05.png[/img]{你去查看库存，却发现%addict%半个身子陷在桶里，四肢悬在桶外，肚子上堆了好些药瓶。他用昏暗、红肿的眼睛盯着你，眼窝发紫，就像所有的血液都涌到那里一样。你问他到底发生了什么，%addict%只是微笑着说。%SPEECH_ON%做吧，队长，做你必须做的事情。因为我已经赢了。%SPEECH_OFF%}",
     "stage": 1,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]{You go to check the inventory only to find %addict% splayed half-assed into a barrel, all four limbs hanging over the lip. There's a number of vials collected onto his belly. He stares at you with dim, reddened eyes, and the sockets holding them are purple as though all the blood had rushed there. You ask what the hell is going on and %addict% only smiles.%SPEECH_ON%Do, uh, do what you must. Er, captain. For I have already won.%SPEECH_OFF%}\""
   },
@@ -75,7 +75,7 @@
     "ID": 293413602,
     "key": "[img]gfx/ui/events/event_05.png[/img]{You leave the man be, but the second you turn away you hear the shatter of glass and the gargle of the man which ruined it. Spinning back, you find %addict% doubled over with strips of flesh for a neck and he's pickin",
     "original": "[img]gfx/ui/events/event_05.png[/img]{You leave the man be, but the second you turn away you hear the shatter of glass and the gargle of the man which ruined it. Spinning back, you find %addict% doubled over with strips of flesh for a neck and he's picking glass out of an exposed throat. You rush to his aid, putting your hand against the bloodletting and you can feel his throat puckering against your fingers like the mouth of a beached fish. The man collapses to the ground, his full weight, his lifeless weight, his dead weight.}",
-    "translation": "[img]gfx/ui/events/event_05.png[/img]{你让那个人走了，但是当你转过身去的时候，你听到了玻璃破裂的声音和那个人的喉咙发出的咕噜声。你回过头来，发现%addict%弯下腰，脖子上挂着绞肉机，正在从露出来的喉咙里挑玻璃。你冲过去帮他止血，手感受到他的喉咙像一条搁浅的鱼一样撮动。那个人倒在了地上，他沉重的，死去的身体压在你身上。}",
+    "translation": "[img]gfx/ui/events/event_05.png[/img]{你没去管他，但是当你转过身去的时候，你听到了玻璃破裂的声音和那个人的喉咙发出的咕噜声。你回过头来，发现%addict%弯下腰，脖子上的肉被割成了一条条，正在从露出来的喉咙里挑玻璃。你冲过去帮他止血，能感觉到他的喉咙抵着你的手指一张一合，像搁浅的鱼嘴。那个人倒在了地上，带着他全部的重量、毫无生气的重量、死尸般的重量。}",
     "stage": 1,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]{You leave the man be, but the second you turn away you hear the shatter of glass and the gargle of the man which ruined it. Spinning back, you find %addict% doubled over with strips of flesh for a neck and he's picking glass out of an exposed throat. You rush to his aid, putting your hand against the bloodletting and you can feel his throat puckering against your fingers like the mouth of a beached fish. The man collapses to the ground, his full weight, his lifeless weight, his dead weight.}\""
   },
@@ -115,7 +115,7 @@
     "ID": 293413607,
     "key": "[img]gfx/ui/events/event_38.png[/img]{You have %addict% taken to an ad-hoc whipping post. He lays limply against the wood, his fingers splayed out and pinching and clenching. He looks like he's chasing butterflies, and he carries that absent look when %ot",
     "original": "[img]gfx/ui/events/event_38.png[/img]{You have %addict% taken to an ad-hoc whipping post. He lays limply against the wood, his fingers splayed out and pinching and clenching. He looks like he's chasing butterflies, and he carries that absent look when %otherbrother% hides him fierce with the whip.\n\n At first, the whipping does nothing, not even as it snaps across the man's back, leaving crescents of crimson. But after a few strikes, he wakes to reality and begins to scream. You come around to face him and ask if he'll swallow his addiction. He nods hurriedly. You let him get whipped again, and ask again, and again he nods. Another whipping, another question, another answer. Finally, %otherbrother% slackens the whip and coils it.%SPEECH_ON%He's dead, sir.%SPEECH_OFF%}",
-    "translation": "[img]gfx/ui/events/event_38.png[/img]{你们把%addict%押到了临时的鞭刑柱边。他无力地倚靠在木头上，指尖散开着，还不停地捏着和握着。他看起来像在追蝴蝶，当%otherbrother%用鞭子狠狠地抽打他时，他带着那种缺席的神情。\n\n起初，鞭打没有任何效果，即使它扫过那人的背部，留下了新月形的血痕。但几次鞭打之后，他清醒了过来开始尖叫。你走过去面对他，问他是否愿意戒掉他的瘾。他急忙点头。你让他再次挨鞭子，并再次询问。他又点点头。再一次的鞭打，再一次的问题，再一次的答案。最后，%otherbrother%收紧鞭子，将它卷起来。%SPEECH_ON%他死了，长官。%SPEECH_OFF%}",
+    "translation": "[img]gfx/ui/events/event_38.png[/img]{你们把%addict%押到了临时的鞭刑柱边。他无力地倚靠在木头上，指尖散开着，还不停地捏着和握着。他看起来像在追蝴蝶，当%otherbrother%用鞭子狠狠地抽打他时，他带着那种茫然的神情。\n\n起初，鞭打没有任何效果，即使它扫过那人的背部，留下了新月形的血痕。但几次鞭打之后，他清醒了过来开始尖叫。你走过去面对他，问他是否愿意戒掉他的瘾。他急忙点头。你让他再次挨鞭子，并再次询问。他又点点头。再一次的鞭打，再一次的问题，再一次的答案。最后，%otherbrother%松了鞭子，将它卷起来。%SPEECH_ON%他死了，长官。%SPEECH_OFF%}",
     "stage": 1,
     "context": "Text = \"[img]gfx/ui/events/event_38.png[/img]{You have %addict% taken to an ad-hoc whipping post. He lays limply against the wood, his fingers splayed out and pinching and clenching. He looks like he's chasing butterflies, and he carries that absent look when %otherbrother% hides him fierce with the whip.\n\n At first, the whipping does nothing, not even as it snaps across the man's back, leaving crescents of crimson. But after a few strikes, he wakes to reality and begins to scream. You come around to face him and ask if he'll swallow his addiction. He nods hurriedly. You let him get whipped again, and ask again, and again he nods. Another whipping, another question, another answer. Finally, %otherbrother% slackens the whip and coils it.%SPEECH_ON%He's dead, sir.%SPEECH_OFF%}\""
   },

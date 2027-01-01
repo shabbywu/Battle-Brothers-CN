@@ -147,7 +147,7 @@
     "ID": 293404887,
     "key": "Shatterproof",
     "original": "Shatterproof",
-    "translation": "防爆的",
+    "translation": "坚不可摧的",
     "stage": 1,
     "context": "'Shatterproof'"
   },
@@ -243,7 +243,7 @@
     "ID": 293404899,
     "key": "Catapult",
     "original": "Catapult",
-    "translation": "弹射",
+    "translation": "投石机",
     "stage": 1,
     "context": "'Catapult'"
   },
@@ -603,7 +603,7 @@
     "ID": 293404944,
     "key": "Stern",
     "original": "Stern",
-    "translation": "闪亮的",
+    "translation": "冷峻的",
     "stage": 1,
     "context": "'Stern'"
   },
@@ -715,7 +715,7 @@
     "ID": 293404958,
     "key": "True",
     "original": "True",
-    "translation": "真神的",
+    "translation": "真正的",
     "stage": 1,
     "context": "'True'"
   },
@@ -755,7 +755,7 @@
     "ID": 293404963,
     "key": "Stampede",
     "original": "Stampede",
-    "translation": "惊怖",
+    "translation": "奔踏",
     "stage": 1,
     "context": "'Stampede'"
   },
@@ -859,7 +859,7 @@
     "ID": 293404976,
     "key": "Pricker",
     "original": "Pricker",
-    "translation": "针鞘",
+    "translation": "刺针",
     "stage": 1,
     "context": "'Pricker'"
   },
@@ -891,7 +891,7 @@
     "ID": 293404980,
     "key": "Hailbringer",
     "original": "Hailbringer",
-    "translation": "唤雨者",
+    "translation": "唤雹者",
     "stage": 1,
     "context": "'Hailbringer'"
   },
@@ -947,7 +947,7 @@
     "ID": 293404987,
     "key": "Stiletto",
     "original": "Stiletto",
-    "translation": "小剑",
+    "translation": "细刃匕首",
     "stage": 1,
     "context": "'Stiletto'"
   },
@@ -1203,7 +1203,7 @@
     "ID": 293405019,
     "key": "Chisel",
     "original": "Chisel",
-    "translation": "钻子",
+    "translation": "凿子",
     "stage": 1,
     "context": "'Chisel'"
   },
@@ -1507,7 +1507,7 @@
     "ID": 293405057,
     "key": "Madness",
     "original": "Madness",
-    "translation": "暴行",
+    "translation": "疯狂",
     "stage": 1,
     "context": "'Madness'"
   },
@@ -1539,7 +1539,7 @@
     "ID": 293405061,
     "key": "Whacker",
     "original": "Whacker",
-    "translation": "割草机",
+    "translation": "重击者",
     "stage": 1,
     "context": "'Whacker'"
   },
@@ -1595,7 +1595,7 @@
     "ID": 293405068,
     "key": "Kriegsmesser",
     "original": "Kriegsmesser",
-    "translation": "寻战者",
+    "translation": "双手战刀",
     "stage": 1,
     "context": "'Kriegsmesser'"
   },
@@ -2643,7 +2643,7 @@
     "ID": 293405199,
     "key": "Barrage",
     "original": "Barrage",
-    "translation": "轰炮",
+    "translation": "齐射",
     "stage": 1,
     "context": "'Barrage'"
   },
@@ -2667,7 +2667,7 @@
     "ID": 293405202,
     "key": "Ochsenherde",
     "original": "Ochsenherde",
-    "translation": "抽头者",
+    "translation": "群牛奔腾",
     "stage": 1,
     "context": "'Ochsenherde'"
   },
@@ -2891,7 +2891,7 @@
     "ID": 293405230,
     "key": "Quick",
     "original": "Quick",
-    "translation": "锋利的",
+    "translation": "迅捷的",
     "stage": 1,
     "context": "'Quick'"
   },
@@ -3187,7 +3187,7 @@
     "ID": 293405267,
     "key": "Baton",
     "original": "Baton",
-    "translation": "警棍",
+    "translation": "短棍",
     "stage": 1,
     "context": "'Baton'"
   },
@@ -3771,7 +3771,7 @@
     "ID": 293405340,
     "key": "Longpike",
     "original": "Longpike",
-    "translation": "长峰矛",
+    "translation": "长枪",
     "stage": 1,
     "context": "'Longpike'"
   },
@@ -3851,7 +3851,7 @@
     "ID": 293405350,
     "key": "Stout",
     "original": "Stout",
-    "translation": "粗野的",
+    "translation": "坚实的",
     "stage": 1,
     "context": "'Stout'"
   },
@@ -4083,7 +4083,7 @@
     "ID": 293405379,
     "key": "of the Gilder",
     "original": "of the Gilder",
-    "translation": "·镀金",
+    "translation": "·镀金者",
     "stage": 1,
     "context": "'of the Gilder'"
   },
@@ -4251,7 +4251,7 @@
     "ID": 293405400,
     "key": "Cherished",
     "original": "Cherished",
-    "translation": "庄重的",
+    "translation": "珍爱的",
     "stage": 1,
     "context": "'Cherished'"
   },
@@ -4459,7 +4459,7 @@
     "ID": 293405426,
     "key": "Spire",
     "original": "Spire",
-    "translation": "尖旋",
+    "translation": "尖塔",
     "stage": 1,
     "context": "'Spire'"
   },

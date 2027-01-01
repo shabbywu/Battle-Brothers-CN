@@ -19,7 +19,7 @@
     "ID": 293418456,
     "key": "Take between [color=",
     "original": "Take between [color=",
-    "translation": "承受[color=",
+    "translation": "对弓箭、长矛等穿刺攻击获得[color=",
     "stage": 1,
     "context": "text = 'Take between [color=' + this.Const.UI.Color.PositiveValue + ']25%[/color] and [color=' + this.Const.UI.Color.PositiveValue + ']50%[/color] less damage from piercing attacks, such as those from bows or spears'"
   },
@@ -43,7 +43,7 @@
     "ID": 293418459,
     "key": "The undead are rightly feared for their unflagging purpose and their unbreakable will, but any experienced warrior knows of a third horror, the dread creatures resistance to spears and arrows. With this concoction, the living may obtain such an aegis as w",
     "original": "The undead are rightly feared for their unflagging purpose and their unbreakable will, but any experienced warrior knows of a third horror, the dread creatures resistance to spears and arrows. With this concoction, the living may obtain such an aegis as well!",
-    "translation": "远古亡灵因其不可动摇的目标和坚不可摧的意志而受到应有的恐惧，但任何有经验的战士都知道骷髅还有第三种可怕的地方，那就是长矛和利箭对这些怪物几乎毫无作用。有了这种混合物，就算是活人也可以获得这样的防护力！",
+    "translation": "亡灵目标坚定，意志不屈，难怪令人畏惧，但任何有经验的战士都知道骷髅还有第三种可怕的地方，那就是这些怪物格外能抵挡长矛和利箭。有了这种混合物，就算是活人也可以获得这样的防护力！",
     "stage": 1,
     "context": "this.m.Description = 'The undead are rightly feared for their unflagging purpose and their unbreakable will, but any experienced warrior knows of a third horror, the dread creatures resistance to spears and arrows. With this concoction, the living may obtain such an aegis as well!'"
   },

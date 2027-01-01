@@ -3,7 +3,7 @@
     "ID": 293419689,
     "key": "A wandering hedge knight, you were a veteran of jousting and sparring tournaments. You were also a veteran of victory. Tis a scary thought for many, but if it were anything at all that turned your eye toward mercenary work it was boredom. Outwardly you st",
     "original": "A wandering hedge knight, you were a veteran of jousting and sparring tournaments. You were also a veteran of victory. Tis a scary thought for many, but if it were anything at all that turned your eye toward mercenary work it was boredom. Outwardly you state it is for the coin, but a part of you knows it's also for the company.",
-    "translation": "一个漂泊的流浪骑士，你是一个骑士比武和搏斗比赛的老手。同时你也曾屡战屡胜。这个事实让许多人听起来有些害怕，然而如果有什么事情可以吸引你去从事雇佣兵工作，那就是无聊了。表面上你会说是因为钱的缘故，但你内心知道，也是因为渴望伴侣。",
+    "translation": "身为流浪骑士，你久经沙场，马上比武、徒步较量都参加过无数次，赢得也一样多。许多人听了恐怕要心惊，可要问你为什么想当佣兵，答案只有两个字，无聊。嘴上你说是为了钱，心里却明白，你也想有个伴儿。",
     "stage": 1,
     "context": "bro.getBackground().m.RawDescription = \"A wandering hedge knight, you were a veteran of jousting and sparring tournaments. You were also a veteran of victory. Tis a scary thought for many, but if it were anything at all that turned your eye toward mercenary work it was boredom. Outwardly you state it is for the coin, but a part of you knows it's also for the company.\""
   },

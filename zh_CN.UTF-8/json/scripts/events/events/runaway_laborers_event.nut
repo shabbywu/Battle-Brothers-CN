@@ -19,7 +19,7 @@
     "ID": 293416690,
     "key": "[img]gfx/ui/events/event_59.png[/img]As you walk along the roads, a throng of ragged-looking men speed past you. They clear off the path and jump down into an embankment and hide behind a wall of bushes.\n\nWith the shrubbery still swaying, another group of",
     "original": "[img]gfx/ui/events/event_59.png[/img]As you walk along the roads, a throng of ragged-looking men speed past you. They clear off the path and jump down into an embankment and hide behind a wall of bushes.\n\nWith the shrubbery still swaying, another group of men soon appears. Before the first man even speaks you already know what's coming. Apparently some laborers had agreed in union to abandon a project over what the pursuing overseers simplify as 'issues'. They ask if you have seen these ne'er do wells.",
-    "translation": "[img]gfx/ui/events/event_59.png[/img]当你走在路上时，一群衣衫褴褛的人从你身边狂奔而过。 他们或离开小径，或跳下路堤，或是躲在灌木丛的屏障后。\n\n灌木丛还在摇晃，很快又有一群人出现了。 在对方的领头开口之前，你就已经知道发生什么了。 显然，一些工人联合起来，因为一些追踪他们的监工只是轻描淡写地称作“问题”的原因放弃了工程。 他们问你有没有见过那群消极怠工的家伙。",
+    "translation": "[img]gfx/ui/events/event_59.png[/img]当你走在路上时，一群衣衫褴褛的人从你身边狂奔而过。 他们冲下小路，跳下路堤，藏到密密的灌木丛后。\n\n灌木丛还在摇晃，很快又有一群人出现了。 在对方的领头开口之前，你就已经知道发生什么了。 显然，一些工人联合起来，因为一些追踪他们的监工只是轻描淡写地称作“问题”的原因放弃了工程。 他们问你有没有见过那群消极怠工的家伙。",
     "stage": 1,
     "context": "Text = \"[img]gfx/ui/events/event_59.png[/img]As you walk along the roads, a throng of ragged-looking men speed past you. They clear off the path and jump down into an embankment and hide behind a wall of bushes.\n\nWith the shrubbery still swaying, another group of men soon appears. Before the first man even speaks you already know what's coming. Apparently some laborers had agreed in union to abandon a project over what the pursuing overseers simplify as 'issues'. They ask if you have seen these ne'er do wells.\""
   },
@@ -27,7 +27,7 @@
     "ID": 293416691,
     "key": "[img]gfx/ui/events/event_59.png[/img]The overseers nod and draw clubs and pitchforks and even some nets. They scramble off the road and converge onto the bushes like a bunch of raiders would a wagon. It is a wild, though one-sided, fight. Men are beaten a",
     "original": "[img]gfx/ui/events/event_59.png[/img]The overseers nod and draw clubs and pitchforks and even some nets. They scramble off the road and converge onto the bushes like a bunch of raiders would a wagon. It is a wild, though one-sided, fight. Men are beaten and battered like fish in a bush. Even far up the hillside you can hear the unmistakable clonking of wood on skull. You see one man fatally stabbed with a spear, perhaps the resolution of a conflict of a somewhat more personal matter. When the battle ends, the head overseer returns to you, a line of prisoners behind him looking rather worse for the wear. He hands you a purse of coins, clapping you on the shoulder and thanking you for keeping 'order'.",
-    "translation": "[img]gfx/ui/events/event_59.png[/img]监工们点头，然后抽出棍棒，草叉，甚至还有几张网。 他们一哄而散，离开公路汇入灌木，像是一群袭击载重货车的强盗。 这是一场激烈而又一边倒的战斗。 工人们就像掉进灌木的鱼一样被暴揍殴打。 就算远远地站在山坡上，你都能听见木棍敲在人头骨上发出的响声。 你还看见有个人被一把长矛残忍地刺穿，好像有人借着冲突趁机解决了一下私人恩怨。 战斗结束后，领头的监工回到你这边，一堆造型更加难堪的囚犯跟在他身后。 他递给你一包硬币，拍拍你的肩膀，感谢你帮助他们维持“秩序”。",
+    "translation": "[img]gfx/ui/events/event_59.png[/img]监工们点头，然后抽出棍棒，草叉，甚至还有几张网。 他们争先恐后地冲下道路，一齐扑向灌木丛，像是一群袭击载重货车的强盗。 这是一场激烈而又一边倒的战斗。 工人们就像掉进灌木的鱼一样被暴揍殴打。 就算远远地站在山坡上，你都能听见木棍敲在人头骨上发出的响声。 你还看见有个人被一杆长矛刺死，好像有人借着冲突趁机解决了一下私人恩怨。 战斗结束后，领头的监工回到你这边，一队伤痕累累的囚犯跟在他身后。 他递给你一包硬币，拍拍你的肩膀，感谢你帮助他们维持“秩序”。",
     "stage": 1,
     "context": "Text = \"[img]gfx/ui/events/event_59.png[/img]The overseers nod and draw clubs and pitchforks and even some nets. They scramble off the road and converge onto the bushes like a bunch of raiders would a wagon. It is a wild, though one-sided, fight. Men are beaten and battered like fish in a bush. Even far up the hillside you can hear the unmistakable clonking of wood on skull. You see one man fatally stabbed with a spear, perhaps the resolution of a conflict of a somewhat more personal matter. When the battle ends, the head overseer returns to you, a line of prisoners behind him looking rather worse for the wear. He hands you a purse of coins, clapping you on the shoulder and thanking you for keeping 'order'.\""
   },
@@ -51,7 +51,7 @@
     "ID": 293416694,
     "key": "Easy crowns.",
     "original": "Easy crowns.",
-    "translation": "轻松的克朗。",
+    "translation": "这克朗赚得真轻松。",
     "stage": 1,
     "context": "Text = 'Easy crowns.'"
   },

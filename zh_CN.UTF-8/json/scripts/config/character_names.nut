@@ -555,7 +555,7 @@
     "ID": 293403847,
     "key": "Cuckchild",
     "original": "Cuckchild",
-    "translation": "绿帽子",
+    "translation": "私生子",
     "stage": 1,
     "context": "'Cuckchild'"
   },
@@ -1451,7 +1451,7 @@
     "ID": 293403959,
     "key": "Hildebert",
     "original": "Hildebert",
-    "translation": "希尔德",
+    "translation": "希尔德伯特",
     "stage": 1,
     "context": "'Hildebert'"
   },
@@ -1611,7 +1611,7 @@
     "ID": 293403979,
     "key": "Gottfried",
     "original": "Gottfried",
-    "translation": "特弗里德",
+    "translation": "戈特弗里德",
     "stage": 1,
     "context": "'Gottfried'"
   },
@@ -2147,7 +2147,7 @@
     "ID": 293404046,
     "key": "%randomname% the Oathbringer",
     "original": "%randomname% the Oathbringer",
-    "translation": "守誓者%randomname%",
+    "translation": "渡誓者%randomname%",
     "stage": 1,
     "context": "'%randomname% the Oathbringer'"
   },
@@ -4035,7 +4035,7 @@
     "ID": 293404282,
     "key": "the Bloodletter",
     "original": "the Bloodletter",
-    "translation": "·血书",
+    "translation": "·放血者",
     "stage": 1,
     "context": "'the Bloodletter'"
   },
@@ -4227,7 +4227,7 @@
     "ID": 293404306,
     "key": "Beastblood",
     "original": "Beastblood",
-    "translation": "猛兽",
+    "translation": "兽血",
     "stage": 1,
     "context": "'Beastblood'"
   },
@@ -6819,7 +6819,7 @@
     "ID": 293404630,
     "key": "%randomname% the Hawk",
     "original": "%randomname% the Hawk",
-    "translation": "秃鹰%randomname%",
+    "translation": "苍鹰%randomname%",
     "stage": 1,
     "context": "'%randomname% the Hawk'"
   },

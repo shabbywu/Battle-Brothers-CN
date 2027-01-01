@@ -19,7 +19,7 @@
     "ID": 293421777,
     "key": "This character's body has mutated to grow at an unnatural pace. In battle, this causes their wounds to close and heal within moments. Outside of battle, it causes unseemly growths, an unquenchable thirst, and disgustingly long finger nails. You once saw t",
     "original": "This character's body has mutated to grow at an unnatural pace. In battle, this causes their wounds to close and heal within moments. Outside of battle, it causes unseemly growths, an unquenchable thirst, and disgustingly long finger nails. You once saw them lacerate both arms with a meat cleaver, screeching maniacally that it was 'the only way to keep it in check'. Odd.",
-    "translation": "该角色的身体已经变异，以非自然的速度生长。在战斗中，这会导致他们的伤口在瞬间关闭和愈合。在战斗之外，它会导致不可理喻的生长，无法满足的口渴和令人作呕的长指甲。你曾经看见他们用菜刀割破了两只胳膊，疯狂地尖叫着这是“唯一的控制方式”。奇怪。",
+    "translation": "该角色的身体发生了突变，以异乎寻常的速度生长。打起仗来，伤口转眼便能愈合。平时却会长出难看的肉瘤，渴得喝多少水都不够，指甲也长得令人作呕。有一次你亲眼见他用切肉刀划破双臂，发疯似的尖叫，说“只有这样才压得住”。怪事。",
     "stage": 1,
     "context": "return \"This character's body has mutated to grow at an unnatural pace. In battle, this causes their wounds to close and heal within moments. Outside of battle, it causes unseemly growths, an unquenchable thirst, and disgustingly long finger nails. You once saw them lacerate both arms with a meat cleaver, screeching maniacally that it was 'the only way to keep it in check'. Odd.\";"
   },
@@ -27,7 +27,7 @@
     "ID": 293421778,
     "key": "Hyperactive Cell Growth",
     "original": "Hyperactive Cell Growth",
-    "translation": "细胞高活性增长",
+    "translation": "细胞急速增殖",
     "stage": 1,
     "context": "this.m.Name = 'Hyperactive Cell Growth'"
   },

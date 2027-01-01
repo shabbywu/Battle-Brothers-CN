@@ -3,7 +3,7 @@
     "ID": 629144285,
     "key": "Censer Strike",
     "original": "Censer Strike",
-    "translation": "香炉打击",
+    "translation": "提炉打击",
     "stage": 1,
     "context": "this.m.Name = \"Censer Strike\""
   },
@@ -59,7 +59,7 @@
     "ID": 629144292,
     "key": "Strike a target with a weaponized censer and leave a harmful miasma in the attack's wake. Somewhat unpredictable, but able to strike at a distance of 2 tiles and over or around shield cover with a bit of luck and skill.",
     "original": "Strike a target with a weaponized censer and leave a harmful miasma in the attack's wake. Somewhat unpredictable, but able to strike at a distance of 2 tiles and over or around shield cover with a bit of luck and skill.",
-    "translation": "用武器化的香炉击中目标，并在攻击后留下有害的瘴气。虽有些难以预测，但凭借些许运气和技巧，能够在两格距离外或绕过盾牌掩护进行攻击。",
+    "translation": "用改作武器的提炉击打目标，沿途留下有害的瘴气。招数有些难以捉摸，但凭着一点运气和技巧，既能打到2格外的目标，也能越过或绕开盾牌的掩护。",
     "stage": 1,
     "context": "this.m.Description = \"Strike a target with a weaponized censer and leave a harmful miasma in the attack's wake. Somewhat unpredictable, but able to strike at a distance of 2 tiles and over or around shield cover with a bit of luck and skill.\""
   },

@@ -35,7 +35,7 @@
     "ID": 629144028,
     "key": "This vile tasting concoction, distilled from the remains of a flesh golem, promises to cure joint pain, grow muscle mass, and even sharpen vision! Results not guaranteed.",
     "original": "This vile tasting concoction, distilled from the remains of a flesh golem, promises to cure joint pain, grow muscle mass, and even sharpen vision! Results not guaranteed.",
-    "translation": "这种难闻的合剂由一头血肉魔像的遗体蒸馏而成，具有治疗关节肿痛，健体增肌，提高视力等功效！疗效因个体有所差异。",
+    "translation": "这种味道糟透的合剂从血肉魔像的残骸中蒸馏而来，据称能缓解关节疼痛、增长肌肉，甚至改善视力！效果概不保证。",
     "stage": 1,
     "context": "this.m.Description = \"This vile tasting concoction, distilled from the remains of a flesh golem, promises to cure joint pain, grow muscle mass, and even sharpen vision! Results not guaranteed.\""
   }

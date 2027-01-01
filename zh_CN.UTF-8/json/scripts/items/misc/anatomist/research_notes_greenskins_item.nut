@@ -35,7 +35,7 @@
     "ID": 293418563,
     "key": "Tracks your study of orc and goblin anatomy",
     "original": "Tracks your study of orc and goblin anatomy",
-    "translation": "记录着战团对兽人与地精的研究成果",
+    "translation": "记录着战团对兽人和地精身体构造的研究成果",
     "stage": 1,
     "context": "text = 'Tracks your study of orc and goblin anatomy'"
   },
@@ -99,7 +99,7 @@
     "ID": 293418571,
     "key": "A tidy collection of eyewitness reports, experiment logs, and research diaries detailing the anatomy of various greenskin specimens.",
     "original": "A tidy collection of eyewitness reports, experiment logs, and research diaries detailing the anatomy of various greenskin specimens.",
-    "translation": "一系列的目击者报告、实验日志和研究笔记，里面详细介绍了各种绿皮的躯体构造以及对样本的解剖记录。",
+    "translation": "一套整理得井井有条的目击报告、实验日志和研究日记，详尽记录了各类绿皮标本的身体构造。",
     "stage": 1,
     "context": "this.m.Description = 'A tidy collection of eyewitness reports, experiment logs, and research diaries detailing the anatomy of various greenskin specimens.'"
   },
@@ -115,7 +115,7 @@
     "ID": 293418573,
     "key": "Potion of Fleetfoot",
     "original": "Potion of Fleetfoot",
-    "translation": "扁平足药剂",
+    "translation": "健步药剂",
     "stage": 1,
     "context": "potionName = 'Potion of Fleetfoot'"
   },

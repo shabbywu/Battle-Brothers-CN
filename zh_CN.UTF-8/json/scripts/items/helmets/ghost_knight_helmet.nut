@@ -11,7 +11,7 @@
     "ID": 994901953,
     "key": "6c35af6cc9560a4ed7a715beae83c747b68a58a29730278b33ed47b48e3909f6",
     "original": "What once animated the Rachegeist's armor has long dissipated, leaving this ornate and well-preserved full helm behind.",
-    "translation": "驱使它的亡魂已然消散，只留下这顶华美而完好的全覆头盔。",
+    "translation": "曾经驱动复仇之魂铠甲的力量早已消散，只留下这顶华美且保存完好的全盔。",
     "stage": 1,
     "context": "this.m.Description = \"What once animated the Rachegeist's armor has long dissipated, leaving this ornate and well-preserved full helm behind.\""
   }

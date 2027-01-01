@@ -11,7 +11,7 @@
     "ID": 293417826,
     "key": "A mail shirt fashioned from slightly thinner and lighter metal rings than those used in the north.",
     "original": "A mail shirt fashioned from slightly thinner and lighter metal rings than those used in the north.",
-    "translation": "一件用比北方更细更的链环制成的链甲衫。",
+    "translation": "这件链甲衫所用的金属环比北方的略细，也略轻。",
     "stage": 1,
     "context": "this.m.Description = 'A mail shirt fashioned from slightly thinner and lighter metal rings than those used in the north.'"
   }

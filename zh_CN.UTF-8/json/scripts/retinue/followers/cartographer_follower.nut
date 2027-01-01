@@ -11,7 +11,7 @@
     "ID": 293419568,
     "key": "The Cartographer is a man of culture and knowledge, but he also realizes that traveling in the company of well-armed mercenaries is one of the best ways to safely see the world and explore places that few visited before.",
     "original": "The Cartographer is a man of culture and knowledge, but he also realizes that traveling in the company of well-armed mercenaries is one of the best ways to safely see the world and explore places that few visited before.",
-    "translation": "制图师是个有知识的文化人，但他也明白，与一群装备精良的佣兵一起旅行才是安全探索前人未曾涉足之地的最佳方式。",
+    "translation": "这位制图师学识渊博，深知要想安全地周游世界、探索人迹罕至的地方，跟着一群装备精良的佣兵走是个再好不过的办法。",
     "stage": 1,
     "context": "this.m.Description = 'The Cartographer is a man of culture and knowledge, but he also realizes that traveling in the company of well-armed mercenaries is one of the best ways to safely see the world and explore places that few visited before.'"
   },

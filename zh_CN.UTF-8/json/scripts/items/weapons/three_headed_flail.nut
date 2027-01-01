@@ -3,7 +3,7 @@
     "ID": 293419442,
     "key": "Three separate striking heads attached to a handle by chains. Each head can hit or miss a target separately and strike over or around shield cover.",
     "original": "Three separate striking heads attached to a handle by chains. Each head can hit or miss a target separately and strike over or around shield cover.",
-    "translation": "三个分体锤头不直接连接，而是通过锁链固定在了手柄上。每个锤头的命中分开，适合绕过盾牌打击敌人。",
+    "translation": "三颗锤头各用一条锁链连在握柄上。每颗锤头都单独判定是否命中，能越过或绕开盾牌打击敌人。",
     "stage": 1,
     "context": "this.m.Description = 'Three separate striking heads attached to a handle by chains. Each head can hit or miss a target separately and strike over or around shield cover.'"
   },

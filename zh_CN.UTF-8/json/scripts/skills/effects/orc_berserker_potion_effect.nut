@@ -3,7 +3,7 @@
     "ID": 293421644,
     "key": "This character gains two stacks of Rage each time they take hitpoint damage, and loses one stack at the end of each turn.",
     "original": "This character gains two stacks of Rage each time they take hitpoint damage, and loses one stack at the end of each turn.",
-    "translation": "该角色每次受到生命值伤害时获得两层狂暴，每回合结束时失去一层。",
+    "translation": "该角色每次受到生命值伤害时获得两层狂怒，每回合结束时失去一层。",
     "stage": 1,
     "context": "text = 'This character gains two stacks of Rage each time they take hitpoint damage, and loses one stack at the end of each turn.'"
   },
@@ -59,7 +59,7 @@
     "ID": 293421651,
     "key": "This character's adrenaline and hormonal glands have mutated, causing a constant heightened emotional state. They can mostly keep this under control in camp, but in high-stress situations the effect is much stronger and fills them with an intense, unconso",
     "original": "This character's adrenaline and hormonal glands have mutated, causing a constant heightened emotional state. They can mostly keep this under control in camp, but in high-stress situations the effect is much stronger and fills them with an intense, unconsolable rage.",
-    "translation": "此角色的肾上腺素和激素腺发生了变异，导致其情绪一直处于高度敏感状态。在营地里，他们基本上可以控制这种情况，但在高压情况下，这种效应则更为强烈，充满了强烈的、无法平息的愤怒。",
+    "translation": "该角色分泌肾上腺素及其他激素的腺体发生了突变，情绪始终处于亢奋状态。在营地里他大多还能克制，一旦承受巨大压力，体内便会涌起一股无法平息的狂怒。",
     "stage": 1,
     "context": "return \"This character's adrenaline and hormonal glands have mutated, causing a constant heightened emotional state. They can mostly keep this under control in camp, but in high-stress situations the effect is much stronger and fills them with an intense, unconsolable rage.\";"
   },

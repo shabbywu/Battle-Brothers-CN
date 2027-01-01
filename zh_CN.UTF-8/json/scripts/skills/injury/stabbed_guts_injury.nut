@@ -19,7 +19,7 @@
     "ID": 293422082,
     "key": "A wound at the intestines drains constitution, and the high chance of infection and the prospect of a slow and painful death don't help either.",
     "original": "A wound at the intestines drains constitution, and the high chance of infection and the prospect of a slow and painful death don't help either.",
-    "translation": "肠道损伤会带来体质的损耗、极高的感染率和缓慢而痛苦的死亡。",
+    "translation": "肠道受伤让人体质衰弱。伤口极易感染，还可能让人在痛苦中慢慢死去，这可没什么好处。",
     "stage": 1,
     "context": "this.m.Description = \"A wound at the intestines drains constitution, and the high chance of infection and the prospect of a slow and painful death don't help either.\""
   },
