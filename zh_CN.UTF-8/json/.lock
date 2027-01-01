@@ -15720,15 +15720,15 @@
         "total": 4,
         "translated": 4,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
-        "locked": 1,
+        "locked": 3,
         "createdAt": "2025-03-25T16:07:29.309Z",
         "updatedAt": "2025-03-25T16:07:29.309Z",
-        "modifiedAt": "2027-01-01T06:26:38.847Z",
+        "modifiedAt": "2027-01-01T07:01:01.798Z",
         "hash": "054486b283252bf62ad891a37490e832",
-        "sha256": "4a2aa5632a48cd92a6544823a5b994386470010ab178e3198f9ca5c88fee31d3"
+        "sha256": "f321393566d8a4c76f0d05d5ad3d17618d6041fd1c8e2d0a53e926bc34a57841"
     },
     "scripts/ai/world/orders/convert_order.json": {
         "id": 1940632,
@@ -15834,15 +15834,15 @@
         "total": 2,
         "translated": 2,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
-        "locked": 0,
+        "locked": 1,
         "createdAt": "2025-03-25T16:07:29.849Z",
         "updatedAt": "2025-03-25T16:07:29.849Z",
-        "modifiedAt": "2025-10-16T23:34:47Z",
+        "modifiedAt": "2027-01-01T07:01:04.228Z",
         "hash": "4309c8088c7d8c96d1b350d2356c9eef",
-        "sha256": "dd639cd58b4f8f1466efc11862ff4c65a9139e1440a20b9cb845167b47f0fd58"
+        "sha256": "50fd57f6e9b001943901d18f3dbabb00b0ed0f590b139d98b016d488fd9fefc0"
     },
     "scripts/ai/world/orders/patrol_order.json": {
         "id": 1940638,
@@ -25448,15 +25448,15 @@
         "total": 5,
         "translated": 5,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
-        "locked": 0,
+        "locked": 2,
         "createdAt": "2023-05-13T14:20:35.9Z",
         "updatedAt": "2023-06-26T05:47:35.301Z",
-        "modifiedAt": "2026-06-29T04:56:40.082Z",
+        "modifiedAt": "2027-01-01T07:00:51.969Z",
         "hash": "82e8481c175ad20855c7ff4046890500",
-        "sha256": "e610b4aa7a2ba6d242fd9cc9d5ba740277dd4e19217546feb4624d3e2c890152"
+        "sha256": "8468cc5e8dc15bc9c5f330feb6351d692d547a0cb3bd112a7db83cf481e80c40"
     },
     "scripts/events/events/crisis/civilwar_trapped_soldiers_event.json": {
         "id": 918840,
@@ -28016,12 +28016,12 @@
         "checked": 4,
         "reviewed": 4,
         "hidden": 0,
-        "locked": 0,
+        "locked": 1,
         "createdAt": "2023-05-13T14:21:28.175Z",
         "updatedAt": "2023-06-26T05:47:52.202Z",
-        "modifiedAt": "2025-10-08T05:42:17Z",
+        "modifiedAt": "2027-01-01T07:00:54.275Z",
         "hash": "8532d8c0489931fbbacc1be490c6703f",
-        "sha256": "8aac8f94fd57fd3d7882a2bae0c6d5668d92b7b67bb6a834dfe27cd0fa714c13"
+        "sha256": "9d65773d3dc18c9fca1fa52383a4051da432475b1cf7c229df1f92d8d74d401f"
     },
     "scripts/events/events/dlc6/crisis/holywar_occupied_south_event.json": {
         "id": 918975,
@@ -28035,12 +28035,12 @@
         "checked": 4,
         "reviewed": 4,
         "hidden": 0,
-        "locked": 0,
+        "locked": 1,
         "createdAt": "2023-05-13T14:21:28.507Z",
         "updatedAt": "2023-06-26T05:47:52.263Z",
-        "modifiedAt": "2025-10-08T05:38:20Z",
+        "modifiedAt": "2027-01-01T07:00:56.956Z",
         "hash": "70d2d3752e7a8737a249352ba58b207a",
-        "sha256": "41b7371d012197fe9971792f1f5490350d0cf5aa676e90b068e0989d5cdb22a3"
+        "sha256": "1d5d3fa1b9645ad896519caf4ecbce4c58797a31dc5503c75123f0766beaa2cd"
     },
     "scripts/events/events/dlc6/crisis/holywar_outro_north_event.json": {
         "id": 918976,

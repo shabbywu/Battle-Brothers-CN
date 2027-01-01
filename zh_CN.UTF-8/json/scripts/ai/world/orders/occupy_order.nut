@@ -3,8 +3,8 @@
     "ID": 629143898,
     "key": "Holysite",
     "original": "Holysite",
-    "translation": "圣地",
-    "stage": 1
+    "translation": "",
+    "stage": 9
   },
   {
     "ID": 629143899,

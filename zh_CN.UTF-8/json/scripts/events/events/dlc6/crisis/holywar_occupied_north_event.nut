@@ -3,8 +3,8 @@
     "ID": 293414587,
     "key": "Holysite",
     "original": "Holysite",
-    "translation": "圣地",
-    "stage": 5,
+    "translation": "",
+    "stage": 9,
     "context": "this.m.News.get('Holysite')"
   },
   {

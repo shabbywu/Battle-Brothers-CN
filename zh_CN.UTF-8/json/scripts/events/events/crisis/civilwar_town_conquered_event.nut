@@ -3,16 +3,16 @@
     "ID": 293413155,
     "key": "Conqueror",
     "original": "Conqueror",
-    "translation": "征服者",
-    "stage": 1,
+    "translation": "",
+    "stage": 9,
     "context": "this.m.News.get('Conqueror')"
   },
   {
     "ID": 293413156,
     "key": "Defeated",
     "original": "Defeated",
-    "translation": "被击败",
-    "stage": 1,
+    "translation": "",
+    "stage": 9,
     "context": "this.m.News.get('Defeated')"
   },
   {
