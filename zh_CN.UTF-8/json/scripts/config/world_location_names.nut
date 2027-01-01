@@ -3251,7 +3251,7 @@
     "ID": 293407389,
     "key": "Last Hope's End",
     "original": "Last Hope's End",
-    "translation": "最后的希望",
+    "translation": "最后希望的尽头",
     "stage": 1,
     "context": "\"Last Hope's End\""
   },
@@ -4027,7 +4027,7 @@
     "ID": 293407486,
     "key": "Reckless Brothers' Camp",
     "original": "Reckless Brothers' Camp",
-    "translation": "莽夫营地",
+    "translation": "鲁莽兄弟营地",
     "stage": 1,
     "context": "\"Reckless Brothers' Camp\""
   },
@@ -5123,7 +5123,7 @@
     "ID": 293407623,
     "key": "Forsaken Vault",
     "original": "Forsaken Vault",
-    "translation": "被遗忘者的避难所",
+    "translation": "被遗弃的墓室",
     "stage": 1,
     "context": "'Forsaken Vault'"
   },
@@ -5819,7 +5819,7 @@
     "ID": 293407710,
     "key": "White Bones Hollow",
     "original": "White Bones Hollow",
-    "translation": "白骨墓园",
+    "translation": "白骨洼地",
     "stage": 1,
     "context": "'White Bones Hollow'"
   },

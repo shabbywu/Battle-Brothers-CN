@@ -99,8 +99,8 @@
     "ID": 293410244,
     "key": "Iterations",
     "original": "Iterations",
-    "translation": "Iterations",
-    "stage": 1,
+    "translation": "",
+    "stage": 9,
     "context": "'Iterations' > 5"
   },
   {
@@ -211,8 +211,8 @@
     "ID": 293410258,
     "key": "table",
     "original": "table",
-    "translation": "table",
-    "stage": 1,
+    "translation": "",
+    "stage": 9,
     "context": "typeof _actor == 'instance' || typeof _actor == 'table'"
   },
   {
@@ -235,8 +235,8 @@
     "ID": 293410261,
     "key": "smoke",
     "original": "smoke",
-    "translation": "smoke",
-    "stage": 1,
+    "translation": "",
+    "stage": 9,
     "context": "_entity.getTile().Properties.Effect != null && _entity.getTile().Properties.Effect.Type == 'smoke'"
   },
   {

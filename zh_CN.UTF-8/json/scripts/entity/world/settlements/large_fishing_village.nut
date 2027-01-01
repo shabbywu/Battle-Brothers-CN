@@ -75,7 +75,7 @@
     "ID": 293410821,
     "key": "Kobmanhaven",
     "original": "Kobmanhaven",
-    "translation": "治安官港",
+    "translation": "商人港",
     "stage": 1,
     "context": "this.getRandomName(['Seestadt','Wikstadt','Konigshaven','Grafenhaven','Holnisland','Nieweland','Kampstadt','Krakenland','Blankenstadt','Harkenstadt','Tiefenstadt','Weissenstadt','Kobmanhaven','Grotenhaven','Konigswasser','Konigsmunde','Kronenkoog','Steinkai','Deichstadt'])"
   },

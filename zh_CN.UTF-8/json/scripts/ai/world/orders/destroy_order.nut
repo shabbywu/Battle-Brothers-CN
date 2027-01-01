@@ -3,8 +3,8 @@
     "ID": 629143892,
     "key": "City",
     "original": "City",
-    "translation": "城市",
-    "stage": 1
+    "translation": "",
+    "stage": 9
   },
   {
     "ID": 629143893,

@@ -3,8 +3,8 @@
     "ID": 293410502,
     "key": "instance",
     "original": "instance",
-    "translation": "instance",
-    "stage": 1,
+    "translation": "",
+    "stage": 9,
     "context": "typeof _i == 'instance'"
   },
   {

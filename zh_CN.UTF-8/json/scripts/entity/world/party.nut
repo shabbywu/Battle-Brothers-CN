@@ -3,8 +3,8 @@
     "ID": 293410678,
     "key": "orders",
     "original": "orders",
-    "translation": "orders",
-    "stage": 1,
+    "translation": "",
+    "stage": 9,
     "context": "this.addLabel('orders')"
   },
   {
@@ -27,8 +27,8 @@
     "ID": 293410681,
     "key": "base",
     "original": "base",
-    "translation": "base",
-    "stage": 1,
+    "translation": "",
+    "stage": 9,
     "context": "this.addSprite('base')"
   },
   {
@@ -51,8 +51,8 @@
     "ID": 293410684,
     "key": "combat",
     "original": "combat",
-    "translation": "combat",
-    "stage": 1,
+    "translation": "",
+    "stage": 9,
     "context": "this.addSprite('combat')"
   }
 ]

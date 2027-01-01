@@ -275,8 +275,8 @@
     "ID": 293409566,
     "key": "Event",
     "original": "Event",
-    "translation": "事件",
-    "stage": 5,
+    "translation": "",
+    "stage": 9,
     "context": "properties.CombatID = 'Event'"
   },
   {

@@ -19,8 +19,8 @@
     "ID": 293415194,
     "key": "falchion",
     "original": "falchion",
-    "translation": "falchion",
-    "stage": 1,
+    "translation": "",
+    "stage": 9,
     "context": "'falchion'"
   },
   {
@@ -171,8 +171,8 @@
     "ID": 293415213,
     "key": "shortsword",
     "original": "shortsword",
-    "translation": "shortsword",
-    "stage": 1,
+    "translation": "",
+    "stage": 9,
     "context": "'shortsword'"
   },
   {

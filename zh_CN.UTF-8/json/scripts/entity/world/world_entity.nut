@@ -27,8 +27,8 @@
     "ID": 293412494,
     "key": "instance",
     "original": "instance",
-    "translation": "instance",
-    "stage": 1,
+    "translation": "",
+    "stage": 9,
     "context": "typeof _p == 'instance' || typeof _p == 'table'"
   },
   {
@@ -51,8 +51,8 @@
     "ID": 293412497,
     "key": "table",
     "original": "table",
-    "translation": "table",
-    "stage": 1,
+    "translation": "",
+    "stage": 9,
     "context": "typeof _p == 'instance' || typeof _p == 'table'"
   },
   {
@@ -67,8 +67,8 @@
     "ID": 293412499,
     "key": "The ",
     "original": "The ",
-    "translation": "这个",
-    "stage": 1,
+    "translation": "",
+    "stage": 9,
     "context": "this.removeFromBeginningOfText('The ', this.Const.Strings.EntityName[i])"
   },
   {
