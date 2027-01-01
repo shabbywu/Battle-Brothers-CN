@@ -67,8 +67,8 @@
     "ID": 293411511,
     "key": "A stone keep controlling routes through the swamps",
     "original": "A stone keep controlling routes through the swamps",
-    "translation": "一座石堡一直控制着穿过沼泽的路线",
-    "stage": 1,
+    "translation": "一座控制着穿过沼泽路线的石堡",
+    "stage": 5,
     "context": "this.m.UIDescription = 'A stone keep controlling routes through the swamps'"
   },
   {

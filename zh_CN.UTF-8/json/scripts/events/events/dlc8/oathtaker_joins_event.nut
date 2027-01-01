@@ -11,8 +11,8 @@
     "ID": 293415511,
     "key": "Young Anselm.",
     "original": "Young Anselm.",
-    "translation": "小安瑟姆",
-    "stage": 1,
+    "translation": "小安瑟姆。",
+    "stage": 5,
     "context": "Text = 'Young Anselm.'"
   },
   {

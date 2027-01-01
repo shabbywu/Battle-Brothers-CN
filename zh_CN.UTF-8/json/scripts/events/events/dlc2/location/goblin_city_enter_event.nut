@@ -115,8 +115,8 @@
     "ID": 293413829,
     "key": "We'll slaughter their scouts and raiding parties.",
     "original": "We'll slaughter their scouts and raiding parties.",
-    "translation": "我们要杀掉他们的侦察兵和掠夺队伍。",
-    "stage": 1,
+    "translation": "我们要杀掉他们的斥候和掠夺队伍。",
+    "stage": 5,
     "context": "Text = \"We'll slaughter their scouts and raiding parties.\""
   },
   {

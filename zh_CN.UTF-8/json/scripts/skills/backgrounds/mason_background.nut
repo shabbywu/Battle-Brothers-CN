@@ -43,8 +43,8 @@
     "ID": 293421106,
     "key": "Masonry has its own call, notably a call perfectly cut stones and impossible towers that defy the eye's ability to even shape them against the skies. %name% the mason returned to his old trade and, with all the money he'd made with the %companyname%, he s",
     "original": "Masonry has its own call, notably a call perfectly cut stones and impossible towers that defy the eye's ability to even shape them against the skies. %name% the mason returned to his old trade and, with all the money he'd made with the %companyname%, he started a reputable business renowned for its ability to construct stone rooms that held the heat during winters and the cool during summers.",
-    "translation": "砌石工艺有着独特的魅力，尤以精确切割的石块和高耸入云目之不及的高塔最有代表性。石匠%name%回到了他的老本行，并利用他在%companyname%赚来的钱创办了一家享有声誉的企业，以构建冬暖夏凉的石质房间而闻名。",
-    "stage": 1,
+    "translation": "砌石工艺有着独特的魅力，尤以精确切割的石块和高耸入云、目之不及的高塔最有代表性。石匠%name%回到了他的老本行，并利用他在%companyname%赚来的钱创办了一家享有声誉的企业，以构建冬暖夏凉的石质房间而闻名。",
+    "stage": 5,
     "context": "this.m.GoodEnding = \"Masonry has its own call, notably a call perfectly cut stones and impossible towers that defy the eye's ability to even shape them against the skies. %name% the mason returned to his old trade and, with all the money he'd made with the %companyname%, he started a reputable business renowned for its ability to construct stone rooms that held the heat during winters and the cool during summers.\""
   }
 ]

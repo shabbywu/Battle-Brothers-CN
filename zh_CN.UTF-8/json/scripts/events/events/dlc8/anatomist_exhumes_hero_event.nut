@@ -67,8 +67,8 @@
     "ID": 293415012,
     "key": "Let's get back on the road.",
     "original": "Let's get back on the road.",
-    "translation": "让我们回到路上.",
-    "stage": 1,
+    "translation": "让我们回到路上。",
+    "stage": 5,
     "context": "Text = \"Let's get back on the road.\""
   },
   {
@@ -115,8 +115,8 @@
     "ID": 293415018,
     "key": "[img]gfx/ui/events/event_46.png[/img]{%graver% is suddenly at your side. The graveyard familiar stakes a filthy thumb into his chest.%SPEECH_ON%Wanna dig up a corpse? I'm yer man.%SPEECH_OFF%With his expertise on hand, you decide to go along with the anat",
     "original": "[img]gfx/ui/events/event_46.png[/img]{%graver% is suddenly at your side. The graveyard familiar stakes a filthy thumb into his chest.%SPEECH_ON%Wanna dig up a corpse? I'm yer man.%SPEECH_OFF%With his expertise on hand, you decide to go along with the anatomists' dire plans. You find the graveyard and set across it in search of the hero's grave. The whole place is a pauper's lot, but you eventually find a marking covered in fresh flowers and other adornments which the men gracelessly stomp and kick away. The groundwork is soon started and with %graver% on hand the body is dug up in incredible speed. The anatomists set to work on the corpse, hunched over it and murmuring to one another, their curled, cloaked forms like buzzards. %graver% meanwhile roots around in the grave itself before coming up with a weapon that had been tucked into a corner. It's a nice find, all things considered, and almost makes this series of events worth it. You turn around to see the anatomists kick the body back into the grave, its limbs coming out of shape and flopping stiffly every which way as the hero's face comes to a rest, eyes open, staring into the disturbed soil where the worms are out and prodding air. Everyone having gotten what they needed, you soon depart the place before the locals show up and lynch you to the last.}",
-    "translation": "[img]gfx/ui/events/event_46.png[/img]{%graver% 突然来到你身边，这位墓地常客用脏兮兮的拇指指着自己的胸口。%SPEECH_ON%想挖掘尸体吗？我是你的人。%SPEECH_OFF%有了他的专业知识，你决定跟随解剖学家可怕的计划。你找到了墓地，并开始寻找英雄的坟墓。这里尽是穷人的坟墓，但你最终找到了一个带有鲜花和装饰的标记，而队员们毫不客气地踩烂踢开了这些鲜花。众人很快就动土开挖，有了 %graver% 的帮助，尸体被挖掘出来，速度惊人。解剖学家们开始对这具尸体进行工作，在尸体上弯腰低头，私语细语，他们卷曲、披着斗篷的姿态像秃鹫一样。%graver% 在这个坟墓中四处搜索，并在一个角落里找到了一件武器。考虑到所有的事情，这是一个不错的发现，几乎让所有的事情都值得。你转身看见解剖学家们把尸体踢回坟里。变了形的四肢僵硬地甩向四面八方，英雄最后脸朝下停住，双眼圆睁，盯着翻开的泥土，里面的虫子正探出头来试探空气。每个人都得到了自己需要的东西，你很快离开这个地方，以免当地人出现并把你们一个不剩地全都吊死。}",
-    "stage": 1,
+    "translation": "[img]gfx/ui/events/event_46.png[/img]{%graver% 突然来到你身边，这位墓地常客用脏兮兮的拇指指着自己的胸口。%SPEECH_ON%想挖尸体？找我就对了。%SPEECH_OFF%有了他的专业知识，你决定跟随解剖学家可怕的计划。你找到了墓地，并开始寻找英雄的坟墓。这里尽是穷人的坟墓，但你最终找到了一个带有鲜花和装饰的标记，而队员们毫不客气地踩烂踢开了这些鲜花。众人很快就动土开挖，有了 %graver% 的帮助，尸体被挖掘出来，速度惊人。解剖学家们开始对这具尸体进行工作，在尸体上弯腰低头，窃窃私语，他们卷曲、披着斗篷的姿态像秃鹫一样。%graver% 在这个坟墓中四处搜索，并在一个角落里找到了一件武器。考虑到所有的事情，这是一个不错的发现，几乎让所有的事情都值得。你转身看见解剖学家们把尸体踢回坟里。变了形的四肢僵硬地甩向四面八方，英雄最后脸朝下停住，双眼圆睁，盯着翻开的泥土，里面的虫子正探出头来试探空气。每个人都得到了自己需要的东西，你很快离开这个地方，以免当地人出现并把你们一个不剩地全都吊死。}",
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_46.png[/img]{%graver% is suddenly at your side. The graveyard familiar stakes a filthy thumb into his chest.%SPEECH_ON%Wanna dig up a corpse? I'm yer man.%SPEECH_OFF%With his expertise on hand, you decide to go along with the anatomists' dire plans. You find the graveyard and set across it in search of the hero's grave. The whole place is a pauper's lot, but you eventually find a marking covered in fresh flowers and other adornments which the men gracelessly stomp and kick away. The groundwork is soon started and with %graver% on hand the body is dug up in incredible speed. The anatomists set to work on the corpse, hunched over it and murmuring to one another, their curled, cloaked forms like buzzards. %graver% meanwhile roots around in the grave itself before coming up with a weapon that had been tucked into a corner. It's a nice find, all things considered, and almost makes this series of events worth it. You turn around to see the anatomists kick the body back into the grave, its limbs coming out of shape and flopping stiffly every which way as the hero's face comes to a rest, eyes open, staring into the disturbed soil where the worms are out and prodding air. Everyone having gotten what they needed, you soon depart the place before the locals show up and lynch you to the last.}\""
   },
   {

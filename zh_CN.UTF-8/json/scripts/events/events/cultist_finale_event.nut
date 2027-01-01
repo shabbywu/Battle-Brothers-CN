@@ -59,8 +59,8 @@
     "ID": 293413447,
     "key": "[img]gfx/ui/events/event_33.png[/img]Despite the horror which you have just been witness to, you decide that %sacrifice% shall live. Just as you stand to go tell %cultist% of this, half the candles in the room suddenly blow out. Tendrils of smoke waft upw",
     "original": "[img]gfx/ui/events/event_33.png[/img]Despite the horror which you have just been witness to, you decide that %sacrifice% shall live. Just as you stand to go tell %cultist% of this, half the candles in the room suddenly blow out. Tendrils of smoke waft upward, a twisting haze through which, for but a moment, you swear you see a hard edged and angry visage turn and fade away. You get the feeling that %cultist% already knows what choice you've made. You stay in the tent and light those candles back up.",
-    "translation": "[img]gfx/ui/events/event_33.png[/img]尽管你刚刚目睹了可怕的事情，你仍然决定 %sacrifice% 应该活下来。 正当你准备去告诉 %cultist% 这件事时，房间里一半的蜡烛突然熄灭了。 缕缕青烟袅袅而上，像一团扭曲的烟雾，你发誓你只在片刻之间，能看到一张棱角分明、怒火如焚的面容，转眼便消失不见了。 你会有这样一种感觉，%cultist% 早就已经知道你的选择了。 你呆在帐篷里，把倒下的蜡烛重新点上了。",
-    "stage": 1,
+    "translation": "[img]gfx/ui/events/event_33.png[/img]尽管你刚刚目睹了可怕的事情，你仍然决定 %sacrifice% 应该活下来。 正当你准备去告诉 %cultist% 这件事时，房间里一半的蜡烛突然熄灭了。 缕缕青烟袅袅而上，像一团扭曲的烟雾，你发誓你只在片刻之间，能看到一张棱角分明、怒火如焚的面容，转眼便消失不见了。 你会有这样一种感觉，%cultist% 早就已经知道你的选择了。 你待在帐篷里，把熄灭的蜡烛重新点上了。",
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_33.png[/img]Despite the horror which you have just been witness to, you decide that %sacrifice% shall live. Just as you stand to go tell %cultist% of this, half the candles in the room suddenly blow out. Tendrils of smoke waft upward, a twisting haze through which, for but a moment, you swear you see a hard edged and angry visage turn and fade away. You get the feeling that %cultist% already knows what choice you've made. You stay in the tent and light those candles back up.\""
   },
   {

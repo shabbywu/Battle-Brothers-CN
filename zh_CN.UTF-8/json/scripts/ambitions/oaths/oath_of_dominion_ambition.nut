@@ -83,8 +83,8 @@
     "ID": 293403636,
     "key": "]+10[/color] Melee and Ranged Skill when fighting beasts.",
     "original": "]+10[/color] Melee and Ranged Skill when fighting beasts.",
-    "translation": "]+10[/color] 近战和远程技能(与野兽战斗时)",
-    "stage": 1,
+    "translation": "]+10[/color] 近战和远程技能(与野兽战斗时)。",
+    "stage": 5,
     "context": "this.m.OathBoonText = 'Your men have [color=' + this.Const.UI.Color.PositiveValue + ']+20[/color] Resolve and [color=' + this.Const.UI.Color.PositiveValue + ']+10[/color] Melee and Ranged Skill when fighting beasts.'"
   }
 ]

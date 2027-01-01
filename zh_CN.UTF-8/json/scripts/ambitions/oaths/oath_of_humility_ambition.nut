@@ -59,8 +59,8 @@
     "ID": 293403675,
     "key": "]25%[/color] fewer crowns from contracts.",
     "original": "]25%[/color] fewer crowns from contracts.",
-    "translation": "]25%[/color] 。",
-    "stage": 1,
+    "translation": "]25%[/color]。",
+    "stage": 5,
     "context": "this.m.OathBurdenText = 'You earn [color=' + this.Const.UI.Color.NegativeValue + ']25%[/color] fewer crowns from contracts.'"
   },
   {

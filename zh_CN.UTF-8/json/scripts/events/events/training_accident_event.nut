@@ -11,8 +11,8 @@
     "ID": 293417067,
     "key": "[img]gfx/ui/events/event_34.png[/img]While doing inventory, you ask %clumsyguy% to carry over a quiver of arrows. The short, simple journey ends with the man tripping over a rock and turning himself into a pincushion.",
     "original": "[img]gfx/ui/events/event_34.png[/img]While doing inventory, you ask %clumsyguy% to carry over a quiver of arrows. The short, simple journey ends with the man tripping over a rock and turning himself into a pincushion.",
-    "translation": "[img]gfx/ui/events/event_34.png[/img]在清点库存时，你命令 %clumsyguy% 去搬一筒箭。 这趟简单的旅途以他被一块石头绊倒而结束，并且让他成为了一个大号箭靶。",
-    "stage": 1,
+    "translation": "[img]gfx/ui/events/event_34.png[/img]在清点库存时，你命令 %clumsyguy% 去搬一筒箭。 就这么几步路，他却让一块石头绊倒，给那筒箭扎成了刺猬。",
+    "stage": 5,
     "context": "this.Text = '[img]gfx/ui/events/event_34.png[/img]While doing inventory, you ask %clumsyguy% to carry over a quiver of arrows. The short, simple journey ends with the man tripping over a rock and turning himself into a pincushion.'"
   },
   {

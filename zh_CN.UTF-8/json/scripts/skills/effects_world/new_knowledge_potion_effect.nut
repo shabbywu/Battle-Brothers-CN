@@ -3,8 +3,8 @@
     "ID": 293421845,
     "key": "Thanks to a cocktail of nootropics euphemistically called 'Potion of Knowledge', this character's cognitive functions, and particularly his memory and ability to learn, are enhanced along with his propensity for displaying nervous ticks.",
     "original": "Thanks to a cocktail of nootropics euphemistically called 'Potion of Knowledge', this character's cognitive functions, and particularly his memory and ability to learn, are enhanced along with his propensity for displaying nervous ticks.",
-    "translation": "多亏了一种被委婉地称为“知识药水”的混合物，该角色的认知能力显著增强，特别是他的记忆和学习能力。顺带一提，神经性抽搐也更频繁了。",
-    "stage": 1,
+    "translation": "多亏了一种被委婉地称为“知识药剂”的复方益智药，该角色的认知能力显著增强，特别是他的记忆和学习能力。顺带一提，神经性抽搐也更频繁了。",
+    "stage": 5,
     "context": "this.m.Description = \"Thanks to a cocktail of nootropics euphemistically called 'Potion of Knowledge', this character's cognitive functions, and particularly his memory and ability to learn, are enhanced along with his propensity for displaying nervous ticks.\""
   },
   {

@@ -43,8 +43,8 @@
     "ID": 293411755,
     "key": "Did you see the columns of smoke in the evening sky? They are rising over from %settlement% where greenskins are burning and pillaging the countryside.",
     "original": "Did you see the columns of smoke in the evening sky? They are rising over from %settlement% where greenskins are burning and pillaging the countryside.",
-    "translation": "你看见夜空中的烟柱了吗？它们从 %settlement% 升起，绿皮在那里焚烧和掠夺乡村。",
-    "stage": 1,
+    "translation": "你看见傍晚天空中的烟柱了吗？它们从 %settlement% 升起，绿皮在那里焚烧和掠夺乡村。",
+    "stage": 5,
     "context": "'Did you see the columns of smoke in the evening sky? They are rising over from %settlement% where greenskins are burning and pillaging the countryside.'"
   },
   {

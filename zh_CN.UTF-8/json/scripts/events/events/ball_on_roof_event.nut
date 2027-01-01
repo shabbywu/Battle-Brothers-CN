@@ -107,8 +107,8 @@
     "ID": 293412646,
     "key": "[img]gfx/ui/events/event_97.png[/img]You send %otherbrother% to try and retrieve the ball. Using %otherother% as a stepstool, he launches himself onto the roof and gets the toy. The boy is ecstatic and the smile on his face warms even the most cynical of ",
     "original": "[img]gfx/ui/events/event_97.png[/img]You send %otherbrother% to try and retrieve the ball. Using %otherother% as a stepstool, he launches himself onto the roof and gets the toy. The boy is ecstatic and the smile on his face warms even the most cynical of your mercenaries.",
-    "translation": "[img]gfx/ui/events/event_97.png[/img]你派 %otherbrother% 去尝试取回球。 他把 %otherother% 当做梯子，爬上屋顶，拿到了玩具。 男孩欣喜若狂，他脸上的笑容甚至温暖了你们最愤世嫉俗的雇佣兵。",
-    "stage": 1,
+    "translation": "[img]gfx/ui/events/event_97.png[/img]你派 %otherbrother% 去尝试取回球。 他把 %otherother% 当做梯子，爬上屋顶，拿到了玩具。 男孩欣喜若狂，他脸上的笑容甚至温暖了你手下最愤世嫉俗的雇佣兵。",
+    "stage": 5,
     "context": "Text = '[img]gfx/ui/events/event_97.png[/img]You send %otherbrother% to try and retrieve the ball. Using %otherother% as a stepstool, he launches himself onto the roof and gets the toy. The boy is ecstatic and the smile on his face warms even the most cynical of your mercenaries.'"
   }
 ]

@@ -3,8 +3,8 @@
     "ID": 293421107,
     "key": "%name% the messenger departed the %companyname% and returned to being an errand boy for the letters of lieges. You tried to find out where the man had gone to and eventually tracked him down - or what was left of him. Unfortunately, \"don't shoot the messe",
     "original": "%name% the messenger departed the %companyname% and returned to being an errand boy for the letters of lieges. You tried to find out where the man had gone to and eventually tracked him down - or what was left of him. Unfortunately, \"don't shoot the messenger\" is not an adage well followed in these fractured lands.",
-    "translation": "信使%name%离开了%companyname%，重拾为封建领主传递信函的差事。你曾尝试找到他去了哪里，最终找到了他 —— 或者说是他的遗骸。不幸的是，“不斩来使”在这片四分五裂的土地上并不被人们遵循。",
-    "stage": 1,
+    "translation": "信使%name%离开了%companyname%，重拾为封建领主传递信函的差事。你曾四处打听他的下落，最终找到了他 —— 或者说是他的遗骸。不幸的是，“不斩来使”在这片四分五裂的土地上并不被人们遵循。",
+    "stage": 5,
     "context": "this.m.BadEnding = '%name% the messenger departed the %companyname% and returned to being an errand boy for the letters of lieges. You tried to find out where the man had gone to and eventually tracked him down - or what was left of him. Unfortunately, \"don\\'t shoot the messenger\" is not an adage well followed in these fractured lands.'"
   },
   {

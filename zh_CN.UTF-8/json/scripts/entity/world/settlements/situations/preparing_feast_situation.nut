@@ -11,8 +11,8 @@
     "ID": 293411813,
     "key": " now is ",
     "original": " now is ",
-    "translation": "现在有",
-    "stage": 1,
+    "translation": "现在正在",
+    "stage": 5,
     "context": "return _s + ' now is ' + this.m.Name;"
   },
   {
@@ -35,8 +35,8 @@
     "ID": 293411816,
     "key": " no longer is ",
     "original": " no longer is ",
-    "translation": "不再有",
-    "stage": 1,
+    "translation": "不再",
+    "stage": 5,
     "context": "return _s + ' no longer is ' + this.m.Name;"
   },
   {

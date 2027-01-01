@@ -107,8 +107,8 @@
     "ID": 293416185,
     "key": "[img]gfx/ui/events/event_05.png[/img]The axe %juggler% asked for is picked up and heaved toward him. It spins at an awkward angle as if the man who threw it intentionally sent it wobbling in indeterminate ways. Not expecting this, the juggler adjusts to t",
     "original": "[img]gfx/ui/events/event_05.png[/img]The axe %juggler% asked for is picked up and heaved toward him. It spins at an awkward angle as if the man who threw it intentionally sent it wobbling in indeterminate ways. Not expecting this, the juggler adjusts to try and catch the haywire axe handle, but the weapon smashes into one of the daggers and cuts across his shoulder. He falls to the ground in an instant, a shower of knives falling all around him. While some men tend to his wounds, other can't help but be delighted in his suffering.",
-    "translation": "[img]gfx/ui/events/event_05.png[/img]%juggler% 要的斧头被拿起来朝他扔去。 它以一种尴尬的角度旋转着，就好像那个故意扔它的人让它以一种不确定的方式摇摆着。 没预料到这个，这个杂耍者调整了一下身位，试图抓住那把乱了套的斧头柄，但是那把武器撞到了一把匕首上，划拉过他的肩膀。 他一下子就倒在了地上，刀子像阵雨似地落在他周围。 当一些人照料他的伤口时，另一些人却忍不住为他的痛苦而高兴。",
-    "stage": 1,
+    "translation": "[img]gfx/ui/events/event_05.png[/img]%juggler% 要的斧头被拿起来朝他扔去。 它以一种尴尬的角度旋转着，就好像扔斧头的人故意让它摇摆不定似的。 没预料到这个，这个杂耍者调整了一下身位，试图抓住那把乱了套的斧头柄，但是那把武器撞到了一把匕首上，划拉过他的肩膀。 他一下子就倒在了地上，刀子像阵雨似地落在他周围。 当一些人照料他的伤口时，另一些人却忍不住为他的痛苦而高兴。",
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]The axe %juggler% asked for is picked up and heaved toward him. It spins at an awkward angle as if the man who threw it intentionally sent it wobbling in indeterminate ways. Not expecting this, the juggler adjusts to try and catch the haywire axe handle, but the weapon smashes into one of the daggers and cuts across his shoulder. He falls to the ground in an instant, a shower of knives falling all around him. While some men tend to his wounds, other can't help but be delighted in his suffering.\""
   },
   {
@@ -123,8 +123,8 @@
     "ID": 293416187,
     "key": "[img]gfx/ui/events/event_05.png[/img]%nonjuggler% throws a knife across the campground. The blade turns in the sun and you see a strobe of reflected light beam across the juggler's eyes. He blinks just long enough for the weapon to sheathe itself in his s",
     "original": "[img]gfx/ui/events/event_05.png[/img]%nonjuggler% throws a knife across the campground. The blade turns in the sun and you see a strobe of reflected light beam across the juggler's eyes. He blinks just long enough for the weapon to sheathe itself in his shoulder. He blinks again, just long enough for the pain to start kicking in. Within a moment, %juggler% is bowled over, clutching his wound in howling pain. A few men tend to him while others can only laugh.",
-    "translation": "[img]gfx/ui/events/event_05.png[/img]%nonjuggler% 把刀扔过营地。 锋刃在阳光下翻了个面，你看到一道光线闪过杂耍者的眼睛。 他眨眼睛的时间有点长，小刀都扎进他的肩膀了。 他又眨了一下眼睛，这下疼痛真的发作了。 不一会儿，%juggler% 被痛得倒在地上，痛苦地捂着伤口嚎叫。 几人上前帮助，其他人则在旁边大笑。",
-    "stage": 1,
+    "translation": "[img]gfx/ui/events/event_05.png[/img]%nonjuggler% 把刀扔过营地。 锋刃在阳光下翻了个面，你看到一道光线闪过杂耍者的眼睛。 他一眨眼，小刀就扎进了他的肩膀。 他又眨了一下眼睛，这下疼痛真的发作了。 不一会儿，%juggler% 痛得倒在地上，捂着伤口嚎叫。 几人上前帮助，其他人则在旁边大笑。",
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]%nonjuggler% throws a knife across the campground. The blade turns in the sun and you see a strobe of reflected light beam across the juggler's eyes. He blinks just long enough for the weapon to sheathe itself in his shoulder. He blinks again, just long enough for the pain to start kicking in. Within a moment, %juggler% is bowled over, clutching his wound in howling pain. A few men tend to him while others can only laugh.\""
   },
   {

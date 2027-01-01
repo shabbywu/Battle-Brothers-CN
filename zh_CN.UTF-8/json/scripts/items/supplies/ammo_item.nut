@@ -3,8 +3,8 @@
     "ID": 293418864,
     "key": "A good [color=",
     "original": "A good [color=",
-    "translation": "品相良好的各类弹药[color=",
-    "stage": 1,
+    "translation": "各类弹药足有[color=",
+    "stage": 5,
     "context": "text = 'A good [color=' + this.Const.UI.Color.PositiveValue + ']' + this.m.Amount + \"[/color] units of assorted ammunition - arrows, bolts and javelins. Used to automatically refill your quivers after battle. Will be added to your global stock once you're back on the worldmap.\""
   },
   {

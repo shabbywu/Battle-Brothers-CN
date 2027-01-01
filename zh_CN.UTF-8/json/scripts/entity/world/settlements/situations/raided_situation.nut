@@ -43,16 +43,16 @@
     "ID": 293411830,
     "key": " has been ",
     "original": " has been ",
-    "translation": "有",
-    "stage": 1,
+    "translation": "已经",
+    "stage": 5,
     "context": "return _s + ' has been ' + this.m.Name;"
   },
   {
     "ID": 293411831,
     "key": " no longer is ",
     "original": " no longer is ",
-    "translation": "不再有",
-    "stage": 1,
+    "translation": "不再",
+    "stage": 5,
     "context": "return _s + ' no longer is ' + this.m.Name;"
   }
 ]

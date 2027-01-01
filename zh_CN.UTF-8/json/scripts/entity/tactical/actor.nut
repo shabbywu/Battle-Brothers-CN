@@ -219,8 +219,8 @@
     "ID": 293410259,
     "key": " is reborn by the power of the Lorekeeper!",
     "original": " is reborn by the power of the Lorekeeper!",
-    "translation": "被博学者的力量复活!",
-    "stage": 1,
+    "translation": "被博学者的力量复活！",
+    "stage": 5,
     "context": "this.Tactical.EventLog.logEx(this.Const.UI.getColorizedEntityName(this) + ' is reborn by the power of the Lorekeeper!')"
   },
   {

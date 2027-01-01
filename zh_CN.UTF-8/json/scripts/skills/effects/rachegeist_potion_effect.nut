@@ -35,8 +35,8 @@
     "ID": 293421685,
     "key": "]75%[/color] of any damage if hitpoints are below [color=",
     "original": "]75%[/color] of any damage if hitpoints are below [color=",
-    "translation": "]75%[/color], 前提是生命值低于[color=",
-    "stage": 2,
+    "translation": "]75%[/color]，前提是生命值低于[color=",
+    "stage": 5,
     "context": "text = 'Receives only [color=' + this.Const.UI.Color.PositiveValue + ']75%[/color] of any damage if hitpoints are below [color=' + this.Const.UI.Color.NegativeValue + ']50%[/color]'"
   },
   {

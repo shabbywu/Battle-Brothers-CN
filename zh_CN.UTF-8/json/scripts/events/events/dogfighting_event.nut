@@ -51,8 +51,8 @@
     "ID": 293415696,
     "key": "[img]gfx/ui/events/event_20.png[/img]You take out %demand% crowns and hand them over. The crowd boos, but the man in charge blows his whistle again.%SPEECH_ON%Shut it, the lot of ya! The man paid the fee so the man and his dumb dog walk.%SPEECH_OFF%The cr",
     "original": "[img]gfx/ui/events/event_20.png[/img]You take out %demand% crowns and hand them over. The crowd boos, but the man in charge blows his whistle again.%SPEECH_ON%Shut it, the lot of ya! The man paid the fee so the man and his dumb dog walk.%SPEECH_OFF%The crowd pipes down. You start to leave, %doghandler% behind you with an unconscious %wardog% strung limply across his arms. A few patrons hiss and spit, but that's about the most they do and you're perfectly fine with that.",
-    "translation": "[img]gfx/ui/events/event_20.png[/img]你拿出 %demand% 克朗，然后把钱交了上去。 人群发出嘘声，但场主再次吹响了哨子。%SPEECH_ON%闭嘴，你们这些家伙！ 他给了钱，所以他和他的蠢狗可以走了。%SPEECH_OFF%人群安静下来。 你开始离开，%doghandler% 跟在你身后，%wardog% 昏迷不醒，软绵绵地躺在他的臂弯里。 有些赌客会发出嘘声和吐唾沫，但那是他们做的最多的事情，你完全可以承受。",
-    "stage": 1,
+    "translation": "[img]gfx/ui/events/event_20.png[/img]你拿出 %demand% 克朗，然后把钱交了上去。 人群发出嘘声，但场主再次吹响了哨子。%SPEECH_ON%闭嘴，你们这些家伙！ 他给了钱，所以他和他的蠢狗可以走了。%SPEECH_OFF%人群安静下来。 你开始离开，%doghandler% 跟在你身后，%wardog% 昏迷不醒，软绵绵地躺在他的臂弯里。 有些赌客会发出嘘声和吐唾沫，但他们也就只敢这样了，你完全可以承受。",
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_20.png[/img]You take out %demand% crowns and hand them over. The crowd boos, but the man in charge blows his whistle again.%SPEECH_ON%Shut it, the lot of ya! The man paid the fee so the man and his dumb dog walk.%SPEECH_OFF%The crowd pipes down. You start to leave, %doghandler% behind you with an unconscious %wardog% strung limply across his arms. A few patrons hiss and spit, but that's about the most they do and you're perfectly fine with that.\""
   },
   {
@@ -83,8 +83,8 @@
     "ID": 293415700,
     "key": "%townImage%Following the man's torch through the dark, you come to a building with a sliding portal at its door. The stranger gives the door a pattern of knocks and it pops open as if commanded by the final rap. You are ushered in, leering faces watching ",
     "original": "%townImage%Following the man's torch through the dark, you come to a building with a sliding portal at its door. The stranger gives the door a pattern of knocks and it pops open as if commanded by the final rap. You are ushered in, leering faces watching from the side as you enter. Immediately, you hear the unsettling din of snarling and barking. This is what you are here for, right?\n\n Stairs lead you to the pits where a crowd huddles around a makeshift arena of dirt and wobbly fenceposts. The action can't be seen yet, but off to the side are a pile of dead dogs and beside them sit their killers, eyes wild, blood frothing mouths agape in horrified panting. As two dogs clash in the arena, you glance at %doghandler%.",
-    "translation": "%townImage%跟着那人的火炬穿过黑暗，你来到一幢有滑动门的建筑前。 陌生人敲了几下门，门就开了，最后的敲门声好像是暗号。 你被领了进去，当你进去时，一张张斜视的脸在一旁看着。 很快的，你就听到了令人不安的咆哮和犬吠声。 这就是你来的目的，对吧？\n\n 你沿着楼梯来到斗狗场，那里有一群人挤在一个临时搭建的由泥土和摇摇欲坠的栅栏围成的地方。 虽然目前还看不出是怎么斗狗，但场地另一边是一堆死狗，旁边蹲着咬死它们的斗犬，眼睛睁得大大的，满嘴鲜血，令人惊恐地喘着粗气。 当两只狗在竞技场上争得不可开交时，你瞥了一眼 %doghandler%。",
-    "stage": 1,
+    "translation": "%townImage%跟着那人的火炬穿过黑暗，你来到一幢门上设有滑动小窗的建筑前。 陌生人敲了几下门，门就开了，最后的敲门声好像是暗号。 你被领了进去，当你进去时，一张张斜视的脸在一旁看着。 很快的，你就听到了令人不安的咆哮和犬吠声。 这就是你来的目的，对吧？\n\n 你沿着楼梯来到斗狗场，那里有一群人挤在一个临时搭建的由泥土和摇摇欲坠的栅栏围成的地方。 虽然目前还看不出是怎么斗狗，但场地另一边是一堆死狗，旁边蹲着咬死它们的斗犬，眼睛睁得大大的，满嘴鲜血，令人惊恐地喘着粗气。 当两只狗在竞技场上争得不可开交时，你瞥了一眼 %doghandler%。",
+    "stage": 5,
     "context": "Text = \"%townImage%Following the man's torch through the dark, you come to a building with a sliding portal at its door. The stranger gives the door a pattern of knocks and it pops open as if commanded by the final rap. You are ushered in, leering faces watching from the side as you enter. Immediately, you hear the unsettling din of snarling and barking. This is what you are here for, right?\n\n Stairs lead you to the pits where a crowd huddles around a makeshift arena of dirt and wobbly fenceposts. The action can't be seen yet, but off to the side are a pile of dead dogs and beside them sit their killers, eyes wild, blood frothing mouths agape in horrified panting. As two dogs clash in the arena, you glance at %doghandler%.\""
   },
   {

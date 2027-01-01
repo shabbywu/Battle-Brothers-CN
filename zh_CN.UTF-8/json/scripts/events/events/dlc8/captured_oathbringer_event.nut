@@ -75,8 +75,8 @@
     "ID": 293415315,
     "key": "Torture him.",
     "original": "Torture him.",
-    "translation": "折磨他。",
-    "stage": 1,
+    "translation": "拷问他。",
+    "stage": 5,
     "context": "Text = 'Torture him.'"
   },
   {

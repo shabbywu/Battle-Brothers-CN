@@ -43,8 +43,8 @@
     "ID": 293411894,
     "key": " has a ",
     "original": " has a ",
-    "translation": "有一个",
-    "stage": 1,
+    "translation": "爆发了",
+    "stage": 5,
     "context": "return _s + ' has a ' + this.m.Name;"
   }
 ]

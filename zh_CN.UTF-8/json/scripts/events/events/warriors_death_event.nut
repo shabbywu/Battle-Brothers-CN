@@ -19,8 +19,8 @@
     "ID": 293417218,
     "key": "Well... may they rest in peace.",
     "original": "Well... may they rest in peace.",
-    "translation": "好…愿他们安息",
-    "stage": 1,
+    "translation": "好…愿他们安息。",
+    "stage": 5,
     "context": "Text = 'Well... may they rest in peace.'"
   },
   {

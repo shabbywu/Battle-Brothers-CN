@@ -43,8 +43,8 @@
     "ID": 293413647,
     "key": "[img]gfx/ui/events/event_132.png[/img]{While marching through the forest you come across a pile of burnt corpses clutching themselves in a final fiery embrace. It is a writhing mass of black limbs and the occasional face which gapes up at the sky. The fai",
     "original": "[img]gfx/ui/events/event_132.png[/img]{While marching through the forest you come across a pile of burnt corpses clutching themselves in a final fiery embrace. It is a writhing mass of black limbs and the occasional face which gapes up at the sky. The faint smell of burnt pigs is still present, but there are no pigs with it. %randombrother% nods at the sight.%SPEECH_ON%That there is one big pile of awful.%SPEECH_OFF%You nod. Indeed it is.}",
-    "translation": "[img]gfx/ui/events/event_132.png[/img]{在穿越森林时，你碰到了一堆烧焦的尸体，他们在烈火中最后一次紧紧相拥。焦黑的四肢扭缠成团，偶尔露出一张仰天张嘴的脸，隐约有烤猪的味道，但周围没有猪。%randombrother%看着这一幕点头。 %SPEECH_ON% 这可真是一堆糟糕的东西。%SPEECH_OFF% 你点点头，的确是这样。}",
-    "stage": 1,
+    "translation": "[img]gfx/ui/events/event_132.png[/img]{在穿越森林时，你碰到了一堆烧焦的尸体，他们在烈火中最后一次紧紧相拥。焦黑的四肢扭缠成团，偶尔露出一张仰天张嘴的脸，隐约有烤猪的味道，但周围没有猪。%randombrother%看着这一幕点头。%SPEECH_ON%这可真是一堆糟糕的东西。%SPEECH_OFF%你点点头，的确是这样。}",
+    "stage": 5,
     "context": "Text = '[img]gfx/ui/events/event_132.png[/img]{While marching through the forest you come across a pile of burnt corpses clutching themselves in a final fiery embrace. It is a writhing mass of black limbs and the occasional face which gapes up at the sky. The faint smell of burnt pigs is still present, but there are no pigs with it. %randombrother% nods at the sight.%SPEECH_ON%That there is one big pile of awful.%SPEECH_OFF%You nod. Indeed it is.}'"
   },
   {
@@ -91,8 +91,8 @@
     "ID": 293413653,
     "key": "Let's get back on the road.",
     "original": "Let's get back on the road.",
-    "translation": "让我们回到路上.",
-    "stage": 1,
+    "translation": "让我们回到路上。",
+    "stage": 5,
     "context": "Text = \"Let's get back on the road.\""
   },
   {

@@ -91,8 +91,8 @@
     "ID": 293416612,
     "key": "[img]gfx/ui/events/event_30.png[/img]There's plenty of food here. And too many witnesses.\n\nYou turn around and give a knowing glance at %someguy1%. He nods back and nocks an arrow. Before the woman can scream, the brother releases the shot and the old man",
     "original": "[img]gfx/ui/events/event_30.png[/img]There's plenty of food here. And too many witnesses.\n\nYou turn around and give a knowing glance at %someguy1%. He nods back and nocks an arrow. Before the woman can scream, the brother releases the shot and the old man on the porch stumbles backward into the house, followed by a retinue of screaming children. The rest of your company fans out, unsheathing their swords as they run into the fields. A few farmhands try to fight back, but your well-armed band makes short work of them. %someguy2% sprints into the homestead and inside you hear a number of cries that, one by one, disappear until there is silence. You hand the woman off to a few brothers, telling them to just make sure she is dead before you leave. A few other sellswords immediately begin cutting down crops and stealing away items from the home. Before long, you're back out on the roads, your stocks now almost full. A few brothers are taking red rags to their wet blades.",
-    "translation": "[img]gfx/ui/events/event_30.png[/img]这里有许多食物。 还有许多多余的目击者。\n\n你转过身去给了 %someguy1% 一个眼神。他点头作为回应，然后搭上一支箭。 在女人反应过来开始尖叫之前，雇佣兵射出的箭击中了门廊上的那名老人，他踉跄跌回了房子中，一群孩子尖叫着跟了进去。 战团里其他的人一哄而散，冲进田野，利剑出鞘。 几个农夫试图反抗，但全副武装的佣兵很快就解决了他们。%someguy2% 冲进了农场屋子里，你在里面听到了许多的哭喊声一个接一个地消失，直到最终归于沉寂。 你把那个女人交给几个佣兵，告诉他们在你们离开前确保她已经死了就行。 另一批佣兵则立即开始收割作物以及从屋子里搬走东西。 没过多久，你们重新上路，带着几乎被填满的仓库。 几个佣兵用被染成红色的抹布擦拭着他们湿漉漉的利刃。",
-    "stage": 1,
+    "translation": "[img]gfx/ui/events/event_30.png[/img]这里有许多食物。 还有许多多余的目击者。\n\n你转过身去给了 %someguy1% 一个眼神。他点头作为回应，然后搭上一支箭。 在女人反应过来开始尖叫之前，雇佣兵射出的箭击中了门廊上的那名老人，他踉跄跌回了房子中，一群孩子尖叫着跟了进去。 战团里其他的人分散开来，冲进田野，利剑出鞘。 几个农夫试图反抗，但全副武装的佣兵很快就解决了他们。%someguy2% 冲进了农场屋子里，你在里面听到了许多的哭喊声一个接一个地消失，直到最终归于沉寂。 你把那个女人交给几个佣兵，告诉他们在你们离开前确保她已经死了就行。 另一批佣兵则立即开始收割作物以及从屋子里搬走东西。 没过多久，你们重新上路，随行的补给已近满载。 几个佣兵用被染成红色的抹布擦拭着他们湿漉漉的利刃。",
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_30.png[/img]There's plenty of food here. And too many witnesses.\n\nYou turn around and give a knowing glance at %someguy1%. He nods back and nocks an arrow. Before the woman can scream, the brother releases the shot and the old man on the porch stumbles backward into the house, followed by a retinue of screaming children. The rest of your company fans out, unsheathing their swords as they run into the fields. A few farmhands try to fight back, but your well-armed band makes short work of them. %someguy2% sprints into the homestead and inside you hear a number of cries that, one by one, disappear until there is silence. You hand the woman off to a few brothers, telling them to just make sure she is dead before you leave. A few other sellswords immediately begin cutting down crops and stealing away items from the home. Before long, you're back out on the roads, your stocks now almost full. A few brothers are taking red rags to their wet blades.\""
   },
   {
@@ -123,8 +123,8 @@
     "ID": 293416616,
     "key": "We raid it.",
     "original": "We raid it.",
-    "translation": "我们抢了它。",
-    "stage": 1,
+    "translation": "我们去抢了它。",
+    "stage": 5,
     "context": "Text = 'We raid it.'"
   },
   {
@@ -139,8 +139,8 @@
     "ID": 293416618,
     "key": "[img]gfx/ui/events/event_72.png[/img]You head off toward the farm. A few farmhands straighten up in the fields, staring at you as you approach and exchanging glances with one another. A worker baling hay plants his pitchfork in the ground and tents his ha",
     "original": "[img]gfx/ui/events/event_72.png[/img]You head off toward the farm. A few farmhands straighten up in the fields, staring at you as you approach and exchanging glances with one another. A worker baling hay plants his pitchfork in the ground and tents his hands over it. They all watch you with nervous curiosity as you cross the plains, your men not at all trying to hide their want of the passing crops.\n\nWhen you near the homestead, a woman comes out to meet you. She wipes her brow and asks what it is that you want. A few children come out of a nearby home and stand on the porch. They eye you tentatively behind the legs of an older man, possibly the woman's father.",
-    "translation": "[img]gfx/ui/events/event_72.png[/img]你朝农场走去。 几名农夫在田里直起腰来，在你们走过来的同时互相瞥了瞥眼神。 一个正在打干草的农民把他的草叉插在地上，双手搭在上面。 当你穿过田野时，他们看着你们的眼神既紧张又好奇，而你的手下毫不掩饰对身边庄稼的渴望之情。\n\n当你靠近农庄宅邸时，一个女人走了出来迎接你。 她擦擦额头，问你们想要什么。 几个孩子从附近的屋子里跑出来，站在门廊上。 他们躲在一个或许是那女人父亲的年长男人腿后，试探地看着你们。",
-    "stage": 1,
+    "translation": "[img]gfx/ui/events/event_72.png[/img]你朝农场走去。 几名农夫在田里直起腰来，盯着走近的你们，彼此交换着眼色。 一个正在捆干草的农民把他的草叉插在地上，双手搭在上面。 当你穿过田野时，他们看着你们的眼神既紧张又好奇，而你的手下毫不掩饰对身边庄稼的渴望之情。\n\n当你靠近农庄宅邸时，一个女人走了出来迎接你。 她擦擦额头，问你们想要什么。 几个孩子从附近的屋子里跑出来，站在门廊上。 他们躲在一个或许是那女人父亲的年长男人腿后，试探地看着你们。",
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_72.png[/img]You head off toward the farm. A few farmhands straighten up in the fields, staring at you as you approach and exchanging glances with one another. A worker baling hay plants his pitchfork in the ground and tents his hands over it. They all watch you with nervous curiosity as you cross the plains, your men not at all trying to hide their want of the passing crops.\n\nWhen you near the homestead, a woman comes out to meet you. She wipes her brow and asks what it is that you want. A few children come out of a nearby home and stand on the porch. They eye you tentatively behind the legs of an older man, possibly the woman's father.\""
   }
 ]

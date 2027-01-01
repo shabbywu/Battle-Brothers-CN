@@ -27,8 +27,8 @@
     "ID": 293415493,
     "key": "Welcome aboard!",
     "original": "Welcome aboard!",
-    "translation": "欢迎加入!",
-    "stage": 1,
+    "translation": "欢迎加入！",
+    "stage": 5,
     "context": "Text = 'Welcome aboard!'"
   },
   {

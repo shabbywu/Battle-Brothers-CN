@@ -51,8 +51,8 @@
     "ID": 293413076,
     "key": "[img]gfx/ui/events/event_97.png[/img]%thief% eyes Robbie who you notice is beginning to sweat. The sellsword points a finger.%SPEECH_ON%You're not just a fat piece of shit, kid. What are you hiding under your shirt? You won't fool a thief, c'mon, show it!",
     "original": "[img]gfx/ui/events/event_97.png[/img]%thief% eyes Robbie who you notice is beginning to sweat. The sellsword points a finger.%SPEECH_ON%You're not just a fat piece of shit, kid. What are you hiding under your shirt? You won't fool a thief, c'mon, show it!%SPEECH_OFF%Sighing, Robbie lifts his shirt and a bunch of crowns go clattering into the grass. The man nods.%SPEECH_ON%That's what I thought. Now git.%SPEECH_OFF%",
-    "translation": "[img]gfx/ui/events/event_97.png[/img]%thief% 盯着罗比，你注意到这孩子开始冒汗了。 这个佣兵用手指着他。%SPEECH_ON%小鬼，你这身上可不光是一堆肥肉吧。 你衬衫下面藏着什么？ 你可骗不过一个小偷，来，给我们看看！%SPEECH_OFF%罗比叹了口气，撩起衬衫，一串克朗哗啦哗啦地掉在草地上。这个人点头。%SPEECH_ON%我也是这么想的。现在你可以离开了。%SPEECH_OFF%",
-    "stage": 1,
+    "translation": "[img]gfx/ui/events/event_97.png[/img]%thief% 盯着罗比，你注意到这孩子开始冒汗了。 这个佣兵用手指着他。%SPEECH_ON%小鬼，你这身上可不光是一堆肥肉吧。 你衬衫下面藏着什么？ 你可骗不过一个小偷，来，给我们看看！%SPEECH_OFF%罗比叹了口气，撩起衬衫，一把克朗哗啦哗啦地掉在草地上。这个人点头。%SPEECH_ON%我就知道。现在滚吧。%SPEECH_OFF%",
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_97.png[/img]%thief% eyes Robbie who you notice is beginning to sweat. The sellsword points a finger.%SPEECH_ON%You're not just a fat piece of shit, kid. What are you hiding under your shirt? You won't fool a thief, c'mon, show it!%SPEECH_OFF%Sighing, Robbie lifts his shirt and a bunch of crowns go clattering into the grass. The man nods.%SPEECH_ON%That's what I thought. Now git.%SPEECH_OFF%\""
   },
   {

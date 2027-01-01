@@ -11,8 +11,8 @@
     "ID": 293413857,
     "key": "So, how can I help?",
     "original": "So, how can I help?",
-    "translation": "所以, 我怎么能帮上忙？",
-    "stage": 1,
+    "translation": "那么，我能帮上什么忙？",
+    "stage": 5,
     "context": "this.m.Texts.3 = 'So, how can I help?'"
   },
   {
@@ -67,8 +67,8 @@
     "ID": 293413864,
     "key": "So what all do you know?",
     "original": "So what all do you know?",
-    "translation": "因此你到底知道些什么？",
-    "stage": 1,
+    "translation": "那么，你到底知道些什么？",
+    "stage": 5,
     "context": "this.m.Texts.1 = 'So what all do you know?'"
   },
   {

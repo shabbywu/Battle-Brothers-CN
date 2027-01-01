@@ -91,8 +91,8 @@
     "ID": 293417047,
     "key": "Well, fine, you might as well join us.",
     "original": "Well, fine, you might as well join us.",
-    "translation": "好吧，好的，你当然可以加入我们。",
-    "stage": 1,
+    "translation": "好吧，那你干脆加入我们吧。",
+    "stage": 5,
     "context": "Text = 'Well, fine, you might as well join us.'"
   },
   {

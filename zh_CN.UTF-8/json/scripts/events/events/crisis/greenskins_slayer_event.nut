@@ -27,8 +27,8 @@
     "ID": 293413300,
     "key": "No, thanks, we're good.",
     "original": "No, thanks, we're good.",
-    "translation": "不了，谢谢，我们没事。",
-    "stage": 1,
+    "translation": "不了，谢谢，我们不需要。",
+    "stage": 5,
     "context": "Text = \"No, thanks, we're good.\""
   },
   {

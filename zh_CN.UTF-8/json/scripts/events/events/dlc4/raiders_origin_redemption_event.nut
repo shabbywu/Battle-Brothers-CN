@@ -35,8 +35,8 @@
     "ID": 293414411,
     "key": " improve",
     "original": " improve",
-    "translation": "改善",
-    "stage": 1,
+    "translation": "的关系改善",
+    "stage": 5,
     "context": "text = 'Your relations to ' + _event.m.NobleHouse.getName() + ' improve'"
   },
   {

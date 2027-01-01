@@ -51,8 +51,8 @@
     "ID": 293403733,
     "key": "[img]gfx/ui/events/event_180.png[/img]When it comes to mortal combat, there's only one way to be sure: total annihilation. And the weapon of choice in this death dealing endeavor is that of the two-hander. The men of the %companyname% took to the Oath of ",
     "original": "[img]gfx/ui/events/event_180.png[/img]When it comes to mortal combat, there's only one way to be sure: total annihilation. And the weapon of choice in this death dealing endeavor is that of the two-hander. The men of the %companyname% took to the Oath of Wrath like moths to a fiery half-completed blacksmith's iron, when it retches from the coals red hot and blazing, the smithy standing over it as some mad executioner, hammer in hand, ready to flatten its glowing edges into a finished product of ultimate killing, and he turns it up and realizes the chunk of metal is too large for an ordinary man, but big enough to cleave someone in two if put in the proper hands. And so the %companyname% disregarded defense and welcomed bloodletting with open arms.\n\nBloodslaked and with satiated wrath, the %companyname% is ready to take its next Oath!",
-    "translation": "[img]gfx/ui/events/event_180.png[/img]在生死战中，只有一种方法可以保证胜利：彻底的歼灭。要大开杀戒，首选自然是双手武器。%companyname%的兄弟们扑向愤怒誓言，犹如飞蛾扑向铁匠刚从炭火中夹出的通红铁坯。铁匠活像个发狂的刽子手，举着锤子，要把炽亮的边缘锻平，打造成一件杀人利器。他把铁坯翻过来一看，这大块头常人哪里使得动？可只要交到合适的人手里，就足以把人一劈两半。于是，%companyname%抛开防御，张开双臂迎接血战。\n\n饮饱鲜血、泄尽怒火，%companyname%已经准备好接受他们的下一个誓言!",
-    "stage": 1,
+    "translation": "[img]gfx/ui/events/event_180.png[/img]在生死战中，只有一种方法可以保证胜利：彻底的歼灭。要大开杀戒，首选自然是双手武器。%companyname%的兄弟们扑向愤怒誓言，犹如飞蛾扑向铁匠刚从炭火中夹出的通红铁坯。铁匠活像个发狂的刽子手，举着锤子，要把炽亮的边缘锻平，打造成一件杀人利器。他把铁坯翻过来一看，这大块头常人哪里使得动？可只要交到合适的人手里，就足以把人一劈两半。于是，%companyname%抛开防御，张开双臂迎接血战。\n\n饮饱鲜血、泄尽怒火，%companyname%已经准备好接受他们的下一个誓言！",
+    "stage": 5,
     "context": "this.m.SuccessText = \"[img]gfx/ui/events/event_180.png[/img]When it comes to mortal combat, there's only one way to be sure: total annihilation. And the weapon of choice in this death dealing endeavor is that of the two-hander. The men of the %companyname% took to the Oath of Wrath like moths to a fiery half-completed blacksmith's iron, when it retches from the coals red hot and blazing, the smithy standing over it as some mad executioner, hammer in hand, ready to flatten its glowing edges into a finished product of ultimate killing, and he turns it up and realizes the chunk of metal is too large for an ordinary man, but big enough to cleave someone in two if put in the proper hands. And so the %companyname% disregarded defense and welcomed bloodletting with open arms.\n\nBloodslaked and with satiated wrath, the %companyname% is ready to take its next Oath!\""
   },
   {
@@ -67,8 +67,8 @@
     "ID": 293403735,
     "key": "]-10[/color] Ranged Defense.",
     "original": "]-10[/color] Ranged Defense.",
-    "translation": "]-10[/color] 远程防御",
-    "stage": 1,
+    "translation": "]-10[/color] 远程防御。",
+    "stage": 5,
     "context": "this.m.OathBurdenText = 'Your men have [color=' + this.Const.UI.Color.NegativeValue + ']-5[/color] Melee Defense and [color=' + this.Const.UI.Color.NegativeValue + ']-10[/color] Ranged Defense.'"
   },
   {

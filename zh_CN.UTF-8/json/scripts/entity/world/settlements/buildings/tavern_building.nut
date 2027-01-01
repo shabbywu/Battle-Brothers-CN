@@ -43,8 +43,8 @@
     "ID": 293410716,
     "key": "Got drunk with the company",
     "original": "Got drunk with the company",
-    "translation": "在战团中喝醉了",
-    "stage": 1,
+    "translation": "与战团一起喝醉了",
+    "stage": 5,
     "context": "b.improveMood(this.Const.MoodChange.DrunkAtTavern, 'Got drunk with the company')"
   }
 ]

@@ -11,8 +11,8 @@
     "ID": 293418900,
     "key": "A good [color=",
     "original": "A good [color=",
-    "translation": "品相良好的医疗用品[color=",
-    "stage": 1,
+    "translation": "医疗用品足有[color=",
+    "stage": 5,
     "context": "text = 'A good [color=' + this.Const.UI.Color.PositiveValue + ']' + this.m.Amount + \"[/color] units of herbs, salves, bandages and the like to help your mercenaries recover from injuries sustained in battle. Will be added to your global stock once you're back on the worldmap.\""
   },
   {

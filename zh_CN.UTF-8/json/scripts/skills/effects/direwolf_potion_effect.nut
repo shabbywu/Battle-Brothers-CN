@@ -11,8 +11,8 @@
     "ID": 293421461,
     "key": "Attacks that miss have [color=",
     "original": "Attacks that miss have [color=",
-    "translation": "攻击未命中时会退还 [color=",
-    "stage": 1,
+    "translation": "攻击未命中时会返还本次攻击所消耗的 [color=",
+    "stage": 5,
     "context": "text = 'Attacks that miss have [color=' + this.Const.UI.Color.PositiveValue + ']50%[/color] of their Fatigue cost refunded'"
   },
   {

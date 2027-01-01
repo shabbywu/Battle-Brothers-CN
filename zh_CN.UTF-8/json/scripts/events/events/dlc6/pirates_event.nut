@@ -123,8 +123,8 @@
     "ID": 293414824,
     "key": "You rescued %name% from a life in slavery after he was taken by pirates operating out of the city states.",
     "original": "You rescued %name% from a life in slavery after he was taken by pirates operating out of the city states.",
-    "translation": "城邦周围活动的海盗劫持了%name%，你把他从奴隶生活中救了出来。",
-    "stage": 1,
+    "translation": "以城邦为据点的海盗劫持了%name%，你把他从奴隶生活中救了出来。",
+    "stage": 5,
     "context": "_event.m.Dude.getBackground().m.RawDescription = 'You rescued %name% from a life in slavery after he was taken by pirates operating out of the city states.'"
   },
   {

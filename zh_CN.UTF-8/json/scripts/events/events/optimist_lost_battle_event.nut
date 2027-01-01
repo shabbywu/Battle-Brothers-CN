@@ -35,8 +35,8 @@
     "ID": 293416463,
     "key": "A man to go down fighting with.",
     "original": "A man to go down fighting with.",
-    "translation": "一个可以一起战斗下去的伙伴。",
-    "stage": 1,
+    "translation": "一个可以并肩死战到底的伙伴。",
+    "stage": 5,
     "context": "Text = 'A man to go down fighting with.'"
   },
   {

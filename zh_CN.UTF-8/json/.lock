@@ -16062,15 +16062,15 @@
         "total": 9,
         "translated": 9,
         "disputed": 0,
-        "checked": 3,
-        "reviewed": 3,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:15:13.329Z",
         "updatedAt": "2023-06-26T05:46:20.756Z",
-        "modifiedAt": "2026-12-29T16:18:57.919Z",
+        "modifiedAt": "2027-01-01T07:13:02.462Z",
         "hash": "fc605f7786f78c5744e3d623a2a29a37",
-        "sha256": "947ff44ab1e8051290c64bdcefb9b404d56b43a7e5522d15fa434e79b4366c5c"
+        "sha256": "32ffc186949b3b5c224ed8cb7d5394cbe6771ebbd5469aea5a581be228b1c402"
     },
     "scripts/ambitions/ambitions/cart_ambition.json": {
         "id": 918355,
@@ -16404,15 +16404,15 @@
         "total": 5,
         "translated": 5,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:17:25.851Z",
         "updatedAt": "2023-06-26T05:46:23.879Z",
-        "modifiedAt": "2026-12-30T15:01:01.679Z",
+        "modifiedAt": "2027-01-01T07:13:04.227Z",
         "hash": "7fc187831881ea8b072a52ccd7a130ce",
-        "sha256": "b4cf8986e6fb8cabb85c688812f647046ce5b1cc6ab80b0f011771cb94ae650c"
+        "sha256": "298271d9341b4de50a47b1e5490153a258709c2719d6721210c968d193d20e72"
     },
     "scripts/ambitions/ambitions/have_all_provisions_ambition.json": {
         "id": 918373,
@@ -16423,15 +16423,15 @@
         "total": 24,
         "translated": 24,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:17:26.265Z",
         "updatedAt": "2023-06-26T05:46:24.929Z",
-        "modifiedAt": "2026-12-30T15:01:07.079Z",
+        "modifiedAt": "2027-01-01T07:13:05.485Z",
         "hash": "3d56e39d7a76ce8b762b1446978eedf2",
-        "sha256": "c47b525755ecda63909208f877eb88bec6759c48c827c41203dd3aae8345732f"
+        "sha256": "ab2f390887be966b552c75643479a790e77f3c1a8ceeb2cda03c495193d3116c"
     },
     "scripts/ambitions/ambitions/have_armor_upgrades_ambition.json": {
         "id": 918374,
@@ -16518,15 +16518,15 @@
         "total": 5,
         "translated": 5,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:17:28.067Z",
         "updatedAt": "2023-07-05T12:35:51.496Z",
-        "modifiedAt": "2025-06-26T03:21:54Z",
+        "modifiedAt": "2027-01-01T07:13:07.805Z",
         "hash": "bc31096772c9fadf1b1616c7278cd50a",
-        "sha256": "e423bcda2c11386a073f26783483172e8b68d640a8e71d96919d19601c094b60"
+        "sha256": "58223b9a4bc8425367c1a0ce661bcbcf6339ea2eb2e5ea93bb3711c07ab91fbf"
     },
     "scripts/ambitions/ambitions/have_z_renown_ambition.json": {
         "id": 918379,
@@ -16537,15 +16537,15 @@
         "total": 6,
         "translated": 6,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:17:28.403Z",
         "updatedAt": "2023-06-26T05:46:25.996Z",
-        "modifiedAt": "2026-12-30T15:01:21.392Z",
+        "modifiedAt": "2027-01-01T07:13:09.51Z",
         "hash": "7a330014569af5530ac712ea139f9097",
-        "sha256": "c3553d6c111ffc10918597c94b67c5e24e6acd825b6d7f48ba2e0106a9d39234"
+        "sha256": "1a828eb03bb866cf9eae96059fc05769693608107da5ef44a1e6463f032e7df3"
     },
     "scripts/ambitions/ambitions/hire_follower_ambition.json": {
         "id": 918380,
@@ -16556,15 +16556,15 @@
         "total": 5,
         "translated": 5,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:17:28.745Z",
         "updatedAt": "2023-06-26T05:46:26.14Z",
-        "modifiedAt": "2026-12-30T15:01:24.518Z",
+        "modifiedAt": "2027-01-01T07:13:11.22Z",
         "hash": "f2dd0e3eeb74d0bb24a1bbd199838aba",
-        "sha256": "27e2bb58e470b134735f63cc30f3c97465ed8ca4f7cbb1c0fa4b375072c747a3"
+        "sha256": "4adfafeb827b2fcfefab323628096aa1fa2a75534fff14df9434a09c005eaf7e"
     },
     "scripts/ambitions/ambitions/make_nobles_aware_ambition.json": {
         "id": 918381,
@@ -16651,15 +16651,15 @@
         "total": 5,
         "translated": 5,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:17:31.033Z",
         "updatedAt": "2023-06-26T05:46:26.773Z",
-        "modifiedAt": "2026-12-30T15:01:35.832Z",
+        "modifiedAt": "2027-01-01T07:13:14.14Z",
         "hash": "4b1f37ab34bd3b34479f3d455107a925",
-        "sha256": "dba6b6fc45600b0d705b44c13d50c7cb549b9d7607e549f11fbcacb12b4e203c"
+        "sha256": "7969c35dcdcde049b8f51e9e287160266c6524b20b66216cfd7ca1ff1aef270d"
     },
     "scripts/ambitions/ambitions/ranged_mastery_ambition.json": {
         "id": 918386,
@@ -16746,15 +16746,15 @@
         "total": 9,
         "translated": 9,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:17:32.742Z",
         "updatedAt": "2023-06-26T05:46:27.217Z",
-        "modifiedAt": "2026-12-30T15:01:42.577Z",
+        "modifiedAt": "2027-01-01T07:13:15.663Z",
         "hash": "18356c96028ef676ba4a76fbbdadded0",
-        "sha256": "ef645cafff3ee81e2623ccd91ca85d476689bf6a9de728b21fdc28843ab1504e"
+        "sha256": "0f8f740f8abd4012fca9b2e029b4ec36e83652566dfd7187c5f3c7928b861d00"
     },
     "scripts/ambitions/ambitions/taxidermist_ambition.json": {
         "id": 918391,
@@ -16974,15 +16974,15 @@
         "total": 11,
         "translated": 11,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:17:37.422Z",
         "updatedAt": "2023-06-26T05:46:28.344Z",
-        "modifiedAt": "2026-12-30T15:02:12.944Z",
+        "modifiedAt": "2027-01-01T07:13:17.353Z",
         "hash": "b31b41d15787b71ea261c8ca5f71e7e2",
-        "sha256": "a7214da54f934945bea7bcfb2758df8e2f3569cca53c8de0a8ab8ba3741e69d2"
+        "sha256": "32c5abd443166588bfe00abf6e084180d0a17b87c4ee8b0eb5b8bf92ef731a56"
     },
     "scripts/ambitions/oaths/oath_of_endurance_ambition.json": {
         "id": 918403,
@@ -16993,15 +16993,15 @@
         "total": 10,
         "translated": 10,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:17:37.754Z",
         "updatedAt": "2023-06-26T05:46:28.409Z",
-        "modifiedAt": "2026-12-30T15:02:20.493Z",
+        "modifiedAt": "2027-01-01T07:13:19.247Z",
         "hash": "185156ae852b2102a09b9ab97e1ffa0e",
-        "sha256": "c51c2980491fb41417b140ac9251695a80ea468bc22c506b1e9117fa97b5f636"
+        "sha256": "e3f717ad5a17eb371f70f1706df98cb78f521cb60cfec6b5ccbfe3959d7f1f1f"
     },
     "scripts/ambitions/oaths/oath_of_fortification_ambition.json": {
         "id": 918404,
@@ -17050,15 +17050,15 @@
         "total": 10,
         "translated": 10,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:17:38.797Z",
         "updatedAt": "2023-06-26T05:46:28.63Z",
-        "modifiedAt": "2026-12-30T15:02:28.726Z",
+        "modifiedAt": "2027-01-01T07:13:21.571Z",
         "hash": "121256c0ae6c15b164804cb769bf8eed",
-        "sha256": "38c4ea0e9829f2314804a38c39fe44dc154628ef55608fe73f04bd23162563c3"
+        "sha256": "da701f2d8a041f69a515fee2befb9d3769f8c7ff75a653b30cebc23fa5502213"
     },
     "scripts/ambitions/oaths/oath_of_righteousness_ambition.json": {
         "id": 918407,
@@ -17069,15 +17069,15 @@
         "total": 13,
         "translated": 13,
         "disputed": 0,
-        "checked": 3,
-        "reviewed": 3,
+        "checked": 5,
+        "reviewed": 5,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:17:39.136Z",
         "updatedAt": "2023-06-26T05:46:28.693Z",
-        "modifiedAt": "2026-12-30T15:02:33.384Z",
+        "modifiedAt": "2027-01-01T07:13:25.775Z",
         "hash": "6ccaa0449d88ab6e98be50425833df17",
-        "sha256": "be81ac6fb7fab2a6384422c04efe229ac94301c7b694ddcfc0c0c2a7e2334b28"
+        "sha256": "7b188078ba0f2d5c930b2fc9160c7c328f0c024544a5e2e227cf14165c17dcbe"
     },
     "scripts/ambitions/oaths/oath_of_sacrifice_ambition.json": {
         "id": 918408,
@@ -17126,15 +17126,15 @@
         "total": 13,
         "translated": 13,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:17:40.194Z",
         "updatedAt": "2023-06-26T05:46:29.009Z",
-        "modifiedAt": "2026-12-30T15:02:42.187Z",
+        "modifiedAt": "2027-01-01T07:13:30.512Z",
         "hash": "150d40adf9beaced1b0079806564b090",
-        "sha256": "7994b7403b725116862f920b5c28f966987c7923a5189ea5b71f9b90bce42f49"
+        "sha256": "d9cd331277826d5b3710df4dc8535fda3471f5cbee61407df75799dc2f5c4179"
     },
     "scripts/ambitions/oaths/oath_of_wrath_ambition.json": {
         "id": 918411,
@@ -17145,15 +17145,15 @@
         "total": 10,
         "translated": 10,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:17:40.54Z",
         "updatedAt": "2023-06-26T05:46:29.074Z",
-        "modifiedAt": "2026-12-30T15:02:51.197Z",
+        "modifiedAt": "2027-01-01T07:13:34.853Z",
         "hash": "5798bbaf946f184104a5b28d3a4980e9",
-        "sha256": "e16fc059aec78087dec79f70fd59ba0ce6ae90fa4ba8765bd4581fb92fe067d0"
+        "sha256": "2a37fbfdc035f75cb093653505b24f991392473d95ee3f01d28156714acc8972"
     },
     "scripts/config/character.json": {
         "id": 918412,
@@ -17183,15 +17183,15 @@
         "total": 967,
         "translated": 967,
         "disputed": 0,
-        "checked": 65,
-        "reviewed": 65,
+        "checked": 71,
+        "reviewed": 71,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:17:41.288Z",
         "updatedAt": "2023-06-26T05:46:29.6Z",
-        "modifiedAt": "2027-01-01T06:35:29.29Z",
+        "modifiedAt": "2027-01-01T07:13:44.149Z",
         "hash": "7fc0ce69fc393ee57fa5cac3f144957a",
-        "sha256": "f3779941dff17eba70b845ec122c36c508d265a0d11ad3dbfd2c01691c1c7870"
+        "sha256": "4e17c1245634073544396fcf5d51b28206e4ecaabe4393332442a82638f394f3"
     },
     "scripts/config/credits.json": {
         "id": 918414,
@@ -17278,15 +17278,15 @@
         "total": 206,
         "translated": 206,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 6,
+        "reviewed": 6,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:17:43.544Z",
         "updatedAt": "2023-06-26T05:46:32.269Z",
-        "modifiedAt": "2026-12-31T14:44:51.508Z",
+        "modifiedAt": "2027-01-01T07:13:52.64Z",
         "hash": "01791bb7af7222f29d44656ab8efc559",
-        "sha256": "734448529c9de7f2830688bc0f2e139303be38f18cfebfa1c5af79ad06e672f4"
+        "sha256": "e8685d25d066c88a5c3378c6105971b10ebbf09fb7581819e2dafcc0a1eae428"
     },
     "scripts/config/spawnlist_master.json": {
         "id": 918419,
@@ -17316,15 +17316,15 @@
         "total": 1236,
         "translated": 1236,
         "disputed": 0,
-        "checked": 234,
-        "reviewed": 234,
+        "checked": 256,
+        "reviewed": 256,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:17:44.396Z",
         "updatedAt": "2026-06-25T17:01:02.606Z",
-        "modifiedAt": "2027-01-01T06:35:50.476Z",
+        "modifiedAt": "2027-01-01T07:14:34.96Z",
         "hash": "2391631015230a785fca4d6c8a3efbc8",
-        "sha256": "dd764f41aa9ff5df0d7581ebe386ad8fa8f8f177fdab979b677adbe4ca58c39e"
+        "sha256": "c51bffb238f43dc4906644346fe042d5b9eb08384feddf2731b70ca9462730c9"
     },
     "scripts/config/tactical.json": {
         "id": 918421,
@@ -17354,15 +17354,15 @@
         "total": 116,
         "translated": 116,
         "disputed": 0,
-        "checked": 27,
-        "reviewed": 27,
+        "checked": 29,
+        "reviewed": 29,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:17:45.456Z",
         "updatedAt": "2023-06-26T05:46:36.003Z",
-        "modifiedAt": "2026-12-31T14:45:33.845Z",
+        "modifiedAt": "2027-01-01T07:14:37.992Z",
         "hash": "759ff43d595ec7a412cdefdebda135fe",
-        "sha256": "dda98091d99711be7d831a0b880598e85f2b21181a5cdfdede56c613b285ec52"
+        "sha256": "f347535d7436aa80ecd4155118bb867f468fc832d394c0d90622270b37e71cab"
     },
     "scripts/config/world.json": {
         "id": 918423,
@@ -17392,15 +17392,15 @@
         "total": 770,
         "translated": 770,
         "disputed": 0,
-        "checked": 125,
-        "reviewed": 125,
+        "checked": 132,
+        "reviewed": 132,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:17:46.237Z",
         "updatedAt": "2026-06-25T17:01:02.96Z",
-        "modifiedAt": "2027-01-01T06:35:57.739Z",
+        "modifiedAt": "2027-01-01T07:14:48.972Z",
         "hash": "1f36b33e82b5ea21d693064f05d727fa",
-        "sha256": "d0977c9a8a01bea7b99bc04379fbe6b9a6bc14222ada390085a992f980530594"
+        "sha256": "0c3b53de76cf319a628184ca4d723509f575aacc853522afae1927c1dcc70cbd"
     },
     "scripts/config/world_scaling.json": {
         "id": 3144247,
@@ -17809,16 +17809,16 @@
         "format": "json",
         "total": 48,
         "translated": 48,
-        "disputed": 4,
-        "checked": 44,
-        "reviewed": 44,
+        "disputed": 3,
+        "checked": 45,
+        "reviewed": 45,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:17:57.391Z",
         "updatedAt": "2023-06-26T05:46:43.53Z",
-        "modifiedAt": "2026-06-21T03:44:32.216Z",
+        "modifiedAt": "2027-01-01T07:14:50.978Z",
         "hash": "11bb8303113b8ae9b549d27297f73c8f",
-        "sha256": "7c428d6a290eafd7fbe2eb8304da761765f452c8726e0467e1e4043c0c4ff004"
+        "sha256": "a007a90c8cd9d33ee1d5b1abf1744ad7f90b2ffac5bc530ae750e58cc5cca9fa"
     },
     "scripts/contracts/contracts/drive_away_nomads_contract.json": {
         "id": 918446,
@@ -18456,15 +18456,15 @@
         "total": 30,
         "translated": 30,
         "disputed": 0,
-        "checked": 6,
-        "reviewed": 6,
+        "checked": 7,
+        "reviewed": 7,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:18:13.399Z",
         "updatedAt": "2023-06-26T05:46:53.899Z",
-        "modifiedAt": "2026-12-30T15:07:47.632Z",
+        "modifiedAt": "2027-01-01T07:14:52.613Z",
         "hash": "1ab9aaef99cb1cf2105edaf001317c33",
-        "sha256": "c08773e2d939313cd0ceafebfddcae1506a4d1248253f672eeebd4877da8706a"
+        "sha256": "48ed4ddbfb5221ceea04f9929fb39d991388d0e8055aa3c9bfd8bad5338850f4"
     },
     "scripts/dlc/dlc_paladins.json": {
         "id": 918480,
@@ -18532,15 +18532,15 @@
         "total": 31,
         "translated": 31,
         "disputed": 0,
-        "checked": 10,
-        "reviewed": 10,
+        "checked": 11,
+        "reviewed": 11,
         "hidden": 0,
         "locked": 4,
         "createdAt": "2023-05-13T14:18:14.765Z",
         "updatedAt": "2023-06-26T05:46:54.258Z",
-        "modifiedAt": "2027-01-01T06:26:01.495Z",
+        "modifiedAt": "2027-01-01T07:14:54.226Z",
         "hash": "4462e567661964476c7dda2c9d4f3183",
-        "sha256": "f167a076c9d64348662424060eb87448848b43f3170e7849c073fbf0f8a15541"
+        "sha256": "ae9ee3a3401e19c24eb1dc9ff1d1db5b5310a675d0d726cb41252f945f78ff86"
     },
     "scripts/entity/tactical/enemies/alp.json": {
         "id": 918484,
@@ -20166,15 +20166,15 @@
         "total": 2,
         "translated": 2,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:18:45.252Z",
         "updatedAt": "2023-06-26T05:47:03.286Z",
-        "modifiedAt": "2024-07-03T01:47:57Z",
+        "modifiedAt": "2027-01-01T07:14:56.512Z",
         "hash": "84908eb786519abc1ff25e99dcf1f6e0",
-        "sha256": "e5ac9ac6e763b502cdbf4122be554988f5810ba9e68c51f62591344fc9d10c08"
+        "sha256": "2702cefd62be8458ec9861b37038bec4f2f25fab454f2849d5ca61d066899ea4"
     },
     "scripts/entity/tactical/objects/southern_ruins_big.json": {
         "id": 918564,
@@ -20185,15 +20185,15 @@
         "total": 2,
         "translated": 2,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:18:45.583Z",
         "updatedAt": "2023-06-26T05:47:03.498Z",
-        "modifiedAt": "2024-07-03T01:47:57Z",
+        "modifiedAt": "2027-01-01T07:14:58.47Z",
         "hash": "74cdc4a10f2e3d936cf0c86b0ddebde5",
-        "sha256": "f827ec76a180df8630edb8c48e2db2ed5875e8c53398103650dd582fca534629"
+        "sha256": "94afa75bc8eaa073a2dbbe64d2298132fba17925125ae36118fd0d4b25263d4f"
     },
     "scripts/entity/tactical/objects/southern_ruins_statue.json": {
         "id": 918565,
@@ -20546,15 +20546,15 @@
         "total": 3,
         "translated": 3,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:18:52.378Z",
         "updatedAt": "2023-06-25T06:20:26.604Z",
-        "modifiedAt": "2024-07-03T01:27:45Z",
+        "modifiedAt": "2027-01-01T07:15:00.153Z",
         "hash": "0678d281dfade0025a49d765f5d7359b",
-        "sha256": "99fb04bb357276090837b9f01ea642a57280ed6d56d9e24a580eef692c3cdc2e"
+        "sha256": "8d8dea42a10449ceec0c171fdad34adee1f6cd1b73f598327a8229edbfad95ce"
     },
     "scripts/entity/tactical/wardog.json": {
         "id": 918584,
@@ -20736,15 +20736,15 @@
         "total": 2,
         "translated": 2,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:18:56.982Z",
         "updatedAt": "2023-06-26T05:47:06.156Z",
-        "modifiedAt": "2024-07-22T08:18:24Z",
+        "modifiedAt": "2027-01-01T07:15:02.203Z",
         "hash": "e1dea202a6b642e8cdc15f493bd50713",
-        "sha256": "a8fa38261c01a95b027d3d5e1bfbfbfbcf3fe0a32b1288812414265c69efd05d"
+        "sha256": "be4326f592aac18a44963114cae0950c0db49c2a37cad60ed63dc6245b11be34"
     },
     "scripts/entity/world/attached_location/fletchers_hut_location.json": {
         "id": 918593,
@@ -21420,15 +21420,15 @@
         "total": 4,
         "translated": 4,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:19:12.797Z",
         "updatedAt": "2023-06-26T05:47:10.498Z",
-        "modifiedAt": "2026-12-30T15:16:21.222Z",
+        "modifiedAt": "2027-01-01T07:15:04.068Z",
         "hash": "27507838702bc43aafae8eafdb3d75a0",
-        "sha256": "ed5ac7cf93f75eac77d50e48448916f3ba490e1081559b23b6551d1e64bd8e02"
+        "sha256": "0f1dd3a6c2c2369cd67bc3d42bcb132403e82f9c13e51b22176e63f41ca40266"
     },
     "scripts/entity/world/locations/abandoned_fortress_location.json": {
         "id": 918630,
@@ -21439,15 +21439,15 @@
         "total": 2,
         "translated": 2,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:19:13.166Z",
         "updatedAt": "2023-06-26T05:47:10.647Z",
-        "modifiedAt": "2025-10-22T13:36:36Z",
+        "modifiedAt": "2027-01-01T07:15:05.81Z",
         "hash": "49c69376041feccaa162a63ab8959807",
-        "sha256": "259438e2a1c23e6a9e95b443ec90a94690c5790f2709bdd108a8900dab201ade"
+        "sha256": "e90f8c986fbb6f2e651b58e87e4a375a4797a92f1c2c31f8f2828e6ac0f76500"
     },
     "scripts/entity/world/locations/bandit_camp_location.json": {
         "id": 918631,
@@ -22674,15 +22674,15 @@
         "total": 6,
         "translated": 6,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:19:40.094Z",
         "updatedAt": "2023-06-26T05:47:16.711Z",
-        "modifiedAt": "2024-09-08T05:38:49Z",
+        "modifiedAt": "2027-01-01T07:15:07.314Z",
         "hash": "6c8d50b5876e8b70b0636cb5c7ed2eb8",
-        "sha256": "5e01ddb3346c2c39c66028d11dedc93c28367b64f5565784bd84215f48620270"
+        "sha256": "0823e8c1fde54f951ee3585341f5dd872b1d35fac4309e836fade171aaefcf59"
     },
     "scripts/entity/world/settlements/buildings/taxidermist_building.json": {
         "id": 918694,
@@ -23092,15 +23092,15 @@
         "total": 32,
         "translated": 32,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:19:47.624Z",
         "updatedAt": "2023-06-26T05:47:20.267Z",
-        "modifiedAt": "2024-06-02T12:35:56Z",
+        "modifiedAt": "2027-01-01T07:15:09.277Z",
         "hash": "f5e3f9764604bb116d40d9f77beacacd",
-        "sha256": "290e7cf580d45240418cfa08332c7de34f8b972606342b31c3ccd0618dc8e055"
+        "sha256": "d384da6a339cba2b9c9198762df34637deb01f20b350a813213256316ae073a8"
     },
     "scripts/entity/world/settlements/medium_fishing_village.json": {
         "id": 918716,
@@ -23225,15 +23225,15 @@
         "total": 37,
         "translated": 37,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:19:50.103Z",
         "updatedAt": "2023-06-26T05:47:21.193Z",
-        "modifiedAt": "2024-04-16T02:50:44Z",
+        "modifiedAt": "2027-01-01T07:15:11.081Z",
         "hash": "5d9fb95be80aec159437dad3679fa1a1",
-        "sha256": "ebf6f5ed7b4b9bd05e9cf9b143660f8c3c3e0528b8d13ac6fee49dc687456a64"
+        "sha256": "04c5a30b46253df6739bde0cc8400dc686a4540347aa561a0e57ce0b9b446fd9"
     },
     "scripts/entity/world/settlements/medium_steppe_fort.json": {
         "id": 918723,
@@ -23282,15 +23282,15 @@
         "total": 35,
         "translated": 35,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:19:51.125Z",
         "updatedAt": "2023-06-26T05:47:21.604Z",
-        "modifiedAt": "2026-12-30T14:28:30.192Z",
+        "modifiedAt": "2027-01-01T07:15:12.982Z",
         "hash": "3e6b1080ac5a5d87770d2e61aeec2b95",
-        "sha256": "83c8ee381e185810f18d4fa46914b3a27b10b94d31b819df442935ceaa942512"
+        "sha256": "ec3da37ccbed0020c4cb9d0e1d65b3c14a76cfe0ee5d3d3c2384ef3bb7e1cd8a"
     },
     "scripts/entity/world/settlements/medium_swamp_village.json": {
         "id": 918726,
@@ -23320,15 +23320,15 @@
         "total": 36,
         "translated": 36,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:19:51.805Z",
         "updatedAt": "2023-06-26T05:47:21.915Z",
-        "modifiedAt": "2025-05-19T09:24:08Z",
+        "modifiedAt": "2027-01-01T07:15:14.662Z",
         "hash": "86110876540302a95c12802e2fd207d8",
-        "sha256": "3b92a8ecb54d2b7284b54c1064c2fddd07f3e0cea47b75e0d859258572cab591"
+        "sha256": "c31fb4197727c58e7607aa40c95b9500edc1070a6f7c0b153d53923cd77b8c39"
     },
     "scripts/entity/world/settlements/medium_tundra_village.json": {
         "id": 918728,
@@ -23434,15 +23434,15 @@
         "total": 7,
         "translated": 7,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:19:53.956Z",
         "updatedAt": "2023-06-26T05:47:22.511Z",
-        "modifiedAt": "2026-12-30T14:29:01.34Z",
+        "modifiedAt": "2027-01-01T07:15:17.663Z",
         "hash": "380ea4ddf597110466736a07cb4f78f9",
-        "sha256": "8e93456f6eafc014bbde68fbdabbdfb28c669078953b950065fcfd837e6f91c9"
+        "sha256": "20d6346eda2967e408bdc052b12c024a5623b8096ed12536d906b54d561fcdec"
     },
     "scripts/entity/world/settlements/situations/bread_and_games_situation.json": {
         "id": 918734,
@@ -23643,15 +23643,15 @@
         "total": 7,
         "translated": 7,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:19:57.778Z",
         "updatedAt": "2023-06-26T05:47:23.792Z",
-        "modifiedAt": "2026-12-30T14:03:34.985Z",
+        "modifiedAt": "2027-01-01T07:15:18.795Z",
         "hash": "6b45809f7f07284b7902c9fce514dfab",
-        "sha256": "f85c2543c215dc95629b2d0d7f09e9b752b523c5a9f7453f50906d75cf00bc07"
+        "sha256": "1ea19590261647c3d0fa142504071038672118c73af9b68bfe62b3317f83f285"
     },
     "scripts/entity/world/settlements/situations/high_spirits_situation.json": {
         "id": 918745,
@@ -23814,15 +23814,15 @@
         "total": 6,
         "translated": 6,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:20:00.835Z",
         "updatedAt": "2023-06-26T05:47:24.632Z",
-        "modifiedAt": "2026-12-30T14:40:17.461Z",
+        "modifiedAt": "2027-01-01T07:15:22.345Z",
         "hash": "45d953e62a2e7a7a72d276318bb3816a",
-        "sha256": "f7014784a009614846709c44e272a4daef178b38aa15358d2dbcda4d4153e2bf"
+        "sha256": "0f0911339c35ae80ebd327d15431942aa5280817cae2db656b81f8d645e7eb37"
     },
     "scripts/entity/world/settlements/situations/public_executions_situation.json": {
         "id": 918754,
@@ -23852,15 +23852,15 @@
         "total": 7,
         "translated": 7,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:20:01.542Z",
         "updatedAt": "2023-06-26T05:47:24.846Z",
-        "modifiedAt": "2026-12-30T14:40:29.27Z",
+        "modifiedAt": "2027-01-01T07:15:25.53Z",
         "hash": "d54f9bf91e8d8c373424e2569186e7a5",
-        "sha256": "877661f310db69f2cbf3bee4d91bed6a11126cb2a0d38645fa749531b019fa08"
+        "sha256": "f4dea051899948e0c33975e3eafe9dbaa70a3548dfa2678797a7c63656a2db17"
     },
     "scripts/entity/world/settlements/situations/razed_situation.json": {
         "id": 918756,
@@ -23871,15 +23871,15 @@
         "total": 7,
         "translated": 7,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:20:01.877Z",
         "updatedAt": "2023-06-26T05:47:24.998Z",
-        "modifiedAt": "2026-12-30T14:40:32.812Z",
+        "modifiedAt": "2027-01-01T07:15:29.108Z",
         "hash": "26f7621cbc7e9792b3a8c0c7b53c8c66",
-        "sha256": "fea9e8449c61ea6dcf7afb952eea0591a8322703899c46c2205dd66d86f8891b"
+        "sha256": "8b1b5c9233eed323c9e015fd81ff3bfae0e50d6cafd7db6b9a2910482582cb46"
     },
     "scripts/entity/world/settlements/situations/rebuilding_effort_situation.json": {
         "id": 918757,
@@ -24061,15 +24061,15 @@
         "total": 6,
         "translated": 6,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:20:05.682Z",
         "updatedAt": "2023-06-26T05:47:26.137Z",
-        "modifiedAt": "2026-12-30T14:41:13.98Z",
+        "modifiedAt": "2027-01-01T07:15:30.757Z",
         "hash": "502da367d081bab25776c9cb2a03942a",
-        "sha256": "e6f837b3e21ea628645bbea414562c36fcf4f5157102ef8f84c756eddde6affd"
+        "sha256": "f1a3993e7eeb20d0d10ee20033f58724748b6a5e04533dc80bd8a0a4616df06f"
     },
     "scripts/entity/world/settlements/situations/snow_storms_situation.json": {
         "id": 918767,
@@ -24137,15 +24137,15 @@
         "total": 7,
         "translated": 7,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:20:07.06Z",
         "updatedAt": "2023-06-26T05:47:26.611Z",
-        "modifiedAt": "2026-12-30T14:41:30.858Z",
+        "modifiedAt": "2027-01-01T07:15:32.778Z",
         "hash": "1fe4fe3d00db2f48a775532d6e26813c",
-        "sha256": "2d5dc7aa61bbc06ff844755ebeeb309ae06c9e83e7dcf6539c938d88f729dc9c"
+        "sha256": "0eb54637afa64a06acbc7a47cf2aa9708cec60d3bb5d402c39ac8cfb0038317a"
     },
     "scripts/entity/world/settlements/situations/warehouse_burned_down_situation.json": {
         "id": 918771,
@@ -24156,15 +24156,15 @@
         "total": 6,
         "translated": 6,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:20:07.401Z",
         "updatedAt": "2023-06-26T05:47:26.758Z",
-        "modifiedAt": "2026-12-30T14:41:34.674Z",
+        "modifiedAt": "2027-01-01T07:15:34.522Z",
         "hash": "1fd0d63b2fa507b9381c770c7e0aaa65",
-        "sha256": "72c2e924f588f104edee93a1c810d1000ebab2c970a8ec5424342f30ac00c4b2"
+        "sha256": "fa9065029bc5296745004dd9fdb7396fe9f079a026fda9b3e10caa643bb1dc92"
     },
     "scripts/entity/world/settlements/situations/well_supplied_situation.json": {
         "id": 918772,
@@ -24707,15 +24707,15 @@
         "total": 20,
         "translated": 20,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:20:20.439Z",
         "updatedAt": "2023-06-26T05:47:31.377Z",
-        "modifiedAt": "2027-01-01T02:46:51.192Z",
+        "modifiedAt": "2027-01-01T07:15:37.178Z",
         "hash": "9cf0709995d309eb6f88725349e7f033",
-        "sha256": "7655e80e83a0e676816a2657841124d97d9ac3e91cb340e1decbf7e1f5c33ca7"
+        "sha256": "9a556833d50576fdebf651a516a3ebb9dceecd10d8f1a167f7e986278ac9117c"
     },
     "scripts/events/events/bad_omen_event.json": {
         "id": 918801,
@@ -24745,15 +24745,15 @@
         "total": 14,
         "translated": 14,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:20:21.153Z",
         "updatedAt": "2023-06-26T05:47:31.534Z",
-        "modifiedAt": "2026-12-29T16:40:43.08Z",
+        "modifiedAt": "2027-01-01T07:15:38.836Z",
         "hash": "e1de2d05b87224684d1a3a3dc6e70b7c",
-        "sha256": "b2f577b894379fd261854bbeb89b5fb82833fb741c4f39fc04a1f47a8f7c19ed"
+        "sha256": "7fecfc6c68b650d65172b0775326c2b583ad0926a879ae995e16c32571712d84"
     },
     "scripts/events/events/bastard_assassin_event.json": {
         "id": 918803,
@@ -24764,15 +24764,15 @@
         "total": 33,
         "translated": 33,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:20:21.509Z",
         "updatedAt": "2023-06-26T05:47:31.652Z",
-        "modifiedAt": "2027-01-01T02:46:54.231Z",
+        "modifiedAt": "2027-01-01T07:15:42.392Z",
         "hash": "d27e359d7cc8875eff7434e3b8c64fb2",
-        "sha256": "84f9a2a43bd09b929c677f9c431fd47f1e87352ff5f321e446d829fb5fbd51f9"
+        "sha256": "7ce8ea25e2c96e87841b4f4579ccca40c67013300a55fb95ec58a58193f55a3b"
     },
     "scripts/events/events/beat_up_old_man_event.json": {
         "id": 918804,
@@ -25011,15 +25011,15 @@
         "total": 6,
         "translated": 6,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:20:26.984Z",
         "updatedAt": "2023-06-26T05:47:32.645Z",
-        "modifiedAt": "2026-12-31T23:37:10.568Z",
+        "modifiedAt": "2027-01-01T07:15:44.333Z",
         "hash": "6e8b9c330e50399d5fbaf8ce8ced5fe1",
-        "sha256": "27a5f71a5abbb306c569b3ea373dc43fc7c70cf4a6126f12ee78bb491dd5344e"
+        "sha256": "5fe8466ea945b56395083d40d026ad4656cc32a9ac9bcf54e5eb50e2f66b2a74"
     },
     "scripts/events/events/caravan_hand_cart_event.json": {
         "id": 918817,
@@ -25049,15 +25049,15 @@
         "total": 18,
         "translated": 18,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:20:27.67Z",
         "updatedAt": "2023-06-26T05:47:32.79Z",
-        "modifiedAt": "2026-12-31T23:37:18.087Z",
+        "modifiedAt": "2027-01-01T07:15:45.886Z",
         "hash": "1177cbef3ec49d8ce7c46c72fcb13c44",
-        "sha256": "545f704821f8bcfd127a0c4c166edf510d51fade53c02590a207bc8c1648bbbc"
+        "sha256": "6f02149e10297c2db7ce763449e112d82f5eac642fa6cc20cb5a768f79b24d70"
     },
     "scripts/events/events/childrens_crusade_event.json": {
         "id": 918819,
@@ -25068,15 +25068,15 @@
         "total": 22,
         "translated": 22,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:20:28.077Z",
         "updatedAt": "2023-07-05T12:35:56.398Z",
-        "modifiedAt": "2027-01-01T02:47:05.048Z",
+        "modifiedAt": "2027-01-01T07:15:48.551Z",
         "hash": "026b5c8c3864e2bc6148b1b95f0b9ba8",
-        "sha256": "6f6abcad192fee5465281ff91dfe0aa76c79700c1cb41f2eca450e4cbfb555f2"
+        "sha256": "5ae3561ba9d46b0cb41a03f0e0d7a6ea064bfecd6a3b5e546568b1cf0144f902"
     },
     "scripts/events/events/cocky_challenges_player_event.json": {
         "id": 918820,
@@ -25087,15 +25087,15 @@
         "total": 14,
         "translated": 14,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:20:28.442Z",
         "updatedAt": "2023-06-26T05:47:32.97Z",
-        "modifiedAt": "2026-12-31T23:37:35.118Z",
+        "modifiedAt": "2027-01-01T07:15:50.485Z",
         "hash": "7c6289a206d3c4d63feb635d9d54d14f",
-        "sha256": "5bd8446aabd1923a50f224802f3f369e3004e1c2bce19dd139b22bf0a40f817d"
+        "sha256": "e62bceda720227279436dc4728b5104e798e940eb26ab93d35c5f71002a07524"
     },
     "scripts/events/events/cocky_vs_iron_lungs_event.json": {
         "id": 918821,
@@ -25163,15 +25163,15 @@
         "total": 21,
         "translated": 21,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:20:29.877Z",
         "updatedAt": "2023-06-26T05:47:33.611Z",
-        "modifiedAt": "2027-01-01T02:47:18.68Z",
+        "modifiedAt": "2027-01-01T07:15:53.247Z",
         "hash": "6d2fc53d31e16ee6874eef94350eac5d",
-        "sha256": "bcc4acbb46d3d7a7ed3d08173f0018c816d5870ff20f72141ad99b260954034f"
+        "sha256": "14e0367a89af1d2446ff82b2f38a873e6872e334b6dd45b8f0a16c58939c4103"
     },
     "scripts/events/events/cow_tipping_event.json": {
         "id": 918825,
@@ -25182,15 +25182,15 @@
         "total": 25,
         "translated": 25,
         "disputed": 0,
-        "checked": 3,
-        "reviewed": 3,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:20:30.23Z",
         "updatedAt": "2023-06-26T05:47:33.879Z",
-        "modifiedAt": "2027-01-01T02:47:20.511Z",
+        "modifiedAt": "2027-01-01T07:15:54.802Z",
         "hash": "838065cb737df80c61a87a9f64d2ee38",
-        "sha256": "fc98a7a6fb21f53c5323848e0dfb2e1dbc879d5c55dd8ca8d00bd380d965a7e5"
+        "sha256": "aaa86683205cdedd71647c0b7796fd15cdda80d2b213aad6edd446f79a658b59"
     },
     "scripts/events/events/creepy_guy_event.json": {
         "id": 918826,
@@ -25277,15 +25277,15 @@
         "total": 29,
         "translated": 29,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:20:32.359Z",
         "updatedAt": "2023-06-26T05:47:34.48Z",
-        "modifiedAt": "2027-01-01T06:36:06.542Z",
+        "modifiedAt": "2027-01-01T07:15:58.715Z",
         "hash": "62e642e250c185e3cfa522f0aab90ebb",
-        "sha256": "7a1dc606aeaabe544cacc8dab005dad1c3077120607f1b79f9dfdd444228f4f5"
+        "sha256": "579d655312def62ab9c1f230418d459365ef60ab9d51840343dddf2c8cf86e83"
     },
     "scripts/events/events/crisis/civilwar_dead_knight_event.json": {
         "id": 918831,
@@ -25296,15 +25296,15 @@
         "total": 8,
         "translated": 8,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:20:32.707Z",
         "updatedAt": "2023-06-26T05:47:34.573Z",
-        "modifiedAt": "2027-01-01T01:47:34.225Z",
+        "modifiedAt": "2027-01-01T07:16:00.041Z",
         "hash": "5aab99d9e0d7a8f7badf22dddc1a4040",
-        "sha256": "cda86d99458f27cf2f31f778fa1d0bae812212520caafd2237317fbda94d1d59"
+        "sha256": "eac01f85f12b87ac9ef2e964882a12d4a25428d7c17d4df6de193fb3b1504b90"
     },
     "scripts/events/events/crisis/civilwar_deserter_event.json": {
         "id": 918832,
@@ -25315,15 +25315,15 @@
         "total": 14,
         "translated": 14,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:20:33.061Z",
         "updatedAt": "2023-06-26T05:47:34.661Z",
-        "modifiedAt": "2027-01-01T01:47:35.828Z",
+        "modifiedAt": "2027-01-01T07:16:04.425Z",
         "hash": "8068e13c96b50b66e856a25c16b20d4a",
-        "sha256": "378906cd9330a521f4f8bc88635ef8fd824b4b3b9aa3d16db941dae2b2290bf2"
+        "sha256": "8be7e69e37ce32621b4f9676081427964f7fb5319606e755c164a714b505c69e"
     },
     "scripts/events/events/crisis/civilwar_flavor_event.json": {
         "id": 918833,
@@ -25410,15 +25410,15 @@
         "total": 17,
         "translated": 17,
         "disputed": 0,
-        "checked": 3,
-        "reviewed": 3,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:20:35.185Z",
         "updatedAt": "2023-06-26T05:47:35.128Z",
-        "modifiedAt": "2026-12-31T23:00:10.984Z",
+        "modifiedAt": "2027-01-01T07:16:06.334Z",
         "hash": "b309caa93f95905ef2b446c96a62e29e",
-        "sha256": "7158f01f0020814ec2600c46a400a40813b043fc85c39c8619ca86ca6b14fae9"
+        "sha256": "e99f5fbb6c122041d21be92fa6e7d51659d2fe43d9865ac149a7b9d8bfe83073"
     },
     "scripts/events/events/crisis/civilwar_savagery_event.json": {
         "id": 918838,
@@ -25467,15 +25467,15 @@
         "total": 16,
         "translated": 16,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:20:36.246Z",
         "updatedAt": "2023-06-26T05:47:35.376Z",
-        "modifiedAt": "2026-12-31T23:00:20.793Z",
+        "modifiedAt": "2027-01-01T07:16:09.315Z",
         "hash": "c1632d078359d32002d5e52b7e517168",
-        "sha256": "792e4fac1c108377f552de8017c26106522f6ef72d662d01f43262187fe39e4b"
+        "sha256": "216a92052607533d6032735951e20a2f5a58f3b6770fe9ea950ca76dff898ad2"
     },
     "scripts/events/events/crisis/civilwar_treasurer_event.json": {
         "id": 918841,
@@ -25486,15 +25486,15 @@
         "total": 15,
         "translated": 15,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:20:36.603Z",
         "updatedAt": "2023-06-26T05:47:35.467Z",
-        "modifiedAt": "2026-12-31T23:00:25.975Z",
+        "modifiedAt": "2027-01-01T07:16:12.818Z",
         "hash": "1641dc995f0d3d03c388ad566c00a39f",
-        "sha256": "d7d580931a513becb6f6ed6b3794ae2853be190a4ebbef9f1ae3f1b0596b11a3"
+        "sha256": "0c881222ec544f8d68cf1c4f559bf1a7b8cf11c8c7aa2264692724c96ea38aee"
     },
     "scripts/events/events/crisis/civilwar_warnings_event.json": {
         "id": 918842,
@@ -25543,15 +25543,15 @@
         "total": 18,
         "translated": 18,
         "disputed": 0,
-        "checked": 3,
-        "reviewed": 3,
+        "checked": 8,
+        "reviewed": 8,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:20:37.72Z",
         "updatedAt": "2023-06-26T05:47:35.774Z",
-        "modifiedAt": "2027-01-01T01:47:51.616Z",
+        "modifiedAt": "2027-01-01T07:16:20.682Z",
         "hash": "cbe2db3ce6c53ae29a27ab50537cefc5",
-        "sha256": "79bba9d04ec8e61a7ca831cb207b91af67775fe576b4a790d6df961f0b80279f"
+        "sha256": "e4b9f83982b34081b941f264eff6ac0dfa1611c01463a350503e260b4161c096"
     },
     "scripts/events/events/crisis/greenskins_intro_event.json": {
         "id": 918845,
@@ -25581,15 +25581,15 @@
         "total": 37,
         "translated": 37,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:20:38.465Z",
         "updatedAt": "2023-07-05T12:35:58.005Z",
-        "modifiedAt": "2027-01-01T01:48:10.873Z",
+        "modifiedAt": "2027-01-01T07:16:22.586Z",
         "hash": "f64b675cf46d0ac063db8f5ab6afbc4a",
-        "sha256": "62d76226180dd679eb7e5bd7128ea44f15e64a50872b1f4a18796e50e29d8be0"
+        "sha256": "0d25dcdda28d81c9e85773f5f7441ac16574a4cd58a2a6b3980ade2d980288c9"
     },
     "scripts/events/events/crisis/greenskins_outro_event.json": {
         "id": 918847,
@@ -25600,15 +25600,15 @@
         "total": 8,
         "translated": 8,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:20:38.816Z",
         "updatedAt": "2023-06-26T05:47:36.066Z",
-        "modifiedAt": "2027-01-01T01:48:14.019Z",
+        "modifiedAt": "2027-01-01T07:16:26.155Z",
         "hash": "af48e076ef61e05717747c6b1312db2b",
-        "sha256": "df178ac1a339767c455a3b1ed47da2caff19f4d374106a5ca50d6f8ca7cafdd3"
+        "sha256": "d7e3404e1b4dcbc8dd2bf79b78617fb0503f1ed5462a90e97ba91f2e66ce9005"
     },
     "scripts/events/events/crisis/greenskins_pet_goblin_event.json": {
         "id": 918848,
@@ -25638,15 +25638,15 @@
         "total": 5,
         "translated": 5,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:20:39.566Z",
         "updatedAt": "2023-06-26T05:47:36.241Z",
-        "modifiedAt": "2027-01-01T01:48:24.583Z",
+        "modifiedAt": "2027-01-01T07:16:27.663Z",
         "hash": "5008001e993ea0de6f28766ed4f4904b",
-        "sha256": "8c76039cf7a6150d206fc22f93e0b06f020c92e7d38e522a4e006fc28b0a3a52"
+        "sha256": "786cefbe8cf102eea0a62c9ebf870e9b2c0c11639a4ee6da96f640b1b40dc01c"
     },
     "scripts/events/events/crisis/greenskins_slayer_leaves_event.json": {
         "id": 918850,
@@ -25942,15 +25942,15 @@
         "total": 18,
         "translated": 18,
         "disputed": 0,
-        "checked": 3,
-        "reviewed": 3,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:20:46.653Z",
         "updatedAt": "2023-06-26T05:47:38.015Z",
-        "modifiedAt": "2027-01-01T02:47:29.298Z",
+        "modifiedAt": "2027-01-01T07:16:29.926Z",
         "hash": "15eb303c273cef6b97bb58a1c61391dc",
-        "sha256": "0483c4ad2c779a65effad5d7b56f4d56e48f0933ad6f9fe6910afabfd881b151"
+        "sha256": "67fb65f1ec9e04f1617f9d3084a5e8a654227224ea44861b391f8ba319806f19"
     },
     "scripts/events/events/cultist_vs_old_gods_event.json": {
         "id": 918866,
@@ -25961,15 +25961,15 @@
         "total": 16,
         "translated": 16,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:20:47.003Z",
         "updatedAt": "2023-06-26T05:47:38.102Z",
-        "modifiedAt": "2027-01-01T02:47:33.025Z",
+        "modifiedAt": "2027-01-01T07:16:31.499Z",
         "hash": "90971a1269abba8a97901f16067be83c",
-        "sha256": "033322f8afa27e49836d003620ce60a77336fbb4fb94c48070dfa3f7de68926f"
+        "sha256": "608b27ddb987d6a1f81e3c4bcdd339d4e4d2dbac2deb9ae4cc6d993d5981bae5"
     },
     "scripts/events/events/cultist_vs_uneducated_event.json": {
         "id": 918867,
@@ -26189,15 +26189,15 @@
         "total": 22,
         "translated": 22,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:20:51.581Z",
         "updatedAt": "2023-06-26T05:47:39.006Z",
-        "modifiedAt": "2026-12-31T23:04:17.431Z",
+        "modifiedAt": "2027-01-01T07:16:34.733Z",
         "hash": "4eefba08b9ad459a40f64a983fae323a",
-        "sha256": "467198105de76a3bb8057b23ecc3eec09b6cfdc448b91120296ef35f15a9f82e"
+        "sha256": "b1191d94413def71470242d2dc6e376796ddec91d6908623bcc44fce7c82a11b"
     },
     "scripts/events/events/dlc2/alp_nightmare1_event.json": {
         "id": 918879,
@@ -26303,15 +26303,15 @@
         "total": 13,
         "translated": 13,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:20:53.702Z",
         "updatedAt": "2023-06-26T05:47:39.484Z",
-        "modifiedAt": "2027-01-01T01:57:13.639Z",
+        "modifiedAt": "2027-01-01T07:16:38.062Z",
         "hash": "f83ce69deafd5c53972ef1808429e006",
-        "sha256": "62a209c408e4da68bf0a60704b2ebb5c65849659a636ca5a6939791a36360890"
+        "sha256": "000a5e8c6cd90c88a45723385d3e9141cc690ebe29813969cd13f0793c8bda2d"
     },
     "scripts/events/events/dlc2/dog_in_swamp_event.json": {
         "id": 918885,
@@ -26550,15 +26550,15 @@
         "total": 34,
         "translated": 34,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:20:59.159Z",
         "updatedAt": "2023-07-05T12:35:59.867Z",
-        "modifiedAt": "2027-01-01T01:58:28.501Z",
+        "modifiedAt": "2027-01-01T07:16:40.808Z",
         "hash": "27e61600b5f01350c237df7fc3532b6c",
-        "sha256": "4deda68d65faece4588675f2bdd71c3b51e0802d4e614f977b729435d6ea8863"
+        "sha256": "3d8c65314767e3a30d137ba0bf2e5f089ff2f193fc325de96475863d7f98b582"
     },
     "scripts/events/events/dlc2/location/ancient_watchtower_event.json": {
         "id": 918898,
@@ -26626,15 +26626,15 @@
         "total": 19,
         "translated": 19,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:21:01.169Z",
         "updatedAt": "2023-06-26T05:47:41.149Z",
-        "modifiedAt": "2027-01-01T01:57:52.821Z",
+        "modifiedAt": "2027-01-01T07:16:42.938Z",
         "hash": "90175534772805d02e2b7a1aec9dce25",
-        "sha256": "35844c87adc8922fce942f5803b42a97c037cf9411ec53b66067b68c8f855fac"
+        "sha256": "d5406d2c87b19951c08c793ce154976319e45fd9f3cf62c470ce45e21f83c95b"
     },
     "scripts/events/events/dlc2/location/goblin_city_reminder_event.json": {
         "id": 918902,
@@ -26702,15 +26702,15 @@
         "total": 25,
         "translated": 25,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:21:02.575Z",
         "updatedAt": "2023-06-26T05:47:41.48Z",
-        "modifiedAt": "2027-01-01T01:58:01.353Z",
+        "modifiedAt": "2027-01-01T07:16:46.939Z",
         "hash": "f7b742f282f78490912a541a06b942d3",
-        "sha256": "9f99703a939488b2911ee578de3a47c54aef46598c10ed01b8c8a66534d0c7e6"
+        "sha256": "ff9195c12869c41ec6ce1b4d83b842cb2ed462957175e9a98ce2141bcd3fda74"
     },
     "scripts/events/events/dlc2/location/monolith_destroyed_event.json": {
         "id": 918906,
@@ -27006,15 +27006,15 @@
         "total": 18,
         "translated": 18,
         "disputed": 0,
-        "checked": 7,
-        "reviewed": 7,
+        "checked": 8,
+        "reviewed": 8,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:21:08.227Z",
         "updatedAt": "2023-06-26T05:47:43.535Z",
-        "modifiedAt": "2026-12-31T23:07:28.917Z",
+        "modifiedAt": "2027-01-01T07:16:49.076Z",
         "hash": "384c415d853b4989ab6e29fe01da7c55",
-        "sha256": "9d64be0f2c5b1e39d065b7fa7fe060feefc395fe39e6908df0c872f97b1da1d1"
+        "sha256": "c1edc7f3ae61e659c4ad246acfa441b383459bdd3f662d0c0e60b0311d333b7b"
     },
     "scripts/events/events/dlc2/paranoid_bothers_others_event.json": {
         "id": 918922,
@@ -27538,15 +27538,15 @@
         "total": 10,
         "translated": 10,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:21:18.248Z",
         "updatedAt": "2023-06-26T05:47:49.064Z",
-        "modifiedAt": "2026-12-31T23:12:03.279Z",
+        "modifiedAt": "2027-01-01T07:16:51.309Z",
         "hash": "b4ca5f422afef425774516bcf7f2d057",
-        "sha256": "bcf8a71ebc868296961b77d75cdf15281279dc32c28a017d1988656fcc1ccda6"
+        "sha256": "cbf091744843c54e1f3002ae5125f4b2ff548b65952df49fdc18619d7f7ea233"
     },
     "scripts/events/events/dlc4/kings_guard_2_event.json": {
         "id": 918950,
@@ -27557,15 +27557,15 @@
         "total": 12,
         "translated": 12,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:21:18.592Z",
         "updatedAt": "2023-06-26T05:47:49.499Z",
-        "modifiedAt": "2026-12-31T23:12:06.436Z",
+        "modifiedAt": "2027-01-01T07:16:52.875Z",
         "hash": "18054eeaaa779b2a7c09694e922ca5b9",
-        "sha256": "d669189e6cbec116a12f7c4e0ca18b885d2101c29d5bdc59130e8b651816d962"
+        "sha256": "f093a7439a065ff2ec45d3c58b929cc5dbd9c2fc1b9b14d84f30612f5e53e19d"
     },
     "scripts/events/events/dlc4/location/icy_cave_enter_event.json": {
         "id": 918951,
@@ -27690,15 +27690,15 @@
         "total": 11,
         "translated": 11,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:21:21.033Z",
         "updatedAt": "2023-06-26T05:47:50.063Z",
-        "modifiedAt": "2027-01-01T02:05:19.566Z",
+        "modifiedAt": "2027-01-01T07:16:54.604Z",
         "hash": "1ee03c90cd5070846df2e6fff6e55d3e",
-        "sha256": "a43079991f8ec1eaebe4b0c9f44f18f4d9d38653a6662983c4cc594c6cb87dcf"
+        "sha256": "17abb1f6c1eeee92ffe8f077abe431caa493254ae0e1a01df4f16053c10631e0"
     },
     "scripts/events/events/dlc4/rangers_origin_hunt_food_event.json": {
         "id": 918958,
@@ -28412,15 +28412,15 @@
         "total": 14,
         "translated": 14,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:21:35.471Z",
         "updatedAt": "2023-06-26T05:47:54.826Z",
-        "modifiedAt": "2027-01-01T02:20:15.356Z",
+        "modifiedAt": "2027-01-01T07:16:56.666Z",
         "hash": "6e07f51860701373229996bbf2a5377c",
-        "sha256": "b33f2d253c5b329b9f88ab0b206f8f78866d3b37e7647b2c70cad4c5c308f372"
+        "sha256": "308afcfb234ab4155094de62863f7c12b95bdc51a780fdc5aac7d54e45316116"
     },
     "scripts/events/events/dlc6/location/vulcano_enter_event.json": {
         "id": 918996,
@@ -28450,15 +28450,15 @@
         "total": 12,
         "translated": 12,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:21:36.165Z",
         "updatedAt": "2023-07-05T12:36:02.457Z",
-        "modifiedAt": "2027-01-01T02:20:38.402Z",
+        "modifiedAt": "2027-01-01T07:16:58.762Z",
         "hash": "42650f1d144f2378e5637190517bcacc",
-        "sha256": "6b3a85649df7e01223c2b11eb07dccf6187ce74f3b09390fc50c6c945a7caf49"
+        "sha256": "e539c07a1f220b94301e177b97076258cddd76f33d92c253936c23546e8f2e73"
     },
     "scripts/events/events/dlc6/merchant_of_jugs_event.json": {
         "id": 918998,
@@ -28488,15 +28488,15 @@
         "total": 25,
         "translated": 25,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:21:36.889Z",
         "updatedAt": "2023-06-26T05:47:55.282Z",
-        "modifiedAt": "2027-01-01T02:18:29.959Z",
+        "modifiedAt": "2027-01-01T07:17:00.223Z",
         "hash": "417ff7746dd6854259d93af17f2601e1",
-        "sha256": "22c20ac934485468d7d4a2be7a5c19e154d1f0e533c9cdc613185a90450d863a"
+        "sha256": "ad7e87d0bfa567b06d769d39b7079199ebfd259c5c54041f01e3a0062c1e286f"
     },
     "scripts/events/events/dlc6/read_black_book_event.json": {
         "id": 919000,
@@ -28526,15 +28526,15 @@
         "total": 23,
         "translated": 23,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:21:37.652Z",
         "updatedAt": "2023-07-05T12:36:02.625Z",
-        "modifiedAt": "2027-01-01T02:20:19.501Z",
+        "modifiedAt": "2027-01-01T07:17:05.711Z",
         "hash": "92d85f30d5743baa1b08034401c7aea4",
-        "sha256": "1dfec5369cef4f961ce5a657f379b0bfdeeccf11c1609d67116e6357733ac5c2"
+        "sha256": "12d56f534278db923440559e5975ae3684736e061f69ed17edcf4d6951fd61b4"
     },
     "scripts/events/events/dlc6/runaway_harem_event.json": {
         "id": 919002,
@@ -28583,15 +28583,15 @@
         "total": 15,
         "translated": 15,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:21:38.723Z",
         "updatedAt": "2023-06-26T05:47:56.201Z",
-        "modifiedAt": "2026-12-31T23:30:38.963Z",
+        "modifiedAt": "2027-01-01T07:17:09.772Z",
         "hash": "76c39bb0fb2ce69fa8272b464adcb6c4",
-        "sha256": "7b20ffe53091cfe7a12fa80f7dcdd1d27ee2b9b31260ec68e0bdaeec6a0bfd62"
+        "sha256": "e32ad8da87eca1207bc60d6900aaae722ffddf99e604993cfc64e4627529942a"
     },
     "scripts/events/events/dlc6/sword_eater_event.json": {
         "id": 919005,
@@ -28621,15 +28621,15 @@
         "total": 17,
         "translated": 17,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:21:39.414Z",
         "updatedAt": "2023-07-05T12:36:02.838Z",
-        "modifiedAt": "2027-01-01T02:20:39.953Z",
+        "modifiedAt": "2027-01-01T07:23:21.059Z",
         "hash": "b7faad4be3d3c2f029b961a3505beaa3",
-        "sha256": "08366f482519aa555f6a3b3f26b8e50d2f93708e36b0bcb9635640ebd27dd2b1"
+        "sha256": "cec13e4100b7e516b104823c1277d92a85fec044067054bf0078e446871125c6"
     },
     "scripts/events/events/dlc6/traveler_south_event.json": {
         "id": 919007,
@@ -28640,15 +28640,15 @@
         "total": 6,
         "translated": 6,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:21:39.759Z",
         "updatedAt": "2023-06-26T05:47:56.821Z",
-        "modifiedAt": "2027-01-01T02:20:32.231Z",
+        "modifiedAt": "2027-01-01T07:17:13.444Z",
         "hash": "00c80dad66ae864676e2ef16d3af93de",
-        "sha256": "6a323125e78cbe53e7ea6d5104a2d57dc3e6dfe626abce3b7d7e601e885247f5"
+        "sha256": "8df5aee475facc8aeee4d32ed2182c43eaf1279721ec1acb32ac68eda50cbad1"
     },
     "scripts/events/events/dlc8/anatomist_bummed_at_mutations_event.json": {
         "id": 919008,
@@ -28697,15 +28697,15 @@
         "total": 3,
         "translated": 3,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:21:40.808Z",
         "updatedAt": "2023-06-26T05:47:57.078Z",
-        "modifiedAt": "2027-01-01T02:27:21.762Z",
+        "modifiedAt": "2027-01-01T07:17:15.155Z",
         "hash": "8267c46cc82a5b83375ea94dd5c7a3c7",
-        "sha256": "32d3c117f1ad776b9f7d32b1cd528e754b5cd8f479768dd07d54ad2a7d7dca26"
+        "sha256": "67863f108b8bbe8c9e2aa1c1d5283c3c07fa1a7a07660c10b8a3909d57013957"
     },
     "scripts/events/events/dlc8/anatomist_dead_knight_event.json": {
         "id": 919011,
@@ -28716,15 +28716,15 @@
         "total": 20,
         "translated": 20,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:21:41.16Z",
         "updatedAt": "2023-07-05T12:36:03.031Z",
-        "modifiedAt": "2027-01-01T02:27:23.53Z",
+        "modifiedAt": "2027-01-01T07:17:17.18Z",
         "hash": "4646e66d6860a40286ff4310b9dd07f2",
-        "sha256": "68752f4f47fbf566f50af609ad89daf34e88b841f81ed2203726a5611a8a3903"
+        "sha256": "fa31e36345e68957019dd0f600bfc28df81d2b1581ccf267cbf4d0ced5a0b93c"
     },
     "scripts/events/events/dlc8/anatomist_demonology_book_event.json": {
         "id": 919012,
@@ -28735,15 +28735,15 @@
         "total": 5,
         "translated": 5,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:21:41.505Z",
         "updatedAt": "2023-06-26T05:47:57.245Z",
-        "modifiedAt": "2026-12-31T23:22:01.266Z",
+        "modifiedAt": "2027-01-01T07:17:19.371Z",
         "hash": "21cb2b7abff44d478efc7e126dbf26e5",
-        "sha256": "3593205a39f3325c98303c094757f6f9b673a92b5da92503a7651196584399b0"
+        "sha256": "12f4d76d1c52b2a3af7a94ac5ee493618b264fbf4e99ae581dac81a0b58b61a0"
     },
     "scripts/events/events/dlc8/anatomist_dissects_beetles_event.json": {
         "id": 919013,
@@ -28754,15 +28754,15 @@
         "total": 4,
         "translated": 4,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:21:41.84Z",
         "updatedAt": "2023-06-26T05:47:57.304Z",
-        "modifiedAt": "2026-12-31T23:22:02.931Z",
+        "modifiedAt": "2027-01-01T07:17:21.431Z",
         "hash": "b170028cb098e3d33462599251229f98",
-        "sha256": "8227b580ecd80ac6d40f956787afbdebae9f1e7bc3435fb4fbd5d01bfbf3419d"
+        "sha256": "860c6059fec9bfd5ea321628cb539460e8ecaa28fb290c01e92154bebb0e58e5"
     },
     "scripts/events/events/dlc8/anatomist_exhumes_hero_event.json": {
         "id": 919014,
@@ -28773,15 +28773,15 @@
         "total": 22,
         "translated": 22,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:21:42.218Z",
         "updatedAt": "2023-06-26T05:47:57.392Z",
-        "modifiedAt": "2027-01-01T02:27:25.267Z",
+        "modifiedAt": "2027-01-01T07:17:24.498Z",
         "hash": "f5c5fd7efea953ca1502f29190c03d69",
-        "sha256": "c70344a9e316b5b63c99764b2b589eef9b4f6878aa63f2ab9ec17717f1294f4f"
+        "sha256": "df332eb1f1b33a4aa5baef1274f423372fb77a68ce8c9878c06226dd9e92b182"
     },
     "scripts/events/events/dlc8/anatomist_helps_blighted_guy_1_event.json": {
         "id": 919015,
@@ -28792,15 +28792,15 @@
         "total": 21,
         "translated": 21,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:21:42.568Z",
         "updatedAt": "2023-07-05T12:36:03.25Z",
-        "modifiedAt": "2027-01-01T02:27:27.133Z",
+        "modifiedAt": "2027-01-01T07:17:26.148Z",
         "hash": "77999be8837f66534197e6a8b2f626dc",
-        "sha256": "5c78093529c43946d36ed5f3219034a4bf0fc7297d7eab84dd5ad169de61835a"
+        "sha256": "11154d8e72f89a2f4091d14c28540fba58ea19eac896491e9e690eeae4c1e58e"
     },
     "scripts/events/events/dlc8/anatomist_helps_blighted_guy_2_event.json": {
         "id": 919016,
@@ -28944,15 +28944,15 @@
         "total": 21,
         "translated": 21,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:21:45.634Z",
         "updatedAt": "2023-07-05T12:36:03.456Z",
-        "modifiedAt": "2027-01-01T02:28:36.872Z",
+        "modifiedAt": "2027-01-01T07:17:27.804Z",
         "hash": "24fc1f75948c43d19d058feee2474851",
-        "sha256": "125a6f8371852def2f55ba3427629f816a7accaac3e4b4f1d43133be645ad480"
+        "sha256": "6401384eaa43bcedc27c87445ac9fc82bafd78f8b85834c4a7127b48c0b2514a"
     },
     "scripts/events/events/dlc8/anatomist_vs_clubfooted_event.json": {
         "id": 919024,
@@ -28963,15 +28963,15 @@
         "total": 15,
         "translated": 15,
         "disputed": 0,
-        "checked": 3,
-        "reviewed": 3,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:21:46.007Z",
         "updatedAt": "2023-07-05T12:36:03.663Z",
-        "modifiedAt": "2027-01-01T02:27:34.106Z",
+        "modifiedAt": "2027-01-01T07:17:29.81Z",
         "hash": "a8bac249ce64887ef16a58b31490a5ca",
-        "sha256": "4e2b49f04a25de60810e36dcfe59d0ac01a09d80595c0ee8798f203519d4a5a3"
+        "sha256": "d48609598d4d50eada19a4abe6197d5585d57fbf2e522bf35c665572d813cd13"
     },
     "scripts/events/events/dlc8/anatomist_vs_dog_event.json": {
         "id": 919025,
@@ -29020,15 +29020,15 @@
         "total": 14,
         "translated": 14,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:21:47.085Z",
         "updatedAt": "2023-06-26T05:47:58.609Z",
-        "modifiedAt": "2027-01-01T02:27:45.544Z",
+        "modifiedAt": "2027-01-01T07:17:32.952Z",
         "hash": "7072f7636d3edc584682930fd7c06ab4",
-        "sha256": "33f3a2089586b1f3b59c17d4e3cc8c910e23e292034c01062b70b312d670b9f9"
+        "sha256": "9125c1531e6c144c6adbec99d0f7264b7aea542b6ce81072088c988cfcc3825b"
     },
     "scripts/events/events/dlc8/anatomist_vs_splinter_event.json": {
         "id": 919028,
@@ -29058,15 +29058,15 @@
         "total": 29,
         "translated": 29,
         "disputed": 0,
-        "checked": 3,
-        "reviewed": 3,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 2,
         "createdAt": "2023-05-13T14:21:47.911Z",
         "updatedAt": "2023-07-05T12:36:04.591Z",
-        "modifiedAt": "2027-01-01T06:26:32.906Z",
+        "modifiedAt": "2027-01-01T07:17:35.098Z",
         "hash": "fe05ca01cb9b9f61a21c53611b00d3c1",
-        "sha256": "2b78ad8ed4d45a48138ff7cbd391ca84446c2522fe02cfe0bf8a04e0a5041168"
+        "sha256": "bca56a676a0bab8c763c84eb587e8b58ec64d8d425438559c02ef440328581e2"
     },
     "scripts/events/events/dlc8/anatomist_white_nachzehrer_event.json": {
         "id": 919030,
@@ -29153,15 +29153,15 @@
         "total": 21,
         "translated": 21,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:21:49.756Z",
         "updatedAt": "2023-06-26T05:48:00.402Z",
-        "modifiedAt": "2027-01-01T02:27:52.697Z",
+        "modifiedAt": "2027-01-01T07:17:37.037Z",
         "hash": "295a6ae8e9b23b753fdf296631a179a3",
-        "sha256": "154a62846ccc5341905878f71d4fdf84af628709f3f299dd9ec691b1564a68fa"
+        "sha256": "169d8b22f9231a781701d9c51fb60fc20a40e87d66f39751928ca0c79c4be814"
     },
     "scripts/events/events/dlc8/brawler_throw_fight_event.json": {
         "id": 919035,
@@ -29191,15 +29191,15 @@
         "total": 22,
         "translated": 22,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:21:50.474Z",
         "updatedAt": "2023-06-26T05:48:00.632Z",
-        "modifiedAt": "2027-01-01T06:36:08.271Z",
+        "modifiedAt": "2027-01-01T07:17:38.76Z",
         "hash": "0f29addaf218a4ca3757029f966e8f9b",
-        "sha256": "2933559b55166b301378ee46361a1268b44bee2ff6cec9fca0f1430756aede32"
+        "sha256": "98379afe743996b88c410a053edec4b702f95094c31a7dee1bae51f90ce8f609"
     },
     "scripts/events/events/dlc8/disowned_noble_vs_deserter_event.json": {
         "id": 919037,
@@ -29267,15 +29267,15 @@
         "total": 17,
         "translated": 17,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:21:51.884Z",
         "updatedAt": "2023-06-26T05:48:00.973Z",
-        "modifiedAt": "2026-12-31T23:24:54.239Z",
+        "modifiedAt": "2027-01-01T07:17:40.46Z",
         "hash": "52f897f192e9e7face489254d6e7cede",
-        "sha256": "64d8756cc03e18221ee2b5bab0ae28463222f85cda73a7776630ea8dda88ac30"
+        "sha256": "e9eb9a7d522bc70fde9c630fff22796c38ed6fca5bd5aaf661565475124a5a25"
     },
     "scripts/events/events/dlc8/gladiator_origin_vs_anatomist_event.json": {
         "id": 919041,
@@ -29324,15 +29324,15 @@
         "total": 23,
         "translated": 23,
         "disputed": 0,
-        "checked": 3,
-        "reviewed": 3,
+        "checked": 5,
+        "reviewed": 5,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:21:52.975Z",
         "updatedAt": "2025-03-25T17:06:32.133Z",
-        "modifiedAt": "2027-01-01T02:28:48.65Z",
+        "modifiedAt": "2027-01-01T07:23:35.92Z",
         "hash": "a7bee45db8b5f20b35822e1ee9c9c1c0",
-        "sha256": "2b78e71eb049b209b8d5028c9c6649ae775b41ddf850e2bf611872ffd69cad59"
+        "sha256": "8edff047f8b05b9270508affb6b112e521d2d473086a4244ebe9bae941a536db"
     },
     "scripts/events/events/dlc8/killer_on_the_run_reminisces_event.json": {
         "id": 919044,
@@ -29381,15 +29381,15 @@
         "total": 26,
         "translated": 26,
         "disputed": 0,
-        "checked": 3,
-        "reviewed": 3,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:21:54.669Z",
         "updatedAt": "2023-06-30T08:56:17.666Z",
-        "modifiedAt": "2027-01-01T02:28:15.857Z",
+        "modifiedAt": "2027-01-01T07:17:43.866Z",
         "hash": "ceedc0aac92229eec6aff597f641771d",
-        "sha256": "86e7c4d15ab9ed07da3719dd54d5bef78221498f9fa5a8f50e242295aeaa7b4a"
+        "sha256": "9a3af1bb2ae770e884a1b6c4a712b9b84a82ed6205582f4ffda0f763c2799d2d"
     },
     "scripts/events/events/dlc8/mutated_gladiator_annoys_others_event.json": {
         "id": 919047,
@@ -29419,15 +29419,15 @@
         "total": 14,
         "translated": 14,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:21:55.353Z",
         "updatedAt": "2023-06-26T05:48:03.002Z",
-        "modifiedAt": "2027-01-01T02:28:19.38Z",
+        "modifiedAt": "2027-01-01T07:17:46.02Z",
         "hash": "2730a61fc98c1c02117ffedd2c4c33a1",
-        "sha256": "f3497c8eca1a849aeb860728169be44250d6629a7b8600211584288224441f80"
+        "sha256": "18ae41f74ab4eb11d36c488be43a61d06a91eee522b50ad5a14dc8038fddf344"
     },
     "scripts/events/events/dlc8/oathtaker_happy_with_company_event.json": {
         "id": 919049,
@@ -29457,15 +29457,15 @@
         "total": 8,
         "translated": 8,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:21:56.721Z",
         "updatedAt": "2023-07-05T12:36:05.236Z",
-        "modifiedAt": "2027-01-01T02:28:41.401Z",
+        "modifiedAt": "2027-01-01T07:17:47.954Z",
         "hash": "a2f0d7eaf91f0983742a65191e411359",
-        "sha256": "3e2902afd4748f4f97c5926865725277bea64e65bfde0311fd5fc276566950fc"
+        "sha256": "da88554c8d92b664bd60ef8b88ec87881c1f50504146e124472a93ea187b8e00"
     },
     "scripts/events/events/dlc8/oathtaker_mistaken_identity_event.json": {
         "id": 919051,
@@ -29590,15 +29590,15 @@
         "total": 34,
         "translated": 34,
         "disputed": 1,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:21:59.264Z",
         "updatedAt": "2023-06-26T05:48:03.771Z",
-        "modifiedAt": "2027-01-01T06:36:09.884Z",
+        "modifiedAt": "2027-01-01T07:17:53.55Z",
         "hash": "3bc240e778189dc1ba8ea10d13883ccd",
-        "sha256": "ace1957c77f25ae2967e752d53ad5dd331c74e86cd0fa21f1b8acad554bc2cd4"
+        "sha256": "9168c355d6886eca2b6a5d362c76fd566ab1ad134c1bf96cd44bdf73b0c9b276"
     },
     "scripts/events/events/dlc8/something_in_barn_event.json": {
         "id": 919058,
@@ -29647,15 +29647,15 @@
         "total": 14,
         "translated": 14,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 5,
+        "reviewed": 5,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:01.146Z",
         "updatedAt": "2023-06-26T05:48:04.105Z",
-        "modifiedAt": "2026-12-31T23:27:08.433Z",
+        "modifiedAt": "2027-01-01T07:17:58.076Z",
         "hash": "378dfbd6401d3b8be9bd8e4c15876e20",
-        "sha256": "0e0560ab28f62c2cb4dd9c6b712268bb413173bd1fd5270b50b69c11e69e38a1"
+        "sha256": "57a0f361ddeda30e3d2b8c529119ae2ae81c9d49bf33e5fd829db82bb4e55607"
     },
     "scripts/events/events/dlc8/volunteers_event.json": {
         "id": 919061,
@@ -29685,15 +29685,15 @@
         "total": 33,
         "translated": 33,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:01.903Z",
         "updatedAt": "2023-06-26T05:48:04.632Z",
-        "modifiedAt": "2026-12-31T23:39:01.47Z",
+        "modifiedAt": "2027-01-01T07:18:01.195Z",
         "hash": "65ef3e9f379e2a9563d6e1f8f9ee2f2a",
-        "sha256": "96ee74f00d80bbe17965e1476879447dd42572bc57600a9400ce47e776a456b1"
+        "sha256": "7aaefae5d3a7f2b4c06b9aaeda659a52a7073ae6e2861a4a0c5dbca89ba372c3"
     },
     "scripts/events/events/dogs_dig_up_loot_event.json": {
         "id": 919063,
@@ -29742,15 +29742,15 @@
         "total": 13,
         "translated": 13,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:02.953Z",
         "updatedAt": "2023-07-05T12:36:05.872Z",
-        "modifiedAt": "2026-12-31T23:39:18.288Z",
+        "modifiedAt": "2027-01-01T07:18:02.808Z",
         "hash": "60ed3abef5d0513ae829adc591c70c00",
-        "sha256": "e610d97c12402a7f618728185e17997567a0c5cbfb97e98a2a8bc678f6de6baf"
+        "sha256": "a78500169aa15eebdd466d5c92ec9b7b7ac5d4baefadcdba090ea63981fe10ee"
     },
     "scripts/events/events/enter_friendly_town_event.json": {
         "id": 919066,
@@ -29761,15 +29761,15 @@
         "total": 3,
         "translated": 3,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:03.293Z",
         "updatedAt": "2023-06-26T05:48:05.189Z",
-        "modifiedAt": "2026-12-31T23:39:21.779Z",
+        "modifiedAt": "2027-01-01T07:18:04.507Z",
         "hash": "e79418fe0fb7870944d76f5cb7b03bd8",
-        "sha256": "27a2eba23063889fff9ad2911339cfdb561becc652731e7f61ec2b273d7a83ac"
+        "sha256": "fba0b4c5f78296fab8381c8fff0d4a40d34dd80c0e3b04c383d1f23b09bad2a9"
     },
     "scripts/events/events/enter_unfriendly_town_event.json": {
         "id": 919067,
@@ -29780,15 +29780,15 @@
         "total": 3,
         "translated": 3,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:03.923Z",
         "updatedAt": "2023-06-26T05:48:05.255Z",
-        "modifiedAt": "2027-01-01T02:47:50.742Z",
+        "modifiedAt": "2027-01-01T07:18:06.555Z",
         "hash": "a6f152fd753a1dff9c672ea5a9f94d08",
-        "sha256": "c9f96fd2e4c97b944551d785246aec7c859b2387920201d78d0be71e5ddbc487"
+        "sha256": "1f8dd6ae3b217660d03d5c0b5367463b0b49ea9172cc6c28db85c24590f792ca"
     },
     "scripts/events/events/eunuch_ladies_event.json": {
         "id": 919068,
@@ -29799,15 +29799,15 @@
         "total": 5,
         "translated": 5,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:04.261Z",
         "updatedAt": "2023-06-26T05:48:05.333Z",
-        "modifiedAt": "2026-12-31T23:39:26.471Z",
+        "modifiedAt": "2027-01-01T07:18:08.128Z",
         "hash": "4fa58c5dfa092d0c556bc6370ef4acfa",
-        "sha256": "ffa35d3bcff696e34fe4aec12415cd8b6fa7b4589d3d9d01957205564cab7727"
+        "sha256": "6cbe2202caba4518e87a0f8131eb501c7d94e7f05189de271a160c09c7d92f29"
     },
     "scripts/events/events/fainthearted_is_shellshocked_event.json": {
         "id": 919069,
@@ -29837,15 +29837,15 @@
         "total": 6,
         "translated": 6,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:04.973Z",
         "updatedAt": "2023-06-26T05:48:05.482Z",
-        "modifiedAt": "2026-12-31T23:39:29.445Z",
+        "modifiedAt": "2027-01-01T07:18:10.066Z",
         "hash": "6aa92bd64bc2adc3f02d3abfebc47841",
-        "sha256": "6fa7825d9ed2905a849dbbfbcff5a405e025f6a189c48a48fec548a1398ede77"
+        "sha256": "a78de1753d05cf9759d972347ce3f2979b6032f37b281844bdddc43c9ea5d02b"
     },
     "scripts/events/events/farmer_vs_butcher_event.json": {
         "id": 919071,
@@ -29932,15 +29932,15 @@
         "total": 4,
         "translated": 4,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:07.434Z",
         "updatedAt": "2023-06-26T05:48:05.949Z",
-        "modifiedAt": "2026-12-31T23:39:45.897Z",
+        "modifiedAt": "2027-01-01T07:18:11.884Z",
         "hash": "f6944a15693795df04269aa912b2ad28",
-        "sha256": "3c62956c4b14df1625f3c3e9466f09864b0c38518a4d526a50302e9e850c0de9"
+        "sha256": "b6d0cee957a98d0c0b0c76c15720ba9d2c2efa5993ebfcadcb42c7c05882ed24"
     },
     "scripts/events/events/fisherman_vs_farmer_event.json": {
         "id": 919076,
@@ -29970,15 +29970,15 @@
         "total": 12,
         "translated": 12,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:08.124Z",
         "updatedAt": "2023-06-26T05:48:06.111Z",
-        "modifiedAt": "2027-01-01T02:47:58.733Z",
+        "modifiedAt": "2027-01-01T07:18:15.339Z",
         "hash": "38d445728ab4defa72785f642cc4edc8",
-        "sha256": "0e7e2899d8dbc28547147492abbced4e078868c74e5052ca40b4a25022724a6d"
+        "sha256": "d6684fbc95962d07ad3da0a47dedf728931ee66e9fa8e0592b9d6956a8c59dea"
     },
     "scripts/events/events/flagellants_wounds_heal_event.json": {
         "id": 919078,
@@ -29989,15 +29989,15 @@
         "total": 5,
         "translated": 5,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:08.458Z",
         "updatedAt": "2023-06-26T05:48:06.18Z",
-        "modifiedAt": "2026-12-31T23:39:54.297Z",
+        "modifiedAt": "2027-01-01T07:18:16.764Z",
         "hash": "fd525fab63427aaf600e3c6bbca35d50",
-        "sha256": "ae14366a6c37e654d3d75f8c3fe8e77ea0047cdd67beb8ee1a84c75e6a7c65fd"
+        "sha256": "bcb6bc08071cd88dcbadd23a5be230049f91e4afb8b4f4c4791d04a484faf0f1"
     },
     "scripts/events/events/flagellation_event.json": {
         "id": 919079,
@@ -30065,15 +30065,15 @@
         "total": 4,
         "translated": 4,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:09.995Z",
         "updatedAt": "2023-06-26T05:48:06.57Z",
-        "modifiedAt": "2023-06-26T05:48:07Z",
+        "modifiedAt": "2027-01-01T07:18:18.645Z",
         "hash": "dcf74c395c3c28b51faa77d9d1d18bea",
-        "sha256": "9e8fe6fb32e614546b175d8b60d0333334953c9ec1b5484a74adcf2b9081bd20"
+        "sha256": "5b5980cfadc2ebae94bdc83b59a7bf1f6d15fe7f0c8803d7c05f96692724fa5e"
     },
     "scripts/events/events/gambler_vs_other_event.json": {
         "id": 919083,
@@ -30084,15 +30084,15 @@
         "total": 5,
         "translated": 5,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:10.495Z",
         "updatedAt": "2023-06-26T05:48:06.642Z",
-        "modifiedAt": "2026-12-31T23:40:07.186Z",
+        "modifiedAt": "2027-01-01T07:18:21.077Z",
         "hash": "04a84b24f7fb5bd78673014dd9a3f0ef",
-        "sha256": "83362b203ad9beb05b4b43d13bc3927702199176126758940432550a5b05f293"
+        "sha256": "128ab96c2c701199e4d48a5eb90fc12e3cb40549a9545b5a17f44bb222196a22"
     },
     "scripts/events/events/giant_tree_in_forest_event.json": {
         "id": 919084,
@@ -30103,15 +30103,15 @@
         "total": 4,
         "translated": 4,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:11.052Z",
         "updatedAt": "2023-07-05T12:36:06.032Z",
-        "modifiedAt": "2026-12-31T23:40:08.668Z",
+        "modifiedAt": "2027-01-01T07:18:22.736Z",
         "hash": "067b981d8ea5fdcef738ea64884fd44b",
-        "sha256": "33b07d2c3d24a0c61fb40f24537ac138f8398954456c0da2319a890ef1282814"
+        "sha256": "f384bae514d9e0d168214f547ab7da0b4c8f64256eba2719ed74dbd3759324d3"
     },
     "scripts/events/events/glutton_gets_fat_event.json": {
         "id": 919085,
@@ -30122,15 +30122,15 @@
         "total": 4,
         "translated": 4,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:11.388Z",
         "updatedAt": "2023-06-26T05:48:06.789Z",
-        "modifiedAt": "2025-10-06T01:16:08Z",
+        "modifiedAt": "2027-01-01T07:18:24.222Z",
         "hash": "d3fda63609704bba889238790866ca16",
-        "sha256": "7ec7a54913b4fc5987822f37e31ca914d4a65bb477a0718e587aeae9a0379964"
+        "sha256": "4ac506bea8dfd3ba31a757957d92a5c689a2311c20284c6aaf6e36203436c071"
     },
     "scripts/events/events/goblin_land_event.json": {
         "id": 919086,
@@ -30141,15 +30141,15 @@
         "total": 3,
         "translated": 3,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:11.745Z",
         "updatedAt": "2023-06-26T05:48:06.948Z",
-        "modifiedAt": "2027-01-01T02:48:00.104Z",
+        "modifiedAt": "2027-01-01T07:18:26.142Z",
         "hash": "32adc162dea20996e8f32b3e6b160f62",
-        "sha256": "600ebbe8ea82e5d6a19298fc7c71da9533a68a14bc78a5439968704bc21dd76e"
+        "sha256": "3825d272ec00e80675eb971005b2405a5a000eab0a34f83e5adea19c78d7a9aa"
     },
     "scripts/events/events/good_food_variety_event.json": {
         "id": 919087,
@@ -30160,15 +30160,15 @@
         "total": 5,
         "translated": 5,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:12.087Z",
         "updatedAt": "2023-07-05T12:36:06.177Z",
-        "modifiedAt": "2026-12-31T23:40:12.35Z",
+        "modifiedAt": "2027-01-01T07:18:28.055Z",
         "hash": "928f3bfa8c7f64aed47725581ccffa86",
-        "sha256": "5bb20483875503b5f5535a1c0fc559f3236208fb6d181a878e7dab13f30409a1"
+        "sha256": "9c7c84c4fb83d80233aa33d00f5d1e1d1005ebc38209fdb6dd4ea4bee4863fe5"
     },
     "scripts/events/events/graverobber_finds_item_event.json": {
         "id": 919088,
@@ -30198,15 +30198,15 @@
         "total": 32,
         "translated": 32,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 6,
+        "reviewed": 6,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:12.777Z",
         "updatedAt": "2023-07-05T12:36:06.648Z",
-        "modifiedAt": "2027-01-01T02:50:06.868Z",
+        "modifiedAt": "2027-01-01T07:18:34.188Z",
         "hash": "cfa7bc1e33794a59cb4dc22e394083fd",
-        "sha256": "492a3ddeda52bdd4615a478ea9d79f281ce9bbf6ed5909b09abb6fe6d94d0913"
+        "sha256": "13aaec8c45d3f9c62f44078ed0ab2cd8b44f5d28d92c84d8f283739bc06d3119"
     },
     "scripts/events/events/graverobber_vs_gravedigger_event.json": {
         "id": 919090,
@@ -30217,15 +30217,15 @@
         "total": 5,
         "translated": 5,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:13.142Z",
         "updatedAt": "2023-06-26T05:48:07.434Z",
-        "modifiedAt": "2026-12-31T23:40:31.013Z",
+        "modifiedAt": "2027-01-01T07:18:36.004Z",
         "hash": "ce251e67440898c367f7be23e9a91389",
-        "sha256": "84619e860e2d2847a5112f33f1c66d3c7d75bab80d245bf33cd76fd48e2bf6e0"
+        "sha256": "a98ef72808a97b956fe8bf2404acb37f6ee69d4b78b04474fc06ab2e373e929d"
     },
     "scripts/events/events/greedy_demands_raise_event.json": {
         "id": 919091,
@@ -30236,15 +30236,15 @@
         "total": 14,
         "translated": 14,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:13.488Z",
         "updatedAt": "2023-06-26T05:48:07.533Z",
-        "modifiedAt": "2027-01-01T06:36:11.919Z",
+        "modifiedAt": "2027-01-01T07:18:37.729Z",
         "hash": "1d1e9d6e118c3c6a460d88936ed3b654",
-        "sha256": "d19f613c58cfc987532ed97c5b927df3bbdfbc12927d937c3c3806d748a21fd1"
+        "sha256": "89c9071176b37ad3d0a4730d67f114099458af877a0b36237fcdb9f483f688eb"
     },
     "scripts/events/events/hedge_knight_vs_raider_event.json": {
         "id": 919092,
@@ -30255,15 +30255,15 @@
         "total": 4,
         "translated": 4,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:13.826Z",
         "updatedAt": "2023-06-26T05:48:07.607Z",
-        "modifiedAt": "2027-01-01T02:48:06.758Z",
+        "modifiedAt": "2027-01-01T07:18:39.597Z",
         "hash": "3f0e0bf9ecffc9ef1acb2d67c155f3ab",
-        "sha256": "47a23824a412ed8aec00ca0d17a38926d2339c1d0e553def3b988b080a503348"
+        "sha256": "5b5d54220b244815c5632f70181c0313b5d75908733e94838f0a691b8965f591"
     },
     "scripts/events/events/hedgeknight_vs_hedgeknight_event.json": {
         "id": 919093,
@@ -30274,15 +30274,15 @@
         "total": 35,
         "translated": 35,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:14.227Z",
         "updatedAt": "2023-06-26T05:48:07.712Z",
-        "modifiedAt": "2027-01-01T02:48:14.049Z",
+        "modifiedAt": "2027-01-01T07:18:42.968Z",
         "hash": "1b9ab253f44945d464ac353a1997f548",
-        "sha256": "7c550ccb9fa7ac54de6415facae035f662c66c16bc3dddb1405d5a48466f9c03"
+        "sha256": "2dff86645c7a5722b7074345bcba7bb176cc52bdea56d26912c859656efd31d6"
     },
     "scripts/events/events/herbs_along_the_way_event.json": {
         "id": 919094,
@@ -30293,15 +30293,15 @@
         "total": 11,
         "translated": 11,
         "disputed": 0,
-        "checked": 3,
-        "reviewed": 3,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:14.59Z",
         "updatedAt": "2023-07-05T12:36:06.792Z",
-        "modifiedAt": "2027-01-01T02:50:10.36Z",
+        "modifiedAt": "2027-01-01T07:18:44.672Z",
         "hash": "b481bcca77d1e60bb92f372c6d6d5c75",
-        "sha256": "64576495dc39e5d3e4779d3412b77d423981ae7795c72817cae66cadca5825ac"
+        "sha256": "c1365089ab2c9f7a471e9301f3b93d52478571e558a55ceeb4ab7616da6e5d0b"
     },
     "scripts/events/events/hidden_cache_forest_event.json": {
         "id": 919095,
@@ -30331,15 +30331,15 @@
         "total": 15,
         "translated": 15,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 6,
+        "reviewed": 6,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:20.172Z",
         "updatedAt": "2023-07-05T12:36:06.984Z",
-        "modifiedAt": "2027-01-01T02:48:18.009Z",
+        "modifiedAt": "2027-01-01T07:18:51.011Z",
         "hash": "bfc0c7e7c2162c91c628011c9c21f1e7",
-        "sha256": "a991af43b33fd71e02b70d05741a21632cd49e1b329bb7a47969177e77234449"
+        "sha256": "262664974476b3d70cec1473312079ea4d2a7d1f25c6686cf836b4ad22532d8e"
     },
     "scripts/events/events/historian_records_adventures_event.json": {
         "id": 919097,
@@ -30388,15 +30388,15 @@
         "total": 25,
         "translated": 25,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:21.694Z",
         "updatedAt": "2023-06-26T05:48:08.181Z",
-        "modifiedAt": "2027-01-01T02:48:21.274Z",
+        "modifiedAt": "2027-01-01T07:18:53.058Z",
         "hash": "3fe4537f1d47f5709118d07a806be94f",
-        "sha256": "c03f69db548c9143829393410d03ac229906b1236bf9716f68210bbc256cce97"
+        "sha256": "b22f285b8c2fd692cba734b125f41237eb81e79fc1634cbcdffe386988e40062"
     },
     "scripts/events/events/hunt_food_event.json": {
         "id": 919100,
@@ -30407,15 +30407,15 @@
         "total": 5,
         "translated": 5,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:22.037Z",
         "updatedAt": "2023-06-26T05:48:08.265Z",
-        "modifiedAt": "2027-01-01T02:48:22.889Z",
+        "modifiedAt": "2027-01-01T07:18:55.155Z",
         "hash": "41e29de6eb839e877cd04787c3adcce6",
-        "sha256": "26c34c54ce638f4c45d2b676062f46846ae7aaa1e9a8c0a94cf41cdceccc6149"
+        "sha256": "1bae11693270d2e914636d96469f0cac2aca3909c2c10bd210e21ed10baf786c"
     },
     "scripts/events/events/imprisoned_wildman_event.json": {
         "id": 919101,
@@ -30426,15 +30426,15 @@
         "total": 45,
         "translated": 45,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:22.399Z",
         "updatedAt": "2023-07-05T12:36:07.295Z",
-        "modifiedAt": "2027-01-01T02:50:11.96Z",
+        "modifiedAt": "2027-01-01T07:18:56.728Z",
         "hash": "18309a3e507944ad91df65bebe947dbf",
-        "sha256": "9805bedbd5a42b0fdf9d6a55d6af99a46408ad3e02aed05cc3403d94c8fd9285"
+        "sha256": "9344ae144aa579387499b180fe309ed4187a697a955cda8207631c128eb63c5b"
     },
     "scripts/events/events/inadvertently_save_merchant_event.json": {
         "id": 919102,
@@ -30464,15 +30464,15 @@
         "total": 34,
         "translated": 34,
         "disputed": 0,
-        "checked": 4,
-        "reviewed": 4,
+        "checked": 7,
+        "reviewed": 7,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:23.111Z",
         "updatedAt": "2023-07-05T12:36:07.594Z",
-        "modifiedAt": "2027-01-01T02:50:15.722Z",
+        "modifiedAt": "2027-01-01T07:23:22.889Z",
         "hash": "d9e9f3963b2894afddf8a50677155052",
-        "sha256": "6cd02e774f94f98342e65383b18317055fd823de762c6ea6bcd8e946d8513aa6"
+        "sha256": "4269e139a5e67d3721de257c082fccafcb811c33262debebdde8b0052ef13584"
     },
     "scripts/events/events/juggler_entertains_townsfolk_event.json": {
         "id": 919104,
@@ -30502,15 +30502,15 @@
         "total": 26,
         "translated": 26,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:23.805Z",
         "updatedAt": "2023-06-26T05:48:08.704Z",
-        "modifiedAt": "2027-01-01T02:48:39.208Z",
+        "modifiedAt": "2027-01-01T07:19:03.764Z",
         "hash": "6d1038172206b18391edddffa6e5978c",
-        "sha256": "14b95236bc0ef349b54930277899f24a1fc1fc9aee1570e388324dfeca257eab"
+        "sha256": "aef9c208805ee0a31b70f00e731d882950dc8a664bab946468fa3fb8f371f6f1"
     },
     "scripts/events/events/kids_and_dead_merchant_event.json": {
         "id": 919106,
@@ -30521,15 +30521,15 @@
         "total": 14,
         "translated": 14,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:24.153Z",
         "updatedAt": "2023-06-26T05:48:08.789Z",
-        "modifiedAt": "2027-01-01T02:48:42.924Z",
+        "modifiedAt": "2027-01-01T07:19:06.975Z",
         "hash": "a98103e38062e0d1b166c85f8b1697ed",
-        "sha256": "b20481a04a48e9cdd6eed964895a4a12f5872c3b7d894414b60e9ef1cd43d6e4"
+        "sha256": "c121b02b278a34288dcb688a47ded266c0f61082d4b5b80670a41c1d39e1ab38"
     },
     "scripts/events/events/killer_vs_others_event.json": {
         "id": 919107,
@@ -30540,15 +30540,15 @@
         "total": 23,
         "translated": 23,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:24.504Z",
         "updatedAt": "2023-06-26T05:48:08.885Z",
-        "modifiedAt": "2027-01-01T02:48:44.663Z",
+        "modifiedAt": "2027-01-01T07:19:10.199Z",
         "hash": "3f58286e7a6f61c18f6c67482e0b4bdf",
-        "sha256": "300dba1268d103c4d6c4f840e00de6b8979426a19f601eb5cd7afaa12e6f29f4"
+        "sha256": "0a522b5e143c1cbc465e98af6a3ee267d540c0b12cd1ce8c359e8ad0548296cf"
     },
     "scripts/events/events/lawmen_after_criminal_event.json": {
         "id": 919108,
@@ -30559,15 +30559,15 @@
         "total": 25,
         "translated": 25,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 8,
+        "reviewed": 8,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:24.855Z",
         "updatedAt": "2023-07-05T12:36:07.895Z",
-        "modifiedAt": "2027-01-01T02:48:45.881Z",
+        "modifiedAt": "2027-01-01T07:19:21.006Z",
         "hash": "71815d1d56f32b8392d8485d34038a8e",
-        "sha256": "e3938c3597320cabf3fc20462bb47d1f8597d742ebdf7712d419e7b414a9e651"
+        "sha256": "1f04c0f4bffacfa28bbe063863f85a5bb13624c4394e7b843a4520901e50bd3e"
     },
     "scripts/events/events/lend_men_to_build_event.json": {
         "id": 919109,
@@ -30597,15 +30597,15 @@
         "total": 14,
         "translated": 14,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 7,
+        "reviewed": 7,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2025-03-25T16:08:10.111Z",
         "updatedAt": "2026-02-11T17:21:50.7Z",
-        "modifiedAt": "2027-01-01T02:29:40.784Z",
+        "modifiedAt": "2027-01-01T07:23:39.846Z",
         "hash": "d3917bf17e03fc02eabe848d26833098",
-        "sha256": "e949071f44bc6cc9b9ddb3c1c04693075d164030c935b0ab0b052b1d449289ec"
+        "sha256": "b92d883a2796da4cebc2ac2e9ac974bdf5ec62e55d3353d035bcf6c29a597e66"
     },
     "scripts/events/events/location/artifact_reliquary_enter_event.json": {
         "id": 1940654,
@@ -30616,15 +30616,15 @@
         "total": 15,
         "translated": 15,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2025-03-25T16:08:10.211Z",
         "updatedAt": "2026-06-25T17:01:03.392Z",
-        "modifiedAt": "2027-01-01T02:29:39.094Z",
+        "modifiedAt": "2027-01-01T07:23:41.636Z",
         "hash": "491002decbd3cf7eeaacfcf54714ea2f",
-        "sha256": "a88bb5744fccab6b462a16be6717de6fa37faa8d38ecb463633f461f43cfb4c6"
+        "sha256": "c1efc66837b7da3fbb692d53a65e4667d288fd71284125b15341f57e7cfe30fd"
     },
     "scripts/events/events/man_in_forest_event.json": {
         "id": 919110,
@@ -30635,15 +30635,15 @@
         "total": 10,
         "translated": 10,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:25.539Z",
         "updatedAt": "2023-06-26T05:48:09.162Z",
-        "modifiedAt": "2027-01-01T02:48:47.595Z",
+        "modifiedAt": "2027-01-01T07:19:22.663Z",
         "hash": "1d2dc52de9dff8763f0117477463a4dd",
-        "sha256": "f94e0d86678d8b84b267ac7e7517dbfff4044a0bb52f9f11477ef53f742b5fe5"
+        "sha256": "ae77f0148632de7f74dafe7ada72e8c0b5077a932a80e953a473befff82f6f0d"
     },
     "scripts/events/events/mason_vs_thief_event.json": {
         "id": 919111,
@@ -30654,15 +30654,15 @@
         "total": 4,
         "translated": 4,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:25.879Z",
         "updatedAt": "2023-06-26T05:48:09.232Z",
-        "modifiedAt": "2026-12-31T23:42:22.798Z",
+        "modifiedAt": "2027-01-01T07:19:24.516Z",
         "hash": "693b5de93ecb6cdd77502242c0e8ee0b",
-        "sha256": "e13c8746bcb638def726f1d3df5f680e70b1cdd65b7868c198aeecc9b5b13210"
+        "sha256": "618d39390fd0470db45359cd9ecb8d69c7e5817625191fefbd60d2c8382b61ce"
     },
     "scripts/events/events/master_no_use_apprentice_event.json": {
         "id": 919112,
@@ -30673,15 +30673,15 @@
         "total": 5,
         "translated": 5,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:26.22Z",
         "updatedAt": "2023-06-26T05:48:09.294Z",
-        "modifiedAt": "2026-12-31T23:42:25.821Z",
+        "modifiedAt": "2027-01-01T07:19:27.014Z",
         "hash": "41679dcb722345415aa2e566da7d54e1",
-        "sha256": "80b1da32404284106a903f0c8901ace97bd9ddff6c94fd75ed20246fe42abc25"
+        "sha256": "7903345438f52734844f0d4110e32d49c5329e715f79824e12a44e3bd51844e2"
     },
     "scripts/events/events/melon_thief_event.json": {
         "id": 919113,
@@ -30692,15 +30692,15 @@
         "total": 23,
         "translated": 23,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 5,
+        "reviewed": 5,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:26.565Z",
         "updatedAt": "2023-06-26T05:48:09.374Z",
-        "modifiedAt": "2027-01-01T02:48:50.954Z",
+        "modifiedAt": "2027-01-01T07:19:34.132Z",
         "hash": "a6572f0f042792ecb765a5d7479bed09",
-        "sha256": "8a6cb0c3da32372672372ccbce3744ba2f45ff441db708b11f7e464f5160545b"
+        "sha256": "183e5355bea9894266254e1749e61b8d509d374de3f2c7132b730cb3ea01a88f"
     },
     "scripts/events/events/messenger_vs_houndmaster_event.json": {
         "id": 919114,
@@ -30711,15 +30711,15 @@
         "total": 4,
         "translated": 4,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:26.908Z",
         "updatedAt": "2023-06-26T05:48:09.452Z",
-        "modifiedAt": "2026-12-31T23:42:45.506Z",
+        "modifiedAt": "2027-01-01T07:19:35.781Z",
         "hash": "cf09eef0ca28d2f894acb285371c45ac",
-        "sha256": "12ae9bebeede4a17ea57db0ae474a868d3b61d05ca4e5c4ca21d0c1fd4f07ecd"
+        "sha256": "b4237574add1a18b51cb007c0bf3242d7c8743481f7cf4a018225d8daa6460d7"
     },
     "scripts/events/events/miasma_flail_bros_hallucinate_event.json": {
         "id": 1940655,
@@ -30787,15 +30787,15 @@
         "total": 6,
         "translated": 6,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 1,
         "createdAt": "2025-03-25T16:08:10.595Z",
         "updatedAt": "2025-03-25T16:08:10.595Z",
-        "modifiedAt": "2027-01-01T02:50:24.96Z",
+        "modifiedAt": "2027-01-01T07:23:34.179Z",
         "hash": "ad9e65a8f26c2bdabeab0643408c17d2",
-        "sha256": "10de067575b2bb3320ece4c93718f72b668c20e0e253c89f2250a25f31aaf64e"
+        "sha256": "987523187048eb25f171bc3f1af4f4dc12675501d4fb7f623d99e7f4f66d1aec"
     },
     "scripts/events/events/miasma_flail_spooks_bro_3_event.json": {
         "id": 1940659,
@@ -30825,15 +30825,15 @@
         "total": 4,
         "translated": 4,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:27.246Z",
         "updatedAt": "2023-06-26T05:48:09.514Z",
-        "modifiedAt": "2026-12-31T23:42:47.532Z",
+        "modifiedAt": "2027-01-01T07:19:37.623Z",
         "hash": "2a1c7fe750bad8bad63e44a0014c4eca",
-        "sha256": "b1f5ef4f526883a41ece86f573babb0d69e2f73fc6e710011e2884386cdb7f5e"
+        "sha256": "a8c2e3451d493156cdd07f78351fdc6ad954161135d86d649426631e43202b39"
     },
     "scripts/events/events/minstrel_outsmarts_gambler_event.json": {
         "id": 919116,
@@ -30844,15 +30844,15 @@
         "total": 4,
         "translated": 4,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:27.582Z",
         "updatedAt": "2023-06-26T05:48:09.575Z",
-        "modifiedAt": "2026-12-31T23:42:50.814Z",
+        "modifiedAt": "2027-01-01T07:19:39.296Z",
         "hash": "50fa8b3a3896fc422af013975d67ade7",
-        "sha256": "aa2e33ff14cc905225d24383fbf9e9e89efa144ec9d2a2632d9dd222c0e1b0fc"
+        "sha256": "13bd03c8b13bee55b05c9169480d848f58593c617d9d10114a3d240e3295b262"
     },
     "scripts/events/events/minstrel_regals_refugee_event.json": {
         "id": 919117,
@@ -30863,15 +30863,15 @@
         "total": 4,
         "translated": 4,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:28.398Z",
         "updatedAt": "2023-06-26T05:48:09.639Z",
-        "modifiedAt": "2027-01-01T02:48:52.863Z",
+        "modifiedAt": "2027-01-01T07:19:41.418Z",
         "hash": "65ef0a637c7c9c0908144893d2493430",
-        "sha256": "7612342f3b6dadb0e8f3e7e7f5133a111048bbcae6846b91b8d47692e586ec27"
+        "sha256": "4e233cdb123d613b44ad3a088f24257d667ab2305f87d1f85bd66ed2b91c86fa"
     },
     "scripts/events/events/minstrel_teases_deserter_event.json": {
         "id": 919118,
@@ -30901,15 +30901,15 @@
         "total": 4,
         "translated": 4,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:29.135Z",
         "updatedAt": "2023-06-26T05:48:09.781Z",
-        "modifiedAt": "2026-12-31T23:42:57.233Z",
+        "modifiedAt": "2027-01-01T07:19:43.391Z",
         "hash": "b67dd923b6a12048a9ebe34c09e356a6",
-        "sha256": "259fd3cdb85bea0e940e1bdd38fbbd11e82b9ac560139c3b75b24e39d74f3400"
+        "sha256": "4219119514ba92e3b7837b4bc90e025706b34c507646a50d28f7bfa39c69d597"
     },
     "scripts/events/events/monk_vs_monk_event.json": {
         "id": 919120,
@@ -30920,15 +30920,15 @@
         "total": 14,
         "translated": 14,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:29.507Z",
         "updatedAt": "2023-06-26T05:48:09.867Z",
-        "modifiedAt": "2027-01-01T02:48:54.633Z",
+        "modifiedAt": "2027-01-01T07:19:45.368Z",
         "hash": "1879f35906f6632fb04d3aff09da964b",
-        "sha256": "00ce9bb4c2720b276452cf8305c93148309bf5d58de9c08fd458452a35f675c6"
+        "sha256": "a3ba3b720754487abc22d5e1feae4d2ab7a2ef72a383f42983d51dba6ba543c2"
     },
     "scripts/events/events/more_action_event.json": {
         "id": 919121,
@@ -30939,15 +30939,15 @@
         "total": 11,
         "translated": 11,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:29.857Z",
         "updatedAt": "2023-06-30T08:56:17.996Z",
-        "modifiedAt": "2027-01-01T02:48:57.246Z",
+        "modifiedAt": "2027-01-01T07:19:49.426Z",
         "hash": "c5da068e4b4f3338c09612bcf082ba00",
-        "sha256": "8ed72108404561e1c7aadc8e5bd4b08f5e6bc4003479e062b19767050b142932"
+        "sha256": "c70dca9f75907f1571acc7008c260348a6013af42cec398c14b4a99a37488f28"
     },
     "scripts/events/events/more_men_event.json": {
         "id": 919122,
@@ -30958,15 +30958,15 @@
         "total": 26,
         "translated": 26,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:30.239Z",
         "updatedAt": "2023-06-26T05:48:10.035Z",
-        "modifiedAt": "2027-01-01T02:49:00.092Z",
+        "modifiedAt": "2027-01-01T07:19:52.657Z",
         "hash": "630dec26449ce61454aa99108dacb480",
-        "sha256": "fbca7876bd5170d1f8f3de0c17fbfc5fd3984f14becd79fe8c176bbfde79a516"
+        "sha256": "17df68af1549167c4a0e394b5362d7f6dfdea93f22408f80ab7d8b5730e8659f"
     },
     "scripts/events/events/mountain_running_event.json": {
         "id": 919123,
@@ -30996,15 +30996,15 @@
         "total": 4,
         "translated": 4,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:30.95Z",
         "updatedAt": "2023-06-26T05:48:10.194Z",
-        "modifiedAt": "2026-12-31T23:43:27.287Z",
+        "modifiedAt": "2027-01-01T07:19:54.769Z",
         "hash": "39a092dee811304d81d9aee34498d3fa",
-        "sha256": "96c39cf637f93d8ed68425447bba5c3030c498eeff8e7566c74a566d2a0556cc"
+        "sha256": "0dcc92d3b42cef60a31e566c3b515c289fe51020ec5de6d88623c0c7a2817c5a"
     },
     "scripts/events/events/no_food_event.json": {
         "id": 919125,
@@ -31015,15 +31015,15 @@
         "total": 3,
         "translated": 3,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:31.285Z",
         "updatedAt": "2023-06-26T05:48:10.254Z",
-        "modifiedAt": "2027-01-01T02:49:01.966Z",
+        "modifiedAt": "2027-01-01T07:19:56.136Z",
         "hash": "c6b00aceca280ab737b02ece98393d90",
-        "sha256": "9e64acf56905f636609c2d76bd440727361c5c9e0c8c5c9e8740b875656b98ca"
+        "sha256": "bdeb8283dbd71b6bbced91a99a9df8c667912300deb8e2a09aef21e9fdee7342"
     },
     "scripts/events/events/no_food_variety_event.json": {
         "id": 919126,
@@ -31053,15 +31053,15 @@
         "total": 18,
         "translated": 18,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:31.997Z",
         "updatedAt": "2023-06-26T05:48:10.405Z",
-        "modifiedAt": "2027-01-01T02:49:05.637Z",
+        "modifiedAt": "2027-01-01T07:20:01.041Z",
         "hash": "725e4ca1175b1ca3faaca719b6924637",
-        "sha256": "7e2d7649e2c6db9cc6ef8fffb5a15d128829bae529cea6c41a2427af67482283"
+        "sha256": "77004150513575bedfb6e07b694076ae2f37e0eadad57a00fc3e6e70e6942204"
     },
     "scripts/events/events/noble_vs_lowborn_event.json": {
         "id": 919128,
@@ -31072,15 +31072,15 @@
         "total": 12,
         "translated": 12,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:32.344Z",
         "updatedAt": "2023-06-26T05:48:10.482Z",
-        "modifiedAt": "2027-01-01T02:49:07.64Z",
+        "modifiedAt": "2027-01-01T07:20:02.904Z",
         "hash": "1f77063d6278aaedd083f6c9f44e4d41",
-        "sha256": "adf3c69877e71de6ff457fab557c62e2df443c54805a48590575c6de2860f58e"
+        "sha256": "3247e5d66c3c5cf09d781b87c56fe29937c3cd7f6e0be2411627b346bd0b2727"
     },
     "scripts/events/events/oldguard_becomes_drunkard_event.json": {
         "id": 919129,
@@ -31091,15 +31091,15 @@
         "total": 5,
         "translated": 5,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:32.679Z",
         "updatedAt": "2023-06-26T05:48:10.554Z",
-        "modifiedAt": "2026-12-31T23:43:36.789Z",
+        "modifiedAt": "2027-01-01T07:20:05.008Z",
         "hash": "19ecf27f5ba499b64503500cda18af5b",
-        "sha256": "6ee84b6f272afeba7e07ec3bcbed2b578c4561002962d8c57d0b0e10747ffdea"
+        "sha256": "91b14cfa89d91e082e13436b76cbaa032367c8cdf0ddacde3d0d226b67805420"
     },
     "scripts/events/events/optimist_lost_battle_event.json": {
         "id": 919130,
@@ -31110,15 +31110,15 @@
         "total": 6,
         "translated": 6,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:33.013Z",
         "updatedAt": "2023-06-26T05:48:10.614Z",
-        "modifiedAt": "2026-12-31T23:43:40.085Z",
+        "modifiedAt": "2027-01-01T07:20:07.146Z",
         "hash": "e631e726f4062387babdf10ca66b8103",
-        "sha256": "53b1b3563e83b1460d62fcd9cb2a1e7e87fbb36884e058a7943c851df7b2ac76"
+        "sha256": "66bfb8af8bb139f27c3af4e5a9fe49783409e219dd2421dc95125e13f4b477ac"
     },
     "scripts/events/events/orc_land_event.json": {
         "id": 919131,
@@ -31129,15 +31129,15 @@
         "total": 3,
         "translated": 3,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:33.355Z",
         "updatedAt": "2023-06-26T05:48:10.681Z",
-        "modifiedAt": "2027-01-01T02:49:09.601Z",
+        "modifiedAt": "2027-01-01T07:20:08.848Z",
         "hash": "a88d33cead9f005a34783e3909997d99",
-        "sha256": "66b44f0cb3b47d163d62ee20441c9a320ab05b58a8d4d2abda9f41f7733b7173"
+        "sha256": "e8a7081b39f360415869a5fc92097008f316613e944d69fe82cfe77dad91c75b"
     },
     "scripts/events/events/peacenik_event.json": {
         "id": 919132,
@@ -31224,15 +31224,15 @@
         "total": 32,
         "translated": 32,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 5,
+        "reviewed": 5,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:35.461Z",
         "updatedAt": "2023-06-26T05:48:11.166Z",
-        "modifiedAt": "2027-01-01T02:49:12.669Z",
+        "modifiedAt": "2027-01-01T07:20:14.073Z",
         "hash": "9f4d2d8a0625982a8125b1b4dee5995f",
-        "sha256": "bd2d506e7b7a5a06667108b8c8de909e13821c366b1c5db8e694ca148b4dc299"
+        "sha256": "da1e61888c969e29cdd3668ee0ff58f714e12838519fc59735053710c8f1cec6"
     },
     "scripts/events/events/pimp_vs_harlot_event.json": {
         "id": 919137,
@@ -31243,15 +31243,15 @@
         "total": 29,
         "translated": 29,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:35.811Z",
         "updatedAt": "2023-06-26T05:48:11.755Z",
-        "modifiedAt": "2027-01-01T02:49:17.602Z",
+        "modifiedAt": "2027-01-01T07:20:18.691Z",
         "hash": "9f486b17e4267b41e2c9c425450943d7",
-        "sha256": "5fcd878024f0cd99b47a23f360b65799fc6fc7f7255a5615c625ec9162b0dda1"
+        "sha256": "8b44db842f5b208de524cd6b3c87e9baa14892cece7c853227418786e9122771"
     },
     "scripts/events/events/player_is_rich_event.json": {
         "id": 919138,
@@ -31319,15 +31319,15 @@
         "total": 4,
         "translated": 4,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:37.18Z",
         "updatedAt": "2023-07-05T12:36:08.22Z",
-        "modifiedAt": "2026-12-31T23:44:17.652Z",
+        "modifiedAt": "2027-01-01T07:20:20.299Z",
         "hash": "a25f3ae34c50f557b00bbe818012f504",
-        "sha256": "01feb54b606942fbd24364977addcf5aa9f1d7d94301c3eae164590972489290"
+        "sha256": "daf6f83f677d680434e67e66fd8d2c8a3f2e2bff193ef8577ede1caf79e64464"
     },
     "scripts/events/events/raid_farmstead_event.json": {
         "id": 919142,
@@ -31338,15 +31338,15 @@
         "total": 18,
         "translated": 18,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:37.525Z",
         "updatedAt": "2023-06-26T05:48:12.155Z",
-        "modifiedAt": "2026-12-31T23:44:25.199Z",
+        "modifiedAt": "2027-01-01T07:20:25.179Z",
         "hash": "51ceaa9f1b6e05c3d27d25b410fbdbfd",
-        "sha256": "00bed3a7e21290738e121e605352595906233feee3694a7f5ed226c2b731ae11"
+        "sha256": "9bebf789557ba29bc22c1d9c609da665c37939700d77ed228e3f0b1796703480"
     },
     "scripts/events/events/ratcatcher_catches_food_event.json": {
         "id": 919143,
@@ -31395,15 +31395,15 @@
         "total": 6,
         "translated": 6,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:38.766Z",
         "updatedAt": "2023-06-26T05:48:12.365Z",
-        "modifiedAt": "2024-05-11T01:52:41Z",
+        "modifiedAt": "2027-01-01T07:20:27.183Z",
         "hash": "0fed8c52709454e62679a99fd6ca7614",
-        "sha256": "be38554338cf42d8a9bb7b8f13984dc991b34cc8c95864aa5e77872ca23c0a4d"
+        "sha256": "2a8c8906c598d2a399b46a0cdd9a66a6f42e0ac998126e69091e90b6c401311d"
     },
     "scripts/events/events/refugee_vs_raider_event.json": {
         "id": 919146,
@@ -31490,15 +31490,15 @@
         "total": 19,
         "translated": 19,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:40.485Z",
         "updatedAt": "2023-06-26T05:48:12.983Z",
-        "modifiedAt": "2026-12-31T23:44:45.147Z",
+        "modifiedAt": "2027-01-01T07:20:34.252Z",
         "hash": "f71017228a83d5c853d0410654fbb753",
-        "sha256": "0e122d0912732d19f5c3d91899a22b6bb5d964b0bfcd3b4470b33401f66df7ba"
+        "sha256": "22595d26865e415049063f84ec9fb52b1fc44c85dfd0e1d6f282316fdbd0e783"
     },
     "scripts/events/events/runaway_laborers_event.json": {
         "id": 919151,
@@ -31509,15 +31509,15 @@
         "total": 15,
         "translated": 15,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:40.835Z",
         "updatedAt": "2023-07-05T12:36:08.42Z",
-        "modifiedAt": "2026-12-31T23:44:50.279Z",
+        "modifiedAt": "2027-01-01T07:23:24.117Z",
         "hash": "a522582d89bf95d1fd4389e1df7e70a1",
-        "sha256": "ce643361f4db848319b5c0aee850674d460d06793c98b341d92915948873aef3"
+        "sha256": "be72c5f6506d95dd6debbd9c7f5f67a7a136a94db35b236b19f9d484912539c3"
     },
     "scripts/events/events/running_around_event.json": {
         "id": 919152,
@@ -31585,15 +31585,15 @@
         "total": 3,
         "translated": 3,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:42.211Z",
         "updatedAt": "2023-06-26T05:48:13.395Z",
-        "modifiedAt": "2026-12-31T23:17:14.264Z",
+        "modifiedAt": "2027-01-01T07:20:38.441Z",
         "hash": "f27a7ce6dabf28389acd7fef7b8b4199",
-        "sha256": "8c757a0178c5a3943565b9dce5dfe2cae0a117849864b40f7ca9fadf83942513"
+        "sha256": "17695df74f44590bf08222a1c7c784fa797bbe369061d9bf49f7b76de1dad632"
     },
     "scripts/events/events/scenario/cultists_intro_event.json": {
         "id": 919156,
@@ -31642,15 +31642,15 @@
         "total": 3,
         "translated": 3,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:43.271Z",
         "updatedAt": "2023-06-26T05:48:13.6Z",
-        "modifiedAt": "2027-01-01T02:31:22.362Z",
+        "modifiedAt": "2027-01-01T07:20:40.379Z",
         "hash": "d1845b32ae01dfcc73353027ac4590fb",
-        "sha256": "4aa7a1d4d8c9344fd9428217146b7ebd3970735cea5add7a7601d01fe7d90a27"
+        "sha256": "e1c193c01b5029311f59a51cad9a1a6974a893fd36bb5375ec08ad4315786901"
     },
     "scripts/events/events/scenario/gladiators_intro_event.json": {
         "id": 919159,
@@ -31699,15 +31699,15 @@
         "total": 3,
         "translated": 3,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:44.3Z",
         "updatedAt": "2023-06-26T05:48:13.813Z",
-        "modifiedAt": "2026-12-31T23:17:19.653Z",
+        "modifiedAt": "2027-01-01T07:20:42.422Z",
         "hash": "2a83b0ffbd7a668ca044aed3faaf3e74",
-        "sha256": "6bc98ec6023caaafe6f42980341f42664ad85b7a7ba67919be16493d982f4bb5"
+        "sha256": "21036a3a635e4c4704aed3e3c00f3944deb642cc3f094ec6accbdeee99228488"
     },
     "scripts/events/events/scenario/militia_intro_event.json": {
         "id": 919162,
@@ -31737,15 +31737,15 @@
         "total": 3,
         "translated": 3,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:45.001Z",
         "updatedAt": "2023-06-26T05:48:13.95Z",
-        "modifiedAt": "2027-01-01T02:31:28.129Z",
+        "modifiedAt": "2027-01-01T07:20:43.822Z",
         "hash": "e622be01fe8d33c70c62c2376e5a3b1e",
-        "sha256": "98f408db748fc2304c9cc9dc759baf5e82814e19c6be8a341bdc38fac5336382"
+        "sha256": "f16083c95a2b919f9c96b7ff0beb900d0f2a758019f1fb710295aa123c3d7772"
     },
     "scripts/events/events/scenario/raiders_intro_event.json": {
         "id": 919164,
@@ -31794,15 +31794,15 @@
         "total": 3,
         "translated": 3,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:46.09Z",
         "updatedAt": "2023-06-26T05:48:14.171Z",
-        "modifiedAt": "2026-12-31T23:17:26.469Z",
+        "modifiedAt": "2027-01-01T07:20:45.585Z",
         "hash": "2d90c0ddbcfce5c022e9d871528eda39",
-        "sha256": "a3f4b877f91d3f51e6808a34a1d539b03fd6a859ec91f19e8a7933f33b5675a6"
+        "sha256": "93d852049b423df246fe7fd27e0862e1ffa6342e06897231047c070fb4ed9977"
     },
     "scripts/events/events/scenario/trader_intro_event.json": {
         "id": 919167,
@@ -31813,15 +31813,15 @@
         "total": 7,
         "translated": 7,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:46.445Z",
         "updatedAt": "2023-06-26T05:48:14.255Z",
-        "modifiedAt": "2027-01-01T02:31:31.012Z",
+        "modifiedAt": "2027-01-01T07:20:48.049Z",
         "hash": "53e3ddbb367712e2819584eaaa7cc9d6",
-        "sha256": "0623f21b33e18bbbb24876226beaf3fe2a984a820b157010f609f3a0b31f5583"
+        "sha256": "fdbc79122b922dd4bafccb5bc3abbb9ef72a1c92f45415f6ad23433f475aedfe"
     },
     "scripts/events/events/scientist_in_the_mountains_event.json": {
         "id": 919168,
@@ -31832,15 +31832,15 @@
         "total": 11,
         "translated": 11,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:47.601Z",
         "updatedAt": "2023-06-26T05:48:14.339Z",
-        "modifiedAt": "2026-12-31T23:44:58.776Z",
+        "modifiedAt": "2027-01-01T07:20:50.501Z",
         "hash": "aa03d4b21a886671ecef79dfaa0e0172",
-        "sha256": "2ddf44f1fb720cbedfc3b498d5e9c203238ae2f45abd8eccf0723bb70915f7f0"
+        "sha256": "9f7f5099b71d9f23a96b2d9fa8b6a0c850e899bcee69d0a09b3e135bf99d814f"
     },
     "scripts/events/events/sellsword_gets_better_deal_event.json": {
         "id": 919169,
@@ -31927,15 +31927,15 @@
         "total": 17,
         "translated": 17,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:49.939Z",
         "updatedAt": "2023-06-26T05:48:14.753Z",
-        "modifiedAt": "2026-12-31T23:45:34.002Z",
+        "modifiedAt": "2027-01-01T07:20:52.334Z",
         "hash": "b8de515fa95de5861423f7112c695c1c",
-        "sha256": "41e77a690f632ee5a6790fd46771f8e1075e230eccf331d0fd120af13d5b3eec"
+        "sha256": "b315b9c8a3d7ff9743d44cbccb0ceab312021594e5d7d9e6d4f6cccc07f418b9"
     },
     "scripts/events/events/shortsighted_shoots_bro_event.json": {
         "id": 919174,
@@ -31946,15 +31946,15 @@
         "total": 7,
         "translated": 7,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:50.276Z",
         "updatedAt": "2023-06-26T05:48:14.829Z",
-        "modifiedAt": "2027-01-01T02:42:49.719Z",
+        "modifiedAt": "2027-01-01T07:20:53.838Z",
         "hash": "2ae26a25d8a3738ce780845184156452",
-        "sha256": "74e66faaccbf50c7f024315d74147deacf06a9ca957b301ebe9baf528c2d15ee"
+        "sha256": "356f3c3d2a2bc4d5c310f24df1a542bd2384693be2b135f85ec6589dfcbaff4f"
     },
     "scripts/events/events/sickness_event.json": {
         "id": 919175,
@@ -31984,15 +31984,15 @@
         "total": 15,
         "translated": 15,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:50.952Z",
         "updatedAt": "2023-06-26T05:48:14.962Z",
-        "modifiedAt": "2026-12-31T23:45:48.74Z",
+        "modifiedAt": "2027-01-01T07:20:55.402Z",
         "hash": "29ceb593b4839e49d2c0f597bea18cac",
-        "sha256": "b0802f962fd1a80f828060d09e5eee054c2b226cf13f0a24f90b3628bf50ba98"
+        "sha256": "8723bc1a718fc4713c30ce938c80071d207a378afd1c0dac89f1753de0cf9f76"
     },
     "scripts/events/events/special/ambition_failed_event.json": {
         "id": 919177,
@@ -32079,15 +32079,15 @@
         "total": 5,
         "translated": 5,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:52.746Z",
         "updatedAt": "2023-06-26T05:48:15.325Z",
-        "modifiedAt": "2026-12-31T23:18:07.024Z",
+        "modifiedAt": "2027-01-01T07:20:57.213Z",
         "hash": "fb32ce1d23657b20e4f9409fe8f8b2ab",
-        "sha256": "bf5de84e532abddbf995ec39d48947ff59ba1194c7494364c767a9740fa85b22"
+        "sha256": "22d7701d9e5b756b489756feffb54b85c9caf52b1cae216db92126f28156851a"
     },
     "scripts/events/events/special/dismiss_legend_event.json": {
         "id": 919182,
@@ -32155,15 +32155,15 @@
         "total": 25,
         "translated": 25,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:54.218Z",
         "updatedAt": "2023-06-26T05:48:15.602Z",
-        "modifiedAt": "2027-01-01T02:31:35.992Z",
+        "modifiedAt": "2027-01-01T07:20:59.211Z",
         "hash": "cb5a44964aa03d165655c259433e15fd",
-        "sha256": "668ff957170bdc2c5d6e5f7ea885c8251ce0fc3bbb412b130f7ae4c7d86b9a61"
+        "sha256": "436b0fbc676dbff5b492a57b1ff685c36a6e98e569be95e5bb9a6e302240960e"
     },
     "scripts/events/events/special/oathtakers_noble_contracts_event.json": {
         "id": 919186,
@@ -32250,15 +32250,15 @@
         "total": 30,
         "translated": 30,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 5,
+        "reviewed": 5,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:55.937Z",
         "updatedAt": "2023-07-05T12:36:08.618Z",
-        "modifiedAt": "2027-01-01T02:49:35.914Z",
+        "modifiedAt": "2027-01-01T07:21:03.859Z",
         "hash": "fba92ebb4acc232015c3dc7d0d90cc3f",
-        "sha256": "043c865d942abb60bc98f2ccf9da2448e7e870721b3e5e04205241bb32a6dac4"
+        "sha256": "d1b4a6bbea785b39958b607f05dc1392fa487887093dfacd78c6f3e984f62f62"
     },
     "scripts/events/events/surefooted_saves_damsel_event.json": {
         "id": 919191,
@@ -32345,15 +32345,15 @@
         "total": 28,
         "translated": 28,
         "disputed": 0,
-        "checked": 5,
-        "reviewed": 5,
+        "checked": 6,
+        "reviewed": 6,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:57.646Z",
         "updatedAt": "2023-06-26T05:48:16.388Z",
-        "modifiedAt": "2026-12-31T23:46:23.105Z",
+        "modifiedAt": "2027-01-01T07:21:05.92Z",
         "hash": "1716628dca63b4292cfc436585d5266d",
-        "sha256": "98ec1179b341d536116f05467b77906f05cb3d1fc1b484a50824bae73fc4a1ef"
+        "sha256": "8f3b8b8bf307b5b326b82415f1ef4e74b4674a5e7ac8811af5ca07143f0156a6"
     },
     "scripts/events/events/training_accident_event.json": {
         "id": 919196,
@@ -32364,15 +32364,15 @@
         "total": 10,
         "translated": 10,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:57.993Z",
         "updatedAt": "2023-06-26T05:48:16.47Z",
-        "modifiedAt": "2026-12-31T23:46:31.109Z",
+        "modifiedAt": "2027-01-01T07:21:07.072Z",
         "hash": "e8eaaeb920d3821c029e5c6e538ec2b8",
-        "sha256": "e40037a888eadd6a0d20c533f299ddcc85bf4b2bfdcb768934fcf2034f4ff5ee"
+        "sha256": "572dbfebda0741dadcbacee8714073c97c9c6b8f4ab2a40bcfac3824b74c69f0"
     },
     "scripts/events/events/traveler_event.json": {
         "id": 919197,
@@ -32383,15 +32383,15 @@
         "total": 52,
         "translated": 52,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 7,
+        "reviewed": 7,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:58.367Z",
         "updatedAt": "2023-07-05T12:36:09.161Z",
-        "modifiedAt": "2027-01-01T02:49:53.982Z",
+        "modifiedAt": "2027-01-01T07:21:15.751Z",
         "hash": "77f7525594ea1c9780d04c0720b94003",
-        "sha256": "fc7b33022f933fc70f382f2dc680a5296a58960b34d2886eefeb1ddac62fb0b9"
+        "sha256": "291769bbc1dcfe752ae493c93bdcba116fbcd26c615c6a66f9fce2a3d0115104"
     },
     "scripts/events/events/traveling_troupe_event.json": {
         "id": 919198,
@@ -32402,15 +32402,15 @@
         "total": 21,
         "translated": 21,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:58.726Z",
         "updatedAt": "2023-07-05T12:36:09.325Z",
-        "modifiedAt": "2026-12-31T23:47:19.623Z",
+        "modifiedAt": "2027-01-01T07:21:17.926Z",
         "hash": "6a09b4feecb52fbd82a28d14b62bfa0e",
-        "sha256": "226379912faa24c75fb25923811d83c2d76dcdf84a4529aba928cfc25fdfdd07"
+        "sha256": "bed39eb4c1de8cea46e6c0a85e6414b6785ca3b3c15f3f2623f708b459c95ec9"
     },
     "scripts/events/events/travelling_monk_event.json": {
         "id": 919199,
@@ -32440,15 +32440,15 @@
         "total": 25,
         "translated": 25,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:22:59.426Z",
         "updatedAt": "2023-06-26T05:48:16.928Z",
-        "modifiedAt": "2026-12-31T23:47:32.003Z",
+        "modifiedAt": "2027-01-01T07:21:20.053Z",
         "hash": "5bab4210df4cb235c20f9290876c4bd0",
-        "sha256": "339458383028d6b1319955bac2788ee8f69c7680012739f92fd5e950da30531a"
+        "sha256": "0449088fe7fe87d0cb4b3927a43eb0c3d64b6ef2f0eb8cfb642ff827b9f74057"
     },
     "scripts/events/events/uber_courageous_event.json": {
         "id": 919201,
@@ -32497,15 +32497,15 @@
         "total": 20,
         "translated": 20,
         "disputed": 0,
-        "checked": 3,
-        "reviewed": 3,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:23:00.94Z",
         "updatedAt": "2023-06-26T05:48:17.176Z",
-        "modifiedAt": "2027-01-01T02:49:58.373Z",
+        "modifiedAt": "2027-01-01T07:21:21.641Z",
         "hash": "e602865ed9aeb75b04bc951022eaf6e2",
-        "sha256": "55ec810434202b31b2743d1c67e6fc025cf0141886ec3bcd9b2cfcd89c394864"
+        "sha256": "84864772a07a063fd309cb896fc0a0a819b1b9aae59533ce9eeb2bd8dd8e990e"
     },
     "scripts/events/events/warriors_death_event.json": {
         "id": 919204,
@@ -32516,15 +32516,15 @@
         "total": 15,
         "translated": 15,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:23:01.351Z",
         "updatedAt": "2023-06-26T05:48:17.259Z",
-        "modifiedAt": "2027-01-01T02:50:00.025Z",
+        "modifiedAt": "2027-01-01T07:21:23.372Z",
         "hash": "448ce3f3a6f4fb4171513643cd1ccd6a",
-        "sha256": "abc589cc58839d5130239dd9d753236e73c3109164afba70925d79ece86ef5af"
+        "sha256": "826ac219f099ec47939b6ba6f786465bc5655dc6dd5578d6d02b6d4b9829c379"
     },
     "scripts/events/events/wildman_causes_havoc_event.json": {
         "id": 919205,
@@ -32535,15 +32535,15 @@
         "total": 25,
         "translated": 25,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:23:01.76Z",
         "updatedAt": "2023-06-26T05:48:17.562Z",
-        "modifiedAt": "2027-01-01T02:44:25.14Z",
+        "modifiedAt": "2027-01-01T07:21:29.144Z",
         "hash": "34500ea855195d8d7a1a477a488ab3bc",
-        "sha256": "18ebc2a6fda91ffd0405ed4a34a244173b8cfa11c2a4899314e8304971844688"
+        "sha256": "866ef5a0a1f4f87e9c62de351a0710bf979c904663bf011457cefa7b59168525"
     },
     "scripts/events/events/wildman_finds_something_event.json": {
         "id": 919206,
@@ -34264,15 +34264,15 @@
         "total": 2,
         "translated": 2,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:23:37.325Z",
         "updatedAt": "2023-06-26T05:48:22.884Z",
-        "modifiedAt": "2027-01-01T03:05:24.369Z",
+        "modifiedAt": "2027-01-01T07:21:30.87Z",
         "hash": "b771659d92efc1734780c357241fc970",
-        "sha256": "fa7bca063daeae1d6598cb093d486c65b7be2cf5c3b16d9775baf2bcc76f043f"
+        "sha256": "52e9a6484900292a4671056783eaff063612714ed4a89871dda7783f9951539a"
     },
     "scripts/items/armor/adorned_mail_shirt.json": {
         "id": 919296,
@@ -34378,15 +34378,15 @@
         "total": 2,
         "translated": 2,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:23:39.325Z",
         "updatedAt": "2023-06-26T05:48:23.245Z",
-        "modifiedAt": "2024-04-19T06:38:48Z",
+        "modifiedAt": "2027-01-01T07:21:32.443Z",
         "hash": "055b6fd14b86616c0dff886fa8e49fef",
-        "sha256": "44dfd32f224e180d8bb0235d03af8ca81ec4d33a150ada295860e4e035564951"
+        "sha256": "7696139d228e267e6f37a3e4952d6e8aec6bf1d38e4df49450dc2fe376d56ade"
     },
     "scripts/items/armor/ancient/ancient_plate_harness.json": {
         "id": 919302,
@@ -36658,15 +36658,15 @@
         "total": 2,
         "translated": 2,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:24:26.366Z",
         "updatedAt": "2023-06-26T05:48:30.685Z",
-        "modifiedAt": "2027-01-01T03:06:11.703Z",
+        "modifiedAt": "2027-01-01T07:21:34.869Z",
         "hash": "74c35d92a803c44f5ad85939480d98d7",
-        "sha256": "165fe64baf303ab0a487a8ed02cfaf9bf7d3c90519aa7cb9b0b306d8c7d2e794"
+        "sha256": "0a121694da7ad92aafa38db08fda37f0bdaa10c7734f2788049c3ff0d8499c75"
     },
     "scripts/items/armor/undertaker_apron.json": {
         "id": 919412,
@@ -38710,15 +38710,15 @@
         "total": 2,
         "translated": 2,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:25:11.723Z",
         "updatedAt": "2023-06-26T05:48:41.017Z",
-        "modifiedAt": "2024-06-09T04:33:19Z",
+        "modifiedAt": "2027-01-01T07:21:36.637Z",
         "hash": "ed2e78f46a20a777fb0d22a772dce45f",
-        "sha256": "97b1342598e60b2ca9328fe9868d6265b0b276b3a3ab78e880c55c1ceb0962da"
+        "sha256": "fed4520564d104f518005804ee8d1e79ee5fc4ee5b7ff216a8228015e3e447fb"
     },
     "scripts/items/helmets/hunters_hat.json": {
         "id": 919506,
@@ -39546,15 +39546,15 @@
         "total": 2,
         "translated": 2,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:25:28.659Z",
         "updatedAt": "2023-06-26T05:48:44.422Z",
-        "modifiedAt": "2024-07-29T08:55:01Z",
+        "modifiedAt": "2027-01-01T07:21:38.65Z",
         "hash": "67d17d59ac8b1f7372181c576bc5904d",
-        "sha256": "2fb48c26167ef0d6e4ebd1f0be6c6b396e010b06bad76292d034b096c20052f6"
+        "sha256": "2be860307a81df7d0d09e74cdb00910e82a579e91565645f253f877dd58127ad"
     },
     "scripts/items/helmets/oriental/gladiator_helmet.json": {
         "id": 919546,
@@ -40743,15 +40743,15 @@
         "total": 6,
         "translated": 6,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:25:56.259Z",
         "updatedAt": "2023-06-26T05:48:48.028Z",
-        "modifiedAt": "2027-01-01T00:33:20.203Z",
+        "modifiedAt": "2027-01-01T07:21:40.937Z",
         "hash": "0ba0dd8a9d692cb53c532803dc210108",
-        "sha256": "d739163f2d90b886ca999cae54a124fc383c2977da87920564d1f0dcea92446d"
+        "sha256": "8134f2b0564b062c88b799368dac5651865d3f8a5897185ecf97876c39259335"
     },
     "scripts/items/misc/anatomist/goblin_overseer_potion_item.json": {
         "id": 919608,
@@ -40876,15 +40876,15 @@
         "total": 5,
         "translated": 5,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:25:58.283Z",
         "updatedAt": "2023-06-26T05:48:48.345Z",
-        "modifiedAt": "2027-01-01T00:33:28.026Z",
+        "modifiedAt": "2027-01-01T07:21:42.279Z",
         "hash": "e973d862807904493f40a3a838ee8885",
-        "sha256": "06ef1aae15ee36f7afebc12900c8703c860c3b6b9b30c79640ecd11ad541b4e7"
+        "sha256": "54b05b1f66619a7d2ed4d3e98e464bb44987bedd6074e05f960db757e0663d33"
     },
     "scripts/items/misc/anatomist/ifrit_potion_item.json": {
         "id": 919613,
@@ -41332,15 +41332,15 @@
         "total": 5,
         "translated": 5,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:26:11.715Z",
         "updatedAt": "2023-06-26T05:48:49.789Z",
-        "modifiedAt": "2027-01-01T00:34:06.479Z",
+        "modifiedAt": "2027-01-01T07:21:43.982Z",
         "hash": "81b71d3778d042fa437396eba43da2bc",
-        "sha256": "8580adbae993c3cac36a8a8eb013c4ca67e36fbf6c66fe9ce4e50663c9616656"
+        "sha256": "53a87769d5702192353c278ed991000b73fcf69cf183f433fb7d1d5fa6fc8e4c"
     },
     "scripts/items/misc/ancient_wood_item.json": {
         "id": 919636,
@@ -41503,15 +41503,15 @@
         "total": 2,
         "translated": 2,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:26:15.286Z",
         "updatedAt": "2023-06-26T05:48:50.376Z",
-        "modifiedAt": "2024-04-18T03:00:37Z",
+        "modifiedAt": "2027-01-01T07:21:45.326Z",
         "hash": "9794858056dfecda33b9a22ea31df41e",
-        "sha256": "c69c694777f64c231f96d6691c4eb5198b9d44668854805245e6f06eb5ac7c56"
+        "sha256": "5c7355d41abe04f85e1721a688462e85d115678461e53df4b20054ad2cb789a6"
     },
     "scripts/items/misc/hyena_fur_item.json": {
         "id": 919645,
@@ -42168,15 +42168,15 @@
         "total": 2,
         "translated": 2,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:26:29.694Z",
         "updatedAt": "2023-06-26T05:48:52.39Z",
-        "modifiedAt": "2024-04-18T09:07:11Z",
+        "modifiedAt": "2027-01-01T07:21:47.557Z",
         "hash": "3031181ceda9af173481ea8425039bcc",
-        "sha256": "d8ccd4fb09d13c265929697a19b18c5c1a9aa005fcc3f226a7647f4fa12fd265"
+        "sha256": "7680c67ed01a386de39a2464cf46d1d69bc987da52bcbd58ad1f91e4d691183d"
     },
     "scripts/items/shields/ancient/auxiliary_shield.json": {
         "id": 919680,
@@ -43137,15 +43137,15 @@
         "total": 3,
         "translated": 3,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:26:50.75Z",
         "updatedAt": "2023-06-26T05:48:55.296Z",
-        "modifiedAt": "2024-08-02T01:06:49Z",
+        "modifiedAt": "2027-01-01T07:21:49.118Z",
         "hash": "de2cc3334121bc8f14cdfdcc0e724852",
-        "sha256": "ee6a9c2e47c54c0a2c073878b4b05ec3baae554054e9e5c8b5cd3fba6c0512d3"
+        "sha256": "a9160a66f17b78356ab37bc60fd6cb488fbbef701efc8a6ef9321b1737cd5578"
     },
     "scripts/items/supplies/armor_parts_item.json": {
         "id": 919730,
@@ -43156,15 +43156,15 @@
         "total": 3,
         "translated": 3,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:26:51.425Z",
         "updatedAt": "2023-06-26T05:48:55.361Z",
-        "modifiedAt": "2024-08-02T01:07:46Z",
+        "modifiedAt": "2027-01-01T07:21:51.458Z",
         "hash": "d4f91c2fe958484f443fdbf0da02426e",
-        "sha256": "28ea073e031bd5dfbb2a52cef59520724c452b576d51644256003d3ab2e8746b"
+        "sha256": "76e34ae19484146cca7b10170537ee462b1cbe9be2fff68ead1190f9e44b557d"
     },
     "scripts/items/supplies/beer_item.json": {
         "id": 919731,
@@ -43441,15 +43441,15 @@
         "total": 3,
         "translated": 3,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:26:57.14Z",
         "updatedAt": "2023-06-26T05:48:56.195Z",
-        "modifiedAt": "2024-09-08T05:45:07Z",
+        "modifiedAt": "2027-01-01T07:21:53.469Z",
         "hash": "4ac9c8498a8a75b58fa3870729a9f976",
-        "sha256": "cde052c963f2cbaf384ecbfbfb9d9d6192f53f9a03b2469bb3c50b490740c5a3"
+        "sha256": "e467b815b7ba8406dca0671fa0278ccfff294a17f2709553c90d9f0ad62036c5"
     },
     "scripts/items/supplies/money_item.json": {
         "id": 919746,
@@ -43612,15 +43612,15 @@
         "total": 10,
         "translated": 10,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:27:02.29Z",
         "updatedAt": "2023-06-26T05:48:56.705Z",
-        "modifiedAt": "2027-01-01T00:15:55.032Z",
+        "modifiedAt": "2027-01-01T07:21:55.185Z",
         "hash": "6b1420c9982d49ca36713ad25cd7b941",
-        "sha256": "887f9e7fb333cbe1b3d288a99c7c7354c7d2c383be59a97d3ec4ec53fff91894"
+        "sha256": "050897a42b36f1d09534dcd66582def599873947d5471c630de7e91f3071bd19"
     },
     "scripts/items/tools/daze_bomb_item.json": {
         "id": 919755,
@@ -47716,15 +47716,15 @@
         "total": 6,
         "translated": 6,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:28:40.892Z",
         "updatedAt": "2023-06-26T05:49:10.934Z",
-        "modifiedAt": "2027-01-01T03:57:59.405Z",
+        "modifiedAt": "2027-01-01T07:21:57.084Z",
         "hash": "555811106956391eae45bd93ef756d19",
-        "sha256": "5b3905c3add39af4c65efb3f6779e21285c1dec90c199ef353965d9345120810"
+        "sha256": "90948c7e280292414310915ff24ee3a9c5184a736ef1137b636b14a37eacc787"
     },
     "scripts/retinue/followers/recruiter_follower.json": {
         "id": 919960,
@@ -47849,15 +47849,15 @@
         "total": 7,
         "translated": 7,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:28:45.374Z",
         "updatedAt": "2023-06-26T05:49:11.608Z",
-        "modifiedAt": "2027-01-01T03:58:15.208Z",
+        "modifiedAt": "2027-01-01T07:21:58.936Z",
         "hash": "558f87c71e6ab47bbc4937c7674e065d",
-        "sha256": "f52cfdbbe49ae08a0db43ae7aa086b432ab0ced7ce59dadeb8c36cf9430c259e"
+        "sha256": "c98fadf216b80d8315f6d565992211eda281dfa75547336dff7e34945a67527f"
     },
     "scripts/scenarios/world/cultists_scenario.json": {
         "id": 919967,
@@ -47887,15 +47887,15 @@
         "total": 9,
         "translated": 9,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:28:47.373Z",
         "updatedAt": "2023-06-26T05:49:11.741Z",
-        "modifiedAt": "2027-01-01T03:58:24.042Z",
+        "modifiedAt": "2027-01-01T07:22:00.794Z",
         "hash": "bde3db031426784a099e459e01496989",
-        "sha256": "4242910852de7097df8a6b059329da54d7b943e9aee49565f3bb1b714423a5da"
+        "sha256": "53235315ca612087aed6a43e53dbe7b89ec121b6147b2270067cdb2f799935d6"
     },
     "scripts/scenarios/world/early_access_scenario.json": {
         "id": 919969,
@@ -48324,15 +48324,15 @@
         "total": 7,
         "translated": 7,
         "disputed": 0,
-        "checked": 4,
-        "reviewed": 4,
+        "checked": 5,
+        "reviewed": 5,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:28:59.724Z",
         "updatedAt": "2023-06-26T05:49:13.589Z",
-        "modifiedAt": "2024-07-26T01:15:29Z",
+        "modifiedAt": "2027-01-01T07:22:02.327Z",
         "hash": "6ae128244a4024f83760bcdff8e091f7",
-        "sha256": "4356a7f993f72b4064bc65222c8acba22110f429aacb410e8a97059e33c31940"
+        "sha256": "fcbacddb45e6df76ef16d21d86cf5dde1f2bd857fdcee4ee0b3f9c0883878b58"
     },
     "scripts/skills/actives/cascade_skill.json": {
         "id": 919991,
@@ -51744,15 +51744,15 @@
         "total": 13,
         "translated": 13,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:30:13.204Z",
         "updatedAt": "2023-06-26T05:49:23.964Z",
-        "modifiedAt": "2027-01-01T03:31:48.793Z",
+        "modifiedAt": "2027-01-01T07:22:04.425Z",
         "hash": "07dd319f3707ab5dac5ccfe040599897",
-        "sha256": "6999dc6fe070bbef4308db8a95e4c9f3a513965ad551a52f9de0ee5d20a62156"
+        "sha256": "33ff65f79aaa05cb9ed9dd2392e27bb275bbf876df7bffdfbaee95e60394369d"
     },
     "scripts/skills/backgrounds/barbarian_background.json": {
         "id": 920156,
@@ -51763,15 +51763,15 @@
         "total": 4,
         "translated": 4,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:30:13.547Z",
         "updatedAt": "2023-06-26T05:49:24.033Z",
-        "modifiedAt": "2027-01-01T03:31:50.536Z",
+        "modifiedAt": "2027-01-01T07:22:06.521Z",
         "hash": "cf4147a40022ba47cc79815f1835d2a4",
-        "sha256": "580bc3b9fc1ce79d907c6d66aa4f16fc5dbf63368e2395ade7eee7ca1fb86eed"
+        "sha256": "14e1c9c42e27c2f30c8386b508e43c4ba19530804e3a8ebd84725a39fc70e70e"
     },
     "scripts/skills/backgrounds/bastard_background.json": {
         "id": 920157,
@@ -51953,15 +51953,15 @@
         "total": 5,
         "translated": 5,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:30:26.889Z",
         "updatedAt": "2023-06-26T05:49:24.987Z",
-        "modifiedAt": "2027-01-01T03:32:24.673Z",
+        "modifiedAt": "2027-01-01T07:22:11.116Z",
         "hash": "83d0b9ef97f0761ef7294a278c60465d",
-        "sha256": "1f03b2073ab1e6782a6a554342cc1c788790f7c04b6379d966ea76032406b904"
+        "sha256": "da7fbcb35f80c8617dea85d23f90867c448b026978653dfcbda782b4ca70d79f"
     },
     "scripts/skills/backgrounds/caravan_hand_southern_background.json": {
         "id": 920167,
@@ -51972,15 +51972,15 @@
         "total": 1,
         "translated": 1,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:30:28.408Z",
         "updatedAt": "2023-06-26T05:49:25.054Z",
-        "modifiedAt": "2027-01-01T03:32:26.389Z",
+        "modifiedAt": "2027-01-01T07:22:12.814Z",
         "hash": "14bcfad151012f70d072afc5d3c7d5e6",
-        "sha256": "5f2ba6530ab2db59d9bdc2c0eb2bb366c78f5c6e748207b144728cc219415586"
+        "sha256": "2b0620e3690a13df945acacdcd8b3b90cb4a77aa21585ded7a7d087720e7831d"
     },
     "scripts/skills/backgrounds/character_background.json": {
         "id": 920168,
@@ -52086,15 +52086,15 @@
         "total": 10,
         "translated": 10,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:30:30.83Z",
         "updatedAt": "2023-06-26T05:49:25.447Z",
-        "modifiedAt": "2027-01-01T03:32:39.516Z",
+        "modifiedAt": "2027-01-01T07:22:16.483Z",
         "hash": "f62d66fb112008f5ecde518000a706d4",
-        "sha256": "d2aa53027f4b76b8e842796db495c2c1bab896d592a975672ac353a92a5cd1d1"
+        "sha256": "de69d5a1df6005cd781369b282d16257bb895c0ad9a774089f3460fd706d0e61"
     },
     "scripts/skills/backgrounds/cripple_southern_background.json": {
         "id": 920174,
@@ -52105,15 +52105,15 @@
         "total": 1,
         "translated": 1,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:30:31.228Z",
         "updatedAt": "2023-06-26T05:49:25.519Z",
-        "modifiedAt": "2027-01-01T03:32:41.579Z",
+        "modifiedAt": "2027-01-01T07:22:18.32Z",
         "hash": "1c5784680f9fb4d6e5143968eda04ef0",
-        "sha256": "82ac740d353088681f30111f6e722ed8158bc8ea26e329473718dbb233b464dd"
+        "sha256": "0e69f5ffd8f4d6ddf8489d2ebf852274bc7c125b37003da639c8f5050668026e"
     },
     "scripts/skills/backgrounds/crucified_background.json": {
         "id": 920175,
@@ -52219,15 +52219,15 @@
         "total": 12,
         "translated": 12,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:30:33.601Z",
         "updatedAt": "2023-06-26T05:49:25.913Z",
-        "modifiedAt": "2027-01-01T03:33:00.379Z",
+        "modifiedAt": "2027-01-01T07:22:20.154Z",
         "hash": "84e4734771f439532b24d9c58c59ab6c",
-        "sha256": "914bc08732c45f9fbef760d6990263e4eb6e4c8496868d0d217a6b3f5bae8b47"
+        "sha256": "af4d006ad00cb9f424dd71b49da78fa103a2f9b2b9963b6649bba188c2003304"
     },
     "scripts/skills/backgrounds/disowned_noble_background.json": {
         "id": 920181,
@@ -52238,15 +52238,15 @@
         "total": 8,
         "translated": 8,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:30:33.965Z",
         "updatedAt": "2023-06-26T05:49:25.985Z",
-        "modifiedAt": "2027-01-01T03:33:03.784Z",
+        "modifiedAt": "2027-01-01T07:22:23.891Z",
         "hash": "d1a3e194fababc6ca9164785038f4f72",
-        "sha256": "f4481beba0322c94f3b76e3b6df8f889675d8e455cc5956c970404826a9eb0ff"
+        "sha256": "2f7e5fdcf7573384a4253b9444c147e23390028716e6436204ae02d75d5eff7a"
     },
     "scripts/skills/backgrounds/eunuch_background.json": {
         "id": 920182,
@@ -52295,15 +52295,15 @@
         "total": 13,
         "translated": 13,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2026-06-27T04:01:57.435Z",
         "updatedAt": "2026-06-27T04:01:57.435Z",
-        "modifiedAt": "2027-01-01T03:35:41.583Z",
+        "modifiedAt": "2027-01-01T07:23:43.797Z",
         "hash": "c227c8a7feff24567835eef4438ee76d",
-        "sha256": "a80caccbedc775ecbf5cefcd20b18bff01bf3339494c4a0c64e5277eeb3d6adc"
+        "sha256": "06888e6862152445235818442a6521ae9ddc6e1d6e302d6fc44369ba50822f38"
     },
     "scripts/skills/backgrounds/executioner_southern_background.json": {
         "id": 3144276,
@@ -52314,15 +52314,15 @@
         "total": 1,
         "translated": 1,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2026-06-27T04:01:57.597Z",
         "updatedAt": "2026-06-27T04:01:57.597Z",
-        "modifiedAt": "2027-01-01T03:35:42.637Z",
+        "modifiedAt": "2027-01-01T07:23:45.089Z",
         "hash": "b904515d350736a4e52309daa6fa98b1",
-        "sha256": "80684210968d0273f404ac16eed2a5d14525b51aa18487262cb2fc9206673346"
+        "sha256": "0a7a53b63dd2396c8107a890b19ba5f2ce3689fd3dbaa07a8fdefc904fe0c380"
     },
     "scripts/skills/backgrounds/farmhand_background.json": {
         "id": 920184,
@@ -52333,15 +52333,15 @@
         "total": 5,
         "translated": 5,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:30:35.185Z",
         "updatedAt": "2023-06-26T05:49:26.203Z",
-        "modifiedAt": "2027-01-01T03:33:09.584Z",
+        "modifiedAt": "2027-01-01T07:22:26.445Z",
         "hash": "b5a44e7cfdf26cd3da3e54323fcdd44c",
-        "sha256": "089c53c60357d81da665df4a924ae7e4c7695b05c5547ba2e7a7a90642d6f604"
+        "sha256": "4dd4a8a53d333b32e83e9d734683522435f63efbfa84aad05764b3a5bde7a50d"
     },
     "scripts/skills/backgrounds/fisherman_background.json": {
         "id": 920185,
@@ -52523,15 +52523,15 @@
         "total": 9,
         "translated": 9,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:30:38.802Z",
         "updatedAt": "2023-06-26T05:49:27.23Z",
-        "modifiedAt": "2027-01-01T03:33:47.812Z",
+        "modifiedAt": "2027-01-01T07:22:28.543Z",
         "hash": "a68b2ef7382e57cb1bbf3b988bf84f4d",
-        "sha256": "b28ec1b0c38144ef1d0bb490582c22fa112833300564fecc3030f9b987cd6a89"
+        "sha256": "5a5be69dffc4fbaa242e4b18278643c53b650b8da381d058c75f4ffd30a23604"
     },
     "scripts/skills/backgrounds/historian_southern_background.json": {
         "id": 920195,
@@ -52542,15 +52542,15 @@
         "total": 1,
         "translated": 1,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:30:39.151Z",
         "updatedAt": "2023-06-26T05:49:27.302Z",
-        "modifiedAt": "2027-01-01T03:33:49.688Z",
+        "modifiedAt": "2027-01-01T07:22:30.325Z",
         "hash": "d3696fde19e80b74822a7b122ae2dd8a",
-        "sha256": "4722a53053ce285876505e71d3db4df6ade5781a49e460a17c0704b509b5684e"
+        "sha256": "723d9b7ee956d3077b6909f9db3084d60b8036056d681a149eaea8796841a5ea"
     },
     "scripts/skills/backgrounds/houndmaster_background.json": {
         "id": 920196,
@@ -52713,15 +52713,15 @@
         "total": 6,
         "translated": 6,
         "disputed": 0,
-        "checked": 4,
-        "reviewed": 4,
+        "checked": 5,
+        "reviewed": 5,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:30:43.8Z",
         "updatedAt": "2023-06-26T05:49:27.946Z",
-        "modifiedAt": "2027-01-01T03:34:14.794Z",
+        "modifiedAt": "2027-01-01T07:22:32.284Z",
         "hash": "ae512eb414fcb6bb209247ee28f1062c",
-        "sha256": "8dc5415b3ba8a1dc1c5aaff7fb9b745a4574006006165fcf4a97da40192eb456"
+        "sha256": "d9b10c4d940f208050b2a84b14c6759b27743297274317dc82a201c94d614455"
     },
     "scripts/skills/backgrounds/messenger_background.json": {
         "id": 920205,
@@ -52732,15 +52732,15 @@
         "total": 8,
         "translated": 8,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:30:44.15Z",
         "updatedAt": "2023-06-26T05:49:28.02Z",
-        "modifiedAt": "2027-01-01T03:34:18.118Z",
+        "modifiedAt": "2027-01-01T07:22:34.312Z",
         "hash": "ed20b0b7827ac4750ff2bac7f0e9fbd8",
-        "sha256": "3b365219685fa37caf4d7f6521257061d96411f21f4920f7337cf2687b8239c8"
+        "sha256": "86053f006d4b188bbc839b6bd263f4a6f6da55eee0dd3ce3b94c308cc5ef75ee"
     },
     "scripts/skills/backgrounds/militia_background.json": {
         "id": 920206,
@@ -52827,15 +52827,15 @@
         "total": 13,
         "translated": 13,
         "disputed": 0,
-        "checked": 3,
-        "reviewed": 3,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:30:45.905Z",
         "updatedAt": "2023-06-26T05:49:28.469Z",
-        "modifiedAt": "2027-01-01T03:34:28.583Z",
+        "modifiedAt": "2027-01-01T07:22:36.802Z",
         "hash": "0a46ac304d104409030752d8ce94183e",
-        "sha256": "53ac69d50680287b4f95c39caa80244ca29cf8e9d88a9c1f4f79bd7e1053ad59"
+        "sha256": "9e75d24cc1d77d2158aefc4116b5e8118ceb5782dbe32ae2f7186789ac50d474"
     },
     "scripts/skills/backgrounds/monk_turned_flagellant_background.json": {
         "id": 920211,
@@ -52941,15 +52941,15 @@
         "total": 5,
         "translated": 5,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:30:48.066Z",
         "updatedAt": "2023-06-26T05:49:29.073Z",
-        "modifiedAt": "2027-01-01T03:34:37.42Z",
+        "modifiedAt": "2027-01-01T07:22:38.504Z",
         "hash": "c6377aabbd124cc5e5c2ae7676007182",
-        "sha256": "01bebf998851d40496bfad1fbf5fa589594be1eabaa6ee98ba876eb837615135"
+        "sha256": "9a58c75caa0eb8062cac2d3161f6bf9940ac6d65e1b0516ef7bd854435802991"
     },
     "scripts/skills/backgrounds/peddler_southern_background.json": {
         "id": 920217,
@@ -52960,15 +52960,15 @@
         "total": 1,
         "translated": 1,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:30:48.408Z",
         "updatedAt": "2023-06-26T05:49:29.152Z",
-        "modifiedAt": "2027-01-01T03:34:39.363Z",
+        "modifiedAt": "2027-01-01T07:22:40.6Z",
         "hash": "d4234564efb75f10d6d9520c443aa064",
-        "sha256": "693b654ebd098b16c6138f1584bda5993fd69fc96f4f7c3e8beaafc07dd34f7d"
+        "sha256": "a7e7bde1a87d0d7b2556a752777ca6290236b515cd5a6715b39e3da069e2f5d6"
     },
     "scripts/skills/backgrounds/pimp_background.json": {
         "id": 920218,
@@ -53036,15 +53036,15 @@
         "total": 5,
         "translated": 5,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:30:49.782Z",
         "updatedAt": "2023-06-26T05:49:29.664Z",
-        "modifiedAt": "2027-01-01T03:34:47.101Z",
+        "modifiedAt": "2027-01-01T07:22:42.699Z",
         "hash": "51a66cf2e427bee157988214f2279c1b",
-        "sha256": "dd4648e30bb81b85478710a7167dc46e63ee94cab6e365aa5d8d8a037445dc79"
+        "sha256": "9dd38f395cee4d05ee9a249370d6c01c48eae4fe25c430b73a34fa016bef0951"
     },
     "scripts/skills/backgrounds/refugee_background.json": {
         "id": 920222,
@@ -53093,15 +53093,15 @@
         "total": 10,
         "translated": 10,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:30:50.818Z",
         "updatedAt": "2023-06-26T05:49:29.917Z",
-        "modifiedAt": "2027-01-01T03:34:53.348Z",
+        "modifiedAt": "2027-01-01T07:22:44.571Z",
         "hash": "497d26bc895437ce5c08b52d2efc1639",
-        "sha256": "146ef51de730b507fb350733fc95a5f5d4f46185a816310d51d2c7846da1497e"
+        "sha256": "662727ef66b937e72ac2db76f95b56b6fd2a549fe4a755a18192c775cf15da67"
     },
     "scripts/skills/backgrounds/sellsword_background.json": {
         "id": 920225,
@@ -53169,15 +53169,15 @@
         "total": 11,
         "translated": 11,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:30:52.282Z",
         "updatedAt": "2023-06-26T05:49:30.223Z",
-        "modifiedAt": "2027-01-01T03:35:02.972Z",
+        "modifiedAt": "2027-01-01T07:22:46.26Z",
         "hash": "cbd76d7969a34302af98b97db58a24bb",
-        "sha256": "12c6c3ae5fc8c7d4847a3e88e527455844528441ceaaa68914ba0d56a6f7ef57"
+        "sha256": "28c6abf1f3f2d1e408268e00bcfb79a2e28d8aff37c58f2869ede79e00293eb3"
     },
     "scripts/skills/backgrounds/shepherd_southern_background.json": {
         "id": 920229,
@@ -53188,15 +53188,15 @@
         "total": 1,
         "translated": 1,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:30:52.637Z",
         "updatedAt": "2023-06-26T05:49:30.297Z",
-        "modifiedAt": "2027-01-01T03:35:04.882Z",
+        "modifiedAt": "2027-01-01T07:22:48.034Z",
         "hash": "7563b480ed174d4a6d697916cce1c1cb",
-        "sha256": "a00f1516c58221ac72af935ee37f5276e7a605f0459d2e3c3bd298bc93b5dd75"
+        "sha256": "7b3a1b46211f645d81a49db1dd1d0e18638c422ffe1bf4c896b8ba2a964216f7"
     },
     "scripts/skills/backgrounds/slave_background.json": {
         "id": 920230,
@@ -53245,15 +53245,15 @@
         "total": 12,
         "translated": 12,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:30:53.673Z",
         "updatedAt": "2023-06-26T05:49:30.559Z",
-        "modifiedAt": "2027-01-01T03:35:12.847Z",
+        "modifiedAt": "2027-01-01T07:22:50.297Z",
         "hash": "e15f6427f954e5f264268220ccf047a6",
-        "sha256": "5c8f81bc2ec00c60aedbfcebe6dd6e9d826e0cb54256f50245915923e9b5d1f2"
+        "sha256": "f28d34e1187262d82c3a50ffe79be8ec6202e0ef682eae0137c1712d42ccd5fc"
     },
     "scripts/skills/backgrounds/squire_background.json": {
         "id": 920233,
@@ -53302,15 +53302,15 @@
         "total": 10,
         "translated": 10,
         "disputed": 0,
-        "checked": 2,
-        "reviewed": 2,
+        "checked": 3,
+        "reviewed": 3,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:30:54.781Z",
         "updatedAt": "2023-06-26T05:49:30.797Z",
-        "modifiedAt": "2027-01-01T03:35:17.632Z",
+        "modifiedAt": "2027-01-01T07:22:51.969Z",
         "hash": "279779f351636979af36c4de9c26765a",
-        "sha256": "7095f91d01bfe1ed9e03728c3994c6587523fb5ae678aabeb25ec5184f82e22e"
+        "sha256": "6aedc999c7b6c3b1e705ae9e9ecef10531f1fca3e68f4b875d44fccdf47a80dd"
     },
     "scripts/skills/backgrounds/tailor_southern_background.json": {
         "id": 920236,
@@ -53340,15 +53340,15 @@
         "total": 15,
         "translated": 15,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:30:55.513Z",
         "updatedAt": "2023-06-26T05:49:30.943Z",
-        "modifiedAt": "2027-01-01T03:35:24.585Z",
+        "modifiedAt": "2027-01-01T07:22:53.471Z",
         "hash": "df751c45ee8a55f48bf5e30f51308d39",
-        "sha256": "9784ebda890e334f762c6d8637fb0ec743d53808d71562d1935d3d9935492f54"
+        "sha256": "d04a273b7764c2928e6de7247e49ec8b4d198c781bbc1566d00ed526bf96ee21"
     },
     "scripts/skills/backgrounds/thief_southern_background.json": {
         "id": 920238,
@@ -53359,15 +53359,15 @@
         "total": 1,
         "translated": 1,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:30:55.91Z",
         "updatedAt": "2023-06-26T05:49:31.024Z",
-        "modifiedAt": "2027-01-01T03:35:26.497Z",
+        "modifiedAt": "2027-01-01T07:22:55.696Z",
         "hash": "f59d7c378a14e36018af3876c45d8087",
-        "sha256": "450aa5e65d6cab1cc13446392a931e5301f9fa98dbd0596ec01f040fbdd1c7ed"
+        "sha256": "9f86840a8cc0cf3af0a4359997ca0ff703c48efe4b847ab8778594f39e302acd"
     },
     "scripts/skills/backgrounds/vagabond_background.json": {
         "id": 920239,
@@ -53378,15 +53378,15 @@
         "total": 14,
         "translated": 14,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:30:56.256Z",
         "updatedAt": "2023-06-26T05:49:31.1Z",
-        "modifiedAt": "2027-01-01T03:35:30.361Z",
+        "modifiedAt": "2027-01-01T07:22:57.78Z",
         "hash": "44d6edad2555a2952adc789d907c825e",
-        "sha256": "b95fbf74663124c72a80af96b8708d1d7dbcc06cd306ea558ee3c734b1c37f56"
+        "sha256": "1a24e323f0a2fddcf14f3bdce0f26b2fe22c286cf269f6a2497c91ca566d2c9a"
     },
     "scripts/skills/backgrounds/wildman_background.json": {
         "id": 920240,
@@ -53758,15 +53758,15 @@
         "total": 5,
         "translated": 5,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:31:03.98Z",
         "updatedAt": "2023-06-26T05:49:32.479Z",
-        "modifiedAt": "2024-01-23T08:51:06Z",
+        "modifiedAt": "2027-01-01T07:22:59.375Z",
         "hash": "1801049388820bc51dfdda9602c411e5",
-        "sha256": "75ed8b992124629a71c8ff963cd894680f761ac5ddc6faea4f128425b727f664"
+        "sha256": "3535c1a036e5eb341d62fc8c4e0bc3abb0c0b5ad15d22c42b0d224e043b9c710"
     },
     "scripts/skills/effects/disarmed_effect.json": {
         "id": 920260,
@@ -53910,15 +53910,15 @@
         "total": 5,
         "translated": 5,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:31:07.168Z",
         "updatedAt": "2023-06-26T05:49:33.009Z",
-        "modifiedAt": "2027-01-01T03:49:44.048Z",
+        "modifiedAt": "2027-01-01T07:23:02.123Z",
         "hash": "25310df5edf8132aad71140108316321",
-        "sha256": "ebb2f1c9da2e8a142f13b5b7295066ec5d7d69011313621ef3fb94a31943e2c5"
+        "sha256": "d30b2a68cd05c98e55a35fa7943136ccb683372cbaff39f1c93c12a2850e1474"
     },
     "scripts/skills/effects/goblin_overseer_potion_effect.json": {
         "id": 920268,
@@ -54157,15 +54157,15 @@
         "total": 4,
         "translated": 4,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:31:11.053Z",
         "updatedAt": "2023-06-26T05:49:33.701Z",
-        "modifiedAt": "2024-01-24T01:46:19Z",
+        "modifiedAt": "2027-01-01T07:23:04.016Z",
         "hash": "0c7c563e77c61019ab20317a194e36d7",
-        "sha256": "17553048df93dabd6003253dd8949d1eeca72c89ace3875718d012b0be2aaa9e"
+        "sha256": "53b9db82a7042bebaa05b6ad96aab40b138b34020d3c26ea69de05151d4b2b04"
     },
     "scripts/skills/effects/ifrit_potion_effect.json": {
         "id": 920279,
@@ -54290,15 +54290,15 @@
         "total": 6,
         "translated": 6,
         "disputed": 0,
-        "checked": 3,
-        "reviewed": 3,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:31:15.072Z",
         "updatedAt": "2023-06-26T05:49:35.997Z",
-        "modifiedAt": "2027-01-01T03:49:58.782Z",
+        "modifiedAt": "2027-01-01T07:23:05.772Z",
         "hash": "85f96bf3d44b5801823c6f1f725a7c8b",
-        "sha256": "ba444089bba2e13235d8919cd0409066e71de9f61edb005d7eef3f94d088edfd"
+        "sha256": "f2fbcaad5515fbabfe7b788b852d66ec52d624ffe75073fd32a62c8e91d2c74d"
     },
     "scripts/skills/effects/kraken_potion_effect.json": {
         "id": 920286,
@@ -54726,16 +54726,16 @@
         "format": "json",
         "total": 6,
         "translated": 6,
-        "disputed": 3,
-        "checked": 0,
-        "reviewed": 0,
+        "disputed": 2,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:31:29.326Z",
         "updatedAt": "2023-06-26T05:49:37.447Z",
-        "modifiedAt": "2027-01-01T03:50:26.197Z",
+        "modifiedAt": "2027-01-01T07:23:07.487Z",
         "hash": "f767f45e7edd9390d121d5dd3f3880af",
-        "sha256": "701e52ca4646a73aa96fd27561274c5b22edfaa7e5361244df97c2cd3a197c86"
+        "sha256": "ede10921875f11b4feeb84cd7c9f570ca69a08038da0e2977a1f45a9af796f01"
     },
     "scripts/skills/effects/rallied_effect.json": {
         "id": 920308,
@@ -54784,15 +54784,15 @@
         "total": 3,
         "translated": 3,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:31:30.457Z",
         "updatedAt": "2023-06-26T05:49:37.628Z",
-        "modifiedAt": "2023-07-04T15:45:24Z",
+        "modifiedAt": "2027-01-01T07:23:09.09Z",
         "hash": "caa7b7a8931ce56aded1b003ef1602b4",
-        "sha256": "5b6cd64c272e6034bb58fbc980f2527b4cfc5fb8f45a69b7161c2625b8de2683"
+        "sha256": "463566e84dc6a224e8537f2dfcd37c3bf91351bfadab19a93e63a25736541629"
     },
     "scripts/skills/effects/riposte_effect.json": {
         "id": 920311,
@@ -54860,15 +54860,15 @@
         "total": 5,
         "translated": 5,
         "disputed": 0,
-        "checked": 3,
-        "reviewed": 3,
+        "checked": 4,
+        "reviewed": 4,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:31:31.81Z",
         "updatedAt": "2023-06-26T05:49:38.08Z",
-        "modifiedAt": "2027-01-01T03:50:33.086Z",
+        "modifiedAt": "2027-01-01T07:23:10.524Z",
         "hash": "e5577b4ddf564a14193899b606c63d8b",
-        "sha256": "e8cb20d27726c61589d96d3807ea4122e60fce27978f4429f1ad86c82f7688e1"
+        "sha256": "9a12dc6f8481450fdfe110951209cdd8968218ce09362db033328e476c2920f9"
     },
     "scripts/skills/effects/serpent_potion_effect.json": {
         "id": 920315,
@@ -55373,15 +55373,15 @@
         "total": 3,
         "translated": 3,
         "disputed": 0,
-        "checked": 1,
-        "reviewed": 1,
+        "checked": 2,
+        "reviewed": 2,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:31:43.957Z",
         "updatedAt": "2023-06-26T05:49:39.971Z",
-        "modifiedAt": "2027-01-01T03:50:57.431Z",
+        "modifiedAt": "2027-01-01T07:23:12.218Z",
         "hash": "72da722f478d9154711915aa20886410",
-        "sha256": "6c7ea2d41e7d65acef5e5fdd4a166c4e887c0b099771cce4982fef5d7a64fbd3"
+        "sha256": "8718952028e48306f6112d98402247fa15f7b26677c7189d183e16b26d46f36b"
     },
     "scripts/skills/effects_world/new_knowledge_potion_effect.json": {
         "id": 920342,
@@ -55392,15 +55392,15 @@
         "total": 5,
         "translated": 5,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:31:44.298Z",
         "updatedAt": "2023-06-26T05:49:40.031Z",
-        "modifiedAt": "2027-01-01T03:50:58.703Z",
+        "modifiedAt": "2027-01-01T07:23:14.157Z",
         "hash": "420c1699736aa57e0d93823242727fc6",
-        "sha256": "b6989dba7885c51db29b05bc5227fe861901a8db7b70885b09b1ab0fa31d92d3"
+        "sha256": "f05d3b6e7e0204af2d37f3462aed6a6b2a5db0fe311ee5303cb2559dfb171798"
     },
     "scripts/skills/effects_world/new_trained_effect.json": {
         "id": 920343,
@@ -57026,15 +57026,15 @@
         "total": 4,
         "translated": 4,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:32:23.197Z",
         "updatedAt": "2023-06-25T06:24:28.269Z",
-        "modifiedAt": "2023-06-25T06:24:28Z",
+        "modifiedAt": "2027-01-01T07:23:15.922Z",
         "hash": "782649e7da3119f062c03663f31d2a1e",
-        "sha256": "6651998624b766642ce0f0f0eaa92926c39bee2135408b6bc3be189e82abe7cb"
+        "sha256": "ad3b6ccc1f4b47bf6e70cb0e1e5aa0f614d68ce6c9582a839d5510ebd527c1b8"
     },
     "scripts/skills/special/double_grip.json": {
         "id": 920427,
@@ -57159,15 +57159,15 @@
         "total": 2,
         "translated": 2,
         "disputed": 0,
-        "checked": 0,
-        "reviewed": 0,
+        "checked": 1,
+        "reviewed": 1,
         "hidden": 0,
         "locked": 0,
         "createdAt": "2023-05-13T14:32:28.082Z",
         "updatedAt": "2023-06-26T05:49:45.697Z",
-        "modifiedAt": "2024-07-24T01:48:57Z",
+        "modifiedAt": "2027-01-01T07:23:17.601Z",
         "hash": "eb44f2c022394592399776579e01b37d",
-        "sha256": "2e9f45e6d49beceb0d724e286e917c5337d73439a35d12b27fb57bce57f42193"
+        "sha256": "acb1c518d4f99dd80801d517925e430f9cabf5b6dc5859e2b432ccc32b31faf0"
     },
     "scripts/skills/special/weapon_breaking_warning.json": {
         "id": 920434,
@@ -59021,15 +59021,15 @@
         "total": 431,
         "translated": 428,
         "disputed": 0,
-        "checked": 398,
-        "reviewed": 398,
+        "checked": 399,
+        "reviewed": 399,
         "hidden": 3,
         "locked": 0,
         "createdAt": "2023-05-13T14:33:05.329Z",
         "updatedAt": "2026-06-25T17:01:04.537Z",
-        "modifiedAt": "2027-01-01T03:59:47.364Z",
+        "modifiedAt": "2027-01-01T07:23:19.595Z",
         "hash": "1b214a483b2f2f453bb56785ea2d4591",
-        "sha256": "4360431e7a9065573c9c73eec8de54c3629f899bae170e4251fc5f224d4aaa72"
+        "sha256": "8fde51ac1b1e20865846768c4aec0071fa8d7e091f33925e42a4fd86e124b23a"
     },
     "scripts/ui/screens/world/modules/topbar/world_screen_topbar_ambition_module.json": {
         "id": 920532,

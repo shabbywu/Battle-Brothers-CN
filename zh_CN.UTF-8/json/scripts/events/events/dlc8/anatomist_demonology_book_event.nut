@@ -11,8 +11,8 @@
     "ID": 293414996,
     "key": "You helped him realize his demonology book was a farce",
     "original": "You helped him realize his demonology book was a farce",
-    "translation": "你帮助他意识到他的恶魔学著作是个骗局。",
-    "stage": 1,
+    "translation": "你帮助他意识到他买的那本恶魔学书是个骗局。",
+    "stage": 5,
     "context": "_event.m.Anatomist.improveMood(1.0, 'You helped him realize his demonology book was a farce')"
   },
   {

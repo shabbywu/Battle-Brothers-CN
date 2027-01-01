@@ -1011,8 +1011,8 @@
     "ID": 293403904,
     "key": "Halsten",
     "original": "Halsten",
-    "translation": "霍尔斯",
-    "stage": 1,
+    "translation": "霍尔斯滕",
+    "stage": 5,
     "context": "'Halsten'"
   },
   {
@@ -5219,8 +5219,8 @@
     "ID": 293404430,
     "key": "Skallag",
     "original": "Skallag",
-    "translation": "斯卡德拉格",
-    "stage": 1,
+    "translation": "斯卡拉格",
+    "stage": 5,
     "context": "'Skallag'"
   },
   {
@@ -5387,8 +5387,8 @@
     "ID": 293404451,
     "key": "Eberecht",
     "original": "Eberecht",
-    "translation": "布雷希特",
-    "stage": 1,
+    "translation": "埃布雷希特",
+    "stage": 5,
     "context": "'Eberecht'"
   },
   {
@@ -6299,8 +6299,8 @@
     "ID": 293404565,
     "key": "Gla-Oth the Endless Maw",
     "original": "Gla-Oth the Endless Maw",
-    "translation": "无尽之喉喀欧斯",
-    "stage": 1,
+    "translation": "无尽之喉格拉·奥斯",
+    "stage": 5,
     "context": "'Gla-Oth the Endless Maw'"
   },
   {
@@ -6531,8 +6531,8 @@
     "ID": 293404594,
     "key": "Torsten",
     "original": "Torsten",
-    "translation": "托尔斯",
-    "stage": 1,
+    "translation": "托尔斯滕",
+    "stage": 5,
     "context": "'Torsten'"
   },
   {
@@ -7067,8 +7067,8 @@
     "ID": 293404661,
     "key": "Balduin",
     "original": "Balduin",
-    "translation": "巴尔杜",
-    "stage": 1,
+    "translation": "巴尔杜因",
+    "stage": 5,
     "context": "'Balduin'"
   },
   {

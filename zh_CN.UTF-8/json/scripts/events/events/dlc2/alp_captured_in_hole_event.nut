@@ -11,8 +11,8 @@
     "ID": 293413558,
     "key": "%beastslayer%, you're an expert on these things. What say you?",
     "original": "%beastslayer%, you're an expert on these things. What say you?",
-    "translation": "%beastslayer%，你是这方面的专家。 你怎么看？",
-    "stage": 1,
+    "translation": "%beastslayer%，你是这方面的专家。你怎么看？",
+    "stage": 5,
     "context": "Text = \"%beastslayer%, you're an expert on these things. What say you?\""
   },
   {
@@ -43,8 +43,8 @@
     "ID": 293413562,
     "key": "Let's get back on the road.",
     "original": "Let's get back on the road.",
-    "translation": "让我们回到路上.",
-    "stage": 1,
+    "translation": "让我们回到路上。",
+    "stage": 5,
     "context": "Text = \"Let's get back on the road.\""
   },
   {

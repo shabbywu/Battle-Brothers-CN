@@ -19,8 +19,8 @@
     "ID": 293413227,
     "key": "Did a favor for ",
     "original": "Did a favor for ",
-    "translation": "帮助了 ",
-    "stage": 1,
+    "translation": "帮助了",
+    "stage": 5,
     "context": "_event.m.NobleHouse.addPlayerRelation(this.Const.World.Assets.RelationNobleContractSuccess, 'Did a favor for ' + _event.m.Noble.getName())"
   },
   {

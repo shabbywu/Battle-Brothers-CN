@@ -1835,8 +1835,8 @@
     "ID": 293423182,
     "key": "Paying a compensation, gratuity or pension for the time spent with the company will allow the dismissed to leave with dignity and something to start a new life with, and it will prevent others in the company from reacting with anger over the dismissal.\n\nI",
     "original": "Paying a compensation, gratuity or pension for the time spent with the company will allow the dismissed to leave with dignity and something to start a new life with, and it will prevent others in the company from reacting with anger over the dismissal.\n\nIndebted characters are paid reparations instead for their time with the company. Other indebted will appreciate it if you pay these, but no one will react with anger if you don't.",
-    "translation": "给被解雇者支付一笔赔偿金、酬金或是养老金，帮助他们更有尊严地离开战团，且拥有开启新生活的资本，同时也可避免战团其他成员因解雇事件而愤懑不平。\n\n为负债者支付服役补偿金。其他负债者会感激你支付赔偿金，但如果你不支付，也不会有谁因此而生气。",
-    "stage": 1,
+    "translation": "给被解雇者支付一笔赔偿金、酬金或是养老金，帮助他们更有尊严地离开战团，且拥有开启新生活的资本，同时也可避免战团其他成员因解雇事件而愤懑不平。\n\n为负债者支付服役补偿金。其他负债者会感激你支付这笔补偿金，但如果你不支付，也不会有谁因此而生气。",
+    "stage": 5,
     "context": "text = \"Paying a compensation, gratuity or pension for the time spent with the company will allow the dismissed to leave with dignity and something to start a new life with, and it will prevent others in the company from reacting with anger over the dismissal.\n\nIndebted characters are paid reparations instead for their time with the company. Other indebted will appreciate it if you pay these, but no one will react with anger if you don't.\""
   },
   {

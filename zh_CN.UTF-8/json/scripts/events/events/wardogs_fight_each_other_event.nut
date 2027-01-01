@@ -19,8 +19,8 @@
     "ID": 293417197,
     "key": "[img]gfx/ui/events/event_34.png[/img]%otherbrother% manages to separate the two wardogs before they kill one another. Unfortunately, he paid a price heavy with bites and scratches. He'll survive, but you can't help but notice that he's very skittish and w",
     "original": "[img]gfx/ui/events/event_34.png[/img]%otherbrother% manages to separate the two wardogs before they kill one another. Unfortunately, he paid a price heavy with bites and scratches. He'll survive, but you can't help but notice that he's very skittish and wary of the dogs now.",
-    "translation": "[img]gfx/ui/events/event_34.png[/img]%otherbrother% 设法在这两条狗互相残杀之前将它们分开。 不幸的是，他为此付出了惨重的代价，满身都是抓伤和咬伤。命是保住了，可你发现他现在一见狗就紧张，处处提防着它们。",
-    "stage": 1,
+    "translation": "[img]gfx/ui/events/event_34.png[/img]%otherbrother% 设法赶在两条狗咬死对方之前把它们分开了。 不幸的是，他为此付出了惨重的代价，满身都是抓伤和咬伤。命是保住了，可你发现他现在一见狗就紧张，处处提防着它们。",
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_34.png[/img]%otherbrother% manages to separate the two wardogs before they kill one another. Unfortunately, he paid a price heavy with bites and scratches. He'll survive, but you can't help but notice that he's very skittish and wary of the dogs now.\""
   },
   {

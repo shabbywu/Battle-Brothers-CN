@@ -147,8 +147,8 @@
     "ID": 293415134,
     "key": "Do it, and use whatever means necessary.",
     "original": "Do it, and use whatever means necessary.",
-    "translation": "去做吧，必要时不考虑手段。",
-    "stage": 1,
+    "translation": "去做吧，有必要的话，什么手段都可以用。",
+    "stage": 5,
     "context": "Text = 'Do it, and use whatever means necessary.'"
   },
   {

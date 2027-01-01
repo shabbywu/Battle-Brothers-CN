@@ -1347,8 +1347,8 @@
     "ID": 293407151,
     "key": "Moldy Shelter",
     "original": "Moldy Shelter",
-    "translation": "腐朽的避难所",
-    "stage": 1,
+    "translation": "发霉的避难所",
+    "stage": 5,
     "context": "'Moldy Shelter'"
   },
   {
@@ -1379,8 +1379,8 @@
     "ID": 293407155,
     "key": "Tomb of Many Crows",
     "original": "Tomb of Many Crows",
-    "translation": "乌鸦之墓",
-    "stage": 1,
+    "translation": "群鸦之墓",
+    "stage": 5,
     "context": "'Tomb of Many Crows'"
   },
   {
@@ -1403,8 +1403,8 @@
     "ID": 293407158,
     "key": "Sandcovered Tents",
     "original": "Sandcovered Tents",
-    "translation": "用沙子覆盖的帐篷",
-    "stage": 1,
+    "translation": "被沙土覆盖的帐篷",
+    "stage": 5,
     "context": "'Sandcovered Tents'"
   },
   {
@@ -1947,8 +1947,8 @@
     "ID": 293407226,
     "key": "Bleached Stones",
     "original": "Bleached Stones",
-    "translation": "漂白石头",
-    "stage": 1,
+    "translation": "苍白石块",
+    "stage": 5,
     "context": "'Bleached Stones'"
   },
   {
@@ -2155,8 +2155,8 @@
     "ID": 293407252,
     "key": "Red Eagles Den",
     "original": "Red Eagles Den",
-    "translation": "赤红猎鹰窝点",
-    "stage": 1,
+    "translation": "赤红雄鹰窝点",
+    "stage": 5,
     "context": "'Red Eagles Den'"
   },
   {
@@ -3515,8 +3515,8 @@
     "ID": 293407422,
     "key": "Gutripper's Camp",
     "original": "Gutripper's Camp",
-    "translation": "猎肠者营地",
-    "stage": 1,
+    "translation": "裂肠者营地",
+    "stage": 5,
     "context": "\"Gutripper's Camp\""
   },
   {
@@ -4195,8 +4195,8 @@
     "ID": 293407507,
     "key": "Burning Sands Camp",
     "original": "Burning Sands Camp",
-    "translation": "烧沙营地",
-    "stage": 1,
+    "translation": "灼沙营地",
+    "stage": 5,
     "context": "'Burning Sands Camp'"
   },
   {

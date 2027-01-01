@@ -11,8 +11,8 @@
     "ID": 293421361,
     "key": "Vagabonds are used to long travels, but don't excel in anything in particular.",
     "original": "Vagabonds are used to long travels, but don't excel in anything in particular.",
-    "translation": "流浪汉惯于长途旅行，没有什么具体特长",
-    "stage": 1,
+    "translation": "流浪汉惯于长途旅行，没有什么具体特长。",
+    "stage": 5,
     "context": "this.m.BackgroundDescription = \"Vagabonds are used to long travels, but don't excel in anything in particular.\""
   },
   {
