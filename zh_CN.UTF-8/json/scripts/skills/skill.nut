@@ -36,7 +36,7 @@
     "key": "Nighttime",
     "original": "Nighttime",
     "translation": "黑夜",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Nighttime'"
   },
   {
@@ -44,7 +44,7 @@
     "key": " uses ",
     "original": " uses ",
     "translation": "使出",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.logEx(this.Const.UI.getColorizedEntityName(_user) + ' uses ' + this.getName() + ' and the shot goes astray and hits ' + this.Const.UI.getColorizedEntityName(_targetEntity))"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Immune to stun",
     "original": "Immune to stun",
     "translation": "免疫昏迷",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Immune to stun'"
   },
   {
@@ -68,7 +68,7 @@
     "key": " and hits ",
     "original": " and hits ",
     "translation": "命中了",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.logEx(this.Const.UI.getColorizedEntityName(_user) + ' uses ' + this.getName() + ' and hits ' + this.Const.UI.getColorizedEntityName(_targetEntity))"
   },
   {
@@ -100,7 +100,7 @@
     "key": "]Can not be used because this character has taken an oath precluding the use of ranged weapons or tools[/color]",
     "original": "]Can not be used because this character has taken an oath precluding the use of ranged weapons or tools[/color]",
     "translation": "]不能使用，该角色已经立下誓言，不使用远程武器或道具[/color]",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + ']Can not be used because this character has taken an oath precluding the use of ranged weapons or tools[/color]'"
   },
   {
@@ -172,7 +172,7 @@
     "key": " and misses ",
     "original": " and misses ",
     "translation": "没能命中",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.logEx(this.Const.UI.getColorizedEntityName(_user) + ' uses ' + this.getName() + ' and misses ' + this.Const.UI.getColorizedEntityName(_targetEntity) + ' (Chance: ' + this.Math.min(95, this.Math.max(5, toHit)) + ', Rolled: ' + rolled + ')')"
   },
   {
@@ -180,7 +180,7 @@
     "key": " AP[/color][/b] to use and builds up ",
     "original": " AP[/color][/b] to use and builds up ",
     "translation": " 行动点数[/color][/b] 并积累 ",
-    "stage": 1,
+    "stage": 5,
     "context": "return '[i]Costs ' + this.isAffordableBasedOnAPPreview() ? '[b][color=' + this.Const.UI.Color.PositiveValue + ']' + this.getActionPointCost() : '[b][color=' + this.Const.UI.Color.NegativeValue + ']' + this.getActionPointCost() + ' AP[/color][/b] to use and builds up ' + this.isAffordableBasedOnFatiguePreview() ? '[b][color=' + this.Const.UI.Color.PositiveValue + ']' + this.getFatigueCost() : '[b][color=' + this.Const.UI.Color.NegativeValue + ']' + this.getFatigueCost() + ' Fatigue[/color][/b][/i]\n';"
   },
   {
@@ -228,7 +228,7 @@
     "key": "Target on bad terrain",
     "original": "Target on bad terrain",
     "translation": "目标位于恶劣地形",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Target on bad terrain'"
   },
   {
@@ -236,7 +236,7 @@
     "key": "Height advantage",
     "original": "Height advantage",
     "translation": "高度优势",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Height advantage'"
   },
   {
@@ -284,7 +284,7 @@
     "key": " and the shot goes astray and hits ",
     "original": " and the shot goes astray and hits ",
     "translation": "，攻击偏离了目标，打中了",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.logEx(this.Const.UI.getColorizedEntityName(_user) + ' uses ' + this.getName() + ' and the shot goes astray and hits ' + this.Const.UI.getColorizedEntityName(_targetEntity))"
   },
   {
@@ -340,7 +340,7 @@
     "key": "On bad terrain",
     "original": "On bad terrain",
     "translation": "位于恶劣地形",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'On bad terrain'"
   },
   {
@@ -356,7 +356,7 @@
     "key": " and the shot goes astray and misses ",
     "original": " and the shot goes astray and misses ",
     "translation": "，攻击偏离了目标，没能命中",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.logEx(this.Const.UI.getColorizedEntityName(_user) + ' uses ' + this.getName() + ' and the shot goes astray and misses ' + this.Const.UI.getColorizedEntityName(_targetEntity) + ' (Chance: ' + this.Math.min(95, this.Math.max(5, toHit)) + ', Rolled: ' + rolled + ')')"
   },
   {

@@ -12,7 +12,7 @@
     "key": "Censer of the Diviner",
     "original": "Censer of the Diviner",
     "translation": "大先知的提炉",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = \"Censer of the Diviner\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "Flail, Two-Handed",
     "original": "Flail, Two-Handed",
     "translation": "链枷, 双手持",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Categories = \"Flail, Two-Handed\""
   }
 ]

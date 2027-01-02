@@ -36,7 +36,7 @@
     "key": "Caravan Hand",
     "original": "Caravan Hand",
     "translation": "商队帮工",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Caravan Hand'"
   }
 ]

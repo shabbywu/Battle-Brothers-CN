@@ -12,7 +12,7 @@
     "key": "My cousin over in %settlement% keeps bragging about how good they have it there. Well stocked market stands and all. Not like this rotten place.",
     "original": "My cousin over in %settlement% keeps bragging about how good they have it there. Well stocked market stands and all. Not like this rotten place.",
     "translation": "我在%settlement%的表哥一直在吹嘘那儿有多好。市场上的货要多少有多少，不像这个烂地方。",
-    "stage": 1,
+    "stage": 5,
     "context": "'My cousin over in %settlement% keeps bragging about how good they have it there. Well stocked market stands and all. Not like this rotten place.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Trade with %settlement% is prospering, my friend! Safe roads and full stocks, let's hope it stays this way...",
     "original": "Trade with %settlement% is prospering, my friend! Safe roads and full stocks, let's hope it stays this way...",
     "translation": "%settlement%的生意越做越好了，我的朋友！路上又安全货色又齐，要是能一直这样就好了...",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Trade with %settlement% is prospering, my friend! Safe roads and full stocks, let's hope it stays this way...\""
   },
   {

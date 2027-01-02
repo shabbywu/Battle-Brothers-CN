@@ -4,7 +4,7 @@
     "key": "the Monk",
     "original": "the Monk",
     "translation": "僧侣",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Monk'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "the Faithful",
     "original": "the Faithful",
     "translation": "忠诚者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Faithful'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "the Calm",
     "original": "the Calm",
     "translation": "沉稳者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Calm'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "the Quiet",
     "original": "the Quiet",
     "translation": "无声者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Quiet'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "the Devoted",
     "original": "the Devoted",
     "translation": "虔诚者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Devoted'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "%name% the monk retired back into calmer spiritual duties. He is currently out in a mountain monastery, enjoying the quiet while reflecting on his time in the mercenary company. The other monks hate him for fighting and killing, but he's penning a world-c",
     "original": "%name% the monk retired back into calmer spiritual duties. He is currently out in a mountain monastery, enjoying the quiet while reflecting on his time in the mercenary company. The other monks hate him for fighting and killing, but he's penning a world-changing tome on the balance between peace and violence.",
     "translation": "僧侣%name%从战团退役，回归平静的精神生活。他如今住在一座山中修道院，一边回想战团时光，一边享受宁静。其他僧侣都因他过去的厮杀而憎恶他，他却正埋头撰写一部足以改变世界的巨著，探讨和平与暴力之间的平衡。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.GoodEnding = \"%name% the monk retired back into calmer spiritual duties. He is currently out in a mountain monastery, enjoying the quiet while reflecting on his time in the mercenary company. The other monks hate him for fighting and killing, but he's penning a world-changing tome on the balance between peace and violence.\""
   },
   {
@@ -68,7 +68,7 @@
     "key": "the Preacher",
     "original": "the Preacher",
     "translation": "传教士",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Preacher'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "the Scholar",
     "original": "the Scholar",
     "translation": "学者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Scholar'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "the Pious",
     "original": "the Pious",
     "translation": "虔诚者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Pious'"
   },
   {

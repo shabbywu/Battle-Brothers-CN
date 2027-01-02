@@ -12,7 +12,7 @@
     "key": "{For Young Anselm! | As Oathtakers! | And death to the Oathbringers!}",
     "original": "{For Young Anselm! | As Oathtakers! | And death to the Oathbringers!}",
     "translation": "{为了小安瑟姆！ | 执誓者万岁！ | 给渡誓者以死亡！}",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.SuccessButtonText = '{For Young Anselm! | As Oathtakers! | And death to the Oathbringers!}'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "[img]gfx/ui/events/event_180.png[/img]No matter what the bow users wish to say, when it comes down to it there is no greater honor than meeting a man face to face, each of you with sword in hand, locking eyes between crossed steel, in this clash finding a",
     "original": "[img]gfx/ui/events/event_180.png[/img]No matter what the bow users wish to say, when it comes down to it there is no greater honor than meeting a man face to face, each of you with sword in hand, locking eyes between crossed steel, in this clash finding a brief respite before one finds their demise. Even in the tournaments, the grand event is not some ridiculous affair like shooting apples off heads or birds out of the sky. No, it is the joust! Martial combat! The greatest honor in battle undertaken by the greatest company in the %companyname%.\n\nNow that the company is of sturdy might and main, it is ready to accept its next Oath!",
     "translation": "[img]gfx/ui/events/event_180.png[/img]任凭弓手们怎么说，最荣耀的事莫过于和对手持剑相向，隔着交错的剑锋四目相对，趁着兵刃相抵的片刻喘口气，然后便有一人命丧黄泉。即使在比武大会上，压轴好戏也绝非射落头顶的苹果或天上的飞鸟之类的滑稽把戏。是马上骑枪比武！是近身搏杀！战场上至高的荣耀，当由最出色的战团%companyname%来争取。\n\n现在，该战团已经强大，准备接受它的下一个誓言！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.SuccessText = '[img]gfx/ui/events/event_180.png[/img]No matter what the bow users wish to say, when it comes down to it there is no greater honor than meeting a man face to face, each of you with sword in hand, locking eyes between crossed steel, in this clash finding a brief respite before one finds their demise. Even in the tournaments, the grand event is not some ridiculous affair like shooting apples off heads or birds out of the sky. No, it is the joust! Martial combat! The greatest honor in battle undertaken by the greatest company in the %companyname%.\n\nNow that the company is of sturdy might and main, it is ready to accept its next Oath!'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Your men cannot use ranged weapons.",
     "original": "Your men cannot use ranged weapons.",
     "translation": "你的所有战团成员无法使用远程武器。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.OathBurdenText = 'Your men cannot use ranged weapons.'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "\"While the arrow is nocked, the mind turns. While the sword swings, all is where it should be. Set aside the craft of archery and go unto the melee, trusting that what your steel seeks, it shall find.\" - Young Anselm",
     "original": "\"While the arrow is nocked, the mind turns. While the sword swings, all is where it should be. Set aside the craft of archery and go unto the melee, trusting that what your steel seeks, it shall find.\" - Young Anselm",
     "translation": "“搭箭时心念百转，挥剑时一切各得其所。放下弓箭，投身近战，相信你手中的剑必能击中它所追寻的目标。”——小安瑟姆",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.TooltipText = '\"While the arrow is nocked, the mind turns. While the sword swings, all is where it should be. Set aside the craft of archery and go unto the melee, trusting that what your steel seeks, it shall find.\" - Young Anselm'"
   }
 ]

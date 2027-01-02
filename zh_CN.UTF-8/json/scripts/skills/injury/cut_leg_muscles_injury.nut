@@ -12,7 +12,7 @@
     "key": "A cut into the muscles of the leg makes any quick and sudden movements impossible.",
     "original": "A cut into the muscles of the leg makes any quick and sudden movements impossible.",
     "translation": "腿部肌肉被割伤，无法突然发力做出快速动作。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A cut into the muscles of the leg makes any quick and sudden movements impossible.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "]-40%[/color] Initiative",
     "original": "]-40%[/color] Initiative",
     "translation": "]-40%[/color]主动值",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + ']-40%[/color] Initiative'"
   },
   {

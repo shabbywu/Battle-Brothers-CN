@@ -4,7 +4,7 @@
     "key": "The label on this bottle reads: 'DANGER! FURTHER RESEARCH REQUIRED BEFORE CONSUMPTION.' Eh, you're sure it's fine.",
     "original": "The label on this bottle reads: 'DANGER! FURTHER RESEARCH REQUIRED BEFORE CONSUMPTION.' Eh, you're sure it's fine.",
     "translation": "这个瓶子上的标签写着：“危险！服用前需要进一步研究。”嗯，你觉得肯定不会出大问题的。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = \"The label on this bottle reads: 'DANGER! FURTHER RESEARCH REQUIRED BEFORE CONSUMPTION.' Eh, you're sure it's fine.\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "Mutates the body, causing sickness",
     "original": "Mutates the body, causing sickness",
     "translation": "会让使用者的身体发生突变并导致疾病",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Mutates the body, causing sickness'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Right-click or drag onto the currently selected character in order to drink. This item will be consumed in the process.",
     "original": "Right-click or drag onto the currently selected character in order to drink. This item will be consumed in the process.",
     "translation": "右键单击或拖动到当前选定的角色上进行饮用。此物品会在使用过程中消耗掉。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Right-click or drag onto the currently selected character in order to drink. This item will be consumed in the process.'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Potion of Malevolence",
     "original": "Potion of Malevolence",
     "translation": "怨毒药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Potion of Malevolence'"
   }
 ]

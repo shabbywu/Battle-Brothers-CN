@@ -4,7 +4,7 @@
     "key": "Direwolf Hide Armor",
     "original": "Direwolf Hide Armor",
     "translation": "恐狼皮甲",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Direwolf Hide Armor'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "A thick leather armor skillfully crafted from the pelt of a giant wolf. Donning the skin of a beast like this can turn one into an imposing figure.",
     "original": "A thick leather armor skillfully crafted from the pelt of a giant wolf. Donning the skin of a beast like this can turn one into an imposing figure.",
     "translation": "一件用巨狼毛皮精制而成的厚皮甲。有这种兽皮加身可谓威风凛凛。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A thick leather armor skillfully crafted from the pelt of a giant wolf. Donning the skin of a beast like this can turn one into an imposing figure.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Reduces the Resolve of any opponent engaged in melee by [color=",
     "original": "Reduces the Resolve of any opponent engaged in melee by [color=",
     "translation": "与穿戴者近战缠斗的所有敌人的决心 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Reduces the Resolve of any opponent engaged in melee by [color=' + this.Const.UI.Color.NegativeValue + ']-5[/color]'"
   }
 ]

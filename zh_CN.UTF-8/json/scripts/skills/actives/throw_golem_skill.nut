@@ -4,7 +4,7 @@
     "key": "Throw Living Sand",
     "original": "Throw Living Sand",
     "translation": "投掷活沙",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Throw Living Sand'"
   }
 ]

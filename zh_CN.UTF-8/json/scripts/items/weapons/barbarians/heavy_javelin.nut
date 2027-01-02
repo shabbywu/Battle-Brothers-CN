@@ -28,7 +28,7 @@
     "key": "A set of heavy, rugged-looking javelins. Harder to throw and hit with, but more impactful.",
     "original": "A set of heavy, rugged-looking javelins. Harder to throw and hit with, but more impactful.",
     "translation": "一捆沉重而粗犷的标枪。投掷和瞄准更难，却更富冲击力。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A set of heavy, rugged-looking javelins. Harder to throw and hit with, but more impactful.'"
   }
 ]

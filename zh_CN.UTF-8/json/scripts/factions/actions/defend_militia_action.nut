@@ -4,7 +4,7 @@
     "key": "Brave men defending their homes with their lives. Farmers, craftsmen, artisans - but not one real soldier.",
     "original": "Brave men defending their homes with their lives. Farmers, craftsmen, artisans - but not one real soldier.",
     "translation": "用生命保卫家园的勇士。农夫、工匠、手艺人，唯独没有真正的士兵。",
-    "stage": 1,
+    "stage": 5,
     "context": "party.setDescription('Brave men defending their homes with their lives. Farmers, craftsmen, artisans - but not one real soldier.')"
   },
   {
@@ -12,7 +12,7 @@
     "key": " Militia",
     "original": " Militia",
     "translation": "的民兵",
-    "stage": 1,
+    "stage": 5,
     "context": "_faction.spawnEntity(spawnpoints[i], this.m.Settlement.getName() + ' Militia', False, this.Const.World.Spawn.Militia, this.m.Settlement.getResources())"
   }
 ]

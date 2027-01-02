@@ -12,7 +12,7 @@
     "key": "Bonded with ",
     "original": "Bonded with ",
     "translation": "结交了",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Mason.improveMood(1.0, 'Bonded with ' + _event.m.Thief.getName())"
   },
   {
@@ -20,7 +20,7 @@
     "key": "What a harangue.",
     "original": "What a harangue.",
     "translation": "好一个长篇大论。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'What a harangue.'"
   },
   {

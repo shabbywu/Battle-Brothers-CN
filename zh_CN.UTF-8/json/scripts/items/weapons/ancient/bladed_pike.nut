@@ -4,7 +4,7 @@
     "key": "Ancient Bladed Pike",
     "original": "Ancient Bladed Pike",
     "translation": "古代刃枪",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Ancient Bladed Pike'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "A long, ancient pike used to attack over some distance and keeping the enemy at bay.",
     "original": "A long, ancient pike used to attack over some distance and keeping the enemy at bay.",
     "translation": "一杆古代长枪，可以远远地戳击敌人，使之无法近身。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A long, ancient pike used to attack over some distance and keeping the enemy at bay.'"
   },
   {

@@ -4,7 +4,7 @@
     "key": "Streekmoor",
     "original": "Streekmoor",
     "translation": "桨过泽",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Brookheim",
     "original": "Brookheim",
     "translation": "流溪乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Schwarzpfuhl",
     "original": "Schwarzpfuhl",
     "translation": "黑水浊",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Kolkdorf",
     "original": "Kolkdorf",
     "translation": "流蚀镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Tarsdorf",
     "original": "Tarsdorf",
     "translation": "没胫镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Schattenfluth",
     "original": "Schattenfluth",
     "translation": "暗流镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Suderbusch",
     "original": "Suderbusch",
     "translation": "丰裕泽",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Farnheim",
     "original": "Farnheim",
     "translation": "蕨草乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Altenfurth",
     "original": "Altenfurth",
     "translation": "老河沟",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -76,7 +76,7 @@
     "key": "A somewhat larger settlement spread out across various dry and firm spots in the swamp.",
     "original": "A somewhat larger settlement spread out across various dry and firm spots in the swamp.",
     "translation": "一座分散在沼泽干燥坚实地带的较大定居点。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A somewhat larger settlement spread out across various dry and firm spots in the swamp.'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Auengrund",
     "original": "Auengrund",
     "translation": "洪原地",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Grunkraut",
     "original": "Grunkraut",
     "translation": "绿芜镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -100,7 +100,7 @@
     "key": "Schwarzwasser",
     "original": "Schwarzwasser",
     "translation": "黑水镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Grossfurth",
     "original": "Grossfurth",
     "translation": "宽沟子",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -116,7 +116,7 @@
     "key": "mushrooms",
     "original": "mushrooms",
     "translation": "蘑菇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.ProduceString = 'mushrooms'"
   },
   {
@@ -124,7 +124,7 @@
     "key": "Breitenbrunn",
     "original": "Breitenbrunn",
     "translation": "阔泽",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Tiefenbach",
     "original": "Tiefenbach",
     "translation": "洼溪",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -140,7 +140,7 @@
     "key": "Brookdorf",
     "original": "Brookdorf",
     "translation": "流溪镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -148,7 +148,7 @@
     "key": "Lauenbruck",
     "original": "Lauenbruck",
     "translation": "芜沼镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -156,7 +156,7 @@
     "key": "Sehlendorf",
     "original": "Sehlendorf",
     "translation": "泥涉镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -164,7 +164,7 @@
     "key": "Grunbach",
     "original": "Grunbach",
     "translation": "绿溪镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -172,7 +172,7 @@
     "key": "Mohrdorf",
     "original": "Mohrdorf",
     "translation": "灰菇镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -180,7 +180,7 @@
     "key": "Kaltenbach",
     "original": "Kaltenbach",
     "translation": "寒水溪",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -188,7 +188,7 @@
     "key": "Julbach",
     "original": "Julbach",
     "translation": "欢愉溪",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -196,7 +196,7 @@
     "key": "Ahlen",
     "original": "Ahlen",
     "translation": "锥刺镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -204,7 +204,7 @@
     "key": "Schwartbuck",
     "original": "Schwartbuck",
     "translation": "烂地沟",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -212,7 +212,7 @@
     "key": "Ehlerstorf",
     "original": "Ehlerstorf",
     "translation": "淡水镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -220,7 +220,7 @@
     "key": "Torfbruck",
     "original": "Torfbruck",
     "translation": "泥炭沼",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -228,7 +228,7 @@
     "key": "Schmalfurth",
     "original": "Schmalfurth",
     "translation": "窄沟子",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -236,7 +236,7 @@
     "key": "Monkamp",
     "original": "Monkamp",
     "translation": "沼地营",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -244,7 +244,7 @@
     "key": "A larger settlement surrounded by foul swamps",
     "original": "A larger settlement surrounded by foul swamps",
     "translation": "一座被污浊沼泽包围的较大定居点",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.UIDescription = 'A larger settlement surrounded by foul swamps'"
   },
   {
@@ -252,7 +252,7 @@
     "key": "Birkhain",
     "original": "Birkhain",
     "translation": "桦木林",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -260,7 +260,7 @@
     "key": "Schwarzbrook",
     "original": "Schwarzbrook",
     "translation": "黑溪",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -268,7 +268,7 @@
     "key": "Stakendorf",
     "original": "Stakendorf",
     "translation": "撑船镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -276,7 +276,7 @@
     "key": "Weissenbach",
     "original": "Weissenbach",
     "translation": "白溪镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   },
   {
@@ -284,7 +284,7 @@
     "key": "Grunwasser",
     "original": "Grunwasser",
     "translation": "绿水镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Stakendorf','Schwartbuck','Monkamp','Sehlendorf','Schwarzpfuhl','Ehlerstorf','Torfbruck','Mohrdorf','Streekmoor','Kolkdorf','Schwarzwasser','Lauenbruck','Farnheim','Birkhain','Ahlen','Suderbusch','Altenfurth','Breitenbrunn','Grunbach','Grunwasser','Schmalfurth','Grossfurth','Grunkraut','Schattenfluth','Weissenbach','Kaltenbach','Tarsdorf','Tiefenbach','Julbach','Auengrund','Schwarzbrook','Brookdorf','Brookheim'])"
   }
 ]

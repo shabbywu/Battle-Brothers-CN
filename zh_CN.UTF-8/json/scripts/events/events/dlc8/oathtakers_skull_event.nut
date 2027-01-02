@@ -12,7 +12,7 @@
     "key": "Young Anselm renewed his faith in the oaths",
     "original": "Young Anselm renewed his faith in the oaths",
     "translation": "小安瑟姆使他重拾了对誓言的信仰",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Oathtaker.improveMood(1.350000023841858, 'Young Anselm renewed his faith in the oaths')"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Whatever makes you happy.",
     "original": "Whatever makes you happy.",
     "translation": "你开心就好。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Whatever makes you happy.'"
   },
   {

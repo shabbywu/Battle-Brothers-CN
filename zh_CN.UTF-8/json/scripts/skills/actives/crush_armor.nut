@@ -36,7 +36,7 @@
     "key": "Destroy Armor",
     "original": "Destroy Armor",
     "translation": "摧甲击",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Destroy Armor'"
   },
   {

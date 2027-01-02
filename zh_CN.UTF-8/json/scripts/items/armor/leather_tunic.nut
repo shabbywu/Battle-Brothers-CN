@@ -12,7 +12,7 @@
     "key": "A leather vest ontop of a cloth tunic for improved protection.",
     "original": "A leather vest ontop of a cloth tunic for improved protection.",
     "translation": "一件套有皮坎肩的布制束腰外衣，增强了防护能力。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A leather vest ontop of a cloth tunic for improved protection.'"
   }
 ]

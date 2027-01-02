@@ -12,7 +12,7 @@
     "key": "Thresh",
     "original": "Thresh",
     "translation": "狂舞挥打",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Thresh'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Threshing all the targets around you, foe and friend alike, with a reckless round swing. Not hard to evade because it is not aimed at anything, but can be devastating if it connects. Has a chance to stun targets hit for one turn. Be careful around your ow",
     "original": "Threshing all the targets around you, foe and friend alike, with a reckless round swing. Not hard to evade because it is not aimed at anything, but can be devastating if it connects. Has a chance to stun targets hit for one turn. Be careful around your own men unless you want to relieve your payroll!",
     "translation": "不顾一切地抡圆了武器，把周围所有人都当谷子打，敌我不分。因为没瞄准谁，这招并不难躲，可一旦打中就威力惊人，还有几率击晕目标1回合。身边有自己人时可得小心，除非你想省下几份军饷！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Threshing all the targets around you, foe and friend alike, with a reckless round swing. Not hard to evade because it is not aimed at anything, but can be devastating if it connects. Has a chance to stun targets hit for one turn. Be careful around your own men unless you want to relieve your payroll!'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "%[/color] chance to stun on a hit",
     "original": "%[/color] chance to stun on a hit",
     "translation": "%[/color] 几率造成昏迷",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Has a [color=' + this.Const.UI.Color.PositiveValue + ']' + this.m.StunChance + '%[/color] chance to stun on a hit'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Has a [color=",
     "original": "Has a [color=",
     "translation": "命中时有 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Has a [color=' + this.Const.UI.Color.PositiveValue + ']' + this.m.StunChance + '%[/color] chance to stun on a hit'"
   },
   {

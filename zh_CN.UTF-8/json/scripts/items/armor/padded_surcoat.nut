@@ -4,7 +4,7 @@
     "key": "Padded Surcoat",
     "original": "Padded Surcoat",
     "translation": "填充外套",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Padded Surcoat'"
   },
   {

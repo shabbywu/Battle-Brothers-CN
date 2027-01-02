@@ -4,7 +4,7 @@
     "key": "Felt entertained",
     "original": "Felt entertained",
     "translation": "感到愉快",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(1.0, 'Felt entertained')"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Bravo!",
     "original": "Bravo!",
     "translation": "好哇！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Bravo!'"
   },
   {

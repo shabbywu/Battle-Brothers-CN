@@ -12,7 +12,7 @@
     "key": "[img]gfx/ui/events/event_64.png[/img]{You decline %bro%'s request. He purses his lips, wrings his hands, then nods, turns and leaves. The silence is a bit harsh, but the message well received: he ain't a happy man. | Declining %bro%'s request leads to a s",
     "original": "[img]gfx/ui/events/event_64.png[/img]{You decline %bro%'s request. He purses his lips, wrings his hands, then nods, turns and leaves. The silence is a bit harsh, but the message well received: he ain't a happy man. | Declining %bro%'s request leads to a sudden outburst.%SPEECH_ON%Well, fark this shit. I'll still fight fer ya, but don't expect the best out of me!%SPEECH_OFF%You nod, but tell him he'd be dead without putting forth his best, so you'll get what you want regardless. | %bro% winces when you decline the suggestion.%SPEECH_ON%Alright then, I see how this place is run. In we go, out we go. No matter to you, right? We're just the pawns you use to get what you want. That's fine. That's absolutely fine.%SPEECH_OFF%He turns and leaves. You get the feeling it is not at all 'fine.' | You tell %bro% that you do not agree with his estimations of how much he should get paid. He responds with a few swears with an estimated volume of 'loud.' When he's finished, he nods.%SPEECH_ON%But that's alright. I get the business. And I'm sure you understand that you get why I must look after the business that is myself, too.%SPEECH_OFF% | %bro% presses for more pay, but you put your foot down.%SPEECH_ON%You'll get what we agreed upon, no more.%SPEECH_OFF%He nods and then slowly back out of the tent.%SPEECH_ON%As you say, sir.%SPEECH_OFF%}",
     "translation": "[img]gfx/ui/events/event_64.png[/img]{你拒绝了 %bro%的要求。 他抿着嘴唇，握紧拳头，点了一下头，然后走出帐篷。 虽然一个字也没说，不过你明白了他的意思：他不开心了。 | 拒绝了 %bro%的要求，他一下就愤怒了。%SPEECH_ON%去你的吧。 我还是会帮你打仗，不过你可想好了，别想让我出死力气！%SPEECH_OFF%你点头，不过告诉他如果他不拼死作战的话，终究还是免不了一死，所以说这于你没有损失。 | %bro% 的要求被你拒绝后，他很明显颤抖了一下。%SPEECH_ON%好吧，我知道这地方是怎么运作的了。 我们替你出生入死。 这都不管你啥事，是这样吧？ 我们就是你棋盘上的小卒子，你的工具。 好吧。没关系。%SPEECH_OFF%他转身走了。 你感觉他话里有刺。 | 你告诉 %bro% 你不同意他对他应该得到多少报酬的估计。 他骂了几句脏话，声音估计“很大”。等骂完了，他点头。%SPEECH_ON%没关系。我明白，你得挣钱。 不过也希望你能明白，我也得挣钱。%SPEECH_OFF% | %bro% 要求加薪，但你坚决不同意。%SPEECH_ON%我们之前商量好了给你多少钱，就是多少。%SPEECH_OFF%他点头，慢慢走出你的帐篷。%SPEECH_ON%听你的，先生。%SPEECH_OFF%}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_64.png[/img]{You decline %bro%'s request. He purses his lips, wrings his hands, then nods, turns and leaves. The silence is a bit harsh, but the message well received: he ain't a happy man. | Declining %bro%'s request leads to a sudden outburst.%SPEECH_ON%Well, fark this shit. I'll still fight fer ya, but don't expect the best out of me!%SPEECH_OFF%You nod, but tell him he'd be dead without putting forth his best, so you'll get what you want regardless. | %bro% winces when you decline the suggestion.%SPEECH_ON%Alright then, I see how this place is run. In we go, out we go. No matter to you, right? We're just the pawns you use to get what you want. That's fine. That's absolutely fine.%SPEECH_OFF%He turns and leaves. You get the feeling it is not at all 'fine.' | You tell %bro% that you do not agree with his estimations of how much he should get paid. He responds with a few swears with an estimated volume of 'loud.' When he's finished, he nods.%SPEECH_ON%But that's alright. I get the business. And I'm sure you understand that you get why I must look after the business that is myself, too.%SPEECH_OFF% | %bro% presses for more pay, but you put your foot down.%SPEECH_ON%You'll get what we agreed upon, no more.%SPEECH_OFF%He nods and then slowly back out of the tent.%SPEECH_ON%As you say, sir.%SPEECH_OFF%}\""
   },
   {
@@ -20,7 +20,7 @@
     "key": " gets disloyal",
     "original": " gets disloyal",
     "translation": "变得不忠诚",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Greedy.getName() + ' gets disloyal'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "You've earned it!",
     "original": "You've earned it!",
     "translation": "这是你应得的！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"You've earned it!\""
   },
   {
@@ -36,7 +36,7 @@
     "key": "Was denied a pay raise",
     "original": "Was denied a pay raise",
     "translation": "被拒绝加薪",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Greedy.worsenMood(this.Math.rand(2, 3), 'Was denied a pay raise')"
   },
   {
@@ -44,7 +44,7 @@
     "key": " is no longer loyal",
     "original": " is no longer loyal",
     "translation": "不再忠诚",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Greedy.getName() + ' is no longer loyal'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Very well, you've earned it.",
     "original": "Very well, you've earned it.",
     "translation": "非常好，这是你应得的。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Very well, you've earned it.\""
   },
   {
@@ -60,7 +60,7 @@
     "key": "We can't always get what we want.",
     "original": "We can't always get what we want.",
     "translation": "不可能事事都如愿的。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"We can't always get what we want.\""
   },
   {
@@ -68,7 +68,7 @@
     "key": " crowns a day",
     "original": " crowns a day",
     "translation": "克朗",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Greedy.getName() + ' is now paid ' + _event.m.Greedy.getDailyCost() + ' crowns a day'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "Received a pay raise",
     "original": "Received a pay raise",
     "translation": "收到加薪",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Greedy.improveMood(2.0, 'Received a pay raise')"
   },
   {
@@ -92,7 +92,7 @@
     "key": " is now paid ",
     "original": " is now paid ",
     "translation": "现在每天领取",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Greedy.getName() + ' is now paid ' + _event.m.Greedy.getDailyCost() + ' crowns a day'"
   },
   {
@@ -100,7 +100,7 @@
     "key": "You'll get what we agreed upon and no more.",
     "original": "You'll get what we agreed upon and no more.",
     "translation": "你只会得到我们已经商定的那些，而不是更多。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"You'll get what we agreed upon and no more.\""
   },
   {

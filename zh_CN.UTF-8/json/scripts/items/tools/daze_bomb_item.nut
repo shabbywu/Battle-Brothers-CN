@@ -4,7 +4,7 @@
     "key": "Is destroyed on use",
     "original": "Is destroyed on use",
     "translation": "使用即摧毁",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Is destroyed on use'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Worn in Offhand",
     "original": "Worn in Offhand",
     "translation": "副手持用",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Worn in Offhand'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Range of [color=",
     "original": "Range of [color=",
     "translation": "能投出 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Range of [color=' + this.Const.UI.Color.PositiveValue + ']' + this.m.RangeMax + '[/color] tiles'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Will give up to [color=",
     "original": "Will give up to [color=",
     "translation": "可使最多[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Will give up to [color=' + this.Const.UI.Color.DamageValue + ']7[/color] targets the Dazed status effect for 2 turns'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "[/color] tiles",
     "original": "[/color] tiles",
     "translation": "[/color] 格远",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Range of [color=' + this.Const.UI.Color.PositiveValue + ']' + this.m.RangeMax + '[/color] tiles'"
   }
 ]

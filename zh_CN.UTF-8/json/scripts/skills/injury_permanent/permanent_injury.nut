@@ -4,7 +4,7 @@
     "key": "Permanent",
     "original": "Permanent",
     "translation": "永久",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Permanent'"
   }
 ]

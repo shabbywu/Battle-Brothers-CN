@@ -4,7 +4,7 @@
     "key": "Goblins",
     "original": "Goblins",
     "translation": "地精",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getFaction().spawnEntity(spawnpoints[i], 'Goblins', False, this.Const.World.Spawn.GoblinDefenders, this.m.Settlement.getResources() * 0.6600000262260437)"
   },
   {

@@ -4,7 +4,7 @@
     "key": "Discovered a legendary location",
     "original": "Discovered a legendary location",
     "translation": "发现一个传奇地点",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Discovered a legendary location'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "The Cartographer is a man of culture and knowledge, but he also realizes that traveling in the company of well-armed mercenaries is one of the best ways to safely see the world and explore places that few visited before.",
     "original": "The Cartographer is a man of culture and knowledge, but he also realizes that traveling in the company of well-armed mercenaries is one of the best ways to safely see the world and explore places that few visited before.",
     "translation": "这位制图师学识渊博，深知要想安全地周游世界、探索人迹罕至的地方，跟着一群装备精良的佣兵走是个再好不过的办法。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'The Cartographer is a man of culture and knowledge, but he also realizes that traveling in the company of well-armed mercenaries is one of the best ways to safely see the world and explore places that few visited before.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Pays you between 100 and 400 crowns for every location you discover on your own. The further away from civilization, the more you're paid. Legendary locations pay double.",
     "original": "Pays you between 100 and 400 crowns for every location you discover on your own. The further away from civilization, the more you're paid. Legendary locations pay double.",
     "translation": "为每个自主发现的地点支付100到400克朗。离文明越远，你得到的报酬就越多。传奇地点报酬翻倍。",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Pays you between 100 and 400 crowns for every location you discover on your own. The further away from civilization, the more you're paid. Legendary locations pay double.\""
   },
   {
@@ -28,7 +28,7 @@
     "key": "The Cartographer",
     "original": "The Cartographer",
     "translation": "制图师",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'The Cartographer'"
   }
 ]

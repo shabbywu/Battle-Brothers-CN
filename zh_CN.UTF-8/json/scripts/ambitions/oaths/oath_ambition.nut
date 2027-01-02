@@ -12,7 +12,7 @@
     "key": "Your Renown will increase, which means higher pay for contracts and potentially unlocking new types of contracts.",
     "original": "Your Renown will increase, which means higher pay for contracts and potentially unlocking new types of contracts.",
     "translation": "你的名望会提高，这意味着更高的合同报酬和解锁新合同的可能。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Your Renown will increase, which means higher pay for contracts and potentially unlocking new types of contracts.' + reward_tooltip == '' ? '\n\n' : ''"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Oath Boon",
     "original": "Oath Boon",
     "translation": "誓言之赐",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Oath Boon'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Oath Burden",
     "original": "Oath Burden",
     "translation": "誓言之担",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Oath Burden'"
   },
   {
@@ -60,7 +60,7 @@
     "key": " days",
     "original": " days",
     "translation": "天",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'Uphold an ' + this.m.OathName + ' for ' + timeRemaining > 1 ? 'another ' + timeRemaining + ' days' : '1 more day';"
   }
 ]

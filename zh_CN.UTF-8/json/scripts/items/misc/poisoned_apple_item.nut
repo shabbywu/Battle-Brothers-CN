@@ -4,7 +4,7 @@
     "key": "Poisoned Apple",
     "original": "Poisoned Apple",
     "translation": "毒苹果",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Poisoned Apple'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Looks delicious!",
     "original": "Looks delicious!",
     "translation": "看着就很好吃！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Looks delicious!'"
   }
 ]

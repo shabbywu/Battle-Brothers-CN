@@ -4,7 +4,7 @@
     "key": "Retired soldiers tend to have decent experience in warfare, and their resolve is not easily broken. However, their age may have taken a toll on their physical attributes.",
     "original": "Retired soldiers tend to have decent experience in warfare, and their resolve is not easily broken. However, their age may have taken a toll on their physical attributes.",
     "translation": "退役士兵往往战斗经验丰富，决心不易动摇。不过，年岁渐长可能已经削弱了他们的体能。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.BackgroundDescription = 'Retired soldiers tend to have decent experience in warfare, and their resolve is not easily broken. However, their age may have taken a toll on their physical attributes.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "the Veteran",
     "original": "the Veteran",
     "translation": "老兵",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Veteran'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "the Old",
     "original": "the Old",
     "translation": "老家伙",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Old'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Tired of all the fighting, %name% left the quickly declining %companyname% and went out and built himself a cabin in the woods. Unfortunately, vagabonds attacked. Word has it he was found bleeding out on the floor, surrounded by six dead men and the last ",
     "original": "Tired of all the fighting, %name% left the quickly declining %companyname% and went out and built himself a cabin in the woods. Unfortunately, vagabonds attacked. Word has it he was found bleeding out on the floor, surrounded by six dead men and the last man standing, a nervous, broken boy shakily waving a sword at the dying old man.",
     "translation": "厌倦了打打杀杀，%name%离开了急剧衰落的%companyname%，并在树林里给自己建了一间小屋。不幸的是，流浪汉们袭击了他。听说人们发现他时，他正倒在地板上，血流不止。周围躺着六具尸体，唯一还站着的是个吓破了胆的男孩，正颤抖着朝垂死的老人挥剑。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.BadEnding = 'Tired of all the fighting, %name% left the quickly declining %companyname% and went out and built himself a cabin in the woods. Unfortunately, vagabonds attacked. Word has it he was found bleeding out on the floor, surrounded by six dead men and the last man standing, a nervous, broken boy shakily waving a sword at the dying old man.'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "the Sergeant",
     "original": "the Sergeant",
     "translation": "军士",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Sergeant'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "the Oldguard",
     "original": "the Oldguard",
     "translation": "老卫兵",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Oldguard'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "the Soldier",
     "original": "the Soldier",
     "translation": "士兵",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Soldier'"
   }
 ]

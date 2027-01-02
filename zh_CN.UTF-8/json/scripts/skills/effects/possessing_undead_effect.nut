@@ -12,7 +12,7 @@
     "key": " lost concentration",
     "original": " lost concentration",
     "translation": "失去了专注",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(this.getContainer().getActor()) + ' lost concentration')"
   },
   {

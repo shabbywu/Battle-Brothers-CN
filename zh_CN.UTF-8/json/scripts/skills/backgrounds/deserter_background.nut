@@ -12,7 +12,7 @@
     "key": "Deserters have received some martial training, but usually aren't eager to put it to use.",
     "original": "Deserters have received some martial training, but usually aren't eager to put it to use.",
     "translation": "逃兵接受过一些军事训练，但往往不热衷付诸实践。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.BackgroundDescription = \"Deserters have received some martial training, but usually aren't eager to put it to use.\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "the Dog",
     "original": "the Dog",
     "translation": "狗",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Dog'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "the Worm",
     "original": "the Worm",
     "translation": "蠕虫",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Worm'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "the Runner",
     "original": "the Runner",
     "translation": "跑路仔",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Runner'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Turncloak",
     "original": "Turncloak",
     "translation": "叛徒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Turncloak'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "You heard %name% the deserter actually renewed his title and fled a battle the %companyname% had with some greenskins. Goblins caught him out in the woods and turned his head into a goblet for an orc warlord.",
     "original": "You heard %name% the deserter actually renewed his title and fled a battle the %companyname% had with some greenskins. Goblins caught him out in the woods and turned his head into a goblet for an orc warlord.",
     "translation": "你听说，逃兵%name%果然名不虚传，%companyname%跟绿皮交战时，他又临阵脱逃了。一群地精在森林里揪出了他，把他的头做成了酒杯，献给了兽人军阀。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.BadEnding = 'You heard %name% the deserter actually renewed his title and fled a battle the %companyname% had with some greenskins. Goblins caught him out in the woods and turned his head into a goblet for an orc warlord.'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "%name% the deserter continued fighting for the %companyname%, ever striving to redeem his name. Word has it that during a brutal fight with orcs, he dove headfirst into a crowd of greenskins, surfing across the top of their shocked heads. His heroism rall",
     "original": "%name% the deserter continued fighting for the %companyname%, ever striving to redeem his name. Word has it that during a brutal fight with orcs, he dove headfirst into a crowd of greenskins, surfing across the top of their shocked heads. His heroism rallied the men to an incredible victory and he lives out his days getting toasted in every bar he enters.",
     "translation": "为了挽回名誉，逃兵%name%继续为%companyname%而战。有传言说，在一场激烈战斗中，他一头扑进绿皮堆里，踩着浪头似的从目瞪口呆的兽人头顶滑了过去。他的英勇行为鼓舞了士气，带来了难以置信的胜利。此后，他走到哪家酒馆都会被敬酒。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.GoodEnding = '%name% the deserter continued fighting for the %companyname%, ever striving to redeem his name. Word has it that during a brutal fight with orcs, he dove headfirst into a crowd of greenskins, surfing across the top of their shocked heads. His heroism rallied the men to an incredible victory and he lives out his days getting toasted in every bar he enters.'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "the Deserter",
     "original": "the Deserter",
     "translation": "逃兵",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Deserter'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "the Betrayer",
     "original": "the Betrayer",
     "translation": "背叛者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Betrayer'"
   }
 ]

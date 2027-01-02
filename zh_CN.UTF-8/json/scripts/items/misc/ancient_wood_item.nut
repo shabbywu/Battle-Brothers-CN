@@ -4,7 +4,7 @@
     "key": "Ancient pieces of wood carved from the remains of a living tree.",
     "original": "Ancient pieces of wood carved from the remains of a living tree.",
     "translation": "活树残骸上剥下的陈年古木。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Ancient pieces of wood carved from the remains of a living tree.'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Ancient Wood",
     "original": "Ancient Wood",
     "translation": "陈年古木",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Ancient Wood'"
   }
 ]

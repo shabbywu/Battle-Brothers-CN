@@ -4,7 +4,7 @@
     "key": "There is no error in battle more fatal than meekness.\nLet us take an Oath of Wrath and show our foes what it truly means to be lain low!",
     "original": "There is no error in battle more fatal than meekness.\nLet us take an Oath of Wrath and show our foes what it truly means to be lain low!",
     "translation": "在战斗中，没有比懦弱更致命的错误。\n让我们立下愤怒誓言，让敌人尝尝被彻底击溃的滋味！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.ButtonText = 'There is no error in battle more fatal than meekness.\nLet us take an Oath of Wrath and show our foes what it truly means to be lain low!'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Oath of Wrath",
     "original": "Oath of Wrath",
     "translation": "愤怒誓言",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.OathName = 'Oath of Wrath'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "{For Young Anselm! | As Oathtakers! | And death to the Oathbringers!}",
     "original": "{For Young Anselm! | As Oathtakers! | And death to the Oathbringers!}",
     "translation": "{为了小安瑟姆！ | 执誓者万岁！ | 给渡誓者以死亡！}",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.SuccessButtonText = '{For Young Anselm! | As Oathtakers! | And death to the Oathbringers!}'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Your men have [color=",
     "original": "Your men have [color=",
     "translation": "你的所有战团成员获得[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.OathBurdenText = 'Your men have [color=' + this.Const.UI.Color.NegativeValue + ']-5[/color] Melee Defense and [color=' + this.Const.UI.Color.NegativeValue + ']-10[/color] Ranged Defense.'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "]-5[/color] Melee Defense and [color=",
     "original": "]-5[/color] Melee Defense and [color=",
     "translation": "]-5[/color] 近战防御和 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.OathBurdenText = 'Your men have [color=' + this.Const.UI.Color.NegativeValue + ']-5[/color] Melee Defense and [color=' + this.Const.UI.Color.NegativeValue + ']-10[/color] Ranged Defense.'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "Young Anselm wrote many manuals on martial fighting, the most popular of which implore the use of two-handed weaponry and the absconsion of battle tact. Dried blood mottles the pages of these texts.",
     "original": "Young Anselm wrote many manuals on martial fighting, the most popular of which implore the use of two-handed weaponry and the absconsion of battle tact. Dried blood mottles the pages of these texts.",
     "translation": "小安瑟姆写过许多近战手册，其中最受欢迎的几本力主挥起双手武器，抛开战术。这些书页上斑斑点点，尽是干涸的血迹。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.TooltipText = 'Young Anselm wrote many manuals on martial fighting, the most popular of which implore the use of two-handed weaponry and the absconsion of battle tact. Dried blood mottles the pages of these texts.'"
   }
 ]

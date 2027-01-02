@@ -4,7 +4,7 @@
     "key": "Fascinated with beetles",
     "original": "Fascinated with beetles",
     "translation": "迷恋甲虫。",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Anatomist.improveMood(1.0, 'Fascinated with beetles')"
   },
   {
@@ -20,7 +20,7 @@
     "key": "I need to start sleeping with a helmet on.",
     "original": "I need to start sleeping with a helmet on.",
     "translation": "我得开始戴头盔睡觉了。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'I need to start sleeping with a helmet on.'"
   },
   {

@@ -4,7 +4,7 @@
     "key": "Conic Feathered Helmet",
     "original": "Conic Feathered Helmet",
     "translation": "羽饰锥形盔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Conic Feathered Helmet'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Iron Visage",
     "original": "Iron Visage",
     "translation": "铁面",
-    "stage": 1,
+    "stage": 5,
     "context": "'Iron Visage'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "This conic helmet has a faceguard attached and finely fitted scales to protect the neck. The faceguard resembles a fearsome warrior that is about to strike his enemy.",
     "original": "This conic helmet has a faceguard attached and finely fitted scales to protect the neck. The faceguard resembles a fearsome warrior that is about to strike his enemy.",
     "translation": "这顶锥形盔配有护面和用细密鳞片拼成的护颈。护面宛如一名即将向敌人发动攻击的骁勇战士。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'This conic helmet has a faceguard attached and finely fitted scales to protect the neck. The faceguard resembles a fearsome warrior that is about to strike his enemy.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Steel Countenance",
     "original": "Steel Countenance",
     "translation": "钢之貌",
-    "stage": 1,
+    "stage": 5,
     "context": "'Steel Countenance'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Iron Mask",
     "original": "Iron Mask",
     "translation": "铁面具",
-    "stage": 1,
+    "stage": 5,
     "context": "'Iron Mask'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Warlord's Helm",
     "original": "Warlord's Helm",
     "translation": "军阀盔",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Warlord's Helm\""
   }
 ]

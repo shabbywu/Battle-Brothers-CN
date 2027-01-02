@@ -4,7 +4,7 @@
     "key": "Provisions. This fermented hop or barley drink is more durable and safer to drink than plain water.",
     "original": "Provisions. This fermented hop or barley drink is more durable and safer to drink than plain water.",
     "translation": "食物。这种用啤酒花或大麦酿成的饮料比水更好保存，喝起来也更安全。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Provisions. This fermented hop or barley drink is more durable and safer to drink than plain water.'"
   },
   {

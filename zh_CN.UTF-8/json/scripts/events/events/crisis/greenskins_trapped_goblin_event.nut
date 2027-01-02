@@ -4,7 +4,7 @@
     "key": "One goblin less to worry about. ",
     "original": "One goblin less to worry about. ",
     "translation": "少了一只地精要操心。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'One goblin less to worry about. '"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Leave it.",
     "original": "Leave it.",
     "translation": "别管它。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Leave it.'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "You gain ",
     "original": "You gain ",
     "translation": "你获得了",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain ' + item.getName()"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Kill it.",
     "original": "Kill it.",
     "translation": "杀死它。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Kill it.'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Damn, the little runt found us!",
     "original": "Damn, the little runt found us!",
     "translation": "该死，那个小杂种发现我们了！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Damn, the little runt found us!'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "A bit messier than expected...",
     "original": "A bit messier than expected...",
     "translation": "比预想的要麻烦了…",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'A bit messier than expected...'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Best keep the company in shape for bigger threats.",
     "original": "Best keep the company in shape for bigger threats.",
     "translation": "最好保持战团良好的状态，来应对更大的威胁。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Best keep the company in shape for bigger threats.'"
   },
   {
@@ -100,7 +100,7 @@
     "key": "[img]gfx/ui/events/event_25.png[/img]One way or another, the goblin cannot be allowed to live. You step into the clearing to put it out of its misery and, perhaps, get a glimpse at what treasures the corpse might carry. The greenskin shrinks at the sight ",
     "original": "[img]gfx/ui/events/event_25.png[/img]One way or another, the goblin cannot be allowed to live. You step into the clearing to put it out of its misery and, perhaps, get a glimpse at what treasures the corpse might carry. The greenskin shrinks at the sight of you, snarling and rearing up, the trap wrinkling the chains to which it is attached. %randombrother%, weapon in hand, carefully gets near to the beast and then kills it with a single blow.\n\n With the threat taken care of, you roll the dead man's body over and loot everything worth taking.",
     "translation": "[img]gfx/ui/events/event_25.png[/img]不管怎样，地精是不能活下去的。 你走进空地，想把它从痛苦中解脱出来，也想看看尸体身上带着什么宝物。 绿皮一看到你就收缩起来，咆哮着爬起来，捕兽器扯得铁链哗啦作响。%randombrother% 手持武器，小心地接近野兽，然后一击杀死它。\n\n 威胁解除后，你把死人的尸体翻过来，把所有有价值的东西带走。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_25.png[/img]One way or another, the goblin cannot be allowed to live. You step into the clearing to put it out of its misery and, perhaps, get a glimpse at what treasures the corpse might carry. The greenskin shrinks at the sight of you, snarling and rearing up, the trap wrinkling the chains to which it is attached. %randombrother%, weapon in hand, carefully gets near to the beast and then kills it with a single blow.\n\n With the threat taken care of, you roll the dead man's body over and loot everything worth taking.\""
   }
 ]

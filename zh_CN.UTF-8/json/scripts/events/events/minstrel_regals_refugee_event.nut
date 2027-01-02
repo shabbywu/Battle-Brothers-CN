@@ -12,7 +12,7 @@
     "key": "Was regaled by ",
     "original": "Was regaled by ",
     "translation": "让他开怀的是",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Refugee.improveMood(1.0, 'Was regaled by ' + _event.m.Minstrel.getName())"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Bravo!",
     "original": "Bravo!",
     "translation": "好哇！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Bravo!'"
   },
   {

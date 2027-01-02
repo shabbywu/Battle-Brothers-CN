@@ -12,7 +12,7 @@
     "key": "Small and heavy iron balls with metal spikes to be hurled at a target.",
     "original": "Small and heavy iron balls with metal spikes to be hurled at a target.",
     "translation": "用于投向目标的沉重带刺小铁球。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Small and heavy iron balls with metal spikes to be hurled at a target.'"
   },
   {

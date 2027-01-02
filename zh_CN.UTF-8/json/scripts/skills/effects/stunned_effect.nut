@@ -12,7 +12,7 @@
     "key": " shook off being stunned thanks to his unnatural physiology",
     "original": " shook off being stunned thanks to his unnatural physiology",
     "translation": "靠他的后天生理机能免于昏迷",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(this.getContainer().getActor()) + ' shook off being stunned thanks to his unnatural physiology')"
   },
   {
@@ -36,7 +36,7 @@
     "key": "ccb2f8fb3cff62792429cade2a71f2a237c36549ad99bb5d30f328d9a5dfdee3",
     "original": " for ",
     "translation": "，持续",
-    "stage": 1,
+    "stage": 5,
     "context": "_user + \" has stunned \" + _victim + \" for \" + this.getEffectDurationString()"
   },
   {
@@ -44,7 +44,7 @@
     "key": "350c190c402d6cd5fc5d947e8046c5670bc91b4a4a355a0fb62ccb98428ef46a",
     "original": " has stunned ",
     "translation": "击晕了",
-    "stage": 1,
+    "stage": 5,
     "context": "_user + \" has stunned \" + _victim + \" for \" + this.getEffectDurationString()"
   },
   {
@@ -52,7 +52,7 @@
     "key": "7798317967754e498dafd47fb05276d5844a617c3cd7072371b5e26f3c2a8041",
     "original": "one turn",
     "translation": "一回合",
-    "stage": 1,
+    "stage": 5,
     "context": "ret = \"one turn\""
   },
   {
@@ -60,7 +60,7 @@
     "key": "e071e31557739035d337f935509889da0852aac70a258d8bd90f57d3219bc455",
     "original": "two turns",
     "translation": "两回合",
-    "stage": 1,
+    "stage": 5,
     "context": "ret = \"two turns\""
   }
 ]

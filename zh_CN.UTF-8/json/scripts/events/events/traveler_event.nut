@@ -4,7 +4,7 @@
     "key": "[img]gfx/ui/events/event_26.png[/img]You sit about a fire. Much talk is made about this or that, but the traveler does speak some words which reside within your mind long after he's gone.%SPEECH_ON%Thank you for offering the fish, sirs, but I will have to",
     "original": "[img]gfx/ui/events/event_26.png[/img]You sit about a fire. Much talk is made about this or that, but the traveler does speak some words which reside within your mind long after he's gone.%SPEECH_ON%Thank you for offering the fish, sirs, but I will have to turn it down. Let me explain. Just the other day I tried diggin' a hole for m'kin as he'd passed away as folks requiring holes in the earth tend to do. T'was a distant cousin that stood close. Lived next door, actually. Feller died of illness, something we don't know of, but none but he got so I guess we is alright. He was all green when he passed. Y'all know what that might have been?%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_26.png[/img]你们围坐在火堆旁，东拉西扯地聊了许久。即便旅行者离开多时，他说的几句话依然在你脑海里挥之不去。%SPEECH_ON%感谢你们提供的鱼，先生们，但是我不得不拒绝。请听我解释。 前些天我想给一位亲戚挖个坑。他死了嘛，通常需要在地上挖个坑的人都这样。是位远房表亲，住得倒近，就在我家隔壁。他得了种怪病，谁也说不上来是什么病。不过就他一个人得了，我想大伙儿应该没事。他死的时候浑身发绿。 你们知道那是个什么疾病吗？%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_26.png[/img]You sit about a fire. Much talk is made about this or that, but the traveler does speak some words which reside within your mind long after he's gone.%SPEECH_ON%Thank you for offering the fish, sirs, but I will have to turn it down. Let me explain. Just the other day I tried diggin' a hole for m'kin as he'd passed away as folks requiring holes in the earth tend to do. T'was a distant cousin that stood close. Lived next door, actually. Feller died of illness, something we don't know of, but none but he got so I guess we is alright. He was all green when he passed. Y'all know what that might have been?%SPEECH_OFF%\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "T'was my call to answer, traveler.",
     "original": "T'was my call to answer, traveler.",
     "translation": "那声召唤，我得回应，旅人。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"T'was my call to answer, traveler.\""
   },
   {
@@ -28,7 +28,7 @@
     "key": "[img]gfx/ui/events/event_26.png[/img] You sit about a fire. Much talk is made about this or that, but the traveler does speak some words which reside within your mind long after he's gone.%SPEECH_ON%The Battle of Many Names? Who did not take part in that?",
     "original": "[img]gfx/ui/events/event_26.png[/img] You sit about a fire. Much talk is made about this or that, but the traveler does speak some words which reside within your mind long after he's gone.%SPEECH_ON%The Battle of Many Names? Who did not take part in that? Half the world was on the march then, I swear it. I stood with the infantry. Footman to a lord, to be precise. Protected him well until the orcs released their berserkers. After that, everybody sought to protect themselves, a job which proved quite difficult. I used to lie about how I made it out. Now I don't. The truth is my lord had his face crushed by a chain and his mount flipped and fell atop me, its poor heart struck dead in fright.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_26.png[/img]你们坐在火堆旁，东拉西扯地谈了很多，但确实有这样一些话，即便旅行者走后依然在你的脑海里挥之不去。%SPEECH_ON%万名之战？谁没参加过呢？我敢说半个世界都曾经向那里进军。我和步兵并肩战斗。或者确切地说，我是一位领主的步行护卫。直到兽人放出他们的狂战士之前，我都很好地保护了他。打那以后，大伙儿都只顾着保命了，可这活儿实在不好干。我以前总会吹牛，说自己是怎么英勇作战杀出重围的。现在我不想吹了。其实我的领主被一链子抽碎了脸，坐骑翻倒，正好把我压在底下。那匹可怜的马吓得心脏都停了，当场就死了。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_26.png[/img] You sit about a fire. Much talk is made about this or that, but the traveler does speak some words which reside within your mind long after he's gone.%SPEECH_ON%The Battle of Many Names? Who did not take part in that? Half the world was on the march then, I swear it. I stood with the infantry. Footman to a lord, to be precise. Protected him well until the orcs released their berserkers. After that, everybody sought to protect themselves, a job which proved quite difficult. I used to lie about how I made it out. Now I don't. The truth is my lord had his face crushed by a chain and his mount flipped and fell atop me, its poor heart struck dead in fright.%SPEECH_OFF%\""
   },
   {
@@ -36,7 +36,7 @@
     "key": "[img]gfx/ui/events/event_26.png[/img] You sit about a fire. Much talk is made about this or that, but the traveler does speak some words which reside within your mind long after he's gone.%SPEECH_ON%Death was strange on the battlefield of Many Names. Orcs",
     "original": "[img]gfx/ui/events/event_26.png[/img] You sit about a fire. Much talk is made about this or that, but the traveler does speak some words which reside within your mind long after he's gone.%SPEECH_ON%Death was strange on the battlefield of Many Names. Orcs don't kill like men do, they make it fast. They leave you little wait between the now and the then. I got a good look at their handiwork after it was all said and done. Men strewn in pieces. Whole parts, legs, arms, bodies split in seams most unnatural. Instant death. Swing, head gone! And the body crumples and stiffens. Most of the dead looked like that, like they'd just been scared and sat frozen in their embarrassment. Most looked nothing like men at all. A man should look asleep when he's dead, you know?%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_26.png[/img] 你们围坐在火堆旁，东拉西扯地聊了许久。即便旅行者离开多时，他说的几句话依然在你脑海里挥之不去。%SPEECH_ON%万名之战的战场上，人死得很怪。兽人杀人跟人类不一样，快得很。从活着到死去，几乎就一眨眼的工夫。战事平息后，我仔细看了看它们的杰作。残肢遍地，整条腿、整条胳膊，还有从意想不到的地方被劈开的躯干。全是一击毙命。一挥手，脑袋飞了！身子瘫下去，僵住了。 大部分的尸体都是那个样子，就好像他们吓坏了只好尴尬地坐在原地不动一样。 大部分尸体早就不成人形了。 一个人死掉后就应该像是在睡眠的样子，你知道吗？%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_26.png[/img] You sit about a fire. Much talk is made about this or that, but the traveler does speak some words which reside within your mind long after he's gone.%SPEECH_ON%Death was strange on the battlefield of Many Names. Orcs don't kill like men do, they make it fast. They leave you little wait between the now and the then. I got a good look at their handiwork after it was all said and done. Men strewn in pieces. Whole parts, legs, arms, bodies split in seams most unnatural. Instant death. Swing, head gone! And the body crumples and stiffens. Most of the dead looked like that, like they'd just been scared and sat frozen in their embarrassment. Most looked nothing like men at all. A man should look asleep when he's dead, you know?%SPEECH_OFF%\""
   },
   {
@@ -44,7 +44,7 @@
     "key": "A frightening prospect.",
     "original": "A frightening prospect.",
     "translation": "想想都可怕。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'A frightening prospect.'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "[img]gfx/ui/events/event_26.png[/img]%SPEECH_ON%No? Damn. Well anyway, I dug his grave for him, as he surely wasn't going to do it himself. I got far into the ground when I come across a big ol' stone. Pick hit it hard, broke the shaft in two and made cha",
     "original": "[img]gfx/ui/events/event_26.png[/img]%SPEECH_ON%No? Damn. Well anyway, I dug his grave for him, as he surely wasn't going to do it himself. I got far into the ground when I come across a big ol' stone. Pick hit it hard, broke the shaft in two and made chalk of my pickaxe. I said horseshit, I've gone too far to stop here so get out of the way, stone! But that rock had bones in it. Not on it, in it. Strange looking ones, but bones nonetheless. Death is remarkably familiar from an outsider's perspective.\n\nAnyway, the skull seemed to be looking at me, judging me, saying 'what is it you think yer doing here?' So I got up out of that hole and ran to m'home, my cousin's remains yoked over my shoulders like I'd stolen them. I was bothered. Couldn't sleep. Felt like I was laying over what must've been hundreds of fellers right then, some so old they'd taken shape with rocks of all things. Dead fellers. All the way down. Nothing but dead, all the way down I say! And I didn't know what to do and I suppose it still bothers me now if it ain't obvious.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_26.png[/img]%SPEECH_ON%不知道？我靠。唉算了我继续说，我得给他挖个墓穴，我敢肯定他不打算自己亲自挖。 我越挖越深直到我发现了一块大石头。 镐重重地敲打在石头上，镐柄断成两截，镐头也碎成了粉。我说，去他娘的，都挖这么深了，哪能就这么算了？石头，给我滚开！ 但是我发现这块石头里面有骨头。 不是在上面，是在里面。 看起来很奇怪，但肯定是骨头不会错的。 只要死的不是自己，死亡这东西还真是一眼就认得出。\n\n不管怎么说，那个骷髅似乎在盯着我看，审视着我，对我说“你这货在这儿干什么？” 于是我赶紧爬出洞穴狂奔回家，我远方表亲的尸体就这么扛在肩膀上就好像是我在盗尸一样。 我不胜困扰。没法安眠。 我总觉得身下躺着好几百号人，有的年头久得都跟石头长到一块儿去了。 死人啊。一直往下挖。 什么都没有只有死人，我是说往下挖一直都是死人没别的！ 我当时都不知该怎么办了。你要是没看出来，我到现在还犯嘀咕呢。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_26.png[/img]%SPEECH_ON%No? Damn. Well anyway, I dug his grave for him, as he surely wasn't going to do it himself. I got far into the ground when I come across a big ol' stone. Pick hit it hard, broke the shaft in two and made chalk of my pickaxe. I said horseshit, I've gone too far to stop here so get out of the way, stone! But that rock had bones in it. Not on it, in it. Strange looking ones, but bones nonetheless. Death is remarkably familiar from an outsider's perspective.\n\nAnyway, the skull seemed to be looking at me, judging me, saying 'what is it you think yer doing here?' So I got up out of that hole and ran to m'home, my cousin's remains yoked over my shoulders like I'd stolen them. I was bothered. Couldn't sleep. Felt like I was laying over what must've been hundreds of fellers right then, some so old they'd taken shape with rocks of all things. Dead fellers. All the way down. Nothing but dead, all the way down I say! And I didn't know what to do and I suppose it still bothers me now if it ain't obvious.%SPEECH_OFF%\""
   },
   {
@@ -68,7 +68,7 @@
     "key": "Revenge, the sweetest of spices.",
     "original": "Revenge, the sweetest of spices.",
     "translation": "复仇，是最甜的香料。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Revenge, the sweetest of spices.'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "A noble tale, stranger.",
     "original": "A noble tale, stranger.",
     "translation": "一个高尚的故事，陌生人。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'A noble tale, stranger.'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "No, keep your distance.",
     "original": "No, keep your distance.",
     "translation": "不，你离远点。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'No, keep your distance.'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "A little, aye.",
     "original": "A little, aye.",
     "translation": "是的，有一点。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'A little, aye.'"
   },
   {
@@ -100,7 +100,7 @@
     "key": "[img]gfx/ui/events/event_26.png[/img] The man stares into the mirror like he was watching his own death. He rubs his chin and turns his head, desperately looking for some angle that won't disappoint.%SPEECH_ON%I'll be damned if my mother ain't the biggest",
     "original": "[img]gfx/ui/events/event_26.png[/img] The man stares into the mirror like he was watching his own death. He rubs his chin and turns his head, desperately looking for some angle that won't disappoint.%SPEECH_ON%I'll be damned if my mother ain't the biggest liar that ever walked the earth. Look at that ugly mug!%SPEECH_OFF%He hands the mirror back and can't help but laugh at his unfortunate visage.%SPEECH_ON%Well, I suppose I no longer have to wonder why the womenfolk run from me.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_26.png[/img] 这个男人盯着镜子就像在目睹自己的死亡。 他搓着下巴转动着脑袋，拼命地试图寻找到一个不让人失望的角度。%SPEECH_ON%我老妈要不是天底下最大的骗子，我就天打雷劈！瞧这张丑脸！%SPEECH_OFF%他递还镜子并且因为那丑脸而忍不住地笑起来。%SPEECH_ON%好吧， 我想我再也不用疑惑为什么女人都离我远远的了。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_26.png[/img] The man stares into the mirror like he was watching his own death. He rubs his chin and turns his head, desperately looking for some angle that won't disappoint.%SPEECH_ON%I'll be damned if my mother ain't the biggest liar that ever walked the earth. Look at that ugly mug!%SPEECH_OFF%He hands the mirror back and can't help but laugh at his unfortunate visage.%SPEECH_ON%Well, I suppose I no longer have to wonder why the womenfolk run from me.%SPEECH_OFF%\""
   },
   {
@@ -108,7 +108,7 @@
     "key": "We got a mirror right here.",
     "original": "We got a mirror right here.",
     "translation": "我这里恰好有一面镜子。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'We got a mirror right here.'"
   },
   {
@@ -116,7 +116,7 @@
     "key": "[img]gfx/ui/events/event_26.png[/img]He continues.%SPEECH_ON%A few received the courtesy of a slow death, of a pause to get ready and make themselves comfortable and find peace, to curl up into a ball and depart this place in a similar shape to how they'd",
     "original": "[img]gfx/ui/events/event_26.png[/img]He continues.%SPEECH_ON%A few received the courtesy of a slow death, of a pause to get ready and make themselves comfortable and find peace, to curl up into a ball and depart this place in a similar shape to how they'd come in. But I will say one man, taken apart at the beltline, managed to hang on. I found him myself. I told him to close his eyes because I thought if he went to sleep maybe death'd wake up. But he didn't go to sleep. He just kept breathing, and talking. Talking about this chicken he had as a boy, and how he got upset when his father slaughtered it. Talked about a girl, and then a wife and a mother. Talked about two mothers, actually.%SPEECH_OFF%The man pauses, staring into the campfire. He looks up at you.%SPEECH_ON%I did not know half a man could live for so long.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_26.png[/img]他继续道。%SPEECH_ON%有几个人倒还蒙了恩，死得慢些，有工夫做个准备，找个舒服的姿势，平静下来，蜷成一团，来这世上时是什么模样，走时也差不多。 但是我要说一个人，拦腰被斩断了，但却没死。 是我亲自找到他的。我叫他闭上眼，心想也许他睡着了，死神就醒了。可他没睡。 他只是不停地呼吸，说话。 说他小时候养的小鸡，说他爸爸杀鸡的时候他有多难过。 又说到一个姑娘，一个妻子，一个母亲。其实他说起了两位母亲。%SPEECH_OFF%这个男人停了下来，盯着篝火。 他抬头看着你。%SPEECH_ON%我从来没想过半截人可以坚持这么久。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_26.png[/img]He continues.%SPEECH_ON%A few received the courtesy of a slow death, of a pause to get ready and make themselves comfortable and find peace, to curl up into a ball and depart this place in a similar shape to how they'd come in. But I will say one man, taken apart at the beltline, managed to hang on. I found him myself. I told him to close his eyes because I thought if he went to sleep maybe death'd wake up. But he didn't go to sleep. He just kept breathing, and talking. Talking about this chicken he had as a boy, and how he got upset when his father slaughtered it. Talked about a girl, and then a wife and a mother. Talked about two mothers, actually.%SPEECH_OFF%The man pauses, staring into the campfire. He looks up at you.%SPEECH_ON%I did not know half a man could live for so long.%SPEECH_OFF%\""
   },
   {
@@ -124,7 +124,7 @@
     "key": "Some things are best left unseen.",
     "original": "Some things are best left unseen.",
     "translation": "有些东西最好还是不要被看到。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Some things are best left unseen.'"
   },
   {
@@ -132,7 +132,7 @@
     "key": "[img]gfx/ui/events/event_26.png[/img] You sit about a fire. Much talk is made about this or that, but the traveler does speak some words which reside within your mind long after he's gone.%SPEECH_ON%Man is treated to war the day he is born. It is his moth",
     "original": "[img]gfx/ui/events/event_26.png[/img] You sit about a fire. Much talk is made about this or that, but the traveler does speak some words which reside within your mind long after he's gone.%SPEECH_ON%Man is treated to war the day he is born. It is his mother who is with him for that first battle, and to his mother whom he calls in his last. If only the evil we see in others could be seen in ourselves, then the call to swords might fall on deaf ears. How sad that men are so uncomfortable looking inward, and how sad that when the call for swords is made our ears hear better than ever.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_26.png[/img] 你们围坐在火堆旁，东拉西扯地聊了许久。即便旅行者离开多时，他说的几句话依然在你脑海里挥之不去。%SPEECH_ON%男人从出生那天起就被请上战争的筵席。 正是自己的母亲陪着自己打了人生第一场战斗，而人生的最后一场战斗中也会哭喊自己母亲的名字。 要是我们能像发现他人的邪恶一样发现自身的邪恶就好了，那样的话当有人召唤战争时大家都会充耳不闻。 可悲的是，人们一反躬自省就浑身不自在。更可悲的是，一听见战争的召唤，大家的耳朵就比任何时候都灵。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_26.png[/img] You sit about a fire. Much talk is made about this or that, but the traveler does speak some words which reside within your mind long after he's gone.%SPEECH_ON%Man is treated to war the day he is born. It is his mother who is with him for that first battle, and to his mother whom he calls in his last. If only the evil we see in others could be seen in ourselves, then the call to swords might fall on deaf ears. How sad that men are so uncomfortable looking inward, and how sad that when the call for swords is made our ears hear better than ever.%SPEECH_OFF%\""
   },
   {
@@ -140,7 +140,7 @@
     "key": "[img]gfx/ui/events/event_26.png[/img] You sit about a fire. Much talk is made about this or that, but the traveler does speak some words which reside within your mind long after he's gone.%SPEECH_ON%I took part in the eastern campaigns. Drove the supply w",
     "original": "[img]gfx/ui/events/event_26.png[/img] You sit about a fire. Much talk is made about this or that, but the traveler does speak some words which reside within your mind long after he's gone.%SPEECH_ON%I took part in the eastern campaigns. Drove the supply wagons, carrying untold numbers of armor, weapons, horses, foods, you name it. Hell, that's an age ten years past now, I believe. T'was the last time men truly stood together, and I suppose the last time the greenskins did the same. No mystery that when the two forces met they shattered against one another. Now we dwell in a time of chaos and rumor and superstition and idle talk amongst strangers.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_26.png[/img] 你们围坐在火堆旁，东拉西扯地聊了许久。即便旅行者离开多时，他说的几句话依然在你脑海里挥之不去。%SPEECH_ON%我参加了东部战役。 我赶着辎重车，运过数不清的铠甲、武器、马匹、粮食，要什么有什么。见鬼，算算那都十年前的事了吧。 那大概是最后一次人类全部精诚团结万众一心，我估计那些绿皮怪物也是一样。 难怪两军一交锋就拼了个两败俱伤。如今这乱世里，只剩下流言、迷信，还有陌生人之间的闲谈。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_26.png[/img] You sit about a fire. Much talk is made about this or that, but the traveler does speak some words which reside within your mind long after he's gone.%SPEECH_ON%I took part in the eastern campaigns. Drove the supply wagons, carrying untold numbers of armor, weapons, horses, foods, you name it. Hell, that's an age ten years past now, I believe. T'was the last time men truly stood together, and I suppose the last time the greenskins did the same. No mystery that when the two forces met they shattered against one another. Now we dwell in a time of chaos and rumor and superstition and idle talk amongst strangers.%SPEECH_OFF%\""
   },
   {
@@ -148,7 +148,7 @@
     "key": "[img]gfx/ui/events/event_26.png[/img] You sit about a fire. Much talk is made about this or that, but the traveler does speak some words which reside within your mind long after he's gone.%SPEECH_ON%You ain't the only mercenary company out here. I'm sure ",
     "original": "[img]gfx/ui/events/event_26.png[/img] You sit about a fire. Much talk is made about this or that, but the traveler does speak some words which reside within your mind long after he's gone.%SPEECH_ON%You ain't the only mercenary company out here. I'm sure you know that, and I don't mean to sound threatening, but I only wish to tell ya something.\n\nA couple weeks past some two or three companies of men, standing like your own, met at a crossroads and apparently the path wasn't big enough for all of 'em, so they fought. If any survived, it wasn't enough to carry off those who didn't. I like your men. They is good people. But please do be careful out there. Killing raiders and brigands and the gods know what else isn't the only thing you'll be doing. You kill in a market of competitors, sellsword.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_26.png[/img] 你们围坐在火堆旁，东拉西扯地聊了许久。即便旅行者离开多时，他说的几句话依然在你脑海里挥之不去。%SPEECH_ON%你们不是这一块儿唯一的雇佣兵战团。 我相信你们也知道，我也没有威胁的意思，但我只想告诉你一件事。\n\n两周前，有两三支和你们差不多的战团在十字路口碰了头。显然路不够宽，容不下这么多人，于是他们就打起来了。 就算有人活下来，活的人也不够把死尸运走。 我喜欢你的手下们。 他们都是好人。 可你们出门在外千万得小心。你们要杀的可不止掠夺者、强盗，还有诸神才知道的什么鬼东西。佣兵，杀人这行也有同行抢生意啊。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_26.png[/img] You sit about a fire. Much talk is made about this or that, but the traveler does speak some words which reside within your mind long after he's gone.%SPEECH_ON%You ain't the only mercenary company out here. I'm sure you know that, and I don't mean to sound threatening, but I only wish to tell ya something.\n\nA couple weeks past some two or three companies of men, standing like your own, met at a crossroads and apparently the path wasn't big enough for all of 'em, so they fought. If any survived, it wasn't enough to carry off those who didn't. I like your men. They is good people. But please do be careful out there. Killing raiders and brigands and the gods know what else isn't the only thing you'll be doing. You kill in a market of competitors, sellsword.%SPEECH_OFF%\""
   },
   {
@@ -164,7 +164,7 @@
     "key": "[img]gfx/ui/events/event_26.png[/img] %SPEECH_ON%May the old gods have mercy for if my damned mother-in-law walks the earth she'll certainly have none for me.%SPEECH_OFF%",
     "original": "[img]gfx/ui/events/event_26.png[/img] %SPEECH_ON%May the old gods have mercy for if my damned mother-in-law walks the earth she'll certainly have none for me.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_26.png[/img] %SPEECH_ON%愿旧神怜悯我吧。要是我那该死的丈母娘也从坟里爬了出来，她可半点都不会怜悯我。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_26.png[/img] %SPEECH_ON%May the old gods have mercy for if my damned mother-in-law walks the earth she'll certainly have none for me.%SPEECH_OFF%\""
   },
   {
@@ -172,7 +172,7 @@
     "key": "May you find peace on the roads, traveler.",
     "original": "May you find peace on the roads, traveler.",
     "translation": "愿你能一路顺风，旅行者。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'May you find peace on the roads, traveler.'"
   },
   {
@@ -180,7 +180,7 @@
     "key": "[img]gfx/ui/events/event_26.png[/img] You sit about a fire. Much talk is made about this or that, but the traveler does speak some words which reside within your mind long after he's gone.%SPEECH_ON%Ever seen a greenskin cleave a horse's head off? Quite t",
     "original": "[img]gfx/ui/events/event_26.png[/img] You sit about a fire. Much talk is made about this or that, but the traveler does speak some words which reside within your mind long after he's gone.%SPEECH_ON%Ever seen a greenskin cleave a horse's head off? Quite the sight. But I've also seen a horse kick an orc's teeth out and bury him in mud with stomping madness. We forget, I think, that the horse is more akin to fancy a war than we are. Frightful, curious animals, sure, but violent. They say, left to themselves they oft kill one another, kill each other's children and their children's children. It's a damned thing that women love us both.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_26.png[/img] 你们围坐在火堆旁，东拉西扯地聊了许久。即便旅行者离开多时，他说的几句话依然在你脑海里挥之不去。%SPEECH_ON%你看过绿皮一刀砍掉一匹马的脑袋吗？ 相当震撼。不过我也看过一匹马踢掉兽人的牙齿并且发疯似的把这家伙踩进泥里。 也许我们忘记了，我觉得是这样，马其实比咱们还好战。它们当然胆小、好奇，可也凶暴得很。听说只要放任不管，它们就常常自相残杀，连对方的马驹、马驹的马驹都不放过。偏偏女人既爱男人又爱马，真他娘的怪。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_26.png[/img] You sit about a fire. Much talk is made about this or that, but the traveler does speak some words which reside within your mind long after he's gone.%SPEECH_ON%Ever seen a greenskin cleave a horse's head off? Quite the sight. But I've also seen a horse kick an orc's teeth out and bury him in mud with stomping madness. We forget, I think, that the horse is more akin to fancy a war than we are. Frightful, curious animals, sure, but violent. They say, left to themselves they oft kill one another, kill each other's children and their children's children. It's a damned thing that women love us both.%SPEECH_OFF%\""
   },
   {
@@ -188,7 +188,7 @@
     "key": "You're welcome.",
     "original": "You're welcome.",
     "translation": "不用客气。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"You're welcome.\""
   },
   {
@@ -196,7 +196,7 @@
     "key": "[img]gfx/ui/events/event_26.png[/img] You sit about a fire. Much talk is made about this or that, but the traveler does speak some words which reside within your mind long after he's gone.%SPEECH_ON%I saw'r man cut down by lightning a few months ago. %ran",
     "original": "[img]gfx/ui/events/event_26.png[/img] You sit about a fire. Much talk is made about this or that, but the traveler does speak some words which reside within your mind long after he's gone.%SPEECH_ON%I saw'r man cut down by lightning a few months ago. %randomname% was his name. He had a lumber mill for a mouth, a wooden bite from side-to-side. Termites for teeth we used to say! Anyway, I'd found his head aflame, grinning hot fire back at me, his flesh curled down in strips of black and purple. The ground around him was scorched, smoke drifting around and little fires crackling. But he was still alive. So I ran off to get some help when I heard a horrid noise behind me. Damned lightning struck him again! Smote by the gods through and through.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_26.png[/img] 你们围坐在火堆旁，东拉西扯地聊了许久。即便旅行者离开多时，他说的几句话依然在你脑海里挥之不去。%SPEECH_ON%几个月前我看见一个人被雷劈了。他的名字叫 %randomname%。 他那张嘴就是个锯木厂，满口全是木头牙。咱们以前总打趣说他拿白蚁当牙使！ 不管怎么说，我发现他的脑袋在燃烧，咧开的嘴里面还在喷火，他的皮肉焦黑发紫，一条条卷了下来。 他身边的土地都被烤焦了，浓烟滚滚火花四溅。 不过他还活着。 我赶紧跑去找人帮忙，身后忽然又是一声可怕的巨响。 这狗日的雷电又劈了他一次！ 诸神这下可把他劈了个透！%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_26.png[/img] You sit about a fire. Much talk is made about this or that, but the traveler does speak some words which reside within your mind long after he's gone.%SPEECH_ON%I saw'r man cut down by lightning a few months ago. %randomname% was his name. He had a lumber mill for a mouth, a wooden bite from side-to-side. Termites for teeth we used to say! Anyway, I'd found his head aflame, grinning hot fire back at me, his flesh curled down in strips of black and purple. The ground around him was scorched, smoke drifting around and little fires crackling. But he was still alive. So I ran off to get some help when I heard a horrid noise behind me. Damned lightning struck him again! Smote by the gods through and through.%SPEECH_OFF%\""
   },
   {
@@ -204,7 +204,7 @@
     "key": "Well, may he rest in peace.",
     "original": "Well, may he rest in peace.",
     "translation": "好吧，愿他安息。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Well, may he rest in peace.'"
   },
   {
@@ -220,7 +220,7 @@
     "key": "[img]gfx/ui/events/event_26.png[/img] You sit about a fire. The traveler speaks of a crime and its punishment.%SPEECH_ON%Out in %randomtown% they hanged a boy for killin' a merchant. Said he threw a stone at the trader to knock him off his cart. He then r",
     "original": "[img]gfx/ui/events/event_26.png[/img] You sit about a fire. The traveler speaks of a crime and its punishment.%SPEECH_ON%Out in %randomtown% they hanged a boy for killin' a merchant. Said he threw a stone at the trader to knock him off his cart. He then ran over to steal his things, but the stoned man wasn't knocked out, so he drew his dagger and the boy drew his and I guess the boy was the one left standing when it was all said and done, o'course, he now just be left swinging. Talk of the execution say he kicked good and long, wouldn't stop kicking even after he was dead. Maybe his cold feet were lookin' for warmth.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_26.png[/img] 你坐在火旁。 旅行者谈到了犯罪及其惩罚。%SPEECH_ON%在 %randomtown%，他们绞死了一个杀了商人的男孩。据说男孩扔了块石头把商人从货车上砸了下来，跑过去想抢东西。可商人没晕，拔出了匕首，男孩也拔出了自己的。我猜到头来还站着的是那男孩，当然了，现在他也只能吊在那里晃啊晃了。 关于行刑有人说这孩子在绞架上又踢又蹬坚持了很久，甚至死透了还在抽搐着又蹬又踹。 也许他冰冷的双脚只是想寻找一点温暖。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_26.png[/img] You sit about a fire. The traveler speaks of a crime and its punishment.%SPEECH_ON%Out in %randomtown% they hanged a boy for killin' a merchant. Said he threw a stone at the trader to knock him off his cart. He then ran over to steal his things, but the stoned man wasn't knocked out, so he drew his dagger and the boy drew his and I guess the boy was the one left standing when it was all said and done, o'course, he now just be left swinging. Talk of the execution say he kicked good and long, wouldn't stop kicking even after he was dead. Maybe his cold feet were lookin' for warmth.%SPEECH_OFF%\""
   },
   {
@@ -228,7 +228,7 @@
     "key": "What you heard is true.",
     "original": "What you heard is true.",
     "translation": "你听说的是真的。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'What you heard is true.'"
   },
   {
@@ -236,7 +236,7 @@
     "key": "[img]gfx/ui/events/event_26.png[/img] You sit about a fire. The rather unfortunate looking man stares into the fire as he talks.%SPEECH_ON%I hear the rich folk have got these things that let them see what they look like. Mirrors! Aye, that's the name. Wis",
     "original": "[img]gfx/ui/events/event_26.png[/img] You sit about a fire. The rather unfortunate looking man stares into the fire as he talks.%SPEECH_ON%I hear the rich folk have got these things that let them see what they look like. Mirrors! Aye, that's the name. Wish I had one. I hadn't seen my own face in.. well, ever. Maybe a bit of a look when staring into a pond, I guess.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_26.png[/img] 你坐在火旁。 那个长相有些对不住人的家伙一边盯着火堆一边说。%SPEECH_ON%我听说有钱人有一种东西能让他们看到自己长什么样子。 镜子！对，就是这个东西。 真希望我也有一个。 我已经有…呃…我从来就没看过自己长啥样子。 也许只有在对着池塘的时候能看到一点模糊的影子吧，我觉得。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_26.png[/img] You sit about a fire. The rather unfortunate looking man stares into the fire as he talks.%SPEECH_ON%I hear the rich folk have got these things that let them see what they look like. Mirrors! Aye, that's the name. Wish I had one. I hadn't seen my own face in.. well, ever. Maybe a bit of a look when staring into a pond, I guess.%SPEECH_OFF%\""
   },
   {
@@ -244,7 +244,7 @@
     "key": "[img]gfx/ui/events/event_26.png[/img] You sit about a fire. Much talk is made about this or that, but the traveler does speak some words which reside within your mind long after he's gone.%SPEECH_ON%I led a company in the Battle of Many Names. It was a ri",
     "original": "[img]gfx/ui/events/event_26.png[/img] You sit about a fire. Much talk is made about this or that, but the traveler does speak some words which reside within your mind long after he's gone.%SPEECH_ON%I led a company in the Battle of Many Names. It was a righteous affair. Man against orc! Oh, what a sight. Half of my men died on those fields, but their sacrifice saved the whole land! I look fondly on those times. What man doesn't?%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_26.png[/img]你们坐在火堆旁，东拉西扯地聊了许久，但确实有这样一些话，即便旅行者走后依然在你的脑海里挥之不去。%SPEECH_ON%我带领一支战团参加了万名之战。这可是正义的事业。人类对兽人！哇，多么壮观。我的人有一半都死在了战场上，但是他们的牺牲拯救了整个大陆！我很怀念那段日子。谁又不是呢？%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_26.png[/img] You sit about a fire. Much talk is made about this or that, but the traveler does speak some words which reside within your mind long after he's gone.%SPEECH_ON%I led a company in the Battle of Many Names. It was a righteous affair. Man against orc! Oh, what a sight. Half of my men died on those fields, but their sacrifice saved the whole land! I look fondly on those times. What man doesn't?%SPEECH_OFF%\""
   },
   {
@@ -252,7 +252,7 @@
     "key": "We'll keep an eye out.",
     "original": "We'll keep an eye out.",
     "translation": "我们会小心的。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"We'll keep an eye out.\""
   },
   {
@@ -260,7 +260,7 @@
     "key": "Man has certainly made an impression.",
     "original": "Man has certainly made an impression.",
     "translation": "人类确实在大地上留下了印记。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Man has certainly made an impression.'"
   },
   {
@@ -268,7 +268,7 @@
     "key": "Join us at the campfire for tonight.",
     "original": "Join us at the campfire for tonight.",
     "translation": "今晚到我们的篝火边坐坐吧。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Join us at the campfire for tonight.'"
   },
   {
@@ -276,7 +276,7 @@
     "key": "Then what happened?",
     "original": "Then what happened?",
     "translation": "接下来发生了什么？",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Then what happened?'"
   },
   {
@@ -292,7 +292,7 @@
     "key": "[img]gfx/ui/events/event_26.png[/img]%SPEECH_ON%Later on I decided I wouldn't bury m'cousin. Instead, I burned his remains and threw the heap of what was left stewing and smoking into'a'pond. Said to m'self, 'cousin, you ain't gonna be no rock'.\n\nBut the ",
     "original": "[img]gfx/ui/events/event_26.png[/img]%SPEECH_ON%Later on I decided I wouldn't bury m'cousin. Instead, I burned his remains and threw the heap of what was left stewing and smoking into'a'pond. Said to m'self, 'cousin, you ain't gonna be no rock'.\n\nBut the other day I found them bones washed ashore, and there was a fat bellied fish caught in the ribs. Caged himself there on account of good eats, I guess. I picked that fish up and held it, and my cousin I s'pose, in my hand. T'was limp. Bugeyed as fish are without their watery lids. But then a dog ran by and took it from me. Gobbled it right quick for it knew the nature of its crime, I think. That's where a piece of my cousin ran off to. Dodged the earth on account of the hungry rocks only to be eaten by a squire of a fish that served itself to a righteous dog of all things. So now you know why I don't eat fish no more.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_26.png[/img]%SPEECH_ON%后来我决定不埋葬我的远方表亲了。 我把他的遗体烧了，剩下那堆还在冒烟的东西就扔进了池塘。 我对自己喃喃自语，“表哥，你不会变成石头的”。\n\n但是后来我发现骨头被冲到岸边，有条大肚子鱼卡在他的肋骨中间。估摸着是贪吃，把自个儿关进笼子了。我把鱼拿在手里，这么说来，手里也算捧着我表哥吧。那鱼软塌塌的，跟所有离了水的鱼一样，眼珠子往外鼓。 但这时有一只狗跑过从我手里一口抢走了鱼。 它一口就吞了，我猜是知道自个儿干了坏事。这就是我表哥一部分身子的去向。怕地下那些饿石头吃了他，才没让他入土，结果进了那位鱼老爷的肚子。鱼老爷呢，偏又把自己献给了一条正气凛然的狗。 所以现在你知道我为啥不吃鱼了吧。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_26.png[/img]%SPEECH_ON%Later on I decided I wouldn't bury m'cousin. Instead, I burned his remains and threw the heap of what was left stewing and smoking into'a'pond. Said to m'self, 'cousin, you ain't gonna be no rock'.\n\nBut the other day I found them bones washed ashore, and there was a fat bellied fish caught in the ribs. Caged himself there on account of good eats, I guess. I picked that fish up and held it, and my cousin I s'pose, in my hand. T'was limp. Bugeyed as fish are without their watery lids. But then a dog ran by and took it from me. Gobbled it right quick for it knew the nature of its crime, I think. That's where a piece of my cousin ran off to. Dodged the earth on account of the hungry rocks only to be eaten by a squire of a fish that served itself to a righteous dog of all things. So now you know why I don't eat fish no more.%SPEECH_OFF%\""
   },
   {
@@ -300,7 +300,7 @@
     "key": "[img]gfx/ui/events/event_26.png[/img] The traveler pauses, staring into the campfire. He prods the edge of it with a stick.%SPEECH_ON%That's the last thing I remembered as far the fightin' was concerned. I eventually woke to the rains coming up to my nose",
     "original": "[img]gfx/ui/events/event_26.png[/img] The traveler pauses, staring into the campfire. He prods the edge of it with a stick.%SPEECH_ON%That's the last thing I remembered as far the fightin' was concerned. I eventually woke to the rains coming up to my nose. Nearly drowned me in my dozing. I wiggled my way out from under the horse and crawled to god knows where. Orcs and men lay everywhere, dead, dying, drowning. Lots of screaming. Couldn't tell who or what it was coming from. I remember the mud. I remember it clutching at me. A maiden, strong-armed like an ox, saved me from it. She threw me on a cart and the last thing I saw was the battlefield and, I'm sorry. I must stop. Thank you for having me for the night.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_26.png[/img] 旅行者停了下来，眼睛盯着篝火。 他用手杖探了探边缘。%SPEECH_ON%那场仗的事，我就记到这儿。等我醒来，积水已经快淹到鼻子了。 我昏迷中差点被淹死。 我从马尸底下挣扎着钻了出来，爬到了诸神才知道的什么地方。 兽人和人类到处都是，死透的，快要死的，快被淹死的。 惨叫呻吟。不知道是谁发出来的。 我还记得那些泥浆。 我还记得我深陷其中。 一个力大如牛的姑娘把我救了出来。 她把我扔进一辆货车而我最后看见的是战场。啊对不起。 我必须停止这个话题。谢谢你让我和你们一起过夜。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_26.png[/img] The traveler pauses, staring into the campfire. He prods the edge of it with a stick.%SPEECH_ON%That's the last thing I remembered as far the fightin' was concerned. I eventually woke to the rains coming up to my nose. Nearly drowned me in my dozing. I wiggled my way out from under the horse and crawled to god knows where. Orcs and men lay everywhere, dead, dying, drowning. Lots of screaming. Couldn't tell who or what it was coming from. I remember the mud. I remember it clutching at me. A maiden, strong-armed like an ox, saved me from it. She threw me on a cart and the last thing I saw was the battlefield and, I'm sorry. I must stop. Thank you for having me for the night.%SPEECH_OFF%\""
   },
   {
@@ -316,7 +316,7 @@
     "key": "It's just hearsay. You have nothing to fear.",
     "original": "It's just hearsay. You have nothing to fear.",
     "translation": "这只是道听途说。 你没什么好怕的。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"It's just hearsay. You have nothing to fear.\""
   },
   {
@@ -324,7 +324,7 @@
     "key": "People try to see the best in themselves.",
     "original": "People try to see the best in themselves.",
     "translation": "人总爱看自己好的一面。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'People try to see the best in themselves.'"
   },
   {
@@ -332,7 +332,7 @@
     "key": "[img]gfx/ui/events/event_26.png[/img]You sit about a fire. Much talk is made about this or that, but the traveler does speak some words which reside within your mind long after he's gone.%SPEECH_ON%I'd found myself nearing the top of a mountain a few mont",
     "original": "[img]gfx/ui/events/event_26.png[/img]You sit about a fire. Much talk is made about this or that, but the traveler does speak some words which reside within your mind long after he's gone.%SPEECH_ON%I'd found myself nearing the top of a mountain a few months ago. Highest I've ever been! Traveled there in the company of an expedition. Some man smarter than I reckoned it might be worthwhile so he could point his big glasses to the skies. Anyway, I looked down at the land and could see what had been done to it. Cities and towns and roads, little moles of gritty patchwork. Wagons scuttling like ants, selling what could be pilferaged from this man or this animal or this land. Holes in the forests where trees used to be.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_26.png[/img]你们围坐在火堆旁，东拉西扯地聊了许久。即便旅行者离开多时，他说的几句话依然在你脑海里挥之不去。%SPEECH_ON%几个月前，我差点儿就爬到一座山的山顶了。我这辈子还没上过那么高的地方！ 我跟一个探险队一块儿去的。 有个比我聪明的家伙觉得值得跑这一趟，好拿他那大望远镜观测天象。我呢，往下一看，才知道这片大地被人折腾成了什么样。城镇和道路东一块西一块，像粗糙的补丁上长出的小痣。货车像蚂蚁一样来回穿梭，贩卖着从人、牲畜和土地上搜刮来的东西。林子里到处是空地，从前那儿可都是树。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_26.png[/img]You sit about a fire. Much talk is made about this or that, but the traveler does speak some words which reside within your mind long after he's gone.%SPEECH_ON%I'd found myself nearing the top of a mountain a few months ago. Highest I've ever been! Traveled there in the company of an expedition. Some man smarter than I reckoned it might be worthwhile so he could point his big glasses to the skies. Anyway, I looked down at the land and could see what had been done to it. Cities and towns and roads, little moles of gritty patchwork. Wagons scuttling like ants, selling what could be pilferaged from this man or this animal or this land. Holes in the forests where trees used to be.%SPEECH_OFF%\""
   },
   {
@@ -340,7 +340,7 @@
     "key": "[img]gfx/ui/events/event_26.png[/img] The man's brow furrows.%SPEECH_ON%Oh yeah thanks, sellsword, that makes me feel so much better. Farkin' cunt.%SPEECH_OFF%",
     "original": "[img]gfx/ui/events/event_26.png[/img] The man's brow furrows.%SPEECH_ON%Oh yeah thanks, sellsword, that makes me feel so much better. Farkin' cunt.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_26.png[/img] 这人皱起了眉头。%SPEECH_ON%哦，可真谢谢你啊，佣兵，这下我心里舒服多了。你个狗娘养的。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_26.png[/img] The man's brow furrows.%SPEECH_ON%Oh yeah thanks, sellsword, that makes me feel so much better. Farkin' cunt.%SPEECH_OFF%\""
   },
   {
@@ -348,7 +348,7 @@
     "key": "[img]gfx/ui/events/event_26.png[/img] You sit about a fire. Much talk is made about this or that, but the traveler gets a little skittish and you ask what is on his mind.%SPEECH_ON%I've heard rumors of graveyards turning up earth-empty. They hanged a man ",
     "original": "[img]gfx/ui/events/event_26.png[/img] You sit about a fire. Much talk is made about this or that, but the traveler gets a little skittish and you ask what is on his mind.%SPEECH_ON%I've heard rumors of graveyards turning up earth-empty. They hanged a man out in %randomtown% for gravedigging, unfortunately they kept finding deadless graves anyway. Now, I'm no superstitious man, but the way I hear it the dead're stepping out of the ground.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_26.png[/img] 你坐在火旁。 你们东拉西扯了半天，旅行者却有些坐立不安，你问他有什么心事。%SPEECH_ON%我听说有些墓地里的坟都空了。他们在 %randomtown% 绞死了个盗墓的，可还是接二连三地发现空坟。 说实在的，我可不是迷信的人，但照我听来的说法，死者正从地下爬出来呢。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_26.png[/img] You sit about a fire. Much talk is made about this or that, but the traveler gets a little skittish and you ask what is on his mind.%SPEECH_ON%I've heard rumors of graveyards turning up earth-empty. They hanged a man out in %randomtown% for gravedigging, unfortunately they kept finding deadless graves anyway. Now, I'm no superstitious man, but the way I hear it the dead're stepping out of the ground.%SPEECH_OFF%\""
   },
   {
@@ -356,7 +356,7 @@
     "key": "May you find peace in your travels, stranger.",
     "original": "May you find peace in your travels, stranger.",
     "translation": "愿你的旅途顺利，陌生人。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'May you find peace in your travels, stranger.'"
   },
   {
@@ -364,7 +364,7 @@
     "key": "[img]gfx/ui/events/event_26.png[/img] You sit about a fire. The traveler speaks of some idle news.%SPEECH_ON%They hanged some lady in %randomtown%. Didn't see her drop, but I did see her swing. They said she stove a man's head in while he slept. What a we",
     "original": "[img]gfx/ui/events/event_26.png[/img] You sit about a fire. The traveler speaks of some idle news.%SPEECH_ON%They hanged some lady in %randomtown%. Didn't see her drop, but I did see her swing. They said she stove a man's head in while he slept. What a wench.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_26.png[/img] 你坐在火旁。 旅行者谈到一些无聊的消息。%SPEECH_ON%他们在 %randomtown% 绞死了个女人。我没看见她掉下去那一下，倒是看见她在绞架上晃悠了。听说她趁一个男人熟睡时把他的脑袋砸扁了。真是个婊子。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_26.png[/img] You sit about a fire. The traveler speaks of some idle news.%SPEECH_ON%They hanged some lady in %randomtown%. Didn't see her drop, but I did see her swing. They said she stove a man's head in while he slept. What a wench.%SPEECH_OFF%\""
   },
   {
@@ -380,7 +380,7 @@
     "key": "[img]gfx/ui/events/event_26.png[/img] %SPEECH_ON%Whew. Yeah I suppose you is right. Dead walking the earth? Ha! I'll leave such ideas to the children.%SPEECH_OFF%",
     "original": "[img]gfx/ui/events/event_26.png[/img] %SPEECH_ON%Whew. Yeah I suppose you is right. Dead walking the earth? Ha! I'll leave such ideas to the children.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_26.png[/img] %SPEECH_ON%呼。嗯，我想你说得对。 死者出来遛弯了是吧？ 哈哈！我会把这种故事留给小朋友。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_26.png[/img] %SPEECH_ON%Whew. Yeah I suppose you is right. Dead walking the earth? Ha! I'll leave such ideas to the children.%SPEECH_OFF%\""
   },
   {
@@ -388,7 +388,7 @@
     "key": "I don't know.",
     "original": "I don't know.",
     "translation": "我不知道。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"I don't know.\""
   },
   {
@@ -396,7 +396,7 @@
     "key": "sha256:f4c4d8762552842b974d910b43e47c21cc5fffee74e3ef569bda8d697a86e8d4",
     "original": "Aye.",
     "translation": "嗯。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Aye.\""
   },
   {
@@ -404,7 +404,7 @@
     "key": "sha256:f3c093c166d451bbdbe09c96841e9991d4e39241aa4f8c0b33551c37b0dbf6b7",
     "original": "Indeed.",
     "translation": "的确。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Indeed.\""
   },
   {
@@ -412,7 +412,7 @@
     "key": "sha256:3ccdaf3cabf0fa269c174f983909bfa45074f91d76e11a5072a2c3a2ffb6ad42",
     "original": "Interesting.",
     "translation": "有趣。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Interesting.\""
   }
 ]

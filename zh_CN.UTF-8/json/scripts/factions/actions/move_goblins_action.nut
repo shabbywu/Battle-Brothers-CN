@@ -4,7 +4,7 @@
     "key": "Goblins",
     "original": "Goblins",
     "translation": "地精",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getFaction().spawnEntity(this.m.Start.getTile(), 'Goblins', False, this.Const.World.Spawn.GoblinRaiders, this.Math.rand(70, 130) * this.getScaledDifficultyMult())"
   },
   {

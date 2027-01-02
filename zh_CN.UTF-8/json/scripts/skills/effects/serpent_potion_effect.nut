@@ -4,7 +4,7 @@
     "key": "Further mutations will cause a longer period of sickness",
     "original": "Further mutations will cause a longer period of sickness",
     "translation": "下次喝下突变药剂会导致更长时间的疾病",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Further mutations will cause a longer period of sickness'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Gain an additional [color=",
     "original": "Gain an additional [color=",
     "translation": "攻击目标周围每有一名盟友，近战命中率提升 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Gain an additional [color=' + this.Const.UI.Color.PositiveValue + ']+3%[/color] chance to hit in melee for every ally adjacent to your target'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "]+3%[/color] chance to hit in melee for every ally adjacent to your target",
     "original": "]+3%[/color] chance to hit in melee for every ally adjacent to your target",
     "translation": "]+3%[/color]",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Gain an additional [color=' + this.Const.UI.Color.PositiveValue + ']+3%[/color] chance to hit in melee for every ally adjacent to your target'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Enhanced Opportunism",
     "original": "Enhanced Opportunism",
     "translation": "趁火打劫",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Enhanced Opportunism'"
   },
   {

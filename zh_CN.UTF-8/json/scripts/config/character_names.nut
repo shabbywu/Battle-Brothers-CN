@@ -4,7 +4,7 @@
     "key": "Sir Burkhard",
     "original": "Sir Burkhard",
     "translation": "伯克哈德爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Burkhard'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "the Younger",
     "original": "the Younger",
     "translation": "年轻的",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Younger'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Brasus",
     "original": "Brasus",
     "translation": "布拉索斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Brasus'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Ibn Nuh",
     "original": "Ibn Nuh",
     "translation": "伊本·努哈",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ibn Nuh'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "The Vulture",
     "original": "The Vulture",
     "translation": "秃鹫",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Vulture'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Sir Wenzel",
     "original": "Sir Wenzel",
     "translation": "文策尔爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Wenzel'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "The Sand Devil",
     "original": "The Sand Devil",
     "translation": "沙魔",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Sand Devil'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Hermann",
     "original": "Hermann",
     "translation": "赫尔曼",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hermann'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Sigbaal",
     "original": "Sigbaal",
     "translation": "西格巴尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sigbaal'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "Karl",
     "original": "Karl",
     "translation": "卡尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Karl'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Al-Wahiri",
     "original": "Al-Wahiri",
     "translation": "阿尔·瓦希里",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Wahiri'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Al-Salama",
     "original": "Al-Salama",
     "translation": "阿尔·萨拉玛",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Salama'"
   },
   {
@@ -100,7 +100,7 @@
     "key": "the Believer",
     "original": "the Believer",
     "translation": "信徒",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Believer'"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Urosh",
     "original": "Urosh",
     "translation": "乌罗斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Urosh'"
   },
   {
@@ -116,7 +116,7 @@
     "key": "Brokk Mad Eyes",
     "original": "Brokk Mad Eyes",
     "translation": "布罗喀·疯眼",
-    "stage": 1,
+    "stage": 5,
     "context": "'Brokk Mad Eyes'"
   },
   {
@@ -124,7 +124,7 @@
     "key": "Junaid",
     "original": "Junaid",
     "translation": "朱奈德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Junaid'"
   },
   {
@@ -132,7 +132,7 @@
     "key": "The Black Fang",
     "original": "The Black Fang",
     "translation": "黑牙",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Black Fang'"
   },
   {
@@ -148,7 +148,7 @@
     "key": "Oswald",
     "original": "Oswald",
     "translation": "奥斯瓦尔德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Oswald'"
   },
   {
@@ -156,7 +156,7 @@
     "key": "the Pit Fighter",
     "original": "the Pit Fighter",
     "translation": "斗士",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Pit Fighter'"
   },
   {
@@ -172,7 +172,7 @@
     "key": "Reinhardt",
     "original": "Reinhardt",
     "translation": "莱因哈特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Reinhardt'"
   },
   {
@@ -180,7 +180,7 @@
     "key": "Hadebrand",
     "original": "Hadebrand",
     "translation": "哈德布兰德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hadebrand'"
   },
   {
@@ -188,7 +188,7 @@
     "key": "the Conquerer",
     "original": "the Conquerer",
     "translation": "征服者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Conquerer'"
   },
   {
@@ -196,7 +196,7 @@
     "key": "Sir Engelbert",
     "original": "Sir Engelbert",
     "translation": "恩格尔伯特爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Engelbert'"
   },
   {
@@ -212,7 +212,7 @@
     "key": "the Skillful",
     "original": "the Skillful",
     "translation": "巧手",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Skillful'"
   },
   {
@@ -220,7 +220,7 @@
     "key": "Waldemar",
     "original": "Waldemar",
     "translation": "瓦尔德马尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Waldemar'"
   },
   {
@@ -228,7 +228,7 @@
     "key": "Velok",
     "original": "Velok",
     "translation": "维洛克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Velok'"
   },
   {
@@ -236,7 +236,7 @@
     "key": "Olaf",
     "original": "Olaf",
     "translation": "奥拉夫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Olaf'"
   },
   {
@@ -244,7 +244,7 @@
     "key": "Walter the Spider",
     "original": "Walter the Spider",
     "translation": "蜘蛛沃尔特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Walter the Spider'"
   },
   {
@@ -252,7 +252,7 @@
     "key": "Baldur",
     "original": "Baldur",
     "translation": "巴尔杜尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Baldur'"
   },
   {
@@ -260,7 +260,7 @@
     "key": "%randomname% the Pious",
     "original": "%randomname% the Pious",
     "translation": "虔诚者%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Pious'"
   },
   {
@@ -268,7 +268,7 @@
     "key": "Megerus",
     "original": "Megerus",
     "translation": "梅格拉斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Megerus'"
   },
   {
@@ -276,7 +276,7 @@
     "key": "the Insidious",
     "original": "the Insidious",
     "translation": "·伏击者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Insidious'"
   },
   {
@@ -284,7 +284,7 @@
     "key": "the Golden Vulture",
     "original": "the Golden Vulture",
     "translation": "·金雕",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Golden Vulture'"
   },
   {
@@ -292,7 +292,7 @@
     "key": "the Odd",
     "original": "the Odd",
     "translation": "怪人",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Odd'"
   },
   {
@@ -300,7 +300,7 @@
     "key": "Wilderich",
     "original": "Wilderich",
     "translation": "维尔德里希",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wilderich'"
   },
   {
@@ -308,7 +308,7 @@
     "key": "Bjarne",
     "original": "Bjarne",
     "translation": "比亚内",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bjarne'"
   },
   {
@@ -316,7 +316,7 @@
     "key": "Hasso",
     "original": "Hasso",
     "translation": "哈索",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hasso'"
   },
   {
@@ -324,7 +324,7 @@
     "key": "Geralt",
     "original": "Geralt",
     "translation": "杰洛特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Geralt'"
   },
   {
@@ -332,7 +332,7 @@
     "key": "The Golden Vulture",
     "original": "The Golden Vulture",
     "translation": "金雕",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Golden Vulture'"
   },
   {
@@ -340,7 +340,7 @@
     "key": "Nogzak",
     "original": "Nogzak",
     "translation": "诺扎克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nogzak'"
   },
   {
@@ -348,7 +348,7 @@
     "key": "Guntbert",
     "original": "Guntbert",
     "translation": "冈特伯特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Guntbert'"
   },
   {
@@ -356,7 +356,7 @@
     "key": "Sigurd",
     "original": "Sigurd",
     "translation": "西古德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sigurd'"
   },
   {
@@ -364,7 +364,7 @@
     "key": "the Hyena",
     "original": "the Hyena",
     "translation": "·鬣狗",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Hyena'"
   },
   {
@@ -380,7 +380,7 @@
     "key": "Al-Fad",
     "original": "Al-Fad",
     "translation": "阿尔·法德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Fad'"
   },
   {
@@ -388,7 +388,7 @@
     "key": "Gajit Bukol",
     "original": "Gajit Bukol",
     "translation": "加吉特布科尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gajit Bukol'"
   },
   {
@@ -396,7 +396,7 @@
     "key": "Sir Sigismund",
     "original": "Sir Sigismund",
     "translation": "西格蒙德爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Sigismund'"
   },
   {
@@ -404,7 +404,7 @@
     "key": "the Cutter",
     "original": "the Cutter",
     "translation": "·剖腹者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Cutter'"
   },
   {
@@ -412,7 +412,7 @@
     "key": "Hilderich",
     "original": "Hilderich",
     "translation": "海德利奇",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hilderich'"
   },
   {
@@ -420,7 +420,7 @@
     "key": "Arnulf",
     "original": "Arnulf",
     "translation": "阿诺尔夫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Arnulf'"
   },
   {
@@ -428,7 +428,7 @@
     "key": "Vekuz",
     "original": "Vekuz",
     "translation": "维库兹",
-    "stage": 1,
+    "stage": 5,
     "context": "'Vekuz'"
   },
   {
@@ -436,7 +436,7 @@
     "key": "Sir Otto",
     "original": "Sir Otto",
     "translation": "奥托爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Otto'"
   },
   {
@@ -444,7 +444,7 @@
     "key": "Nomion",
     "original": "Nomion",
     "translation": "诺米翁",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nomion'"
   },
   {
@@ -452,7 +452,7 @@
     "key": "the Head-Taker",
     "original": "the Head-Taker",
     "translation": "·猎头者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Head-Taker'"
   },
   {
@@ -460,7 +460,7 @@
     "key": "the Destroyer",
     "original": "the Destroyer",
     "translation": "·毁灭者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Destroyer'"
   },
   {
@@ -468,7 +468,7 @@
     "key": "Gerlach",
     "original": "Gerlach",
     "translation": "格拉赫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gerlach'"
   },
   {
@@ -476,7 +476,7 @@
     "key": "%randomname% the Paladin",
     "original": "%randomname% the Paladin",
     "translation": "圣骑士%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Paladin'"
   },
   {
@@ -484,7 +484,7 @@
     "key": "Moskon",
     "original": "Moskon",
     "translation": "莫斯孔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Moskon'"
   },
   {
@@ -492,7 +492,7 @@
     "key": "Niels",
     "original": "Niels",
     "translation": "尼尔斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Niels'"
   },
   {
@@ -508,7 +508,7 @@
     "key": "Gernot",
     "original": "Gernot",
     "translation": "赫尔诺特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gernot'"
   },
   {
@@ -516,7 +516,7 @@
     "key": "The Living Mirage",
     "original": "The Living Mirage",
     "translation": "活蜃景",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Living Mirage'"
   },
   {
@@ -532,7 +532,7 @@
     "key": "the Tepid",
     "original": "the Tepid",
     "translation": "冷落者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Tepid'"
   },
   {
@@ -540,7 +540,7 @@
     "key": "Obrun",
     "original": "Obrun",
     "translation": "奥布伦",
-    "stage": 1,
+    "stage": 5,
     "context": "'Obrun'"
   },
   {
@@ -548,7 +548,7 @@
     "key": "the Ghost of the Sands",
     "original": "the Ghost of the Sands",
     "translation": "·沙灵",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Ghost of the Sands'"
   },
   {
@@ -556,7 +556,7 @@
     "key": "Cuckchild",
     "original": "Cuckchild",
     "translation": "私生子",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cuckchild'"
   },
   {
@@ -564,7 +564,7 @@
     "key": "The Oathkeeper",
     "original": "The Oathkeeper",
     "translation": "守誓者",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Oathkeeper'"
   },
   {
@@ -572,7 +572,7 @@
     "key": "Albrecht",
     "original": "Albrecht",
     "translation": "艾博尔奇特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Albrecht'"
   },
   {
@@ -580,7 +580,7 @@
     "key": "Kunibert",
     "original": "Kunibert",
     "translation": "库尼尔波特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Kunibert'"
   },
   {
@@ -588,7 +588,7 @@
     "key": "The Raven",
     "original": "The Raven",
     "translation": "渡鸦",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Raven'"
   },
   {
@@ -596,7 +596,7 @@
     "key": "Roderick",
     "original": "Roderick",
     "translation": "罗德里克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Roderick'"
   },
   {
@@ -612,7 +612,7 @@
     "key": "%randomname% Bloodbeard",
     "original": "%randomname% Bloodbeard",
     "translation": "%randomname%·血髯",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% Bloodbeard'"
   },
   {
@@ -620,7 +620,7 @@
     "key": "Rudolf",
     "original": "Rudolf",
     "translation": "鲁道夫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rudolf'"
   },
   {
@@ -628,7 +628,7 @@
     "key": "the Stabber",
     "original": "the Stabber",
     "translation": "·戳刺者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Stabber'"
   },
   {
@@ -636,7 +636,7 @@
     "key": "Raimund",
     "original": "Raimund",
     "translation": "雷蒙德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Raimund'"
   },
   {
@@ -644,7 +644,7 @@
     "key": "Baldomar",
     "original": "Baldomar",
     "translation": "巴拉德摩尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Baldomar'"
   },
   {
@@ -652,7 +652,7 @@
     "key": "Thilmann",
     "original": "Thilmann",
     "translation": "蒂尔曼",
-    "stage": 1,
+    "stage": 5,
     "context": "'Thilmann'"
   },
   {
@@ -660,7 +660,7 @@
     "key": "Jannold",
     "original": "Jannold",
     "translation": "嘉诺德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Jannold'"
   },
   {
@@ -668,7 +668,7 @@
     "key": "Al-Tarabulusi Ibn-Asbat",
     "original": "Al-Tarabulusi Ibn-Asbat",
     "translation": "阿尔·塔拉布卢西·伊本·阿斯巴特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Tarabulusi Ibn-Asbat'"
   },
   {
@@ -676,7 +676,7 @@
     "key": "the Fast",
     "original": "the Fast",
     "translation": "·神速",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Fast'"
   },
   {
@@ -684,7 +684,7 @@
     "key": "Helmer",
     "original": "Helmer",
     "translation": "海尔默",
-    "stage": 1,
+    "stage": 5,
     "context": "'Helmer'"
   },
   {
@@ -692,7 +692,7 @@
     "key": "Norman",
     "original": "Norman",
     "translation": "诺尔曼",
-    "stage": 1,
+    "stage": 5,
     "context": "'Norman'"
   },
   {
@@ -700,7 +700,7 @@
     "key": "Gero",
     "original": "Gero",
     "translation": "杰罗",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gero'"
   },
   {
@@ -708,7 +708,7 @@
     "key": "the Volunteer",
     "original": "the Volunteer",
     "translation": "志愿者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Volunteer'"
   },
   {
@@ -716,7 +716,7 @@
     "key": "Eike",
     "original": "Eike",
     "translation": "艾克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Eike'"
   },
   {
@@ -724,7 +724,7 @@
     "key": "the Militiaman",
     "original": "the Militiaman",
     "translation": "民兵",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Militiaman'"
   },
   {
@@ -732,7 +732,7 @@
     "key": "Sir Egidius",
     "original": "Sir Egidius",
     "translation": "埃吉迪乌斯爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Egidius'"
   },
   {
@@ -740,7 +740,7 @@
     "key": "The Blight",
     "original": "The Blight",
     "translation": "疫病",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Blight'"
   },
   {
@@ -748,7 +748,7 @@
     "key": "The Scourge of %randomtown%",
     "original": "The Scourge of %randomtown%",
     "translation": "%randomtown%的灾祸",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Scourge of %randomtown%'"
   },
   {
@@ -756,7 +756,7 @@
     "key": "the Elder",
     "original": "the Elder",
     "translation": "·长者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Elder'"
   },
   {
@@ -764,7 +764,7 @@
     "key": "Sir Valdemar",
     "original": "Sir Valdemar",
     "translation": "瓦尔德玛爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Valdemar'"
   },
   {
@@ -772,7 +772,7 @@
     "key": "the Ravager",
     "original": "the Ravager",
     "translation": "·掠袭者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Ravager'"
   },
   {
@@ -780,7 +780,7 @@
     "key": "Falk",
     "original": "Falk",
     "translation": "法尔克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Falk'"
   },
   {
@@ -788,7 +788,7 @@
     "key": "the Lion",
     "original": "the Lion",
     "translation": "·雄狮",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Lion'"
   },
   {
@@ -796,7 +796,7 @@
     "key": "the Eagle",
     "original": "the Eagle",
     "translation": "·老鹰",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Eagle'"
   },
   {
@@ -804,7 +804,7 @@
     "key": "Count",
     "original": "Count",
     "translation": "伯爵",
-    "stage": 1,
+    "stage": 5,
     "context": "'Count'"
   },
   {
@@ -812,7 +812,7 @@
     "key": "Hirguld",
     "original": "Hirguld",
     "translation": "赫古尔德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hirguld'"
   },
   {
@@ -820,7 +820,7 @@
     "key": "Ug Shatup",
     "original": "Ug Shatup",
     "translation": "厄煞塔普",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ug Shatup'"
   },
   {
@@ -828,7 +828,7 @@
     "key": "the Secret Son",
     "original": "the Secret Son",
     "translation": "隐子",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Secret Son'"
   },
   {
@@ -836,7 +836,7 @@
     "key": "Bacius",
     "original": "Bacius",
     "translation": "巴丘斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bacius'"
   },
   {
@@ -844,7 +844,7 @@
     "key": "Brokkr",
     "original": "Brokkr",
     "translation": "布罗库尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Brokkr'"
   },
   {
@@ -852,7 +852,7 @@
     "key": "Birk",
     "original": "Birk",
     "translation": "比尔克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Birk'"
   },
   {
@@ -860,7 +860,7 @@
     "key": "%randomname% the Obsessed",
     "original": "%randomname% the Obsessed",
     "translation": "着魔者%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Obsessed'"
   },
   {
@@ -868,7 +868,7 @@
     "key": "Anselm's Sword",
     "original": "Anselm's Sword",
     "translation": "安瑟姆之剑",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Anselm's Sword\""
   },
   {
@@ -876,7 +876,7 @@
     "key": "Dirk",
     "original": "Dirk",
     "translation": "德克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dirk'"
   },
   {
@@ -884,7 +884,7 @@
     "key": "Reinhold",
     "original": "Reinhold",
     "translation": "赖因霍尔德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Reinhold'"
   },
   {
@@ -892,7 +892,7 @@
     "key": "Al-Bajani",
     "original": "Al-Bajani",
     "translation": "阿尔·巴贾尼",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Bajani'"
   },
   {
@@ -900,7 +900,7 @@
     "key": "%randomname% the Righteous",
     "original": "%randomname% the Righteous",
     "translation": "正义者%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Righteous'"
   },
   {
@@ -908,7 +908,7 @@
     "key": "Sir Robert",
     "original": "Sir Robert",
     "translation": "罗伯特爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Robert'"
   },
   {
@@ -916,7 +916,7 @@
     "key": "Winrich",
     "original": "Winrich",
     "translation": "温里奇",
-    "stage": 1,
+    "stage": 5,
     "context": "'Winrich'"
   },
   {
@@ -940,7 +940,7 @@
     "key": "the Everlasting",
     "original": "the Everlasting",
     "translation": "·永生者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Everlasting'"
   },
   {
@@ -948,7 +948,7 @@
     "key": "Mug Nadar",
     "original": "Mug Nadar",
     "translation": "马格纳达尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mug Nadar'"
   },
   {
@@ -956,7 +956,7 @@
     "key": "the Undefeated",
     "original": "the Undefeated",
     "translation": "未尝一败",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Undefeated'"
   },
   {
@@ -964,7 +964,7 @@
     "key": "Maruk",
     "original": "Maruk",
     "translation": "马鲁克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Maruk'"
   },
   {
@@ -980,7 +980,7 @@
     "key": "Al-Mayuriqi",
     "original": "Al-Mayuriqi",
     "translation": "阿尔·马图里迪",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Mayuriqi'"
   },
   {
@@ -988,7 +988,7 @@
     "key": "The Nomad King",
     "original": "The Nomad King",
     "translation": "游牧国王",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Nomad King'"
   },
   {
@@ -996,7 +996,7 @@
     "key": "The Rock",
     "original": "The Rock",
     "translation": "巨石",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Rock'"
   },
   {
@@ -1004,7 +1004,7 @@
     "key": "Kha-Athlu the All-Ender",
     "original": "Kha-Athlu the All-Ender",
     "translation": "毁灭者卡·阿斯鲁",
-    "stage": 1,
+    "stage": 5,
     "context": "'Kha-Athlu the All-Ender'"
   },
   {
@@ -1020,7 +1020,7 @@
     "key": "Leberecht",
     "original": "Leberecht",
     "translation": "莱贝雷希特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Leberecht'"
   },
   {
@@ -1028,7 +1028,7 @@
     "key": "Al-Tasufin Ibn Habib",
     "original": "Al-Tasufin Ibn Habib",
     "translation": "阿尔·塔素芬·伊本·哈比卜",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Tasufin Ibn Habib'"
   },
   {
@@ -1036,7 +1036,7 @@
     "key": "the Black Fang",
     "original": "the Black Fang",
     "translation": "黑牙",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Black Fang'"
   },
   {
@@ -1044,7 +1044,7 @@
     "key": "the Hawk",
     "original": "the Hawk",
     "translation": "·鹰",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Hawk'"
   },
   {
@@ -1052,7 +1052,7 @@
     "key": "the Bastard",
     "original": "the Bastard",
     "translation": "私生子",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Bastard'"
   },
   {
@@ -1060,7 +1060,7 @@
     "key": "Drutnog",
     "original": "Drutnog",
     "translation": "德鲁特诺",
-    "stage": 1,
+    "stage": 5,
     "context": "'Drutnog'"
   },
   {
@@ -1068,7 +1068,7 @@
     "key": "The Sand Giant",
     "original": "The Sand Giant",
     "translation": "沙巨人",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Sand Giant'"
   },
   {
@@ -1076,7 +1076,7 @@
     "key": "Omar",
     "original": "Omar",
     "translation": "奥马尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Omar'"
   },
   {
@@ -1084,7 +1084,7 @@
     "key": "Husan",
     "original": "Husan",
     "translation": "哈桑",
-    "stage": 1,
+    "stage": 5,
     "context": "'Husan'"
   },
   {
@@ -1092,7 +1092,7 @@
     "key": "Radwan",
     "original": "Radwan",
     "translation": "拉德万",
-    "stage": 1,
+    "stage": 5,
     "context": "'Radwan'"
   },
   {
@@ -1100,7 +1100,7 @@
     "key": "Hylle",
     "original": "Hylle",
     "translation": "许勒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hylle'"
   },
   {
@@ -1108,7 +1108,7 @@
     "key": "Aristes",
     "original": "Aristes",
     "translation": "阿里斯提斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Aristes'"
   },
   {
@@ -1116,7 +1116,7 @@
     "key": "the Black",
     "original": "the Black",
     "translation": "·黑皮",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Black'"
   },
   {
@@ -1124,7 +1124,7 @@
     "key": "Al-Jawlan",
     "original": "Al-Jawlan",
     "translation": "阿尔·贾瓦勒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Jawlan'"
   },
   {
@@ -1132,7 +1132,7 @@
     "key": "Zogrok",
     "original": "Zogrok",
     "translation": "佐格罗克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Zogrok'"
   },
   {
@@ -1140,7 +1140,7 @@
     "key": "Sapat Blok",
     "original": "Sapat Blok",
     "translation": "萨帕特布洛克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sapat Blok'"
   },
   {
@@ -1148,7 +1148,7 @@
     "key": "Braum",
     "original": "Braum",
     "translation": "布劳姆",
-    "stage": 1,
+    "stage": 5,
     "context": "'Braum'"
   },
   {
@@ -1156,7 +1156,7 @@
     "key": "Goth Na Ari",
     "original": "Goth Na Ari",
     "translation": "哥斯纳里",
-    "stage": 1,
+    "stage": 5,
     "context": "'Goth Na Ari'"
   },
   {
@@ -1164,7 +1164,7 @@
     "key": "Gerold",
     "original": "Gerold",
     "translation": "杰罗尔德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gerold'"
   },
   {
@@ -1172,7 +1172,7 @@
     "key": "Markolf",
     "original": "Markolf",
     "translation": "马科尔夫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Markolf'"
   },
   {
@@ -1180,7 +1180,7 @@
     "key": "The Desert Raider",
     "original": "The Desert Raider",
     "translation": "沙漠掠袭者",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Desert Raider'"
   },
   {
@@ -1188,7 +1188,7 @@
     "key": "Reiner",
     "original": "Reiner",
     "translation": "赖纳",
-    "stage": 1,
+    "stage": 5,
     "context": "'Reiner'"
   },
   {
@@ -1196,7 +1196,7 @@
     "key": "Knut",
     "original": "Knut",
     "translation": "克努特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Knut'"
   },
   {
@@ -1204,7 +1204,7 @@
     "key": "Hayan",
     "original": "Hayan",
     "translation": "哈扬",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hayan'"
   },
   {
@@ -1212,7 +1212,7 @@
     "key": "Jotnar",
     "original": "Jotnar",
     "translation": "乔特纳",
-    "stage": 1,
+    "stage": 5,
     "context": "'Jotnar'"
   },
   {
@@ -1220,7 +1220,7 @@
     "key": "Wasi",
     "original": "Wasi",
     "translation": "瓦西",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wasi'"
   },
   {
@@ -1228,7 +1228,7 @@
     "key": "Goruk Sapat",
     "original": "Goruk Sapat",
     "translation": "戈鲁克萨帕特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Goruk Sapat'"
   },
   {
@@ -1236,7 +1236,7 @@
     "key": "Sir Donbert",
     "original": "Sir Donbert",
     "translation": "唐伯特爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Donbert'"
   },
   {
@@ -1244,7 +1244,7 @@
     "key": "the Free Prince",
     "original": "the Free Prince",
     "translation": "·自由王子",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Free Prince'"
   },
   {
@@ -1260,7 +1260,7 @@
     "key": "Zatak",
     "original": "Zatak",
     "translation": "扎塔克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Zatak'"
   },
   {
@@ -1268,7 +1268,7 @@
     "key": "the Dog",
     "original": "the Dog",
     "translation": "狗",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Dog'"
   },
   {
@@ -1276,7 +1276,7 @@
     "key": "Anselm's Shield",
     "original": "Anselm's Shield",
     "translation": "安瑟姆之盾",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Anselm's Shield\""
   },
   {
@@ -1292,7 +1292,7 @@
     "key": "Kavaros",
     "original": "Kavaros",
     "translation": "卡瓦罗斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Kavaros'"
   },
   {
@@ -1300,7 +1300,7 @@
     "key": "Harun",
     "original": "Harun",
     "translation": "哈伦",
-    "stage": 1,
+    "stage": 5,
     "context": "'Harun'"
   },
   {
@@ -1308,7 +1308,7 @@
     "key": "Gerhard",
     "original": "Gerhard",
     "translation": "格哈德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gerhard'"
   },
   {
@@ -1316,7 +1316,7 @@
     "key": "Mickel Copperheart",
     "original": "Mickel Copperheart",
     "translation": "铁石心肠米克尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mickel Copperheart'"
   },
   {
@@ -1332,7 +1332,7 @@
     "key": "Carax",
     "original": "Carax",
     "translation": "卡拉克斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Carax'"
   },
   {
@@ -1340,7 +1340,7 @@
     "key": "the Prince of Rot",
     "original": "the Prince of Rot",
     "translation": "·堕落王子",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Prince of Rot'"
   },
   {
@@ -1348,7 +1348,7 @@
     "key": "Erland",
     "original": "Erland",
     "translation": "埃兰",
-    "stage": 1,
+    "stage": 5,
     "context": "'Erland'"
   },
   {
@@ -1356,7 +1356,7 @@
     "key": "Oskar",
     "original": "Oskar",
     "translation": "奥斯卡尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Oskar'"
   },
   {
@@ -1364,7 +1364,7 @@
     "key": "Baron",
     "original": "Baron",
     "translation": "男爵",
-    "stage": 1,
+    "stage": 5,
     "context": "'Baron'"
   },
   {
@@ -1372,7 +1372,7 @@
     "key": "Willibald",
     "original": "Willibald",
     "translation": "维尔埃博拉德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Willibald'"
   },
   {
@@ -1380,7 +1380,7 @@
     "key": "Otwin",
     "original": "Otwin",
     "translation": "奥特温",
-    "stage": 1,
+    "stage": 5,
     "context": "'Otwin'"
   },
   {
@@ -1388,7 +1388,7 @@
     "key": "%randomname% the Shooter",
     "original": "%randomname% the Shooter",
     "translation": "射手%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Shooter'"
   },
   {
@@ -1396,7 +1396,7 @@
     "key": "Askari",
     "original": "Askari",
     "translation": "阿斯卡里",
-    "stage": 1,
+    "stage": 5,
     "context": "'Askari'"
   },
   {
@@ -1404,7 +1404,7 @@
     "key": "the Heartseeker",
     "original": "the Heartseeker",
     "translation": "·猎心者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Heartseeker'"
   },
   {
@@ -1412,7 +1412,7 @@
     "key": "Harald",
     "original": "Harald",
     "translation": "哈拉尔德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Harald'"
   },
   {
@@ -1420,7 +1420,7 @@
     "key": "Yazid",
     "original": "Yazid",
     "translation": "叶齐德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Yazid'"
   },
   {
@@ -1428,7 +1428,7 @@
     "key": "Naccorath the Eternal",
     "original": "Naccorath the Eternal",
     "translation": "永恒者纳克拉斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Naccorath the Eternal'"
   },
   {
@@ -1436,7 +1436,7 @@
     "key": "Ayshun",
     "original": "Ayshun",
     "translation": "艾舒恩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ayshun'"
   },
   {
@@ -1444,7 +1444,7 @@
     "key": "Ottel Bleakheart",
     "original": "Ottel Bleakheart",
     "translation": "奥泰尔·暗心",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ottel Bleakheart'"
   },
   {
@@ -1452,7 +1452,7 @@
     "key": "Hildebert",
     "original": "Hildebert",
     "translation": "希尔德伯特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hildebert'"
   },
   {
@@ -1460,7 +1460,7 @@
     "key": "the Rotten",
     "original": "the Rotten",
     "translation": "·烂人",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Rotten'"
   },
   {
@@ -1476,7 +1476,7 @@
     "key": "Sir Elgast",
     "original": "Sir Elgast",
     "translation": "埃尔加斯特爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Elgast'"
   },
   {
@@ -1484,7 +1484,7 @@
     "key": "the Stinger",
     "original": "the Stinger",
     "translation": "·毒刺",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Stinger'"
   },
   {
@@ -1492,7 +1492,7 @@
     "key": "Hurik",
     "original": "Hurik",
     "translation": "胡里克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hurik'"
   },
   {
@@ -1500,7 +1500,7 @@
     "key": "the Raven",
     "original": "the Raven",
     "translation": "·渡鸦",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Raven'"
   },
   {
@@ -1508,7 +1508,7 @@
     "key": "Seleukus",
     "original": "Seleukus",
     "translation": "塞琉古斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Seleukus'"
   },
   {
@@ -1516,7 +1516,7 @@
     "key": "Anselm",
     "original": "Anselm",
     "translation": "安塞尔姆",
-    "stage": 1,
+    "stage": 5,
     "context": "'Anselm'"
   },
   {
@@ -1524,7 +1524,7 @@
     "key": "Hafgufa",
     "original": "Hafgufa",
     "translation": "哈夫古法",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hafgufa'"
   },
   {
@@ -1540,7 +1540,7 @@
     "key": "the Deathstalker",
     "original": "the Deathstalker",
     "translation": "死亡追踪者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Deathstalker'"
   },
   {
@@ -1548,7 +1548,7 @@
     "key": "Elmer",
     "original": "Elmer",
     "translation": "艾莫尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Elmer'"
   },
   {
@@ -1556,7 +1556,7 @@
     "key": "Sir Wolfhart",
     "original": "Sir Wolfhart",
     "translation": "沃尔夫哈特爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Wolfhart'"
   },
   {
@@ -1572,7 +1572,7 @@
     "key": "%randomname% the Poker",
     "original": "%randomname% the Poker",
     "translation": "戳刺者%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Poker'"
   },
   {
@@ -1580,7 +1580,7 @@
     "key": "Kurt",
     "original": "Kurt",
     "translation": "库尔特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Kurt'"
   },
   {
@@ -1588,7 +1588,7 @@
     "key": "the Peddler",
     "original": "the Peddler",
     "translation": "小贩",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Peddler'"
   },
   {
@@ -1596,7 +1596,7 @@
     "key": "Jabir",
     "original": "Jabir",
     "translation": "贾比尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Jabir'"
   },
   {
@@ -1604,7 +1604,7 @@
     "key": "the Wolfclaw",
     "original": "the Wolfclaw",
     "translation": "·狼爪",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Wolfclaw'"
   },
   {
@@ -1612,7 +1612,7 @@
     "key": "Gottfried",
     "original": "Gottfried",
     "translation": "戈特弗里德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gottfried'"
   },
   {
@@ -1620,7 +1620,7 @@
     "key": "Sir Kuno",
     "original": "Sir Kuno",
     "translation": "库诺爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Kuno'"
   },
   {
@@ -1628,7 +1628,7 @@
     "key": "Hjalmar",
     "original": "Hjalmar",
     "translation": "耶尔马",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hjalmar'"
   },
   {
@@ -1636,7 +1636,7 @@
     "key": "the Soulless",
     "original": "the Soulless",
     "translation": "·失魂",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Soulless'"
   },
   {
@@ -1644,7 +1644,7 @@
     "key": "%randomname% the Headhunter",
     "original": "%randomname% the Headhunter",
     "translation": "猎头者%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Headhunter'"
   },
   {
@@ -1652,7 +1652,7 @@
     "key": "%randomname% the Sniper",
     "original": "%randomname% the Sniper",
     "translation": "狙击手%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Sniper'"
   },
   {
@@ -1660,7 +1660,7 @@
     "key": "Nosebiter",
     "original": "Nosebiter",
     "translation": "啮鼻者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nosebiter'"
   },
   {
@@ -1668,7 +1668,7 @@
     "key": "Bolvag Shrub",
     "original": "Bolvag Shrub",
     "translation": "博尔瓦格什鲁布",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bolvag Shrub'"
   },
   {
@@ -1676,7 +1676,7 @@
     "key": "the Unbreakable",
     "original": "the Unbreakable",
     "translation": "·不破者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Unbreakable'"
   },
   {
@@ -1684,7 +1684,7 @@
     "key": "Kulzik",
     "original": "Kulzik",
     "translation": "库尔齐克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Kulzik'"
   },
   {
@@ -1692,7 +1692,7 @@
     "key": "the Ancient",
     "original": "the Ancient",
     "translation": "·古人",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Ancient'"
   },
   {
@@ -1700,7 +1700,7 @@
     "key": "%randomname% the Bleak",
     "original": "%randomname% the Bleak",
     "translation": "%randomname%·凄荒",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Bleak'"
   },
   {
@@ -1708,7 +1708,7 @@
     "key": "Gudrun",
     "original": "Gudrun",
     "translation": "古德兰",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gudrun'"
   },
   {
@@ -1716,7 +1716,7 @@
     "key": "Jost",
     "original": "Jost",
     "translation": "杰斯特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Jost'"
   },
   {
@@ -1724,7 +1724,7 @@
     "key": "Ogrul",
     "original": "Ogrul",
     "translation": "奥格鲁",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ogrul'"
   },
   {
@@ -1732,7 +1732,7 @@
     "key": "Shadok",
     "original": "Shadok",
     "translation": "沙多克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shadok'"
   },
   {
@@ -1740,7 +1740,7 @@
     "key": "Ewald",
     "original": "Ewald",
     "translation": "埃瓦尔德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ewald'"
   },
   {
@@ -1748,7 +1748,7 @@
     "key": "Hagen",
     "original": "Hagen",
     "translation": "哈根",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hagen'"
   },
   {
@@ -1756,7 +1756,7 @@
     "key": "%randomname% the Whistling Death",
     "original": "%randomname% the Whistling Death",
     "translation": "%randomname%·破空之死",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Whistling Death'"
   },
   {
@@ -1764,7 +1764,7 @@
     "key": "Smud",
     "original": "Smud",
     "translation": "斯穆德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Smud'"
   },
   {
@@ -1772,7 +1772,7 @@
     "key": "the Skinner",
     "original": "the Skinner",
     "translation": "·剥皮者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Skinner'"
   },
   {
@@ -1780,7 +1780,7 @@
     "key": "%randomname% the Sharpshooter",
     "original": "%randomname% the Sharpshooter",
     "translation": "神射手%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Sharpshooter'"
   },
   {
@@ -1788,7 +1788,7 @@
     "key": "Barabas Brimstone",
     "original": "Barabas Brimstone",
     "translation": "硫磺石巴拉巴斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Barabas Brimstone'"
   },
   {
@@ -1796,7 +1796,7 @@
     "key": "Zugtakr",
     "original": "Zugtakr",
     "translation": "祖塔克尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Zugtakr'"
   },
   {
@@ -1804,7 +1804,7 @@
     "key": "Gunther",
     "original": "Gunther",
     "translation": "巩特尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gunther'"
   },
   {
@@ -1812,7 +1812,7 @@
     "key": "Henrik",
     "original": "Henrik",
     "translation": "亨瑞克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Henrik'"
   },
   {
@@ -1820,7 +1820,7 @@
     "key": "The Whirlwind",
     "original": "The Whirlwind",
     "translation": "旋风",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Whirlwind'"
   },
   {
@@ -1828,7 +1828,7 @@
     "key": "Birgit",
     "original": "Birgit",
     "translation": "比伊特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Birgit'"
   },
   {
@@ -1836,7 +1836,7 @@
     "key": "August the Gravedigger",
     "original": "August the Gravedigger",
     "translation": "掘墓人奥古斯都",
-    "stage": 1,
+    "stage": 5,
     "context": "'August the Gravedigger'"
   },
   {
@@ -1844,7 +1844,7 @@
     "key": "Markward",
     "original": "Markward",
     "translation": "马克沃德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Markward'"
   },
   {
@@ -1852,7 +1852,7 @@
     "key": "Telephos",
     "original": "Telephos",
     "translation": "特勒甫斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Telephos'"
   },
   {
@@ -1860,7 +1860,7 @@
     "key": "The Knightslayer",
     "original": "The Knightslayer",
     "translation": "骑士杀手",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Knightslayer'"
   },
   {
@@ -1868,7 +1868,7 @@
     "key": "Ibn Undi",
     "original": "Ibn Undi",
     "translation": "伊本·安迪",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ibn Undi'"
   },
   {
@@ -1876,7 +1876,7 @@
     "key": "Lorki",
     "original": "Lorki",
     "translation": "洛基",
-    "stage": 1,
+    "stage": 5,
     "context": "'Lorki'"
   },
   {
@@ -1884,7 +1884,7 @@
     "key": "the Glorious",
     "original": "the Glorious",
     "translation": "·荣耀",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Glorious'"
   },
   {
@@ -1892,7 +1892,7 @@
     "key": "Galib",
     "original": "Galib",
     "translation": "加利卜",
-    "stage": 1,
+    "stage": 5,
     "context": "'Galib'"
   },
   {
@@ -1900,7 +1900,7 @@
     "key": "Sureshot",
     "original": "Sureshot",
     "translation": "泰然之箭",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sureshot'"
   },
   {
@@ -1908,7 +1908,7 @@
     "key": "Sayid",
     "original": "Sayid",
     "translation": "赛义德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sayid'"
   },
   {
@@ -1916,7 +1916,7 @@
     "key": "Slaughterborne",
     "original": "Slaughterborne",
     "translation": "屠宰者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Slaughterborne'"
   },
   {
@@ -1924,7 +1924,7 @@
     "key": "the Desert Stalker",
     "original": "the Desert Stalker",
     "translation": "沙漠追猎者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Desert Stalker'"
   },
   {
@@ -1932,7 +1932,7 @@
     "key": "Hilda",
     "original": "Hilda",
     "translation": "希尔达",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hilda'"
   },
   {
@@ -1948,7 +1948,7 @@
     "key": "Ibn Suhaliy",
     "original": "Ibn Suhaliy",
     "translation": "伊本·苏哈利",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ibn Suhaliy'"
   },
   {
@@ -1956,7 +1956,7 @@
     "key": "the Cursed",
     "original": "the Cursed",
     "translation": "·诅咒",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Cursed'"
   },
   {
@@ -1964,7 +1964,7 @@
     "key": "the Headhunter",
     "original": "the Headhunter",
     "translation": "·猎头者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Headhunter'"
   },
   {
@@ -1972,7 +1972,7 @@
     "key": "Sir Harald",
     "original": "Sir Harald",
     "translation": "哈拉尔德爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Harald'"
   },
   {
@@ -1996,7 +1996,7 @@
     "key": "the Despoiler",
     "original": "the Despoiler",
     "translation": "·掠夺者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Despoiler'"
   },
   {
@@ -2004,7 +2004,7 @@
     "key": "Bruno",
     "original": "Bruno",
     "translation": "布鲁诺",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bruno'"
   },
   {
@@ -2012,7 +2012,7 @@
     "key": "The Shadow",
     "original": "The Shadow",
     "translation": "暗影",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Shadow'"
   },
   {
@@ -2020,7 +2020,7 @@
     "key": "Arne",
     "original": "Arne",
     "translation": "埃诺恩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Arne'"
   },
   {
@@ -2028,7 +2028,7 @@
     "key": "Radulf",
     "original": "Radulf",
     "translation": "拉都夫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Radulf'"
   },
   {
@@ -2036,7 +2036,7 @@
     "key": "Al-Siddiq",
     "original": "Al-Siddiq",
     "translation": "阿尔·西迪克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Siddiq'"
   },
   {
@@ -2044,7 +2044,7 @@
     "key": "Grimald",
     "original": "Grimald",
     "translation": "格里马尔德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grimald'"
   },
   {
@@ -2052,7 +2052,7 @@
     "key": "The Headcrusher",
     "original": "The Headcrusher",
     "translation": "碎头机",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Headcrusher'"
   },
   {
@@ -2060,7 +2060,7 @@
     "key": "Gerhild",
     "original": "Gerhild",
     "translation": "杰希尔德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gerhild'"
   },
   {
@@ -2068,7 +2068,7 @@
     "key": "the Master Archer",
     "original": "the Master Archer",
     "translation": "·射手大师",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Master Archer'"
   },
   {
@@ -2076,7 +2076,7 @@
     "key": "the Champion",
     "original": "the Champion",
     "translation": "·冠军勇士",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Champion'"
   },
   {
@@ -2084,7 +2084,7 @@
     "key": "Sir Casimir",
     "original": "Sir Casimir",
     "translation": "卡西米尔爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Casimir'"
   },
   {
@@ -2092,7 +2092,7 @@
     "key": "Chtan-Nahitil the Gorger of All",
     "original": "Chtan-Nahitil the Gorger of All",
     "translation": "万物吞食者赫坦·纳希提",
-    "stage": 1,
+    "stage": 5,
     "context": "'Chtan-Nahitil the Gorger of All'"
   },
   {
@@ -2100,7 +2100,7 @@
     "key": "Grimwald",
     "original": "Grimwald",
     "translation": "格里姆沃德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grimwald'"
   },
   {
@@ -2108,7 +2108,7 @@
     "key": "the Fencer",
     "original": "the Fencer",
     "translation": "·剑客",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Fencer'"
   },
   {
@@ -2116,7 +2116,7 @@
     "key": "Helfrich",
     "original": "Helfrich",
     "translation": "赫弗里奇",
-    "stage": 1,
+    "stage": 5,
     "context": "'Helfrich'"
   },
   {
@@ -2124,7 +2124,7 @@
     "key": "Horst",
     "original": "Horst",
     "translation": "霍斯特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Horst'"
   },
   {
@@ -2132,7 +2132,7 @@
     "key": "The Master of Undeath",
     "original": "The Master of Undeath",
     "translation": "亡灵之主",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Master of Undeath'"
   },
   {
@@ -2140,7 +2140,7 @@
     "key": "Sir Sigmund",
     "original": "Sir Sigmund",
     "translation": "西格蒙德爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Sigmund'"
   },
   {
@@ -2148,7 +2148,7 @@
     "key": "%randomname% the Oathbringer",
     "original": "%randomname% the Oathbringer",
     "translation": "渡誓者%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Oathbringer'"
   },
   {
@@ -2156,7 +2156,7 @@
     "key": "Edmund",
     "original": "Edmund",
     "translation": "艾德穆德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Edmund'"
   },
   {
@@ -2164,7 +2164,7 @@
     "key": "The Menace of %randomtown%",
     "original": "The Menace of %randomtown%",
     "translation": "%randomtown%之害",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Menace of %randomtown%'"
   },
   {
@@ -2172,7 +2172,7 @@
     "key": "Asbjorn",
     "original": "Asbjorn",
     "translation": "阿斯布约恩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Asbjorn'"
   },
   {
@@ -2180,7 +2180,7 @@
     "key": "Ingmar",
     "original": "Ingmar",
     "translation": "英格玛",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ingmar'"
   },
   {
@@ -2188,7 +2188,7 @@
     "key": "Sir Wighart",
     "original": "Sir Wighart",
     "translation": "怀特爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Wighart'"
   },
   {
@@ -2196,7 +2196,7 @@
     "key": "Bertha",
     "original": "Bertha",
     "translation": "伯莎",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bertha'"
   },
   {
@@ -2212,7 +2212,7 @@
     "key": "Sir Konrad",
     "original": "Sir Konrad",
     "translation": "康拉德爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Konrad'"
   },
   {
@@ -2220,7 +2220,7 @@
     "key": "%randomname% the Savage",
     "original": "%randomname% the Savage",
     "translation": "野蛮人%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Savage'"
   },
   {
@@ -2228,7 +2228,7 @@
     "key": "Gustav",
     "original": "Gustav",
     "translation": "古斯塔夫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gustav'"
   },
   {
@@ -2236,7 +2236,7 @@
     "key": "Cyrenos",
     "original": "Cyrenos",
     "translation": "库里诺斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cyrenos'"
   },
   {
@@ -2244,7 +2244,7 @@
     "key": "Brand",
     "original": "Brand",
     "translation": "布兰德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Brand'"
   },
   {
@@ -2252,7 +2252,7 @@
     "key": "Sir Siegfried",
     "original": "Sir Siegfried",
     "translation": "齐格弗里德爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Siegfried'"
   },
   {
@@ -2260,7 +2260,7 @@
     "key": "Al-Abbas",
     "original": "Al-Abbas",
     "translation": "阿尔·阿巴斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Abbas'"
   },
   {
@@ -2268,7 +2268,7 @@
     "key": "Mancrusher",
     "original": "Mancrusher",
     "translation": "冲撞者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mancrusher'"
   },
   {
@@ -2276,7 +2276,7 @@
     "key": "Sahir",
     "original": "Sahir",
     "translation": "萨希尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sahir'"
   },
   {
@@ -2284,7 +2284,7 @@
     "key": "The Nomad",
     "original": "The Nomad",
     "translation": "游牧民",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Nomad'"
   },
   {
@@ -2292,7 +2292,7 @@
     "key": "The Skulltaker",
     "original": "The Skulltaker",
     "translation": "猎头者",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Skulltaker'"
   },
   {
@@ -2300,7 +2300,7 @@
     "key": "Helheimer",
     "original": "Helheimer",
     "translation": "赫尔海默",
-    "stage": 1,
+    "stage": 5,
     "context": "'Helheimer'"
   },
   {
@@ -2308,7 +2308,7 @@
     "key": "the Scorpion",
     "original": "the Scorpion",
     "translation": "·毒蝎",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Scorpion'"
   },
   {
@@ -2316,7 +2316,7 @@
     "key": "Athenades",
     "original": "Athenades",
     "translation": "阿铁纳迭斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Athenades'"
   },
   {
@@ -2324,7 +2324,7 @@
     "key": "Sir Lothar",
     "original": "Sir Lothar",
     "translation": "洛塔尔爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Lothar'"
   },
   {
@@ -2332,7 +2332,7 @@
     "key": "Eirik",
     "original": "Eirik",
     "translation": "埃里克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Eirik'"
   },
   {
@@ -2340,7 +2340,7 @@
     "key": "Al-Affan",
     "original": "Al-Affan",
     "translation": "阿尔·阿凡",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Affan'"
   },
   {
@@ -2348,7 +2348,7 @@
     "key": "Friedrich",
     "original": "Friedrich",
     "translation": "弗里德利奇",
-    "stage": 1,
+    "stage": 5,
     "context": "'Friedrich'"
   },
   {
@@ -2356,7 +2356,7 @@
     "key": "the Thaumaturge",
     "original": "the Thaumaturge",
     "translation": "奇术士",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Thaumaturge'"
   },
   {
@@ -2364,7 +2364,7 @@
     "key": "Sir Hildebrand",
     "original": "Sir Hildebrand",
     "translation": "希尔德布兰德爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Hildebrand'"
   },
   {
@@ -2380,7 +2380,7 @@
     "key": "Kettilmund",
     "original": "Kettilmund",
     "translation": "提尔蒙德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Kettilmund'"
   },
   {
@@ -2388,7 +2388,7 @@
     "key": "Al-Bakr",
     "original": "Al-Bakr",
     "translation": "阿尔·巴克尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Bakr'"
   },
   {
@@ -2396,7 +2396,7 @@
     "key": "Al-Talamanki",
     "original": "Al-Talamanki",
     "translation": "阿尔·塔拉曼齐",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Talamanki'"
   },
   {
@@ -2404,7 +2404,7 @@
     "key": "Bakh Lob",
     "original": "Bakh Lob",
     "translation": "巴赫洛布",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bakh Lob'"
   },
   {
@@ -2412,7 +2412,7 @@
     "key": "The Traders' Bane",
     "original": "The Traders' Bane",
     "translation": "商人之祸",
-    "stage": 1,
+    "stage": 5,
     "context": "\"The Traders' Bane\""
   },
   {
@@ -2420,7 +2420,7 @@
     "key": "Ulrich",
     "original": "Ulrich",
     "translation": "乌尔里希",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ulrich'"
   },
   {
@@ -2428,7 +2428,7 @@
     "key": "Volmar",
     "original": "Volmar",
     "translation": "沃尔马",
-    "stage": 1,
+    "stage": 5,
     "context": "'Volmar'"
   },
   {
@@ -2436,7 +2436,7 @@
     "key": "Gorgash-Ghul",
     "original": "Gorgash-Ghul",
     "translation": "戈尔加什古尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gorgash-Ghul'"
   },
   {
@@ -2444,7 +2444,7 @@
     "key": "Alvar",
     "original": "Alvar",
     "translation": "阿尔瓦",
-    "stage": 1,
+    "stage": 5,
     "context": "'Alvar'"
   },
   {
@@ -2452,7 +2452,7 @@
     "key": "Thohochoth the All-Ender",
     "original": "Thohochoth the All-Ender",
     "translation": "万物终结托霍乔斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Thohochoth the All-Ender'"
   },
   {
@@ -2460,7 +2460,7 @@
     "key": "Joost Crowntaker",
     "original": "Joost Crowntaker",
     "translation": "克朗掳手乔斯特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Joost Crowntaker'"
   },
   {
@@ -2468,7 +2468,7 @@
     "key": "the Beast",
     "original": "the Beast",
     "translation": "·猛兽",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Beast'"
   },
   {
@@ -2476,7 +2476,7 @@
     "key": "Anselm's Hammer",
     "original": "Anselm's Hammer",
     "translation": "安瑟姆之锤",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Anselm's Hammer\""
   },
   {
@@ -2484,7 +2484,7 @@
     "key": "Urban Goodman",
     "original": "Urban Goodman",
     "translation": "市井豪徒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Urban Goodman'"
   },
   {
@@ -2500,7 +2500,7 @@
     "key": "Infamous %randomname%",
     "original": "Infamous %randomname%",
     "translation": "恶名遍地%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'Infamous %randomname%'"
   },
   {
@@ -2508,7 +2508,7 @@
     "key": "%randomname% the Free",
     "original": "%randomname% the Free",
     "translation": "逍遥法外%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Free'"
   },
   {
@@ -2524,7 +2524,7 @@
     "key": "the Shadowwalker",
     "original": "the Shadowwalker",
     "translation": "·暗影行者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Shadowwalker'"
   },
   {
@@ -2532,7 +2532,7 @@
     "key": "Napucon",
     "original": "Napucon",
     "translation": "纳普孔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Napucon'"
   },
   {
@@ -2540,7 +2540,7 @@
     "key": "the Blight",
     "original": "the Blight",
     "translation": "·疫病",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Blight'"
   },
   {
@@ -2548,7 +2548,7 @@
     "key": "Bloody %randomname%",
     "original": "Bloody %randomname%",
     "translation": "%randomname%·淋血",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bloody %randomname%'"
   },
   {
@@ -2556,7 +2556,7 @@
     "key": "Meinolf",
     "original": "Meinolf",
     "translation": "梅因诺夫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Meinolf'"
   },
   {
@@ -2564,7 +2564,7 @@
     "key": "Wruzak",
     "original": "Wruzak",
     "translation": "乌鲁扎克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wruzak'"
   },
   {
@@ -2572,7 +2572,7 @@
     "key": "Torkel",
     "original": "Torkel",
     "translation": "托克尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Torkel'"
   },
   {
@@ -2580,7 +2580,7 @@
     "key": "%randomname% Truestrike",
     "original": "%randomname% Truestrike",
     "translation": "%randomname%·结实一击",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% Truestrike'"
   },
   {
@@ -2588,7 +2588,7 @@
     "key": "%randomsouthernname% the Lion",
     "original": "%randomsouthernname% the Lion",
     "translation": "雄狮%randomsouthernname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomsouthernname% the Lion'"
   },
   {
@@ -2596,7 +2596,7 @@
     "key": "Wolfgang",
     "original": "Wolfgang",
     "translation": "沃尔夫冈",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wolfgang'"
   },
   {
@@ -2604,7 +2604,7 @@
     "key": "Ejnar",
     "original": "Ejnar",
     "translation": "温纳尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ejnar'"
   },
   {
@@ -2612,7 +2612,7 @@
     "key": "Adelbert",
     "original": "Adelbert",
     "translation": "阿德尔伯特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Adelbert'"
   },
   {
@@ -2628,7 +2628,7 @@
     "key": "Orcbane",
     "original": "Orcbane",
     "translation": "兽人杀手",
-    "stage": 1,
+    "stage": 5,
     "context": "'Orcbane'"
   },
   {
@@ -2636,7 +2636,7 @@
     "key": "Nuh",
     "original": "Nuh",
     "translation": "努哈",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nuh'"
   },
   {
@@ -2644,7 +2644,7 @@
     "key": "the Swift",
     "original": "the Swift",
     "translation": "·迅捷",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Swift'"
   },
   {
@@ -2652,7 +2652,7 @@
     "key": "the Torturer",
     "original": "the Torturer",
     "translation": "折磨者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Torturer'"
   },
   {
@@ -2660,7 +2660,7 @@
     "key": "Skabskra",
     "original": "Skabskra",
     "translation": "斯卡布斯卡",
-    "stage": 1,
+    "stage": 5,
     "context": "'Skabskra'"
   },
   {
@@ -2668,7 +2668,7 @@
     "key": "The Puppeteer",
     "original": "The Puppeteer",
     "translation": "傀儡师",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Puppeteer'"
   },
   {
@@ -2676,7 +2676,7 @@
     "key": "the Bloodied",
     "original": "the Bloodied",
     "translation": "·染血者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Bloodied'"
   },
   {
@@ -2684,7 +2684,7 @@
     "key": "Bleak Blade Ingram",
     "original": "Bleak Blade Ingram",
     "translation": "阴寒刀锋英格拉姆",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bleak Blade Ingram'"
   },
   {
@@ -2700,7 +2700,7 @@
     "key": "Xatox",
     "original": "Xatox",
     "translation": "沙托克斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Xatox'"
   },
   {
@@ -2708,7 +2708,7 @@
     "key": "Naxanix",
     "original": "Naxanix",
     "translation": "纳克尼克斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Naxanix'"
   },
   {
@@ -2716,7 +2716,7 @@
     "key": "Wigald",
     "original": "Wigald",
     "translation": "维嘉拉德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wigald'"
   },
   {
@@ -2724,7 +2724,7 @@
     "key": "Thorben",
     "original": "Thorben",
     "translation": "托尔本",
-    "stage": 1,
+    "stage": 5,
     "context": "'Thorben'"
   },
   {
@@ -2732,7 +2732,7 @@
     "key": "Einar",
     "original": "Einar",
     "translation": "埃纳",
-    "stage": 1,
+    "stage": 5,
     "context": "'Einar'"
   },
   {
@@ -2740,7 +2740,7 @@
     "key": "the Gladiator",
     "original": "the Gladiator",
     "translation": "·角斗士",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Gladiator'"
   },
   {
@@ -2748,7 +2748,7 @@
     "key": "Kushtrum",
     "original": "Kushtrum",
     "translation": "库什特鲁姆",
-    "stage": 1,
+    "stage": 5,
     "context": "'Kushtrum'"
   },
   {
@@ -2756,7 +2756,7 @@
     "key": "Gorash",
     "original": "Gorash",
     "translation": "哥拉什",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gorash'"
   },
   {
@@ -2764,7 +2764,7 @@
     "key": "the Thief of the Sands",
     "original": "the Thief of the Sands",
     "translation": "·沙贼",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Thief of the Sands'"
   },
   {
@@ -2772,7 +2772,7 @@
     "key": "the Plunderer",
     "original": "the Plunderer",
     "translation": "·抢掠者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Plunderer'"
   },
   {
@@ -2780,7 +2780,7 @@
     "key": "The Elusive",
     "original": "The Elusive",
     "translation": "行踪莫测",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Elusive'"
   },
   {
@@ -2796,7 +2796,7 @@
     "key": "Grimner",
     "original": "Grimner",
     "translation": "格里姆内",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grimner'"
   },
   {
@@ -2804,7 +2804,7 @@
     "key": "Yazir",
     "original": "Yazir",
     "translation": "亚齐尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Yazir'"
   },
   {
@@ -2812,7 +2812,7 @@
     "key": "the Exiled",
     "original": "the Exiled",
     "translation": "流放者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Exiled'"
   },
   {
@@ -2820,7 +2820,7 @@
     "key": "the Living Mirage",
     "original": "the Living Mirage",
     "translation": "·活蜃景",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Living Mirage'"
   },
   {
@@ -2828,7 +2828,7 @@
     "key": "Ibn Jasib",
     "original": "Ibn Jasib",
     "translation": "伊本·贾西卜",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ibn Jasib'"
   },
   {
@@ -2836,7 +2836,7 @@
     "key": "the Flagellant",
     "original": "the Flagellant",
     "translation": "苦修者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Flagellant'"
   },
   {
@@ -2844,7 +2844,7 @@
     "key": "Giselherr",
     "original": "Giselherr",
     "translation": "吉塞尔赫尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Giselherr'"
   },
   {
@@ -2852,7 +2852,7 @@
     "key": "the Mistake",
     "original": "the Mistake",
     "translation": "过错",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Mistake'"
   },
   {
@@ -2860,7 +2860,7 @@
     "key": "The Black Hawk",
     "original": "The Black Hawk",
     "translation": "黑鹰",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Black Hawk'"
   },
   {
@@ -2868,7 +2868,7 @@
     "key": "Adler",
     "original": "Adler",
     "translation": "阿德尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Adler'"
   },
   {
@@ -2876,7 +2876,7 @@
     "key": "Throatcutter",
     "original": "Throatcutter",
     "translation": "割喉者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Throatcutter'"
   },
   {
@@ -2884,7 +2884,7 @@
     "key": "Zatush",
     "original": "Zatush",
     "translation": "扎图什",
-    "stage": 1,
+    "stage": 5,
     "context": "'Zatush'"
   },
   {
@@ -2892,7 +2892,7 @@
     "key": "Manfred",
     "original": "Manfred",
     "translation": "曼弗雷德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Manfred'"
   },
   {
@@ -2900,7 +2900,7 @@
     "key": "Bonebreaker",
     "original": "Bonebreaker",
     "translation": "碎骨者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bonebreaker'"
   },
   {
@@ -2908,7 +2908,7 @@
     "key": "Uthman",
     "original": "Uthman",
     "translation": "乌斯曼",
-    "stage": 1,
+    "stage": 5,
     "context": "'Uthman'"
   },
   {
@@ -2916,7 +2916,7 @@
     "key": "Jaquba",
     "original": "Jaquba",
     "translation": "贾库巴",
-    "stage": 1,
+    "stage": 5,
     "context": "'Jaquba'"
   },
   {
@@ -2924,7 +2924,7 @@
     "key": "the Snake",
     "original": "the Snake",
     "translation": "蛇",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Snake'"
   },
   {
@@ -2932,7 +2932,7 @@
     "key": "Egon",
     "original": "Egon",
     "translation": "伊贡",
-    "stage": 1,
+    "stage": 5,
     "context": "'Egon'"
   },
   {
@@ -2940,7 +2940,7 @@
     "key": "Rumold",
     "original": "Rumold",
     "translation": "鲁莫尔德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rumold'"
   },
   {
@@ -2948,7 +2948,7 @@
     "key": "Fariss",
     "original": "Fariss",
     "translation": "法里斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fariss'"
   },
   {
@@ -2964,7 +2964,7 @@
     "key": "Sir Eckhart",
     "original": "Sir Eckhart",
     "translation": "埃克哈特爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Eckhart'"
   },
   {
@@ -2972,7 +2972,7 @@
     "key": "Hamfisted",
     "original": "Hamfisted",
     "translation": "大拳头",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hamfisted'"
   },
   {
@@ -2980,7 +2980,7 @@
     "key": "the Conscript",
     "original": "the Conscript",
     "translation": "征召兵",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Conscript'"
   },
   {
@@ -2988,7 +2988,7 @@
     "key": "the Exorciser",
     "original": "the Exorciser",
     "translation": "驱魔师",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Exorciser'"
   },
   {
@@ -2996,7 +2996,7 @@
     "key": "Sir Dankwart",
     "original": "Sir Dankwart",
     "translation": "丹克沃特爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Dankwart'"
   },
   {
@@ -3004,7 +3004,7 @@
     "key": "the Gravedigger",
     "original": "the Gravedigger",
     "translation": "掘墓人",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Gravedigger'"
   },
   {
@@ -3012,7 +3012,7 @@
     "key": "Thorismund",
     "original": "Thorismund",
     "translation": "托里斯蒙德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Thorismund'"
   },
   {
@@ -3028,7 +3028,7 @@
     "key": "%randomname% the Brigand",
     "original": "%randomname% the Brigand",
     "translation": "强盗%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Brigand'"
   },
   {
@@ -3036,7 +3036,7 @@
     "key": "Sir Theo",
     "original": "Sir Theo",
     "translation": "西奥爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Theo'"
   },
   {
@@ -3044,7 +3044,7 @@
     "key": "Vlixix",
     "original": "Vlixix",
     "translation": "维利希克斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Vlixix'"
   },
   {
@@ -3052,7 +3052,7 @@
     "key": "Donbert",
     "original": "Donbert",
     "translation": "登博特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Donbert'"
   },
   {
@@ -3060,7 +3060,7 @@
     "key": "The Cursed",
     "original": "The Cursed",
     "translation": "被诅咒的人",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Cursed'"
   },
   {
@@ -3068,7 +3068,7 @@
     "key": "the Falcon",
     "original": "the Falcon",
     "translation": "猎鹰",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Falcon'"
   },
   {
@@ -3076,7 +3076,7 @@
     "key": "Al-Sabbag",
     "original": "Al-Sabbag",
     "translation": "阿尔·萨巴格",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Sabbag'"
   },
   {
@@ -3092,7 +3092,7 @@
     "key": "Haribert",
     "original": "Haribert",
     "translation": "哈里伯特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Haribert'"
   },
   {
@@ -3100,7 +3100,7 @@
     "key": "Dardanos",
     "original": "Dardanos",
     "translation": "达达诺斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dardanos'"
   },
   {
@@ -3108,7 +3108,7 @@
     "key": "The Desert Prince",
     "original": "The Desert Prince",
     "translation": "沙漠王子",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Desert Prince'"
   },
   {
@@ -3116,7 +3116,7 @@
     "key": "the Legend",
     "original": "the Legend",
     "translation": "·传奇",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Legend'"
   },
   {
@@ -3124,7 +3124,7 @@
     "key": "Urgat",
     "original": "Urgat",
     "translation": "乌尔加特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Urgat'"
   },
   {
@@ -3132,7 +3132,7 @@
     "key": "Ironside",
     "original": "Ironside",
     "translation": "铁汉",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ironside'"
   },
   {
@@ -3140,7 +3140,7 @@
     "key": "The Mountain",
     "original": "The Mountain",
     "translation": "大山",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Mountain'"
   },
   {
@@ -3148,7 +3148,7 @@
     "key": "Sir Kunibert",
     "original": "Sir Kunibert",
     "translation": "库尼伯特爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Kunibert'"
   },
   {
@@ -3156,7 +3156,7 @@
     "key": "Asgeir",
     "original": "Asgeir",
     "translation": "艾思格",
-    "stage": 1,
+    "stage": 5,
     "context": "'Asgeir'"
   },
   {
@@ -3164,7 +3164,7 @@
     "key": "Borgash",
     "original": "Borgash",
     "translation": "博格什",
-    "stage": 1,
+    "stage": 5,
     "context": "'Borgash'"
   },
   {
@@ -3172,7 +3172,7 @@
     "key": "Erik",
     "original": "Erik",
     "translation": "埃里克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Erik'"
   },
   {
@@ -3180,7 +3180,7 @@
     "key": "The Slayer",
     "original": "The Slayer",
     "translation": "杀手",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Slayer'"
   },
   {
@@ -3188,7 +3188,7 @@
     "key": "the Sand Stalker",
     "original": "the Sand Stalker",
     "translation": "·沙之追猎者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Sand Stalker'"
   },
   {
@@ -3196,7 +3196,7 @@
     "key": "The Bull of %randomtown%",
     "original": "The Bull of %randomtown%",
     "translation": "%randomtown%的悍牛",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Bull of %randomtown%'"
   },
   {
@@ -3204,7 +3204,7 @@
     "key": "%randomsouthernname% the Snake",
     "original": "%randomsouthernname% the Snake",
     "translation": "%randomsouthernname%·蛇",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomsouthernname% the Snake'"
   },
   {
@@ -3212,7 +3212,7 @@
     "key": "Al-Sahl",
     "original": "Al-Sahl",
     "translation": "阿尔·萨赫尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Sahl'"
   },
   {
@@ -3220,7 +3220,7 @@
     "key": "Till",
     "original": "Till",
     "translation": "提尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Till'"
   },
   {
@@ -3228,7 +3228,7 @@
     "key": "the Unmatched",
     "original": "the Unmatched",
     "translation": "·无双",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Unmatched'"
   },
   {
@@ -3236,7 +3236,7 @@
     "key": "Frida",
     "original": "Frida",
     "translation": "弗里达",
-    "stage": 1,
+    "stage": 5,
     "context": "'Frida'"
   },
   {
@@ -3244,7 +3244,7 @@
     "key": "Zuggut",
     "original": "Zuggut",
     "translation": "祖古特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Zuggut'"
   },
   {
@@ -3252,7 +3252,7 @@
     "key": "Ferdinand",
     "original": "Ferdinand",
     "translation": "费迪南德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ferdinand'"
   },
   {
@@ -3260,7 +3260,7 @@
     "key": "%randomsouthernname% the Gilded",
     "original": "%randomsouthernname% the Gilded",
     "translation": "金镀者%randomsouthernname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomsouthernname% the Gilded'"
   },
   {
@@ -3268,7 +3268,7 @@
     "key": "Brulk Zogtar",
     "original": "Brulk Zogtar",
     "translation": "布鲁克佐格塔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Brulk Zogtar'"
   },
   {
@@ -3284,7 +3284,7 @@
     "key": "the Nomad",
     "original": "the Nomad",
     "translation": "游牧民",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Nomad'"
   },
   {
@@ -3292,7 +3292,7 @@
     "key": "The Plunderer",
     "original": "The Plunderer",
     "translation": "抢掠者",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Plunderer'"
   },
   {
@@ -3300,7 +3300,7 @@
     "key": "the High Priest",
     "original": "the High Priest",
     "translation": "大祭司",
-    "stage": 1,
+    "stage": 5,
     "context": "'the High Priest'"
   },
   {
@@ -3316,7 +3316,7 @@
     "key": "King of Worms",
     "original": "King of Worms",
     "translation": "虫王",
-    "stage": 1,
+    "stage": 5,
     "context": "'King of Worms'"
   },
   {
@@ -3324,7 +3324,7 @@
     "key": "Hilmar",
     "original": "Hilmar",
     "translation": "希尔马",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hilmar'"
   },
   {
@@ -3332,7 +3332,7 @@
     "key": "Volker",
     "original": "Volker",
     "translation": "沃尔克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Volker'"
   },
   {
@@ -3340,7 +3340,7 @@
     "key": "Bodo",
     "original": "Bodo",
     "translation": "博多",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bodo'"
   },
   {
@@ -3348,7 +3348,7 @@
     "key": "%randomsouthernname% the Dust Devil",
     "original": "%randomsouthernname% the Dust Devil",
     "translation": "尘魔%randomsouthernname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomsouthernname% the Dust Devil'"
   },
   {
@@ -3356,7 +3356,7 @@
     "key": "of the North",
     "original": "of the North",
     "translation": "·朔来",
-    "stage": 1,
+    "stage": 5,
     "context": "'of the North'"
   },
   {
@@ -3364,7 +3364,7 @@
     "key": "the Protector",
     "original": "the Protector",
     "translation": "·捍卫者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Protector'"
   },
   {
@@ -3372,7 +3372,7 @@
     "key": "The Plaguebringer",
     "original": "The Plaguebringer",
     "translation": "瘟疫使者",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Plaguebringer'"
   },
   {
@@ -3388,7 +3388,7 @@
     "key": "Ironjaw",
     "original": "Ironjaw",
     "translation": "铁颌",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ironjaw'"
   },
   {
@@ -3396,7 +3396,7 @@
     "key": "Silver-Tongue",
     "original": "Silver-Tongue",
     "translation": "银舌",
-    "stage": 1,
+    "stage": 5,
     "context": "'Silver-Tongue'"
   },
   {
@@ -3404,7 +3404,7 @@
     "key": "Thrak Talun",
     "original": "Thrak Talun",
     "translation": "塔拉克塔伦",
-    "stage": 1,
+    "stage": 5,
     "context": "'Thrak Talun'"
   },
   {
@@ -3412,7 +3412,7 @@
     "key": "Alberich",
     "original": "Alberich",
     "translation": "阿尔伯里希",
-    "stage": 1,
+    "stage": 5,
     "context": "'Alberich'"
   },
   {
@@ -3420,7 +3420,7 @@
     "key": "the Wolf",
     "original": "the Wolf",
     "translation": "·狼",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Wolf'"
   },
   {
@@ -3436,7 +3436,7 @@
     "key": "Sigbold",
     "original": "Sigbold",
     "translation": "西格博德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sigbold'"
   },
   {
@@ -3452,7 +3452,7 @@
     "key": "Siegfried",
     "original": "Siegfried",
     "translation": "齐格弗里德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Siegfried'"
   },
   {
@@ -3460,7 +3460,7 @@
     "key": "the Sutler",
     "original": "the Sutler",
     "translation": "随军小贩",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Sutler'"
   },
   {
@@ -3468,7 +3468,7 @@
     "key": "Harad",
     "original": "Harad",
     "translation": "哈拉德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Harad'"
   },
   {
@@ -3476,7 +3476,7 @@
     "key": "The Cleaver",
     "original": "The Cleaver",
     "translation": "剁肉者",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Cleaver'"
   },
   {
@@ -3484,7 +3484,7 @@
     "key": "Reimar",
     "original": "Reimar",
     "translation": "雷马尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Reimar'"
   },
   {
@@ -3492,7 +3492,7 @@
     "key": "Balon",
     "original": "Balon",
     "translation": "巴隆",
-    "stage": 1,
+    "stage": 5,
     "context": "'Balon'"
   },
   {
@@ -3500,7 +3500,7 @@
     "key": "Al-Benali",
     "original": "Al-Benali",
     "translation": "阿尔·贝纳利",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Benali'"
   },
   {
@@ -3516,7 +3516,7 @@
     "key": "Xa-Shutar the Eater of Worlds",
     "original": "Xa-Shutar the Eater of Worlds",
     "translation": "世界吞噬者扎·舒塔尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Xa-Shutar the Eater of Worlds'"
   },
   {
@@ -3524,7 +3524,7 @@
     "key": "The Giant",
     "original": "The Giant",
     "translation": "巨人",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Giant'"
   },
   {
@@ -3532,7 +3532,7 @@
     "key": "Shatratog",
     "original": "Shatratog",
     "translation": "煞特罗托革",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shatratog'"
   },
   {
@@ -3540,7 +3540,7 @@
     "key": "Sir Hilmar",
     "original": "Sir Hilmar",
     "translation": "希尔马爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Hilmar'"
   },
   {
@@ -3548,7 +3548,7 @@
     "key": "Joltul",
     "original": "Joltul",
     "translation": "约尔图尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Joltul'"
   },
   {
@@ -3556,7 +3556,7 @@
     "key": "Al-Zahir",
     "original": "Al-Zahir",
     "translation": "阿尔·扎希尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Zahir'"
   },
   {
@@ -3564,7 +3564,7 @@
     "key": "Kalle",
     "original": "Kalle",
     "translation": "卡勒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Kalle'"
   },
   {
@@ -3572,7 +3572,7 @@
     "key": "Oxshak",
     "original": "Oxshak",
     "translation": "奥克斯哈克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Oxshak'"
   },
   {
@@ -3580,7 +3580,7 @@
     "key": "Erling",
     "original": "Erling",
     "translation": "埃尔林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Erling'"
   },
   {
@@ -3588,7 +3588,7 @@
     "key": "Sir Steinhart",
     "original": "Sir Steinhart",
     "translation": "斯坦哈特爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Steinhart'"
   },
   {
@@ -3596,7 +3596,7 @@
     "key": "The Red",
     "original": "The Red",
     "translation": "红色",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Red'"
   },
   {
@@ -3604,7 +3604,7 @@
     "key": "%randomname% the Marksman",
     "original": "%randomname% the Marksman",
     "translation": "神射手%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Marksman'"
   },
   {
@@ -3612,7 +3612,7 @@
     "key": "Sorrel",
     "original": "Sorrel",
     "translation": "索雷尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sorrel'"
   },
   {
@@ -3620,7 +3620,7 @@
     "key": "the Pure",
     "original": "the Pure",
     "translation": "纯净",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Pure'"
   },
   {
@@ -3628,7 +3628,7 @@
     "key": "Kleklux",
     "original": "Kleklux",
     "translation": "克莱克卢克斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Kleklux'"
   },
   {
@@ -3636,7 +3636,7 @@
     "key": "Sir Erland",
     "original": "Sir Erland",
     "translation": "厄兰爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Erland'"
   },
   {
@@ -3644,7 +3644,7 @@
     "key": "the Architect",
     "original": "the Architect",
     "translation": "建筑师",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Architect'"
   },
   {
@@ -3652,7 +3652,7 @@
     "key": "The Wolf",
     "original": "The Wolf",
     "translation": "恶狼",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Wolf'"
   },
   {
@@ -3660,7 +3660,7 @@
     "key": "the Pillager",
     "original": "the Pillager",
     "translation": "掠夺者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Pillager'"
   },
   {
@@ -3668,7 +3668,7 @@
     "key": "Blok Sapat",
     "original": "Blok Sapat",
     "translation": "布洛克萨帕特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Blok Sapat'"
   },
   {
@@ -3676,7 +3676,7 @@
     "key": "Hakon",
     "original": "Hakon",
     "translation": "哈康",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hakon'"
   },
   {
@@ -3684,7 +3684,7 @@
     "key": "the Nighthunter",
     "original": "the Nighthunter",
     "translation": "夜猎者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Nighthunter'"
   },
   {
@@ -3692,7 +3692,7 @@
     "key": "The Manhunter",
     "original": "The Manhunter",
     "translation": "猎奴者",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Manhunter'"
   },
   {
@@ -3700,7 +3700,7 @@
     "key": "Neritos",
     "original": "Neritos",
     "translation": "涅里托斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Neritos'"
   },
   {
@@ -3708,7 +3708,7 @@
     "key": "%randomname% the Mad",
     "original": "%randomname% the Mad",
     "translation": "疯子%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Mad'"
   },
   {
@@ -3716,7 +3716,7 @@
     "key": "The Thief of the Sands",
     "original": "The Thief of the Sands",
     "translation": "沙贼",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Thief of the Sands'"
   },
   {
@@ -3724,7 +3724,7 @@
     "key": "Torvald",
     "original": "Torvald",
     "translation": "托瓦尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Torvald'"
   },
   {
@@ -3732,7 +3732,7 @@
     "key": "Al-Kasim",
     "original": "Al-Kasim",
     "translation": "阿尔·卡西姆",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Kasim'"
   },
   {
@@ -3740,7 +3740,7 @@
     "key": "%randomsouthernname% the Glistening Edge",
     "original": "%randomsouthernname% the Glistening Edge",
     "translation": "闪烁之刃%randomsouthernname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomsouthernname% the Glistening Edge'"
   },
   {
@@ -3748,7 +3748,7 @@
     "key": "Ragnar",
     "original": "Ragnar",
     "translation": "朗纳",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ragnar'"
   },
   {
@@ -3756,7 +3756,7 @@
     "key": "Wolf",
     "original": "Wolf",
     "translation": "沃尔夫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wolf'"
   },
   {
@@ -3764,7 +3764,7 @@
     "key": "Lothar",
     "original": "Lothar",
     "translation": "洛塔尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Lothar'"
   },
   {
@@ -3780,7 +3780,7 @@
     "key": "Al-Rundi",
     "original": "Al-Rundi",
     "translation": "阿尔·伦迪",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Rundi'"
   },
   {
@@ -3788,7 +3788,7 @@
     "key": "Ingrid",
     "original": "Ingrid",
     "translation": "英格丽",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ingrid'"
   },
   {
@@ -3796,7 +3796,7 @@
     "key": "Rasil",
     "original": "Rasil",
     "translation": "拉西勒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rasil'"
   },
   {
@@ -3804,7 +3804,7 @@
     "key": "Al-Aban",
     "original": "Al-Aban",
     "translation": "阿尔·阿班",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Aban'"
   },
   {
@@ -3812,7 +3812,7 @@
     "key": "%randomname% the Scourge",
     "original": "%randomname% the Scourge",
     "translation": "天灾%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Scourge'"
   },
   {
@@ -3820,7 +3820,7 @@
     "key": "Sabti",
     "original": "Sabti",
     "translation": "萨卜提",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sabti'"
   },
   {
@@ -3828,7 +3828,7 @@
     "key": "Comoscius",
     "original": "Comoscius",
     "translation": "科摩西乌斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Comoscius'"
   },
   {
@@ -3836,7 +3836,7 @@
     "key": "The Striking Wind",
     "original": "The Striking Wind",
     "translation": "劲风",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Striking Wind'"
   },
   {
@@ -3844,7 +3844,7 @@
     "key": "Ulfert",
     "original": "Ulfert",
     "translation": "乌弗尔特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ulfert'"
   },
   {
@@ -3852,7 +3852,7 @@
     "key": "%randomname% the Devoted",
     "original": "%randomname% the Devoted",
     "translation": "忠诚的%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Devoted'"
   },
   {
@@ -3860,7 +3860,7 @@
     "key": "%randomname% the Knife",
     "original": "%randomname% the Knife",
     "translation": "尖刀%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Knife'"
   },
   {
@@ -3868,7 +3868,7 @@
     "key": "The Serpent",
     "original": "The Serpent",
     "translation": "大蛇",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Serpent'"
   },
   {
@@ -3876,7 +3876,7 @@
     "key": "the Guardian",
     "original": "the Guardian",
     "translation": "·守护者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Guardian'"
   },
   {
@@ -3884,7 +3884,7 @@
     "key": "Horgash Ghul",
     "original": "Horgash Ghul",
     "translation": "霍加斯古尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Horgash Ghul'"
   },
   {
@@ -3892,7 +3892,7 @@
     "key": "the Honored",
     "original": "the Honored",
     "translation": "·荣耀",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Honored'"
   },
   {
@@ -3908,7 +3908,7 @@
     "key": "Tostig",
     "original": "Tostig",
     "translation": "托斯提格",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tostig'"
   },
   {
@@ -3916,7 +3916,7 @@
     "key": "Cothelas",
     "original": "Cothelas",
     "translation": "科特拉斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cothelas'"
   },
   {
@@ -3924,7 +3924,7 @@
     "key": "Torhelm",
     "original": "Torhelm",
     "translation": "托尔海姆",
-    "stage": 1,
+    "stage": 5,
     "context": "'Torhelm'"
   },
   {
@@ -3932,7 +3932,7 @@
     "key": "Robert",
     "original": "Robert",
     "translation": "罗伯特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Robert'"
   },
   {
@@ -3956,7 +3956,7 @@
     "key": "Karosh Urgat",
     "original": "Karosh Urgat",
     "translation": "卡洛什乌尔加特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Karosh Urgat'"
   },
   {
@@ -3964,7 +3964,7 @@
     "key": "The Fallen Knight",
     "original": "The Fallen Knight",
     "translation": "堕落骑士",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Fallen Knight'"
   },
   {
@@ -3972,7 +3972,7 @@
     "key": "the Ghost",
     "original": "the Ghost",
     "translation": "·幽灵",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Ghost'"
   },
   {
@@ -3980,7 +3980,7 @@
     "key": "Hamdun",
     "original": "Hamdun",
     "translation": "哈姆敦",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hamdun'"
   },
   {
@@ -3988,7 +3988,7 @@
     "key": "Engelbert",
     "original": "Engelbert",
     "translation": "恩格尔伯特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Engelbert'"
   },
   {
@@ -3996,7 +3996,7 @@
     "key": "the Nomad King",
     "original": "the Nomad King",
     "translation": "游牧国王",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Nomad King'"
   },
   {
@@ -4004,7 +4004,7 @@
     "key": "the Forgotten",
     "original": "the Forgotten",
     "translation": "·被遗忘者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Forgotten'"
   },
   {
@@ -4012,7 +4012,7 @@
     "key": "Margash Borash",
     "original": "Margash Borash",
     "translation": "马尔加什波拉什",
-    "stage": 1,
+    "stage": 5,
     "context": "'Margash Borash'"
   },
   {
@@ -4020,7 +4020,7 @@
     "key": "Shurayd",
     "original": "Shurayd",
     "translation": "舒里德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shurayd'"
   },
   {
@@ -4028,7 +4028,7 @@
     "key": "Sir Balon",
     "original": "Sir Balon",
     "translation": "巴伦爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Balon'"
   },
   {
@@ -4036,7 +4036,7 @@
     "key": "the Bloodletter",
     "original": "the Bloodletter",
     "translation": "·放血者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Bloodletter'"
   },
   {
@@ -4044,7 +4044,7 @@
     "key": "Sir Roland",
     "original": "Sir Roland",
     "translation": "罗兰爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Roland'"
   },
   {
@@ -4052,7 +4052,7 @@
     "key": "%randomname% the Wormbitten",
     "original": "%randomname% the Wormbitten",
     "translation": "%randomname%·虫咬",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Wormbitten'"
   },
   {
@@ -4060,7 +4060,7 @@
     "key": "Hubert",
     "original": "Hubert",
     "translation": "休伯特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hubert'"
   },
   {
@@ -4068,7 +4068,7 @@
     "key": "Eberhard",
     "original": "Eberhard",
     "translation": "埃伯哈德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Eberhard'"
   },
   {
@@ -4076,7 +4076,7 @@
     "key": "Reynhart",
     "original": "Reynhart",
     "translation": "雷恩哈特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Reynhart'"
   },
   {
@@ -4084,7 +4084,7 @@
     "key": "The Raging Nomad",
     "original": "The Raging Nomad",
     "translation": "狂暴游牧者",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Raging Nomad'"
   },
   {
@@ -4092,7 +4092,7 @@
     "key": "Ulf",
     "original": "Ulf",
     "translation": "乌尔夫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ulf'"
   },
   {
@@ -4108,7 +4108,7 @@
     "key": "Bacenor",
     "original": "Bacenor",
     "translation": "巴克诺尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bacenor'"
   },
   {
@@ -4116,7 +4116,7 @@
     "key": "the Defiler",
     "original": "the Defiler",
     "translation": "玷污者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Defiler'"
   },
   {
@@ -4124,7 +4124,7 @@
     "key": "Ibn Ibrahim",
     "original": "Ibn Ibrahim",
     "translation": "伊本·易卜拉欣",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ibn Ibrahim'"
   },
   {
@@ -4132,7 +4132,7 @@
     "key": "the Footman",
     "original": "the Footman",
     "translation": "步兵",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Footman'"
   },
   {
@@ -4140,7 +4140,7 @@
     "key": "Mutar",
     "original": "Mutar",
     "translation": "穆塔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mutar'"
   },
   {
@@ -4148,7 +4148,7 @@
     "key": "Illska Ghul",
     "original": "Illska Ghul",
     "translation": "伊尔斯卡古尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Illska Ghul'"
   },
   {
@@ -4164,7 +4164,7 @@
     "key": "Rangvald",
     "original": "Rangvald",
     "translation": "兰格瓦尔德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rangvald'"
   },
   {
@@ -4172,7 +4172,7 @@
     "key": "Sir Hermann",
     "original": "Sir Hermann",
     "translation": "赫尔曼爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Hermann'"
   },
   {
@@ -4180,7 +4180,7 @@
     "key": "The Desert Rat",
     "original": "The Desert Rat",
     "translation": "沙漠之鼠",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Desert Rat'"
   },
   {
@@ -4188,7 +4188,7 @@
     "key": "Finex",
     "original": "Finex",
     "translation": "芬克斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Finex'"
   },
   {
@@ -4196,7 +4196,7 @@
     "key": "Roger",
     "original": "Roger",
     "translation": "罗杰",
-    "stage": 1,
+    "stage": 5,
     "context": "'Roger'"
   },
   {
@@ -4212,7 +4212,7 @@
     "key": "Duke",
     "original": "Duke",
     "translation": "公爵",
-    "stage": 1,
+    "stage": 5,
     "context": "'Duke'"
   },
   {
@@ -4220,7 +4220,7 @@
     "key": "Decalus",
     "original": "Decalus",
     "translation": "德卡洛斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Decalus'"
   },
   {
@@ -4228,7 +4228,7 @@
     "key": "Beastblood",
     "original": "Beastblood",
     "translation": "兽血",
-    "stage": 1,
+    "stage": 5,
     "context": "'Beastblood'"
   },
   {
@@ -4244,7 +4244,7 @@
     "key": "the Prince of the Sands",
     "original": "the Prince of the Sands",
     "translation": "·沙之王子",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Prince of the Sands'"
   },
   {
@@ -4260,7 +4260,7 @@
     "key": "the Seeker",
     "original": "the Seeker",
     "translation": "探求者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Seeker'"
   },
   {
@@ -4268,7 +4268,7 @@
     "key": "Rotor Ravensblack",
     "original": "Rotor Ravensblack",
     "translation": "鸦黑罗托尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rotor Ravensblack'"
   },
   {
@@ -4276,7 +4276,7 @@
     "key": "the Herald",
     "original": "the Herald",
     "translation": "·使者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Herald'"
   },
   {
@@ -4284,7 +4284,7 @@
     "key": "Hafas",
     "original": "Hafas",
     "translation": "哈法斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hafas'"
   },
   {
@@ -4292,7 +4292,7 @@
     "key": "the Butcher",
     "original": "the Butcher",
     "translation": "·屠夫",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Butcher'"
   },
   {
@@ -4300,7 +4300,7 @@
     "key": "%randomsouthernname% the Dust Dancer",
     "original": "%randomsouthernname% the Dust Dancer",
     "translation": "尘舞者%randomsouthernname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomsouthernname% the Dust Dancer'"
   },
   {
@@ -4316,7 +4316,7 @@
     "key": "Obrokk",
     "original": "Obrokk",
     "translation": "奥布罗克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Obrokk'"
   },
   {
@@ -4324,7 +4324,7 @@
     "key": "Zahiri",
     "original": "Zahiri",
     "translation": "扎希里",
-    "stage": 1,
+    "stage": 5,
     "context": "'Zahiri'"
   },
   {
@@ -4332,7 +4332,7 @@
     "key": "the Dancing Blade",
     "original": "the Dancing Blade",
     "translation": "·翻飞刃",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Dancing Blade'"
   },
   {
@@ -4340,7 +4340,7 @@
     "key": "Warshout",
     "original": "Warshout",
     "translation": "战嚎",
-    "stage": 1,
+    "stage": 5,
     "context": "'Warshout'"
   },
   {
@@ -4348,7 +4348,7 @@
     "key": "Corgat",
     "original": "Corgat",
     "translation": "科尔盖特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Corgat'"
   },
   {
@@ -4356,7 +4356,7 @@
     "key": "Gutstabber",
     "original": "Gutstabber",
     "translation": "腹刺",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gutstabber'"
   },
   {
@@ -4364,7 +4364,7 @@
     "key": "Ludger",
     "original": "Ludger",
     "translation": "卢德格尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ludger'"
   },
   {
@@ -4372,7 +4372,7 @@
     "key": "Abdari",
     "original": "Abdari",
     "translation": "阿卜达里",
-    "stage": 1,
+    "stage": 5,
     "context": "'Abdari'"
   },
   {
@@ -4380,7 +4380,7 @@
     "key": "the Corrupted",
     "original": "the Corrupted",
     "translation": "·腐败者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Corrupted'"
   },
   {
@@ -4388,7 +4388,7 @@
     "key": "Bertram",
     "original": "Bertram",
     "translation": "波特拉姆",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bertram'"
   },
   {
@@ -4396,7 +4396,7 @@
     "key": "Theudobald",
     "original": "Theudobald",
     "translation": "托伊多巴尔德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Theudobald'"
   },
   {
@@ -4404,7 +4404,7 @@
     "key": "Jormal",
     "original": "Jormal",
     "translation": "约尔马",
-    "stage": 1,
+    "stage": 5,
     "context": "'Jormal'"
   },
   {
@@ -4412,7 +4412,7 @@
     "key": "Reimund",
     "original": "Reimund",
     "translation": "雷蒙德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Reimund'"
   },
   {
@@ -4420,7 +4420,7 @@
     "key": "Thraktar",
     "original": "Thraktar",
     "translation": "索克塔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Thraktar'"
   },
   {
@@ -4428,7 +4428,7 @@
     "key": "Longnose",
     "original": "Longnose",
     "translation": "长鼻",
-    "stage": 1,
+    "stage": 5,
     "context": "'Longnose'"
   },
   {
@@ -4436,7 +4436,7 @@
     "key": "Gebhard",
     "original": "Gebhard",
     "translation": "格伯哈德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gebhard'"
   },
   {
@@ -4444,7 +4444,7 @@
     "key": "Ernst",
     "original": "Ernst",
     "translation": "厄恩斯特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ernst'"
   },
   {
@@ -4452,7 +4452,7 @@
     "key": "Drukzug",
     "original": "Drukzug",
     "translation": "德鲁克祖格",
-    "stage": 1,
+    "stage": 5,
     "context": "'Drukzug'"
   },
   {
@@ -4460,7 +4460,7 @@
     "key": "Bertel",
     "original": "Bertel",
     "translation": "博泰尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bertel'"
   },
   {
@@ -4468,7 +4468,7 @@
     "key": "Bernfried",
     "original": "Bernfried",
     "translation": "伯弗里德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bernfried'"
   },
   {
@@ -4476,7 +4476,7 @@
     "key": "%randomname% the Enlightened",
     "original": "%randomname% the Enlightened",
     "translation": "先知%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Enlightened'"
   },
   {
@@ -4484,7 +4484,7 @@
     "key": "the Lost",
     "original": "the Lost",
     "translation": "·迷失者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Lost'"
   },
   {
@@ -4492,7 +4492,7 @@
     "key": "the Stalker",
     "original": "the Stalker",
     "translation": "·追猎者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Stalker'"
   },
   {
@@ -4500,7 +4500,7 @@
     "key": "The Pale Duke",
     "original": "The Pale Duke",
     "translation": "苍白公爵",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Pale Duke'"
   },
   {
@@ -4508,7 +4508,7 @@
     "key": "the Underdog",
     "original": "the Underdog",
     "translation": "·黑马",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Underdog'"
   },
   {
@@ -4516,7 +4516,7 @@
     "key": "Eduard",
     "original": "Eduard",
     "translation": "艾多德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Eduard'"
   },
   {
@@ -4524,7 +4524,7 @@
     "key": "King %randomname%",
     "original": "King %randomname%",
     "translation": "国王%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'King %randomname%'"
   },
   {
@@ -4532,7 +4532,7 @@
     "key": "Al-Harun",
     "original": "Al-Harun",
     "translation": "阿尔·哈伦",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Harun'"
   },
   {
@@ -4540,7 +4540,7 @@
     "key": "the Knifejuggler",
     "original": "the Knifejuggler",
     "translation": "·耍刀者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Knifejuggler'"
   },
   {
@@ -4548,7 +4548,7 @@
     "key": "the Gilder's Chosen",
     "original": "the Gilder's Chosen",
     "translation": "·镀金者之选",
-    "stage": 1,
+    "stage": 5,
     "context": "\"the Gilder's Chosen\""
   },
   {
@@ -4556,7 +4556,7 @@
     "key": "the Brutalizer",
     "original": "the Brutalizer",
     "translation": "·残暴者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Brutalizer'"
   },
   {
@@ -4564,7 +4564,7 @@
     "key": "Bricklayer",
     "original": "Bricklayer",
     "translation": "泥瓦匠",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bricklayer'"
   },
   {
@@ -4572,7 +4572,7 @@
     "key": "the Returned",
     "original": "the Returned",
     "translation": "·死而复生",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Returned'"
   },
   {
@@ -4580,7 +4580,7 @@
     "key": "Wilfried",
     "original": "Wilfried",
     "translation": "威尔弗里德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wilfried'"
   },
   {
@@ -4596,7 +4596,7 @@
     "key": "Steelhammer",
     "original": "Steelhammer",
     "translation": "铁锤",
-    "stage": 1,
+    "stage": 5,
     "context": "'Steelhammer'"
   },
   {
@@ -4612,7 +4612,7 @@
     "key": "the Ray of Light",
     "original": "the Ray of Light",
     "translation": "·光线",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Ray of Light'"
   },
   {
@@ -4620,7 +4620,7 @@
     "key": "%randomname% the Pillager",
     "original": "%randomname% the Pillager",
     "translation": "掠夺者%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Pillager'"
   },
   {
@@ -4628,7 +4628,7 @@
     "key": "Sir Albrecht",
     "original": "Sir Albrecht",
     "translation": "阿尔布雷希特爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Albrecht'"
   },
   {
@@ -4636,7 +4636,7 @@
     "key": "Grug Zartum",
     "original": "Grug Zartum",
     "translation": "格鲁扎尔图姆",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grug Zartum'"
   },
   {
@@ -4644,7 +4644,7 @@
     "key": "%randomname% the Pickpocket",
     "original": "%randomname% the Pickpocket",
     "translation": "扒手%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Pickpocket'"
   },
   {
@@ -4652,7 +4652,7 @@
     "key": "Eugen",
     "original": "Eugen",
     "translation": "欧根",
-    "stage": 1,
+    "stage": 5,
     "context": "'Eugen'"
   },
   {
@@ -4660,7 +4660,7 @@
     "key": "the Blade",
     "original": "the Blade",
     "translation": "·刀锋",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Blade'"
   },
   {
@@ -4668,7 +4668,7 @@
     "key": "Sir Eswig",
     "original": "Sir Eswig",
     "translation": "埃斯维格爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Eswig'"
   },
   {
@@ -4676,7 +4676,7 @@
     "key": "%randomname% the Cruel",
     "original": "%randomname% the Cruel",
     "translation": "心狠手辣%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Cruel'"
   },
   {
@@ -4684,7 +4684,7 @@
     "key": "Casper the Cutpurse",
     "original": "Casper the Cutpurse",
     "translation": "卡斯珀·掏包儿",
-    "stage": 1,
+    "stage": 5,
     "context": "'Casper the Cutpurse'"
   },
   {
@@ -4692,7 +4692,7 @@
     "key": "Damastes",
     "original": "Damastes",
     "translation": "达玛斯特斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Damastes'"
   },
   {
@@ -4700,7 +4700,7 @@
     "key": "Dietmar",
     "original": "Dietmar",
     "translation": "迪尔特玛",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dietmar'"
   },
   {
@@ -4708,7 +4708,7 @@
     "key": "the Witchhunter",
     "original": "the Witchhunter",
     "translation": "女巫猎人",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Witchhunter'"
   },
   {
@@ -4716,7 +4716,7 @@
     "key": "Skalleklyfta",
     "original": "Skalleklyfta",
     "translation": "斯卡尔克尔夫塔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Skalleklyfta'"
   },
   {
@@ -4724,7 +4724,7 @@
     "key": "the Desert Prince",
     "original": "the Desert Prince",
     "translation": "·沙漠王子",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Desert Prince'"
   },
   {
@@ -4732,7 +4732,7 @@
     "key": "Ibn Asmali",
     "original": "Ibn Asmali",
     "translation": "伊本·阿斯马利",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ibn Asmali'"
   },
   {
@@ -4740,7 +4740,7 @@
     "key": "Ruthard",
     "original": "Ruthard",
     "translation": "卢瑟德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ruthard'"
   },
   {
@@ -4748,7 +4748,7 @@
     "key": "the Master",
     "original": "the Master",
     "translation": "·大师",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Master'"
   },
   {
@@ -4756,7 +4756,7 @@
     "key": "Wreek",
     "original": "Wreek",
     "translation": "雷克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wreek'"
   },
   {
@@ -4764,7 +4764,7 @@
     "key": "the Gilders' Hand",
     "original": "the Gilders' Hand",
     "translation": "·镀金者之手",
-    "stage": 1,
+    "stage": 5,
     "context": "\"the Gilders' Hand\""
   },
   {
@@ -4780,7 +4780,7 @@
     "key": "the Flying Blade",
     "original": "the Flying Blade",
     "translation": "·飞刃",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Flying Blade'"
   },
   {
@@ -4788,7 +4788,7 @@
     "key": "The Raiding Lord",
     "original": "The Raiding Lord",
     "translation": "掠夺之王",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Raiding Lord'"
   },
   {
@@ -4804,7 +4804,7 @@
     "key": "Rupert",
     "original": "Rupert",
     "translation": "鲁伯特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rupert'"
   },
   {
@@ -4812,7 +4812,7 @@
     "key": "Sigrid",
     "original": "Sigrid",
     "translation": "西格里德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sigrid'"
   },
   {
@@ -4820,7 +4820,7 @@
     "key": "Grisnik",
     "original": "Grisnik",
     "translation": "格里斯尼克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grisnik'"
   },
   {
@@ -4828,7 +4828,7 @@
     "key": "Sir Theoderich",
     "original": "Sir Theoderich",
     "translation": "西奥德里奇爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Theoderich'"
   },
   {
@@ -4844,7 +4844,7 @@
     "key": "Ottmar",
     "original": "Ottmar",
     "translation": "奥特玛",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ottmar'"
   },
   {
@@ -4852,7 +4852,7 @@
     "key": "Rambert",
     "original": "Rambert",
     "translation": "兰伯特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rambert'"
   },
   {
@@ -4860,7 +4860,7 @@
     "key": "Al-Bahri",
     "original": "Al-Bahri",
     "translation": "阿尔·巴赫里",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Bahri'"
   },
   {
@@ -4868,7 +4868,7 @@
     "key": "the Merchant",
     "original": "the Merchant",
     "translation": "商人",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Merchant'"
   },
   {
@@ -4876,7 +4876,7 @@
     "key": "Anton",
     "original": "Anton",
     "translation": "安东",
-    "stage": 1,
+    "stage": 5,
     "context": "'Anton'"
   },
   {
@@ -4884,7 +4884,7 @@
     "key": "Walter",
     "original": "Walter",
     "translation": "沃尔特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Walter'"
   },
   {
@@ -4892,7 +4892,7 @@
     "key": "The Free Prince",
     "original": "The Free Prince",
     "translation": "自由王子",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Free Prince'"
   },
   {
@@ -4908,7 +4908,7 @@
     "key": "Malik",
     "original": "Malik",
     "translation": "马利克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Malik'"
   },
   {
@@ -4916,7 +4916,7 @@
     "key": "Sir Leberecht",
     "original": "Sir Leberecht",
     "translation": "莱贝雷希特爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Leberecht'"
   },
   {
@@ -4924,7 +4924,7 @@
     "key": "Urmuk Ghul",
     "original": "Urmuk Ghul",
     "translation": "乌鲁木克古尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Urmuk Ghul'"
   },
   {
@@ -4932,7 +4932,7 @@
     "key": "Urdanog",
     "original": "Urdanog",
     "translation": "乌丹诺格",
-    "stage": 1,
+    "stage": 5,
     "context": "'Urdanog'"
   },
   {
@@ -4940,7 +4940,7 @@
     "key": "the Builder",
     "original": "the Builder",
     "translation": "奠基者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Builder'"
   },
   {
@@ -4948,7 +4948,7 @@
     "key": "%randomname% Quick Shot",
     "original": "%randomname% Quick Shot",
     "translation": "速射手%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% Quick Shot'"
   },
   {
@@ -4956,7 +4956,7 @@
     "key": "Ubaid",
     "original": "Ubaid",
     "translation": "阿拜德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ubaid'"
   },
   {
@@ -4972,7 +4972,7 @@
     "key": "Eberold",
     "original": "Eberold",
     "translation": "埃伯罗德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Eberold'"
   },
   {
@@ -4980,7 +4980,7 @@
     "key": "Walid",
     "original": "Walid",
     "translation": "瓦利德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Walid'"
   },
   {
@@ -4988,7 +4988,7 @@
     "key": "Ilska Sapat",
     "original": "Ilska Sapat",
     "translation": "伊尔斯卡萨帕特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ilska Sapat'"
   },
   {
@@ -5004,7 +5004,7 @@
     "key": "Erhard",
     "original": "Erhard",
     "translation": "埃哈德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Erhard'"
   },
   {
@@ -5012,7 +5012,7 @@
     "key": "Alwin",
     "original": "Alwin",
     "translation": "阿尔文",
-    "stage": 1,
+    "stage": 5,
     "context": "'Alwin'"
   },
   {
@@ -5020,7 +5020,7 @@
     "key": "Ibn Hazam",
     "original": "Ibn Hazam",
     "translation": "伊本·哈扎姆",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ibn Hazam'"
   },
   {
@@ -5028,7 +5028,7 @@
     "key": "the Red",
     "original": "the Red",
     "translation": "·猩红",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Red'"
   },
   {
@@ -5036,7 +5036,7 @@
     "key": "Irma",
     "original": "Irma",
     "translation": "厄尔马",
-    "stage": 1,
+    "stage": 5,
     "context": "'Irma'"
   },
   {
@@ -5044,7 +5044,7 @@
     "key": "%randomname% the Brute",
     "original": "%randomname% the Brute",
     "translation": "残忍者%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Brute'"
   },
   {
@@ -5052,7 +5052,7 @@
     "key": "the Bloody",
     "original": "the Bloody",
     "translation": "·血腥",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Bloody'"
   },
   {
@@ -5060,7 +5060,7 @@
     "key": "%randomsouthernname% the Desert Devil",
     "original": "%randomsouthernname% the Desert Devil",
     "translation": "沙漠恶魔%randomsouthernname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomsouthernname% the Desert Devil'"
   },
   {
@@ -5068,7 +5068,7 @@
     "key": "Frugar",
     "original": "Frugar",
     "translation": "弗鲁克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Frugar'"
   },
   {
@@ -5076,7 +5076,7 @@
     "key": "Lars",
     "original": "Lars",
     "translation": "拉尔斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Lars'"
   },
   {
@@ -5084,7 +5084,7 @@
     "key": "Heinrich",
     "original": "Heinrich",
     "translation": "海因里希",
-    "stage": 1,
+    "stage": 5,
     "context": "'Heinrich'"
   },
   {
@@ -5092,7 +5092,7 @@
     "key": "%randomname% the Hyena",
     "original": "%randomname% the Hyena",
     "translation": "鬣狗%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Hyena'"
   },
   {
@@ -5108,7 +5108,7 @@
     "key": "the Unearthed",
     "original": "the Unearthed",
     "translation": "·破土",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Unearthed'"
   },
   {
@@ -5116,7 +5116,7 @@
     "key": "Bertolf",
     "original": "Bertolf",
     "translation": "贝尔托夫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bertolf'"
   },
   {
@@ -5124,7 +5124,7 @@
     "key": "Ibn Asili",
     "original": "Ibn Asili",
     "translation": "伊本·阿西里",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ibn Asili'"
   },
   {
@@ -5132,7 +5132,7 @@
     "key": "the Hound",
     "original": "the Hound",
     "translation": "猎犬",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Hound'"
   },
   {
@@ -5148,7 +5148,7 @@
     "key": "Al-Tahir",
     "original": "Al-Tahir",
     "translation": "阿尔·塔希尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Tahir'"
   },
   {
@@ -5156,7 +5156,7 @@
     "key": "Drod Kazan",
     "original": "Drod Kazan",
     "translation": "德罗喀赞",
-    "stage": 1,
+    "stage": 5,
     "context": "'Drod Kazan'"
   },
   {
@@ -5164,7 +5164,7 @@
     "key": "Sirus",
     "original": "Sirus",
     "translation": "塞卢斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sirus'"
   },
   {
@@ -5172,7 +5172,7 @@
     "key": "Ibn Hamdin",
     "original": "Ibn Hamdin",
     "translation": "伊本·哈姆丁",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ibn Hamdin'"
   },
   {
@@ -5180,7 +5180,7 @@
     "key": "Alfred",
     "original": "Alfred",
     "translation": "艾尔弗雷德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Alfred'"
   },
   {
@@ -5188,7 +5188,7 @@
     "key": "Al-Aziz",
     "original": "Al-Aziz",
     "translation": "阿尔·阿齐兹",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Aziz'"
   },
   {
@@ -5196,7 +5196,7 @@
     "key": "Hamdin",
     "original": "Hamdin",
     "translation": "哈姆丁",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hamdin'"
   },
   {
@@ -5204,7 +5204,7 @@
     "key": "Al-Jasur Ibn Tawd",
     "original": "Al-Jasur Ibn Tawd",
     "translation": "阿尔·贾苏尔·伊本·塔瓦德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Jasur Ibn Tawd'"
   },
   {
@@ -5212,7 +5212,7 @@
     "key": "The Gilder's Chosen",
     "original": "The Gilder's Chosen",
     "translation": "镀金者之选",
-    "stage": 1,
+    "stage": 5,
     "context": "\"The Gilder's Chosen\""
   },
   {
@@ -5228,7 +5228,7 @@
     "key": "the Fallen Hero",
     "original": "the Fallen Hero",
     "translation": "·堕落英雄",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Fallen Hero'"
   },
   {
@@ -5236,7 +5236,7 @@
     "key": "Hooked Blade",
     "original": "Hooked Blade",
     "translation": "钩刃",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hooked Blade'"
   },
   {
@@ -5244,7 +5244,7 @@
     "key": "Berthold",
     "original": "Berthold",
     "translation": "伯托德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Berthold'"
   },
   {
@@ -5252,7 +5252,7 @@
     "key": "Helga",
     "original": "Helga",
     "translation": "赫尔加",
-    "stage": 1,
+    "stage": 5,
     "context": "'Helga'"
   },
   {
@@ -5260,7 +5260,7 @@
     "key": "Oswall the Odd",
     "original": "Oswall the Odd",
     "translation": "怪人奥斯瓦尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Oswall the Odd'"
   },
   {
@@ -5268,7 +5268,7 @@
     "key": "%randomname% the Unholy",
     "original": "%randomname% the Unholy",
     "translation": "亵渎者%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Unholy'"
   },
   {
@@ -5276,7 +5276,7 @@
     "key": "Snarf",
     "original": "Snarf",
     "translation": "斯纳夫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Snarf'"
   },
   {
@@ -5284,7 +5284,7 @@
     "key": "Al-Dani",
     "original": "Al-Dani",
     "translation": "阿尔·达尼",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Dani'"
   },
   {
@@ -5292,7 +5292,7 @@
     "key": "Ibn Zayid",
     "original": "Ibn Zayid",
     "translation": "伊本·扎义德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ibn Zayid'"
   },
   {
@@ -5308,7 +5308,7 @@
     "key": "Durgash",
     "original": "Durgash",
     "translation": "德加什",
-    "stage": 1,
+    "stage": 5,
     "context": "'Durgash'"
   },
   {
@@ -5316,7 +5316,7 @@
     "key": "the Favored",
     "original": "the Favored",
     "translation": "·受宠者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Favored'"
   },
   {
@@ -5324,7 +5324,7 @@
     "key": "the Rock",
     "original": "the Rock",
     "translation": "岩石",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Rock'"
   },
   {
@@ -5332,7 +5332,7 @@
     "key": "Deadeye",
     "original": "Deadeye",
     "translation": "死神之眼",
-    "stage": 1,
+    "stage": 5,
     "context": "'Deadeye'"
   },
   {
@@ -5340,7 +5340,7 @@
     "key": "The Scourge",
     "original": "The Scourge",
     "translation": "天灾",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Scourge'"
   },
   {
@@ -5348,7 +5348,7 @@
     "key": "Xeegox",
     "original": "Xeegox",
     "translation": "塞戈克斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Xeegox'"
   },
   {
@@ -5356,7 +5356,7 @@
     "key": "Al-Badir",
     "original": "Al-Badir",
     "translation": "阿尔·巴迪尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Badir'"
   },
   {
@@ -5364,7 +5364,7 @@
     "key": "%randomsouthernname% the Flying Blade",
     "original": "%randomsouthernname% the Flying Blade",
     "translation": "飞刃%randomsouthernname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomsouthernname% the Flying Blade'"
   },
   {
@@ -5372,7 +5372,7 @@
     "key": "Al-Jatami",
     "original": "Al-Jatami",
     "translation": "阿尔·贾塔米",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Jatami'"
   },
   {
@@ -5380,7 +5380,7 @@
     "key": "Heimrad",
     "original": "Heimrad",
     "translation": "海姆拉德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Heimrad'"
   },
   {
@@ -5396,7 +5396,7 @@
     "key": "Mathilda",
     "original": "Mathilda",
     "translation": "玛蒂尔达",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mathilda'"
   },
   {
@@ -5404,7 +5404,7 @@
     "key": "the Cunning",
     "original": "the Cunning",
     "translation": "·狡猾",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Cunning'"
   },
   {
@@ -5412,7 +5412,7 @@
     "key": "Wolfram",
     "original": "Wolfram",
     "translation": "沃尔夫拉姆",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wolfram'"
   },
   {
@@ -5420,7 +5420,7 @@
     "key": "Sir Dankrad",
     "original": "Sir Dankrad",
     "translation": "丹克拉德爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Dankrad'"
   },
   {
@@ -5428,7 +5428,7 @@
     "key": "Friso",
     "original": "Friso",
     "translation": "弗里索",
-    "stage": 1,
+    "stage": 5,
     "context": "'Friso'"
   },
   {
@@ -5444,7 +5444,7 @@
     "key": "the Scourge",
     "original": "the Scourge",
     "translation": "·天灾",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Scourge'"
   },
   {
@@ -5452,7 +5452,7 @@
     "key": "Marnis",
     "original": "Marnis",
     "translation": "马尔尼斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Marnis'"
   },
   {
@@ -5460,7 +5460,7 @@
     "key": "Konrad",
     "original": "Konrad",
     "translation": "康拉德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Konrad'"
   },
   {
@@ -5468,7 +5468,7 @@
     "key": "the Raging Bull",
     "original": "the Raging Bull",
     "translation": "·疯牛",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Raging Bull'"
   },
   {
@@ -5476,7 +5476,7 @@
     "key": "%randomname% the Crusader",
     "original": "%randomname% the Crusader",
     "translation": "十字军%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Crusader'"
   },
   {
@@ -5484,7 +5484,7 @@
     "key": "Ianoton",
     "original": "Ianoton",
     "translation": "伊阿诺顿",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ianoton'"
   },
   {
@@ -5492,7 +5492,7 @@
     "key": "%randomname% the Black",
     "original": "%randomname% the Black",
     "translation": "%randomname%·黑皮",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Black'"
   },
   {
@@ -5500,7 +5500,7 @@
     "key": "Sir Erkenbrand",
     "original": "Sir Erkenbrand",
     "translation": "埃尔肯布兰德爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Erkenbrand'"
   },
   {
@@ -5508,7 +5508,7 @@
     "key": "Landrich",
     "original": "Landrich",
     "translation": "兰德里奇",
-    "stage": 1,
+    "stage": 5,
     "context": "'Landrich'"
   },
   {
@@ -5516,7 +5516,7 @@
     "key": "The Sandstorm",
     "original": "The Sandstorm",
     "translation": "沙尘暴",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Sandstorm'"
   },
   {
@@ -5524,7 +5524,7 @@
     "key": "Vander",
     "original": "Vander",
     "translation": "文德尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Vander'"
   },
   {
@@ -5532,7 +5532,7 @@
     "key": "Torleif",
     "original": "Torleif",
     "translation": "托莱夫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Torleif'"
   },
   {
@@ -5540,7 +5540,7 @@
     "key": "Steinar",
     "original": "Steinar",
     "translation": "斯泰纳尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Steinar'"
   },
   {
@@ -5548,7 +5548,7 @@
     "key": "Eye of the Hawk",
     "original": "Eye of the Hawk",
     "translation": "隼目",
-    "stage": 1,
+    "stage": 5,
     "context": "'Eye of the Hawk'"
   },
   {
@@ -5556,7 +5556,7 @@
     "key": "Ibn Nusa",
     "original": "Ibn Nusa",
     "translation": "伊本·努萨",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ibn Nusa'"
   },
   {
@@ -5564,7 +5564,7 @@
     "key": "Black Eyes Einhart",
     "original": "Black Eyes Einhart",
     "translation": "黑眼艾因哈特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Black Eyes Einhart'"
   },
   {
@@ -5580,7 +5580,7 @@
     "key": "Skarbrand",
     "original": "Skarbrand",
     "translation": "斯卡布兰德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Skarbrand'"
   },
   {
@@ -5588,7 +5588,7 @@
     "key": "The Dark Master",
     "original": "The Dark Master",
     "translation": "黑暗大师",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Dark Master'"
   },
   {
@@ -5596,7 +5596,7 @@
     "key": "Liebwin",
     "original": "Liebwin",
     "translation": "利布文",
-    "stage": 1,
+    "stage": 5,
     "context": "'Liebwin'"
   },
   {
@@ -5604,7 +5604,7 @@
     "key": "Al-Tabar",
     "original": "Al-Tabar",
     "translation": "阿尔·塔巴尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Tabar'"
   },
   {
@@ -5612,7 +5612,7 @@
     "key": "The Scorpion",
     "original": "The Scorpion",
     "translation": "毒蝎",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Scorpion'"
   },
   {
@@ -5620,7 +5620,7 @@
     "key": "Wigmar",
     "original": "Wigmar",
     "translation": "威格马",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wigmar'"
   },
   {
@@ -5628,7 +5628,7 @@
     "key": "Mogtul",
     "original": "Mogtul",
     "translation": "莫格图",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mogtul'"
   },
   {
@@ -5636,7 +5636,7 @@
     "key": "Gu-Shogg the Thousand-Armed Thresher",
     "original": "Gu-Shogg the Thousand-Armed Thresher",
     "translation": "千臂乱舞者古·绍革",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gu-Shogg the Thousand-Armed Thresher'"
   },
   {
@@ -5644,7 +5644,7 @@
     "key": "Espen",
     "original": "Espen",
     "translation": "伊斯本",
-    "stage": 1,
+    "stage": 5,
     "context": "'Espen'"
   },
   {
@@ -5652,7 +5652,7 @@
     "key": "Mattis",
     "original": "Mattis",
     "translation": "玛提斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mattis'"
   },
   {
@@ -5660,7 +5660,7 @@
     "key": "Harif",
     "original": "Harif",
     "translation": "哈里夫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Harif'"
   },
   {
@@ -5668,7 +5668,7 @@
     "key": "the Thunder",
     "original": "the Thunder",
     "translation": "·雷鸣",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Thunder'"
   },
   {
@@ -5676,7 +5676,7 @@
     "key": "Sir Walram",
     "original": "Sir Walram",
     "translation": "瓦拉姆爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Walram'"
   },
   {
@@ -5692,7 +5692,7 @@
     "key": "Zawahir",
     "original": "Zawahir",
     "translation": "扎瓦希尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Zawahir'"
   },
   {
@@ -5700,7 +5700,7 @@
     "key": "Haganon",
     "original": "Haganon",
     "translation": "哈加农",
-    "stage": 1,
+    "stage": 5,
     "context": "'Haganon'"
   },
   {
@@ -5708,7 +5708,7 @@
     "key": "Carsten",
     "original": "Carsten",
     "translation": "卡斯腾",
-    "stage": 1,
+    "stage": 5,
     "context": "'Carsten'"
   },
   {
@@ -5716,7 +5716,7 @@
     "key": "%randomname% the Master Archer",
     "original": "%randomname% the Master Archer",
     "translation": "射手大师%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Master Archer'"
   },
   {
@@ -5724,7 +5724,7 @@
     "key": "Guntram",
     "original": "Guntram",
     "translation": "冈特拉姆",
-    "stage": 1,
+    "stage": 5,
     "context": "'Guntram'"
   },
   {
@@ -5732,7 +5732,7 @@
     "key": "Sir Roderick",
     "original": "Sir Roderick",
     "translation": "罗德里克爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Roderick'"
   },
   {
@@ -5740,7 +5740,7 @@
     "key": "Grommok",
     "original": "Grommok",
     "translation": "格罗姆克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grommok'"
   },
   {
@@ -5748,7 +5748,7 @@
     "key": "Iyrd",
     "original": "Iyrd",
     "translation": "伊德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Iyrd'"
   },
   {
@@ -5756,7 +5756,7 @@
     "key": "the Desert Rat",
     "original": "the Desert Rat",
     "translation": "·沙漠之鼠",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Desert Rat'"
   },
   {
@@ -5764,7 +5764,7 @@
     "key": "Tobjoern",
     "original": "Tobjoern",
     "translation": "托比约恩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tobjoern'"
   },
   {
@@ -5772,7 +5772,7 @@
     "key": "Akamas",
     "original": "Akamas",
     "translation": "阿卡玛斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Akamas'"
   },
   {
@@ -5780,7 +5780,7 @@
     "key": "Ibn Sahr",
     "original": "Ibn Sahr",
     "translation": "伊本·塞赫尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ibn Sahr'"
   },
   {
@@ -5788,7 +5788,7 @@
     "key": "Alrik",
     "original": "Alrik",
     "translation": "阿历克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Alrik'"
   },
   {
@@ -5796,7 +5796,7 @@
     "key": "Sir Giselherr",
     "original": "Sir Giselherr",
     "translation": "吉塞尔赫尔爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Giselherr'"
   },
   {
@@ -5804,7 +5804,7 @@
     "key": "%randomname% the Red",
     "original": "%randomname% the Red",
     "translation": "猩红的%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Red'"
   },
   {
@@ -5812,7 +5812,7 @@
     "key": "Giselher",
     "original": "Giselher",
     "translation": "吉塞尔赫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Giselher'"
   },
   {
@@ -5820,7 +5820,7 @@
     "key": "Al-Fath",
     "original": "Al-Fath",
     "translation": "阿尔·法特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Fath'"
   },
   {
@@ -5828,7 +5828,7 @@
     "key": "Black Crow Balthasar",
     "original": "Black Crow Balthasar",
     "translation": "黑乌鸦巴尔塔扎",
-    "stage": 1,
+    "stage": 5,
     "context": "'Black Crow Balthasar'"
   },
   {
@@ -5836,7 +5836,7 @@
     "key": "Hartwig",
     "original": "Hartwig",
     "translation": "哈特维格",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hartwig'"
   },
   {
@@ -5844,7 +5844,7 @@
     "key": "Ibn Jalaf",
     "original": "Ibn Jalaf",
     "translation": "伊本·贾拉夫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ibn Jalaf'"
   },
   {
@@ -5852,7 +5852,7 @@
     "key": "Kori",
     "original": "Kori",
     "translation": "科里",
-    "stage": 1,
+    "stage": 5,
     "context": "'Kori'"
   },
   {
@@ -5860,7 +5860,7 @@
     "key": "Ibn Kamal",
     "original": "Ibn Kamal",
     "translation": "伊本·凯马勒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ibn Kamal'"
   },
   {
@@ -5868,7 +5868,7 @@
     "key": "the Rat",
     "original": "the Rat",
     "translation": "鼠",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Rat'"
   },
   {
@@ -5876,7 +5876,7 @@
     "key": "Arzaru",
     "original": "Arzaru",
     "translation": "阿扎鲁",
-    "stage": 1,
+    "stage": 5,
     "context": "'Arzaru'"
   },
   {
@@ -5884,7 +5884,7 @@
     "key": "Nox",
     "original": "Nox",
     "translation": "诺克斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nox'"
   },
   {
@@ -5892,7 +5892,7 @@
     "key": "Barkud",
     "original": "Barkud",
     "translation": "巴尔库德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Barkud'"
   },
   {
@@ -5900,7 +5900,7 @@
     "key": "Erwin",
     "original": "Erwin",
     "translation": "埃尔文",
-    "stage": 1,
+    "stage": 5,
     "context": "'Erwin'"
   },
   {
@@ -5908,7 +5908,7 @@
     "key": "The Prince of the Sands",
     "original": "The Prince of the Sands",
     "translation": "沙之王子",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Prince of the Sands'"
   },
   {
@@ -5916,7 +5916,7 @@
     "key": "Vras Ushtar",
     "original": "Vras Ushtar",
     "translation": "弗拉斯乌斯塔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Vras Ushtar'"
   },
   {
@@ -5924,7 +5924,7 @@
     "key": "Sir Lambert",
     "original": "Sir Lambert",
     "translation": "兰伯特爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Lambert'"
   },
   {
@@ -5932,7 +5932,7 @@
     "key": "Caspar",
     "original": "Caspar",
     "translation": "卡斯帕尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Caspar'"
   },
   {
@@ -5940,7 +5940,7 @@
     "key": "Jifri",
     "original": "Jifri",
     "translation": "吉弗里",
-    "stage": 1,
+    "stage": 5,
     "context": "'Jifri'"
   },
   {
@@ -5948,7 +5948,7 @@
     "key": "the Traders' Bane",
     "original": "the Traders' Bane",
     "translation": "·商人之祸",
-    "stage": 1,
+    "stage": 5,
     "context": "\"the Traders' Bane\""
   },
   {
@@ -5956,7 +5956,7 @@
     "key": "Wiedekind",
     "original": "Wiedekind",
     "translation": "维迪坎德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wiedekind'"
   },
   {
@@ -5964,7 +5964,7 @@
     "key": "Wernhard",
     "original": "Wernhard",
     "translation": "韦恩哈德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wernhard'"
   },
   {
@@ -5972,7 +5972,7 @@
     "key": "Asberk",
     "original": "Asberk",
     "translation": "阿斯贝克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Asberk'"
   },
   {
@@ -5980,7 +5980,7 @@
     "key": "Hallstein",
     "original": "Hallstein",
     "translation": "哈尔斯坦",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hallstein'"
   },
   {
@@ -5988,7 +5988,7 @@
     "key": "Grubb",
     "original": "Grubb",
     "translation": "格鲁布",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grubb'"
   },
   {
@@ -5996,7 +5996,7 @@
     "key": "the Mauler",
     "original": "the Mauler",
     "translation": "拳击手",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Mauler'"
   },
   {
@@ -6004,7 +6004,7 @@
     "key": "Sigmar",
     "original": "Sigmar",
     "translation": "西格马尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sigmar'"
   },
   {
@@ -6012,7 +6012,7 @@
     "key": "Milad",
     "original": "Milad",
     "translation": "米拉德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Milad'"
   },
   {
@@ -6020,7 +6020,7 @@
     "key": "Werner",
     "original": "Werner",
     "translation": "伍尼尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Werner'"
   },
   {
@@ -6028,7 +6028,7 @@
     "key": "the Knightslayer",
     "original": "the Knightslayer",
     "translation": "·骑士杀手",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Knightslayer'"
   },
   {
@@ -6044,7 +6044,7 @@
     "key": "Dieter",
     "original": "Dieter",
     "translation": "迪特尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dieter'"
   },
   {
@@ -6052,7 +6052,7 @@
     "key": "Horik",
     "original": "Horik",
     "translation": "霍里克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Horik'"
   },
   {
@@ -6060,7 +6060,7 @@
     "key": "the Artisan",
     "original": "the Artisan",
     "translation": "匠人",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Artisan'"
   },
   {
@@ -6076,7 +6076,7 @@
     "key": "Sir Hilderich",
     "original": "Sir Hilderich",
     "translation": "希尔德里奇爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Hilderich'"
   },
   {
@@ -6084,7 +6084,7 @@
     "key": "the Tarnish",
     "original": "the Tarnish",
     "translation": "污点",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Tarnish'"
   },
   {
@@ -6092,7 +6092,7 @@
     "key": "the Second",
     "original": "the Second",
     "translation": "二世",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Second'"
   },
   {
@@ -6100,7 +6100,7 @@
     "key": "Arnold",
     "original": "Arnold",
     "translation": "艾诺德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Arnold'"
   },
   {
@@ -6108,7 +6108,7 @@
     "key": "Al-Faris",
     "original": "Al-Faris",
     "translation": "阿尔·法里斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Faris'"
   },
   {
@@ -6116,7 +6116,7 @@
     "key": "Al-Faradi",
     "original": "Al-Faradi",
     "translation": "阿尔·法拉迪",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Faradi'"
   },
   {
@@ -6124,7 +6124,7 @@
     "key": "The Hound",
     "original": "The Hound",
     "translation": "猎犬",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Hound'"
   },
   {
@@ -6132,7 +6132,7 @@
     "key": "Raban",
     "original": "Raban",
     "translation": "拉邦",
-    "stage": 1,
+    "stage": 5,
     "context": "'Raban'"
   },
   {
@@ -6140,7 +6140,7 @@
     "key": "Abani",
     "original": "Abani",
     "translation": "阿巴尼",
-    "stage": 1,
+    "stage": 5,
     "context": "'Abani'"
   },
   {
@@ -6148,7 +6148,7 @@
     "key": "the Undying",
     "original": "the Undying",
     "translation": "·不死者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Undying'"
   },
   {
@@ -6156,7 +6156,7 @@
     "key": "Ralf",
     "original": "Ralf",
     "translation": "拉尔夫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ralf'"
   },
   {
@@ -6164,7 +6164,7 @@
     "key": "Morsimus",
     "original": "Morsimus",
     "translation": "莫尔西穆斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Morsimus'"
   },
   {
@@ -6172,7 +6172,7 @@
     "key": "Hugo",
     "original": "Hugo",
     "translation": "雨果",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hugo'"
   },
   {
@@ -6180,7 +6180,7 @@
     "key": "Adela",
     "original": "Adela",
     "translation": "阿德拉",
-    "stage": 1,
+    "stage": 5,
     "context": "'Adela'"
   },
   {
@@ -6188,7 +6188,7 @@
     "key": "Hans",
     "original": "Hans",
     "translation": "汉斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hans'"
   },
   {
@@ -6196,7 +6196,7 @@
     "key": "the Vessel",
     "original": "the Vessel",
     "translation": "·空壳",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Vessel'"
   },
   {
@@ -6204,7 +6204,7 @@
     "key": "Huggur",
     "original": "Huggur",
     "translation": "胡格尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Huggur'"
   },
   {
@@ -6212,7 +6212,7 @@
     "key": "%randomname% the Knowledgeable",
     "original": "%randomname% the Knowledgeable",
     "translation": "博学者%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Knowledgeable'"
   },
   {
@@ -6220,7 +6220,7 @@
     "key": "The Defiler",
     "original": "The Defiler",
     "translation": "玷污者",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Defiler'"
   },
   {
@@ -6228,7 +6228,7 @@
     "key": "Wendel",
     "original": "Wendel",
     "translation": "温道尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wendel'"
   },
   {
@@ -6236,7 +6236,7 @@
     "key": "Rholes",
     "original": "Rholes",
     "translation": "罗洛斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rholes'"
   },
   {
@@ -6244,7 +6244,7 @@
     "key": "the Pilgrim",
     "original": "the Pilgrim",
     "translation": "朝圣者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Pilgrim'"
   },
   {
@@ -6252,7 +6252,7 @@
     "key": "%randomname% the Oathsworn",
     "original": "%randomname% the Oathsworn",
     "translation": "缚誓者%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Oathsworn'"
   },
   {
@@ -6260,7 +6260,7 @@
     "key": "Lars the Lunatic",
     "original": "Lars the Lunatic",
     "translation": "疯子拉尔斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Lars the Lunatic'"
   },
   {
@@ -6268,7 +6268,7 @@
     "key": "Ratox",
     "original": "Ratox",
     "translation": "拉托克斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ratox'"
   },
   {
@@ -6276,7 +6276,7 @@
     "key": "Sir Baranor",
     "original": "Sir Baranor",
     "translation": "巴拉诺爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Baranor'"
   },
   {
@@ -6284,7 +6284,7 @@
     "key": "Skrork",
     "original": "Skrork",
     "translation": "斯克罗克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Skrork'"
   },
   {
@@ -6292,7 +6292,7 @@
     "key": "The Headcollector",
     "original": "The Headcollector",
     "translation": "头骨收集者",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Headcollector'"
   },
   {
@@ -6308,7 +6308,7 @@
     "key": "Borghild",
     "original": "Borghild",
     "translation": "博格希尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Borghild'"
   },
   {
@@ -6316,7 +6316,7 @@
     "key": "the Decayed",
     "original": "the Decayed",
     "translation": "·腐朽",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Decayed'"
   },
   {
@@ -6324,7 +6324,7 @@
     "key": "Ostracon",
     "original": "Ostracon",
     "translation": "奥斯特拉孔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ostracon'"
   },
   {
@@ -6332,7 +6332,7 @@
     "key": "the Older",
     "original": "the Older",
     "translation": "年长者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Older'"
   },
   {
@@ -6340,7 +6340,7 @@
     "key": "Burrus",
     "original": "Burrus",
     "translation": "布罗斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Burrus'"
   },
   {
@@ -6348,7 +6348,7 @@
     "key": "the Cruel",
     "original": "the Cruel",
     "translation": "毒手",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Cruel'"
   },
   {
@@ -6356,7 +6356,7 @@
     "key": "the Brawler",
     "original": "the Brawler",
     "translation": "打手",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Brawler'"
   },
   {
@@ -6364,7 +6364,7 @@
     "key": "Battleborn",
     "original": "Battleborn",
     "translation": "战裔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Battleborn'"
   },
   {
@@ -6372,7 +6372,7 @@
     "key": "the Sticker",
     "original": "the Sticker",
     "translation": "·迅刺",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Sticker'"
   },
   {
@@ -6380,7 +6380,7 @@
     "key": "Sharax",
     "original": "Sharax",
     "translation": "沙拉克斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sharax'"
   },
   {
@@ -6388,7 +6388,7 @@
     "key": "the Impaler",
     "original": "the Impaler",
     "translation": "·穿刺者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Impaler'"
   },
   {
@@ -6404,7 +6404,7 @@
     "key": "The Dust Dancer",
     "original": "The Dust Dancer",
     "translation": "尘埃舞者",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Dust Dancer'"
   },
   {
@@ -6412,7 +6412,7 @@
     "key": "Hundred Paces",
     "original": "Hundred Paces",
     "translation": "百步穿杨",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hundred Paces'"
   },
   {
@@ -6420,7 +6420,7 @@
     "key": "%randomname% the Outcast",
     "original": "%randomname% the Outcast",
     "translation": "流放者%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Outcast'"
   },
   {
@@ -6428,7 +6428,7 @@
     "key": "Mucatra",
     "original": "Mucatra",
     "translation": "穆卡特拉",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mucatra'"
   },
   {
@@ -6436,7 +6436,7 @@
     "key": "the Shoveler",
     "original": "the Shoveler",
     "translation": "铲工",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Shoveler'"
   },
   {
@@ -6444,7 +6444,7 @@
     "key": "Rashid",
     "original": "Rashid",
     "translation": "拉希德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rashid'"
   },
   {
@@ -6452,7 +6452,7 @@
     "key": "the Serpent",
     "original": "the Serpent",
     "translation": "·大蛇",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Serpent'"
   },
   {
@@ -6460,7 +6460,7 @@
     "key": "Al-Baji",
     "original": "Al-Baji",
     "translation": "阿尔·巴吉",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Baji'"
   },
   {
@@ -6468,7 +6468,7 @@
     "key": "Sir Guidobald",
     "original": "Sir Guidobald",
     "translation": "吉多巴德爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Guidobald'"
   },
   {
@@ -6476,7 +6476,7 @@
     "key": "Sir Wilhelm",
     "original": "Sir Wilhelm",
     "translation": "威廉爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Wilhelm'"
   },
   {
@@ -6492,7 +6492,7 @@
     "key": "the Vulture",
     "original": "the Vulture",
     "translation": "·秃鹫",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Vulture'"
   },
   {
@@ -6500,7 +6500,7 @@
     "key": "Ibn Husain",
     "original": "Ibn Husain",
     "translation": "伊本·侯赛因",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ibn Husain'"
   },
   {
@@ -6508,7 +6508,7 @@
     "key": "the Savage",
     "original": "the Savage",
     "translation": "·野蛮人",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Savage'"
   },
   {
@@ -6516,7 +6516,7 @@
     "key": "Naguk",
     "original": "Naguk",
     "translation": "纳古克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Naguk'"
   },
   {
@@ -6524,7 +6524,7 @@
     "key": "Sir Henrik",
     "original": "Sir Henrik",
     "translation": "亨利克爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Henrik'"
   },
   {
@@ -6548,7 +6548,7 @@
     "key": "Sir Kettilmund",
     "original": "Sir Kettilmund",
     "translation": "提莫爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Kettilmund'"
   },
   {
@@ -6556,7 +6556,7 @@
     "key": "Musa",
     "original": "Musa",
     "translation": "穆萨",
-    "stage": 1,
+    "stage": 5,
     "context": "'Musa'"
   },
   {
@@ -6564,7 +6564,7 @@
     "key": "%randomsouthernname% the Undefeated",
     "original": "%randomsouthernname% the Undefeated",
     "translation": "不败者%randomsouthernname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomsouthernname% the Undefeated'"
   },
   {
@@ -6572,7 +6572,7 @@
     "key": "Warak Na Borash",
     "original": "Warak Na Borash",
     "translation": "瓦拉克纳波拉什",
-    "stage": 1,
+    "stage": 5,
     "context": "'Warak Na Borash'"
   },
   {
@@ -6580,7 +6580,7 @@
     "key": "the Ratcatcher",
     "original": "the Ratcatcher",
     "translation": "捕鼠者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Ratcatcher'"
   },
   {
@@ -6588,7 +6588,7 @@
     "key": "the Slave",
     "original": "the Slave",
     "translation": "奴隶",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Slave'"
   },
   {
@@ -6596,7 +6596,7 @@
     "key": "%randomname% the Ashen Prince",
     "original": "%randomname% the Ashen Prince",
     "translation": "灰烬王子%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Ashen Prince'"
   },
   {
@@ -6604,7 +6604,7 @@
     "key": "Ibn Abbad",
     "original": "Ibn Abbad",
     "translation": "伊本·阿巴德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ibn Abbad'"
   },
   {
@@ -6612,7 +6612,7 @@
     "key": "The Reanimator",
     "original": "The Reanimator",
     "translation": "复活者",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Reanimator'"
   },
   {
@@ -6620,7 +6620,7 @@
     "key": "%randomname% the Slaughterer",
     "original": "%randomname% the Slaughterer",
     "translation": "屠戮者%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Slaughterer'"
   },
   {
@@ -6628,7 +6628,7 @@
     "key": "Sir Geofram",
     "original": "Sir Geofram",
     "translation": "杰弗拉姆爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Geofram'"
   },
   {
@@ -6636,7 +6636,7 @@
     "key": "Hartmut",
     "original": "Hartmut",
     "translation": "哈特穆特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hartmut'"
   },
   {
@@ -6644,7 +6644,7 @@
     "key": "the Berserker",
     "original": "the Berserker",
     "translation": "·狂战士",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Berserker'"
   },
   {
@@ -6652,7 +6652,7 @@
     "key": "Eyegouger",
     "original": "Eyegouger",
     "translation": "剜眼者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Eyegouger'"
   },
   {
@@ -6660,7 +6660,7 @@
     "key": "Rabe",
     "original": "Rabe",
     "translation": "拉贝",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rabe'"
   },
   {
@@ -6668,7 +6668,7 @@
     "key": "The Scimitar",
     "original": "The Scimitar",
     "translation": "弯刀",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Scimitar'"
   },
   {
@@ -6676,7 +6676,7 @@
     "key": "the Defender",
     "original": "the Defender",
     "translation": "·护卫者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Defender'"
   },
   {
@@ -6684,7 +6684,7 @@
     "key": "Leonhard",
     "original": "Leonhard",
     "translation": "莱昂哈德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Leonhard'"
   },
   {
@@ -6692,7 +6692,7 @@
     "key": "%randomname% the Marauder",
     "original": "%randomname% the Marauder",
     "translation": "掳掠者%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Marauder'"
   },
   {
@@ -6700,7 +6700,7 @@
     "key": "Wenzel",
     "original": "Wenzel",
     "translation": "维泽尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wenzel'"
   },
   {
@@ -6708,7 +6708,7 @@
     "key": "Sigmund",
     "original": "Sigmund",
     "translation": "西格蒙德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sigmund'"
   },
   {
@@ -6716,7 +6716,7 @@
     "key": "Volkhart",
     "original": "Volkhart",
     "translation": "伏尔喀特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Volkhart'"
   },
   {
@@ -6732,7 +6732,7 @@
     "key": "Sir Donatus",
     "original": "Sir Donatus",
     "translation": "多纳特爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Donatus'"
   },
   {
@@ -6740,7 +6740,7 @@
     "key": "Sir Wolfgang",
     "original": "Sir Wolfgang",
     "translation": "沃尔夫冈爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Wolfgang'"
   },
   {
@@ -6756,7 +6756,7 @@
     "key": "Barsobis",
     "original": "Barsobis",
     "translation": "巴尔索比斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Barsobis'"
   },
   {
@@ -6764,7 +6764,7 @@
     "key": "The Robber",
     "original": "The Robber",
     "translation": "强盗",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Robber'"
   },
   {
@@ -6772,7 +6772,7 @@
     "key": "Zatox",
     "original": "Zatox",
     "translation": "扎托克斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Zatox'"
   },
   {
@@ -6780,7 +6780,7 @@
     "key": "Drozub",
     "original": "Drozub",
     "translation": "德罗祖布",
-    "stage": 1,
+    "stage": 5,
     "context": "'Drozub'"
   },
   {
@@ -6788,7 +6788,7 @@
     "key": "Vaettir",
     "original": "Vaettir",
     "translation": "瓦埃蒂尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Vaettir'"
   },
   {
@@ -6804,7 +6804,7 @@
     "key": "Ogg-Sattoth the Grand Devourer",
     "original": "Ogg-Sattoth the Grand Devourer",
     "translation": "大噬者奥格·萨托斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ogg-Sattoth the Grand Devourer'"
   },
   {
@@ -6820,7 +6820,7 @@
     "key": "%randomname% the Hawk",
     "original": "%randomname% the Hawk",
     "translation": "苍鹰%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% the Hawk'"
   },
   {
@@ -6828,7 +6828,7 @@
     "key": "Xapocathlu the All-Reaching",
     "original": "Xapocathlu the All-Reaching",
     "translation": "无所不在哈珀克瑟鲁",
-    "stage": 1,
+    "stage": 5,
     "context": "'Xapocathlu the All-Reaching'"
   },
   {
@@ -6836,7 +6836,7 @@
     "key": "%randomsouthernname% the Crimson Edge",
     "original": "%randomsouthernname% the Crimson Edge",
     "translation": "血刃%randomsouthernname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomsouthernname% the Crimson Edge'"
   },
   {
@@ -6844,7 +6844,7 @@
     "key": "The Eagle",
     "original": "The Eagle",
     "translation": "鹰眼",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Eagle'"
   },
   {
@@ -6852,7 +6852,7 @@
     "key": "Sir Eisenherz",
     "original": "Sir Eisenherz",
     "translation": "艾森豪兹爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Eisenherz'"
   },
   {
@@ -6868,7 +6868,7 @@
     "key": "Whoreson",
     "original": "Whoreson",
     "translation": "野种",
-    "stage": 1,
+    "stage": 5,
     "context": "'Whoreson'"
   },
   {
@@ -6876,7 +6876,7 @@
     "key": "Amira",
     "original": "Amira",
     "translation": "阿米拉",
-    "stage": 1,
+    "stage": 5,
     "context": "'Amira'"
   },
   {
@@ -6884,7 +6884,7 @@
     "key": "Steelwielder",
     "original": "Steelwielder",
     "translation": "执钢者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Steelwielder'"
   },
   {
@@ -6892,7 +6892,7 @@
     "key": "the Marvelous",
     "original": "the Marvelous",
     "translation": "·奇迹",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Marvelous'"
   },
   {
@@ -6908,7 +6908,7 @@
     "key": "Aslam",
     "original": "Aslam",
     "translation": "阿斯拉姆",
-    "stage": 1,
+    "stage": 5,
     "context": "'Aslam'"
   },
   {
@@ -6916,7 +6916,7 @@
     "key": "Walram",
     "original": "Walram",
     "translation": "瓦拉姆",
-    "stage": 1,
+    "stage": 5,
     "context": "'Walram'"
   },
   {
@@ -6924,7 +6924,7 @@
     "key": "Sruzuz",
     "original": "Sruzuz",
     "translation": "斯鲁兹",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sruzuz'"
   },
   {
@@ -6932,7 +6932,7 @@
     "key": "Ibn Salar",
     "original": "Ibn Salar",
     "translation": "伊本·萨拉尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ibn Salar'"
   },
   {
@@ -6940,7 +6940,7 @@
     "key": "The Robber Baron",
     "original": "The Robber Baron",
     "translation": "强盗男爵",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Robber Baron'"
   },
   {
@@ -6948,7 +6948,7 @@
     "key": "Randolf",
     "original": "Randolf",
     "translation": "兰道夫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Randolf'"
   },
   {
@@ -6964,7 +6964,7 @@
     "key": "the Robber",
     "original": "the Robber",
     "translation": "·强盗",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Robber'"
   },
   {
@@ -6972,7 +6972,7 @@
     "key": "Wilreich",
     "original": "Wilreich",
     "translation": "威尔瑞奇",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wilreich'"
   },
   {
@@ -6980,7 +6980,7 @@
     "key": "Ibn Hamdi",
     "original": "Ibn Hamdi",
     "translation": "伊本·哈姆迪",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ibn Hamdi'"
   },
   {
@@ -6988,7 +6988,7 @@
     "key": "the Arena King",
     "original": "the Arena King",
     "translation": "·竞技场之王",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Arena King'"
   },
   {
@@ -6996,7 +6996,7 @@
     "key": "Eckbert",
     "original": "Eckbert",
     "translation": "埃克伯特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Eckbert'"
   },
   {
@@ -7004,7 +7004,7 @@
     "key": "the Sandviper",
     "original": "the Sandviper",
     "translation": "·沙蝰蛇",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Sandviper'"
   },
   {
@@ -7020,7 +7020,7 @@
     "key": "Mead Jar %randomname%",
     "original": "Mead Jar %randomname%",
     "translation": "蜜酒罐%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mead Jar %randomname%'"
   },
   {
@@ -7028,7 +7028,7 @@
     "key": "Tarbus",
     "original": "Tarbus",
     "translation": "塔尔布斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tarbus'"
   },
   {
@@ -7036,7 +7036,7 @@
     "key": "Necksnapper",
     "original": "Necksnapper",
     "translation": "扭颈者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Necksnapper'"
   },
   {
@@ -7044,7 +7044,7 @@
     "key": "%randomsouthernname% the Shadow",
     "original": "%randomsouthernname% the Shadow",
     "translation": "暗影%randomsouthernname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomsouthernname% the Shadow'"
   },
   {
@@ -7052,7 +7052,7 @@
     "key": "the Slayer",
     "original": "the Slayer",
     "translation": "·杀手",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Slayer'"
   },
   {
@@ -7060,7 +7060,7 @@
     "key": "Gerulf",
     "original": "Gerulf",
     "translation": "格拉尔夫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gerulf'"
   },
   {
@@ -7076,7 +7076,7 @@
     "key": "The Exiled",
     "original": "The Exiled",
     "translation": "流放者",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Exiled'"
   },
   {
@@ -7084,7 +7084,7 @@
     "key": "the Unbeaten",
     "original": "the Unbeaten",
     "translation": "不败",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Unbeaten'"
   },
   {
@@ -7092,7 +7092,7 @@
     "key": "Sir Magnus",
     "original": "Sir Magnus",
     "translation": "马格纳斯爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Magnus'"
   },
   {
@@ -7100,7 +7100,7 @@
     "key": "Big %randomname%",
     "original": "Big %randomname%",
     "translation": "大个儿%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'Big %randomname%'"
   },
   {
@@ -7108,7 +7108,7 @@
     "key": "Al-Muharib",
     "original": "Al-Muharib",
     "translation": "阿尔·穆哈里卜",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Muharib'"
   },
   {
@@ -7116,7 +7116,7 @@
     "key": "The Snake",
     "original": "The Snake",
     "translation": "蛇",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Snake'"
   },
   {
@@ -7124,7 +7124,7 @@
     "key": "Mosh Shagit",
     "original": "Mosh Shagit",
     "translation": "摩西沙基",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mosh Shagit'"
   },
   {
@@ -7132,7 +7132,7 @@
     "key": "Gravespotter",
     "original": "Gravespotter",
     "translation": "寻墓者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gravespotter'"
   },
   {
@@ -7140,7 +7140,7 @@
     "key": "Naser",
     "original": "Naser",
     "translation": "纳赛尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Naser'"
   },
   {
@@ -7148,7 +7148,7 @@
     "key": "the Hollow",
     "original": "the Hollow",
     "translation": "·空魂",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Hollow'"
   },
   {
@@ -7156,7 +7156,7 @@
     "key": "Jamil",
     "original": "Jamil",
     "translation": "哲米勒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Jamil'"
   },
   {
@@ -7164,7 +7164,7 @@
     "key": "Dietrich",
     "original": "Dietrich",
     "translation": "迪特里希",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dietrich'"
   },
   {
@@ -7172,7 +7172,7 @@
     "key": "Duras",
     "original": "Duras",
     "translation": "杜拉斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Duras'"
   },
   {
@@ -7180,7 +7180,7 @@
     "key": "Earripper",
     "original": "Earripper",
     "translation": "割耳者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Earripper'"
   },
   {
@@ -7188,7 +7188,7 @@
     "key": "Sir Rabe",
     "original": "Sir Rabe",
     "translation": "拉贝爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Rabe'"
   },
   {
@@ -7196,7 +7196,7 @@
     "key": "the Defiled",
     "original": "the Defiled",
     "translation": "·污秽者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Defiled'"
   },
   {
@@ -7212,7 +7212,7 @@
     "key": "Magnus",
     "original": "Magnus",
     "translation": "马格努斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Magnus'"
   },
   {
@@ -7220,7 +7220,7 @@
     "key": "Sir Grimm",
     "original": "Sir Grimm",
     "translation": "格林爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Grimm'"
   },
   {
@@ -7228,7 +7228,7 @@
     "key": "Siegward",
     "original": "Siegward",
     "translation": "西格瓦尔德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Siegward'"
   },
   {
@@ -7236,7 +7236,7 @@
     "key": "Talha",
     "original": "Talha",
     "translation": "塔尔哈",
-    "stage": 1,
+    "stage": 5,
     "context": "'Talha'"
   },
   {
@@ -7252,7 +7252,7 @@
     "key": "the Backstabber",
     "original": "the Backstabber",
     "translation": "·背刺者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Backstabber'"
   },
   {
@@ -7260,7 +7260,7 @@
     "key": "Tariq",
     "original": "Tariq",
     "translation": "塔里克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tariq'"
   },
   {
@@ -7268,7 +7268,7 @@
     "key": "Ayman",
     "original": "Ayman",
     "translation": "艾曼",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ayman'"
   },
   {
@@ -7276,7 +7276,7 @@
     "key": "the Restorator",
     "original": "the Restorator",
     "translation": "·回魂者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Restorator'"
   },
   {
@@ -7284,7 +7284,7 @@
     "key": "Sir Lancel",
     "original": "Sir Lancel",
     "translation": "兰塞尔爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Lancel'"
   },
   {
@@ -7292,7 +7292,7 @@
     "key": "Sir Severin",
     "original": "Sir Severin",
     "translation": "塞维林爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Severin'"
   },
   {
@@ -7300,7 +7300,7 @@
     "key": "Rork",
     "original": "Rork",
     "translation": "洛克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rork'"
   },
   {
@@ -7308,7 +7308,7 @@
     "key": "the Master of the Realm",
     "original": "the Master of the Realm",
     "translation": "·王国之主",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Master of the Realm'"
   },
   {
@@ -7316,7 +7316,7 @@
     "key": "Ivar",
     "original": "Ivar",
     "translation": "伊瓦尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ivar'"
   },
   {
@@ -7324,7 +7324,7 @@
     "key": "Guido",
     "original": "Guido",
     "translation": "圭多",
-    "stage": 1,
+    "stage": 5,
     "context": "'Guido'"
   },
   {
@@ -7332,7 +7332,7 @@
     "key": "Ibn Wasi",
     "original": "Ibn Wasi",
     "translation": "伊本·瓦西阿",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ibn Wasi'"
   },
   {
@@ -7340,7 +7340,7 @@
     "key": "Al-Mundir",
     "original": "Al-Mundir",
     "translation": "阿尔·穆迪尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Mundir'"
   },
   {
@@ -7348,7 +7348,7 @@
     "key": "Havard",
     "original": "Havard",
     "translation": "哈瓦德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Havard'"
   },
   {
@@ -7356,7 +7356,7 @@
     "key": "Bladedancer",
     "original": "Bladedancer",
     "translation": "刀锋舞者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bladedancer'"
   },
   {
@@ -7364,7 +7364,7 @@
     "key": "Rollo",
     "original": "Rollo",
     "translation": "罗洛",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rollo'"
   },
   {
@@ -7372,7 +7372,7 @@
     "key": "Ortwin",
     "original": "Ortwin",
     "translation": "奥尔蒙",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ortwin'"
   },
   {
@@ -7380,7 +7380,7 @@
     "key": "the Chosen",
     "original": "the Chosen",
     "translation": "·神选者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Chosen'"
   },
   {
@@ -7388,7 +7388,7 @@
     "key": "Al-Haddad",
     "original": "Al-Haddad",
     "translation": "阿尔·哈达德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Haddad'"
   },
   {
@@ -7396,7 +7396,7 @@
     "key": "The Silver Mace",
     "original": "The Silver Mace",
     "translation": "银棍",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Silver Mace'"
   },
   {
@@ -7404,7 +7404,7 @@
     "key": "Terebus",
     "original": "Terebus",
     "translation": "特雷沃斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Terebus'"
   },
   {
@@ -7412,7 +7412,7 @@
     "key": "Guder",
     "original": "Guder",
     "translation": "格鲁德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Guder'"
   },
   {
@@ -7420,7 +7420,7 @@
     "key": "Shura Nak",
     "original": "Shura Nak",
     "translation": "舒拉纳克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shura Nak'"
   },
   {
@@ -7428,7 +7428,7 @@
     "key": "The Ghost of the Sands",
     "original": "The Ghost of the Sands",
     "translation": "沙之幽灵",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Ghost of the Sands'"
   },
   {
@@ -7436,7 +7436,7 @@
     "key": "the Oathbreaker",
     "original": "the Oathbreaker",
     "translation": "·破誓者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Oathbreaker'"
   },
   {
@@ -7444,7 +7444,7 @@
     "key": "Caston",
     "original": "Caston",
     "translation": "卡斯特翁",
-    "stage": 1,
+    "stage": 5,
     "context": "'Caston'"
   },
   {
@@ -7452,7 +7452,7 @@
     "key": "the Stallion",
     "original": "the Stallion",
     "translation": "种马",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Stallion'"
   },
   {
@@ -7460,7 +7460,7 @@
     "key": "the Desert Raider",
     "original": "the Desert Raider",
     "translation": "·沙漠掠袭者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Desert Raider'"
   },
   {
@@ -7468,7 +7468,7 @@
     "key": "Shaggaruth the Unending",
     "original": "Shaggaruth the Unending",
     "translation": "不朽者沙加鲁斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shaggaruth the Unending'"
   },
   {
@@ -7476,7 +7476,7 @@
     "key": "Sir Starkwart",
     "original": "Sir Starkwart",
     "translation": "斯塔克沃特爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Starkwart'"
   },
   {
@@ -7484,7 +7484,7 @@
     "key": "Elpidus",
     "original": "Elpidus",
     "translation": "厄尔皮达斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Elpidus'"
   },
   {
@@ -7492,7 +7492,7 @@
     "key": "Dreaded %randomname%",
     "original": "Dreaded %randomname%",
     "translation": "可怕的%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dreaded %randomname%'"
   },
   {
@@ -7500,7 +7500,7 @@
     "key": "the Elusive",
     "original": "the Elusive",
     "translation": "·莫测",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Elusive'"
   },
   {
@@ -7508,7 +7508,7 @@
     "key": "Ibn Mansur",
     "original": "Ibn Mansur",
     "translation": "伊本·曼苏尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ibn Mansur'"
   },
   {
@@ -7516,7 +7516,7 @@
     "key": "the Victorious",
     "original": "the Victorious",
     "translation": "·胜利者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Victorious'"
   },
   {
@@ -7524,7 +7524,7 @@
     "key": "Buruk Skag",
     "original": "Buruk Skag",
     "translation": "博鲁克斯卡格",
-    "stage": 1,
+    "stage": 5,
     "context": "'Buruk Skag'"
   },
   {
@@ -7532,7 +7532,7 @@
     "key": "the Hunter",
     "original": "the Hunter",
     "translation": "·猎人",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Hunter'"
   },
   {
@@ -7540,7 +7540,7 @@
     "key": "%randomname% Four Fingers",
     "original": "%randomname% Four Fingers",
     "translation": "四指%randomname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomname% Four Fingers'"
   },
   {
@@ -7548,7 +7548,7 @@
     "key": "Al-Sawid",
     "original": "Al-Sawid",
     "translation": "阿尔·萨维德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Sawid'"
   },
   {
@@ -7556,7 +7556,7 @@
     "key": "Sir Silvan",
     "original": "Sir Silvan",
     "translation": "西尔万爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Silvan'"
   },
   {
@@ -7564,7 +7564,7 @@
     "key": "Knifelicker",
     "original": "Knifelicker",
     "translation": "舐刃者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Knifelicker'"
   },
   {
@@ -7572,7 +7572,7 @@
     "key": "Bertwin",
     "original": "Bertwin",
     "translation": "博特温",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bertwin'"
   },
   {
@@ -7580,7 +7580,7 @@
     "key": "the Fogwalker",
     "original": "the Fogwalker",
     "translation": "·雾行者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Fogwalker'"
   },
   {
@@ -7588,7 +7588,7 @@
     "key": "Apulon",
     "original": "Apulon",
     "translation": "阿普隆",
-    "stage": 1,
+    "stage": 5,
     "context": "'Apulon'"
   },
   {
@@ -7596,7 +7596,7 @@
     "key": "Burkhard",
     "original": "Burkhard",
     "translation": "布卡德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Burkhard'"
   },
   {
@@ -7604,7 +7604,7 @@
     "key": "Trok Oborr",
     "original": "Trok Oborr",
     "translation": "特洛克奥博尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Trok Oborr'"
   },
   {
@@ -7612,7 +7612,7 @@
     "key": "Baltasar the Toothless",
     "original": "Baltasar the Toothless",
     "translation": "无齿的巴尔塔萨",
-    "stage": 1,
+    "stage": 5,
     "context": "'Baltasar the Toothless'"
   },
   {
@@ -7620,7 +7620,7 @@
     "key": "The Butcher",
     "original": "The Butcher",
     "translation": "屠夫",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Butcher'"
   },
   {
@@ -7628,7 +7628,7 @@
     "key": "Sir Rupert",
     "original": "Sir Rupert",
     "translation": "鲁伯特爵士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sir Rupert'"
   },
   {
@@ -7636,7 +7636,7 @@
     "key": "Gudila",
     "original": "Gudila",
     "translation": "古迪拉",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gudila'"
   },
   {
@@ -7644,7 +7644,7 @@
     "key": "the Dust Dancer",
     "original": "the Dust Dancer",
     "translation": "·尘埃舞者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Dust Dancer'"
   },
   {
@@ -7652,7 +7652,7 @@
     "key": "Quickblade",
     "original": "Quickblade",
     "translation": "快刀",
-    "stage": 1,
+    "stage": 5,
     "context": "'Quickblade'"
   },
   {
@@ -7660,7 +7660,7 @@
     "key": "%randomsouthernname% the Swift",
     "original": "%randomsouthernname% the Swift",
     "translation": "迅捷者%randomsouthernname%",
-    "stage": 1,
+    "stage": 5,
     "context": "'%randomsouthernname% the Swift'"
   },
   {
@@ -7668,7 +7668,7 @@
     "key": "Ibn Tasuf",
     "original": "Ibn Tasuf",
     "translation": "伊本·塔素福",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ibn Tasuf'"
   },
   {
@@ -7676,7 +7676,7 @@
     "key": "Shuyab",
     "original": "Shuyab",
     "translation": "舒亚卜",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shuyab'"
   },
   {
@@ -7692,7 +7692,7 @@
     "key": "the Shadow",
     "original": "the Shadow",
     "translation": "·暗影",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Shadow'"
   },
   {
@@ -7700,7 +7700,7 @@
     "key": "Rotgut",
     "original": "Rotgut",
     "translation": "烂肠",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rotgut'"
   },
   {
@@ -7708,7 +7708,7 @@
     "key": "Wilhelm",
     "original": "Wilhelm",
     "translation": "威廉",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wilhelm'"
   },
   {
@@ -7716,7 +7716,7 @@
     "key": "Ludolf",
     "original": "Ludolf",
     "translation": "卢多尔夫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ludolf'"
   },
   {
@@ -7724,7 +7724,7 @@
     "key": "Ibn Azid",
     "original": "Ibn Azid",
     "translation": "伊本·阿齐德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ibn Azid'"
   },
   {
@@ -7732,7 +7732,7 @@
     "key": "Egil",
     "original": "Egil",
     "translation": "埃吉尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Egil'"
   }
 ]

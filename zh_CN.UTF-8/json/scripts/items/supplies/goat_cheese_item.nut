@@ -12,7 +12,7 @@
     "key": "Provisions. Goat cheese is a tasty and rich food that is common and popular especially in the colder regions of the north.",
     "original": "Provisions. Goat cheese is a tasty and rich food that is common and popular especially in the colder regions of the north.",
     "translation": "食物。山羊奶酪是一种味道浓郁，常见于北方寒冷地区的热门食物。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Provisions. Goat cheese is a tasty and rich food that is common and popular especially in the colder regions of the north.'"
   }
 ]

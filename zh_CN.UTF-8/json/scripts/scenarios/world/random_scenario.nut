@@ -12,7 +12,7 @@
     "key": "Random",
     "original": "Random",
     "translation": "随机",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Random'"
   }
 ]

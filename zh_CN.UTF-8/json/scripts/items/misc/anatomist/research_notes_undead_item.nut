@@ -4,7 +4,7 @@
     "key": "Fallen Hero",
     "original": "Fallen Hero",
     "translation": "堕落英雄",
-    "stage": 1,
+    "stage": 5,
     "context": "creatureName = 'Fallen Hero'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Potion of the Sleepless",
     "original": "Potion of the Sleepless",
     "translation": "不眠药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = 'Potion of the Sleepless'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Ancient Honor Guard",
     "original": "Ancient Honor Guard",
     "translation": "古代仪仗兵",
-    "stage": 1,
+    "stage": 5,
     "context": "creatureName = 'Ancient Honor Guard'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "A ledger stuffed full of folktales, post-mortems, autopsy notes, and the mad scribblings of a supposed necromancer that collectively contain your knowledge of the undead.",
     "original": "A ledger stuffed full of folktales, post-mortems, autopsy notes, and the mad scribblings of a supposed necromancer that collectively contain your knowledge of the undead.",
     "translation": "一本账簿，塞满了民间传说、验尸报告、解剖笔记，还有一个据说是死灵法师的人留下的疯癫涂鸦。你们关于亡灵的全部知识都记在了里面。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A ledger stuffed full of folktales, post-mortems, autopsy notes, and the mad scribblings of a supposed necromancer that collectively contain your knowledge of the undead.'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "The King in Chains",
     "original": "The King in Chains",
     "translation": "咒缚之王药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = 'The King in Chains'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Tracks your findings on the undead",
     "original": "Tracks your findings on the undead",
     "translation": "记录着战团对亡灵的研究成果",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Tracks your findings on the undead'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Ledger of the Dead",
     "original": "Ledger of the Dead",
     "translation": "亡灵样本图鉴",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Ledger of the Dead'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Deadman's Drink",
     "original": "Deadman's Drink",
     "translation": "不死人药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = \"Deadman's Drink\""
   },
   {
@@ -100,7 +100,7 @@
     "key": "Elixir of Boneflesh",
     "original": "Elixir of Boneflesh",
     "translation": "血肉化骨药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = 'Elixir of Boneflesh'"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Potion of Leather Skin",
     "original": "Potion of Leather Skin",
     "translation": "厚皮药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = 'Potion of Leather Skin'"
   },
   {
@@ -124,7 +124,7 @@
     "key": "Ancient Skeleton",
     "original": "Ancient Skeleton",
     "translation": "古代骷髅",
-    "stage": 1,
+    "stage": 5,
     "context": "creatureName = 'Ancient Skeleton'"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Dastard's Valor",
     "original": "Dastard's Valor",
     "translation": "懦夫之勇药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = \"Dastard's Valor\""
   },
   {
@@ -140,7 +140,7 @@
     "key": "Elixir of Perseverance",
     "original": "Elixir of Perseverance",
     "translation": "稳固药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = 'Elixir of Perseverance'"
   },
   {
@@ -148,7 +148,7 @@
     "key": "Potion of the Nightstalker",
     "original": "Potion of the Nightstalker",
     "translation": "暗夜行者药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = 'Potion of the Nightstalker'"
   }
 ]

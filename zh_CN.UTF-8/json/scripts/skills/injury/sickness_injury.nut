@@ -12,7 +12,7 @@
     "key": "]-25%[/color] Initiative",
     "original": "]-25%[/color] Initiative",
     "translation": "]-25%[/color]主动值",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + ']-25%[/color] Initiative'"
   },
   {
@@ -52,7 +52,7 @@
     "key": " is now sick",
     "original": " is now sick",
     "translation": "现在生病了",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(bro) + ' is now sick')"
   },
   {

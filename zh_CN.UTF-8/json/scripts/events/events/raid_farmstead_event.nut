@@ -4,7 +4,7 @@
     "key": "Take everything.",
     "original": "Take everything.",
     "translation": "把所有东西都拿走。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Take everything.'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "[img]gfx/ui/events/event_72.png[/img]You explain to the woman that your men need food. She gasps, but you hold a hand up.%SPEECH_ON%We'll only be taking what we need, no more, no less. We don't want any trouble, and I know you for sure don't want any. Rig",
     "original": "[img]gfx/ui/events/event_72.png[/img]You explain to the woman that your men need food. She gasps, but you hold a hand up.%SPEECH_ON%We'll only be taking what we need, no more, no less. We don't want any trouble, and I know you for sure don't want any. Right?%SPEECH_OFF%The woman quickly nods. You turn 'round and order your men to take a few crops, while at the same time the woman raises her voice and tells the farmhands to not try anything stupid. The whole affair lasts about ten minutes before your group is back on the road.",
     "translation": "[img]gfx/ui/events/event_72.png[/img]你向那位女人解释说你的人需要食物。 她倒吸了一口冷气，但你举起一只手来。%SPEECH_ON%我们只拿我们需要的东西，一点不多，一点不少。 我们不想惹出更多的麻烦，而且我很确定你们也是一样。行吗？%SPEECH_OFF%那女人迅速点了点头。 你转过身去命令你的人去收集一些作物，与此同时，女人拔高了嗓音，告诉农夫别干傻事。 这整个过程持续了大约十分钟，然后你的人继续上路了。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_72.png[/img]You explain to the woman that your men need food. She gasps, but you hold a hand up.%SPEECH_ON%We'll only be taking what we need, no more, no less. We don't want any trouble, and I know you for sure don't want any. Right?%SPEECH_OFF%The woman quickly nods. You turn 'round and order your men to take a few crops, while at the same time the woman raises her voice and tells the farmhands to not try anything stupid. The whole affair lasts about ten minutes before your group is back on the road.\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "Take everything. Kill everyone.",
     "original": "Take everything. Kill everyone.",
     "translation": "把所有东西都拿走。 杀了所有人。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Take everything. Kill everyone.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "It had to be done.",
     "original": "It had to be done.",
     "translation": "我们别无选择。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'It had to be done.'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Take only what is needed.",
     "original": "Take only what is needed.",
     "translation": "只拿走我们需要的就好。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Take only what is needed.'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "You gain a ",
     "original": "You gain a ",
     "translation": "你获得了一个 ",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain a ' + pitchfork.getName()"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Enjoyed raiding and pillaging",
     "original": "Enjoyed raiding and pillaging",
     "translation": "喜欢掠夺和抢劫",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(1.0, 'Enjoyed raiding and pillaging')"
   },
   {
@@ -60,7 +60,7 @@
     "key": "You gain ",
     "original": "You gain ",
     "translation": "你获得了",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain ' + food.getName()"
   },
   {
@@ -68,7 +68,7 @@
     "key": "[img]gfx/ui/events/event_72.png[/img]%randombrother% comes to you with a report of your food stocks. He explains that there's not much to go around and what bread is on hand could be better used to build a house or slay a man. Most of the fruit is soft to",
     "original": "[img]gfx/ui/events/event_72.png[/img]%randombrother% comes to you with a report of your food stocks. He explains that there's not much to go around and what bread is on hand could be better used to build a house or slay a man. Most of the fruit is soft to the touch, covered in what appears to be grey fur. All that's left otherwise has been thrown into a great stew which the men have aptly named 'crotch broth'. To be frank, it isn't looking good.\n\nHowever, by some fortuitous coincidence, a small farm stands in the distance. The brother doesn't come right out and say it, but it is gently suggested that maybe the company could go raid it.",
     "translation": "[img]gfx/ui/events/event_72.png[/img]%randombrother% 拿着一份关于战团食物库存的报告走到你身边。 他说食物已经不够分了，手头的面包硬得还不如拿去砌房子或者砸死人。 库存里的大部分水果都已变质发软，上面长满了灰色的毛霉。 剩下所有的东西都被一股脑扔进锅里做成了乱炖，佣兵们形象地称之为“吊毛炖汤”。 老实说，那看起来根本不像是给人类吃的东西。\n\n不过，机缘巧合之下，一个小农场出现在了远方。 这位弟兄没明说，却委婉地暗示战团或许可以去抢了它。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_72.png[/img]%randombrother% comes to you with a report of your food stocks. He explains that there's not much to go around and what bread is on hand could be better used to build a house or slay a man. Most of the fruit is soft to the touch, covered in what appears to be grey fur. All that's left otherwise has been thrown into a great stew which the men have aptly named 'crotch broth'. To be frank, it isn't looking good.\n\nHowever, by some fortuitous coincidence, a small farm stands in the distance. The brother doesn't come right out and say it, but it is gently suggested that maybe the company could go raid it.\""
   },
   {
@@ -76,7 +76,7 @@
     "key": "No one left to tell what happened here.",
     "original": "No one left to tell what happened here.",
     "translation": "没人能活着说出这里发生的事了。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'No one left to tell what happened here.'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Was appalled by the company's conduct",
     "original": "Was appalled by the company's conduct",
     "translation": "对战团的行为感到震惊",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.worsenMood(1.0, \"Was appalled by the company's conduct\")"
   },
   {
@@ -100,7 +100,7 @@
     "key": "We move on.",
     "original": "We move on.",
     "translation": "我们继续前进。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'We move on.'"
   },
   {
@@ -116,7 +116,7 @@
     "key": "We deserve as much.",
     "original": "We deserve as much.",
     "translation": "这些是我们应得的。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'We deserve as much.'"
   },
   {
@@ -132,7 +132,7 @@
     "key": "[img]gfx/ui/events/event_72.png[/img]The food here is plentiful. You turn around to your men and tell them to take everything they can. Gasping, the woman steps back and looks about ready to scream. You grab her, bringing a string of cries from the childr",
     "original": "[img]gfx/ui/events/event_72.png[/img]The food here is plentiful. You turn around to your men and tell them to take everything they can. Gasping, the woman steps back and looks about ready to scream. You grab her, bringing a string of cries from the children. A few farmhands grab sickles and pitchforks in turn. You tell her to order the rest of the farmhands to put their weapons on the ground. She obeys, and the farmhands do as told, albeit somewhat reluctantly.\n\nYou hold the woman while your men take what they can. When they've pillaged as much as they can carry, you let her go and order your men to move out.",
     "translation": "[img]gfx/ui/events/event_72.png[/img]这里的食物十分充足。 你转过身去告诉你的人把能拿走的全拿走。 那女人倒抽一口冷气，向后退了几步，并且看起来马上就要开始尖叫。 你抓住她，小孩们爆发出一阵尖厉的哭声。 几个农夫举起镰刀和草叉作为回应。 你让她命令那些农夫放下武器。 她服从了，而农夫们也照做了，尽管看上去很不情愿。\n\n你在你的人抢劫的时候始终挟持着女人。 直到他们再也拿不动更多东西，你才放走女人，并让你的人继续上路。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_72.png[/img]The food here is plentiful. You turn around to your men and tell them to take everything they can. Gasping, the woman steps back and looks about ready to scream. You grab her, bringing a string of cries from the children. A few farmhands grab sickles and pitchforks in turn. You tell her to order the rest of the farmhands to put their weapons on the ground. She obeys, and the farmhands do as told, albeit somewhat reluctantly.\n\nYou hold the woman while your men take what they can. When they've pillaged as much as they can carry, you let her go and order your men to move out.\""
   },
   {

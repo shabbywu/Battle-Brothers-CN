@@ -4,7 +4,7 @@
     "key": "A metal mace with extended wings for added effectiveness against armor.",
     "original": "A metal mace with extended wings for added effectiveness against armor.",
     "translation": "一把通过凸缘增强了破甲能力的金属棒。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A metal mace with extended wings for added effectiveness against armor.'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Mace, One-Handed",
     "original": "Mace, One-Handed",
     "translation": "骨朵, 单手持",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Categories = 'Mace, One-Handed'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Light Southern Mace",
     "original": "Light Southern Mace",
     "translation": "轻型南方杖",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Light Southern Mace'"
   }
 ]

@@ -12,7 +12,7 @@
     "key": "I will lead better.",
     "original": "I will lead better.",
     "translation": "我会领导得更好。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'I will lead better.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Is upset about the company's evil reputation",
     "original": "Is upset about the company's evil reputation",
     "translation": "对于战团恶劣的声誉感到不满意。",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.worsenMood(1.0, \"Is upset about the company's evil reputation\")"
   },
   {

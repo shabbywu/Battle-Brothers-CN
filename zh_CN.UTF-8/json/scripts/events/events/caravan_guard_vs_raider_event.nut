@@ -4,7 +4,7 @@
     "key": "[img]gfx/ui/events/event_06.png[/img]While you expect the men you hire to leave their old lives behind, sometimes it is not so. It appears that %caravanhand% and %raider% are well acquainted: the caravan hand once dealt with the nomad raider personally in",
     "original": "[img]gfx/ui/events/event_06.png[/img]While you expect the men you hire to leave their old lives behind, sometimes it is not so. It appears that %caravanhand% and %raider% are well acquainted: the caravan hand once dealt with the nomad raider personally in some sort of battle that ended with no victors. Now they seek to finish what they'd started long ago, the two tumbling about on the ground, throwing punches and elbows and some spit if an eye or cheek calls for it. You separate the two yourself, pulling them apart and making it quite clear that they are sellswords now, not enemies. You force the two to shake hands and they do so. The caravan hand nods.%SPEECH_ON%Nice left, %raider%.%SPEECH_OFF%The nomad nods back, wiping away a bit of blood running clear of his nose.%SPEECH_ON%Yer stronger than I remember.%SPEECH_OFF%The two men go off together to get fixed up, going as men do, their troubles so easily left behind.",
     "translation": "[img]gfx/ui/events/event_06.png[/img]你希望你雇佣的人放下他们的旧生活，但有时事情并不是这样。看起来%caravanhand%和%raider%很熟：这位押运队员曾和这个游牧掠夺者交过手，当时没分出胜负。现在他们想完成早先开始的事情，两个人在地上打来打去，挥舞拳头和肘部，需要的话还会吐一些口水。你亲自把他们分开，明确告诉他们他们现在是佣兵，而不是敌人。你强迫他们握手，他们也这样做了。押运队员点了点头。%SPEECH_ON%左拳不错，%raider%。%SPEECH_OFF%游牧民向他点了点头，擦去了从鼻子流出来的一点血。%SPEECH_ON%你比我记忆中的强壮。%SPEECH_OFF%两个人一起去疗伤了，像男人一样，他们的困扰就这样轻易地留在了身后。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_06.png[/img]While you expect the men you hire to leave their old lives behind, sometimes it is not so. It appears that %caravanhand% and %raider% are well acquainted: the caravan hand once dealt with the nomad raider personally in some sort of battle that ended with no victors. Now they seek to finish what they'd started long ago, the two tumbling about on the ground, throwing punches and elbows and some spit if an eye or cheek calls for it. You separate the two yourself, pulling them apart and making it quite clear that they are sellswords now, not enemies. You force the two to shake hands and they do so. The caravan hand nods.%SPEECH_ON%Nice left, %raider%.%SPEECH_OFF%The nomad nods back, wiping away a bit of blood running clear of his nose.%SPEECH_ON%Yer stronger than I remember.%SPEECH_OFF%The two men go off together to get fixed up, going as men do, their troubles so easily left behind.\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "Small world...",
     "original": "Small world...",
     "translation": "世界真小…",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Small world...'"
   },
   {
@@ -28,7 +28,7 @@
     "key": " suffers light wounds",
     "original": " suffers light wounds",
     "translation": "受到了轻微伤",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Raider.getName() + ' suffers light wounds'"
   },
   {

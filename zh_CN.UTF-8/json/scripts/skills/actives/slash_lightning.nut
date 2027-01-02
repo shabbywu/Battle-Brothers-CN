@@ -4,7 +4,7 @@
     "key": "]20[/color] damage that ignores armor to up to three targets",
     "original": "]20[/color] damage that ignores armor to up to three targets",
     "translation": "]20[/color] 点无视护甲的伤害",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Inflicts an additional [color=' + this.Const.UI.Color.DamageValue + ']10[/color] - [color=' + this.Const.UI.Color.DamageValue + ']20[/color] damage that ignores armor to up to three targets'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Inflicts an additional [color=",
     "original": "Inflicts an additional [color=",
     "translation": "额外对最多三个目标造成 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Inflicts an additional [color=' + this.Const.UI.Color.DamageValue + ']10[/color] - [color=' + this.Const.UI.Color.DamageValue + ']20[/color] damage that ignores armor to up to three targets'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "2aef3a9937a9e7cce7762c8b0b5024aa22e8845bd24b3c6c71d828b663c3e530",
     "original": "%[/color] chance to hit",
     "translation": "%[/color] 的命中率加成",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Has [color=\" + this.Const.UI.Color.PositiveValue + \"]+\" + this.getHitChanceModifier() + \"%[/color] chance to hit\""
   }
 ]

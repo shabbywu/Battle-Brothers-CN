@@ -12,7 +12,7 @@
     "key": "The massive claws of some wild animal are fixed to this large club",
     "original": "The massive claws of some wild animal are fixed to this large club",
     "translation": "这条大棒上绑着某种野生动物的巨爪。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'The massive claws of some wild animal are fixed to this large club'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Mace, One-Handed",
     "original": "Mace, One-Handed",
     "translation": "骨朵, 单手持",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Categories = 'Mace, One-Handed'"
   }
 ]

@@ -4,7 +4,7 @@
     "key": "Whoever drinks this incredible potion, produced with the ash of a Necrosavant, will find themselves in possession of the miraculous healing powers of the undead creatures! It does not grant the extended lifespan associated with the abominations, however -",
     "original": "Whoever drinks this incredible potion, produced with the ash of a Necrosavant, will find themselves in possession of the miraculous healing powers of the undead creatures! It does not grant the extended lifespan associated with the abominations, however - quite the opposite, in fact. This may be considered a feature should the imbiber get a bit too comfortable drinking blood.",
     "translation": "无论是谁，喝下这种用死灵学者的灰烬制成的不可思议的药水，都会发现自己拥有了不死生物的神奇治疗能力！不过，它并不能让你像那群怪物一样长寿，事实上恰恰相反。倘若服药的人喝血喝上了瘾，寿命短点儿倒也算个好处。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Whoever drinks this incredible potion, produced with the ash of a Necrosavant, will find themselves in possession of the miraculous healing powers of the undead creatures! It does not grant the extended lifespan associated with the abominations, however - quite the opposite, in fact. This may be considered a feature should the imbiber get a bit too comfortable drinking blood.'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Mutates the body, causing sickness",
     "original": "Mutates the body, causing sickness",
     "translation": "会让使用者的身体发生突变并导致疾病",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Mutates the body, causing sickness'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Potion of the Nightstalker",
     "original": "Potion of the Nightstalker",
     "translation": "暗夜行者药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Potion of the Nightstalker'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Right-click or drag onto the currently selected character in order to drink. This item will be consumed in the process.",
     "original": "Right-click or drag onto the currently selected character in order to drink. This item will be consumed in the process.",
     "translation": "右键单击或拖动到当前选定的角色上进行饮用。此物品会在使用过程中消耗掉。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Right-click or drag onto the currently selected character in order to drink. This item will be consumed in the process.'"
   },
   {

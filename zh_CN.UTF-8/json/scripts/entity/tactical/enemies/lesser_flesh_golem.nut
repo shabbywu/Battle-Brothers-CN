@@ -4,7 +4,7 @@
     "key": "A Flesh Golem",
     "original": "A Flesh Golem",
     "translation": "一头血肉魔像",
-    "stage": 1,
+    "stage": 5,
     "context": "corpse.CorpseName = \"A Flesh Golem\""
   },
   {

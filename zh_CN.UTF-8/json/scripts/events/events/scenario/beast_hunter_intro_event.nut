@@ -4,7 +4,7 @@
     "key": "The most wicked beast is the one that thinks itself more.",
     "original": "The most wicked beast is the one that thinks itself more.",
     "translation": "最邪恶的野兽，正是自以为比野兽高一等的那种。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'The most wicked beast is the one that thinks itself more.'"
   },
   {

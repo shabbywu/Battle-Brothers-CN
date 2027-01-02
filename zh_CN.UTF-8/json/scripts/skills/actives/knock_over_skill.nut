@@ -12,7 +12,7 @@
     "key": "Has a [color=",
     "original": "Has a [color=",
     "translation": "命中时有 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Has a [color=' + this.Const.UI.Color.PositiveValue + ']' + this.m.StunChance + '%[/color] chance to stun on a hit'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Has [color=",
     "original": "Has [color=",
     "translation": "武器施展不便，对近身敌人有 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Has [color=' + this.Const.UI.Color.NegativeValue + ']-15%[/color] chance to hit targets directly adjacent because the weapon is too unwieldy'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "%[/color] chance to stun on a hit",
     "original": "%[/color] chance to stun on a hit",
     "translation": "%[/color] 几率造成昏迷",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Has a [color=' + this.Const.UI.Color.PositiveValue + ']' + this.m.StunChance + '%[/color] chance to stun on a hit'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Knock Over",
     "original": "Knock Over",
     "translation": "锤翻",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Knock Over'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "]-15%[/color] chance to hit targets directly adjacent because the weapon is too unwieldy",
     "original": "]-15%[/color] chance to hit targets directly adjacent because the weapon is too unwieldy",
     "translation": "]-15%[/color] 命中惩罚",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Has [color=' + this.Const.UI.Color.NegativeValue + ']-15%[/color] chance to hit targets directly adjacent because the weapon is too unwieldy'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "]100%[/color] chance to stun on a hit",
     "original": "]100%[/color] chance to stun on a hit",
     "translation": "]100%[/color] 几率造成昏迷",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Has a [color=' + this.Const.UI.Color.PositiveValue + ']100%[/color] chance to stun on a hit'"
   },
   {

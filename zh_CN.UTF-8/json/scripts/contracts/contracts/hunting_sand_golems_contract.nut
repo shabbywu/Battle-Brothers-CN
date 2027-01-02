@@ -28,7 +28,7 @@
     "key": "It's done.",
     "original": "It's done.",
     "translation": "完成了。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"It's done.\""
   },
   {
@@ -148,7 +148,7 @@
     "key": "Hunt down what kills people in the desert around ",
     "original": "Hunt down what kills people in the desert around ",
     "translation": "猎杀沙漠中杀人的东西，大概在 ",
-    "stage": 2,
+    "stage": 5,
     "context": "'Hunt down what kills people in the desert around ' + this.Contract.m.Home.getName()"
   },
   {

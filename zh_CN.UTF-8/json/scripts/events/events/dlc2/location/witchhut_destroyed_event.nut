@@ -20,7 +20,7 @@
     "key": "[img]gfx/ui/events/event_115.png[/img]{The witch folds her fingers and nods. You nod back. And then grab the obsidian dagger and plunge it into her chest. She bleeds like any man or woman you know. She coughs and chokes on her blood like any living being ",
     "original": "[img]gfx/ui/events/event_115.png[/img]{The witch folds her fingers and nods. You nod back. And then grab the obsidian dagger and plunge it into her chest. She bleeds like any man or woman you know. She coughs and chokes on her blood like any living being you know. And she reels backward, eyes wide with fear, like many you've known before. You draw the dagger out and kick her. She goes wailing and her hands reach out and drag down fistfuls of dreamcatchers and cobwebs alike and her elbow slaps a board of wooden cutlery and the utensils scatter all over the hut with hollow clattering. Weak fingers clasp a butterknife, her eyes piercing yours. She coughs once, twice. She drops the butterknife to pound her chest with a fist and a spurt of blood spurts onto her chin. She looks up.%SPEECH_ON%We had a deal, sellsword.%SPEECH_OFF%You sheathe the dagger and nod.%SPEECH_ON%Aye, you had a deal with a mercenary and you got what you wanted out of it. Myself? I had a deal with the world to get rid of you and your ilk whole. Nice talk and have a good life.%SPEECH_OFF%Gargling, the hexen's head lowers to the floor and her body goes limp. When you head outside the company asks what happened. You tell them to burn the hut and prepare to get back on the road.}",
     "translation": "[img]gfx/ui/events/event_115.png[/img]{女巫交叠十指点头致意。你回以颔首，随即抓起黑曜石匕首刺入她的胸膛。她流血的样子与你熟知的凡人无异，呛咳着鲜血的模样与任何生灵别无二致。她踉跄后退时眼中迸发的惊惧，亦如你曾见过的无数将死之人。你抽出匕首抬脚猛踹，她哀嚎着向后倒去，双手胡乱抓扯下大把捕梦网与蛛网，手肘撞翻木制餐具架，器皿哗啦啦散落满屋。她用苍白的手指抓起一把黄油餐刀，目光如利箭穿透你。两声呛咳后，她扔下餐刀握拳捶打胸口，一股鲜血喷上了下巴。她抬起头来。%SPEECH_ON%我们有约定，佣兵。%SPEECH_OFF%你将匕首收回，并点点头。%SPEECH_ON%没错，你和雇佣兵有约定，你得到了你想要的。而我呢？我和这个世界达成了协议，要把你和你的同类消灭干净。聊得很愉快，祝你往后的日子过得好。%SPEECH_OFF%女巫喉间咯咯作响，脑袋垂到地板上，身子瘫软下来。当你走出小屋时，战团问发生了什么事。你告诉他们焚烧小屋，准备上路。}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_115.png[/img]{The witch folds her fingers and nods. You nod back. And then grab the obsidian dagger and plunge it into her chest. She bleeds like any man or woman you know. She coughs and chokes on her blood like any living being you know. And she reels backward, eyes wide with fear, like many you've known before. You draw the dagger out and kick her. She goes wailing and her hands reach out and drag down fistfuls of dreamcatchers and cobwebs alike and her elbow slaps a board of wooden cutlery and the utensils scatter all over the hut with hollow clattering. Weak fingers clasp a butterknife, her eyes piercing yours. She coughs once, twice. She drops the butterknife to pound her chest with a fist and a spurt of blood spurts onto her chin. She looks up.%SPEECH_ON%We had a deal, sellsword.%SPEECH_OFF%You sheathe the dagger and nod.%SPEECH_ON%Aye, you had a deal with a mercenary and you got what you wanted out of it. Myself? I had a deal with the world to get rid of you and your ilk whole. Nice talk and have a good life.%SPEECH_OFF%Gargling, the hexen's head lowers to the floor and her body goes limp. When you head outside the company asks what happened. You tell them to burn the hut and prepare to get back on the road.}\""
   },
   {
@@ -52,7 +52,7 @@
     "key": "[img]gfx/ui/events/event_115.png[/img]{Shrugging and leaning back, the hexen asks you to repeat the name. 'Davkul.' She shakes her head.%SPEECH_ON%I have heard nothing about this Davkul. A supposed god you say? Well, he has not spoken to me.%SPEECH_OFF%Yo",
     "original": "[img]gfx/ui/events/event_115.png[/img]{Shrugging and leaning back, the hexen asks you to repeat the name. 'Davkul.' She shakes her head.%SPEECH_ON%I have heard nothing about this Davkul. A supposed god you say? Well, he has not spoken to me.%SPEECH_OFF%You stare at her and try to pry a hidden truth from her eyes, but she seems earnest in her response and you change the subject.}",
     "translation": "[img]gfx/ui/events/event_115.png[/img]{女巫耸耸肩，往后一靠，让你再说一遍那个名字。“达库尔。”她摇了摇头。%SPEECH_ON%我没有听说过这个达库尔。你说他是一个所谓的神？好吧，他没有与我交谈过。%SPEECH_OFF%你盯着她，试图从她的眼中窥探到一个隐藏的真相，但她的回答似乎很真诚，你改变了话题。}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_115.png[/img]{Shrugging and leaning back, the hexen asks you to repeat the name. 'Davkul.' She shakes her head.%SPEECH_ON%I have heard nothing about this Davkul. A supposed god you say? Well, he has not spoken to me.%SPEECH_OFF%You stare at her and try to pry a hidden truth from her eyes, but she seems earnest in her response and you change the subject.}\""
   },
   {
@@ -180,7 +180,7 @@
     "key": "We're done, then, and I shall take my leave.",
     "original": "We're done, then, and I shall take my leave.",
     "translation": "那就到此为止，我告辞了。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"We're done, then, and I shall take my leave.\""
   },
   {

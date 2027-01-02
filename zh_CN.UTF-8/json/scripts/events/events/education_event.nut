@@ -4,7 +4,7 @@
     "key": "See what you can teach him.",
     "original": "See what you can teach him.",
     "translation": "看看你能教他些什么。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'See what you can teach him.'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Taught ",
     "original": "Taught ",
     "translation": "教导了",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Scholar.improveMood(2.0, 'Taught ' + _event.m.DumbGuy.getName() + ' something')"
   },
   {
@@ -28,7 +28,7 @@
     "key": "[img]gfx/ui/events/event_15.png[/img]{You come across %scholar% and %dumbguy% staring at a patch of dirt. Along the brown canvas you see that %scholar_short% has drawn geometric shapes, letters, numbers, and what look like constellations. It appears that ",
     "original": "[img]gfx/ui/events/event_15.png[/img]{You come across %scholar% and %dumbguy% staring at a patch of dirt. Along the brown canvas you see that %scholar_short% has drawn geometric shapes, letters, numbers, and what look like constellations. It appears that they've been at this for hours now. \n\nA teaching stick in hand, %scholar% madly points at one of the star clusters and demands to know what it is. %dumbguy%, with a pained expression, guesses a sheep. %scholar% snaps the teaching stick in half and kicks dirt all over his drawings. It's a horse! A horse! %scholar% sighs heavily before marching off to the beat of endless profanity. Personally, you thought it was a crab. | You find %scholar% standing over %dumbguy%. Count the beetles, don't smash them, the learned man says with exasperation. %dumbguy% looks down at his beetle-juiced hands where {fragments of insect carapaces | carapaces of once-insects} dot his flesh. He nods, understandingly, and turns to pulling the beetles' legs off instead. %scholar% lets out a string of swears you've never heard in your life. | You find %scholar% and %dumbguy% yelling at one another. It appears they're at a very red-faced crossroads. %dumbguy_short% says he doesn't care if he's dumb, and the %scholar_short% argues that every man should be learned. Well it appears %dumbguy_short% would prefer to be left to his devices for he shows %scholar_short% his back as he walks away. Guess that's the end of the lesson for both men. | You find %dumbguy% squatting beside a creek, staring at himself in the shimmering reflection. He must have been at it for a while now for he's showing signs of sunburn. You ask if everything is alright, to which he explains that he is not 'getting it' with %scholar%'s teachings, and that %scholar% nearly went mad today before finally giving up on the venture. You explain that %dumbguy% doesn't have to be smart, he just needs to know how to swing a sword and shoot a bow. That's what you hired him for, after all. The man tries to hide a smile, but the running water betrays him. You take him back to camp where you then tell %scholar% to lay off for a while.}",
     "translation": "[img]gfx/ui/events/event_15.png[/img]{你发现 %scholar% 和 %dumbguy% 正盯着一块泥地。 原来 %scholar_short% 以这片褐土为画布，在上面画了一些几何图形，字母，数字，以及一些看着像星座一样的图案。 很显然教学工作已经持续了几个钟头了。 \n\n%scholar% 手拿教鞭，发疯似的指着一簇星星，追问那是什么。%dumbguy% 一脸痛苦，猜是只羊。%scholar% 把教鞭折成两截，一脚扬起尘土盖住了所有图案。那是匹马！马！%scholar% 长叹一声，一路骂骂咧咧地走了。你倒觉得那是只螃蟹。 | 不久你看到 %scholar% 又盯着 %dumbguy% 做事。“仔细数甲虫，别碾死它们”，扮老师的某人恼怒地叮嘱道。%dumbguy% 低头看着自己沾满甲虫汁液的双手，上面还粘着点点{虫壳碎片 | 曾经是虫子的甲壳}。 他点头，带着完全理解的表情，开始扯掉剩余活甲虫的腿。于是你从 %scholar% 嘴里听到了从未听过的污言秽语。 | 而后你听见 %scholar% 和 %dumbguy% 正在对吼。 俩人已经面红脖子粗。%dumbguy_short% 说老子就这德行咋地吧，而 %scholar_short% 坚持认为人人都该读书认字。 于是 %dumbguy_short% 干脆一拍屁股不搭理 %scholar_short% 了。 看来这就是这场师生游戏的最后一课了。 | 你发现 %dumbguy% 蹲在小溪边，正盯着自己映在粼粼水波里的倒影发呆。 这家伙连发呆都能把自己晒得暴皮。 你赶紧问他出了啥事，他抱怨说 %scholar% 教的玩意儿他根本不能理解，今天 %scholar% 差点被逼疯，终于决定放弃。 你宽慰 %dumbguy% 说这没什么大不了的，他用不着多聪明，会挥剑射箭就行。毕竟你雇他就是为了这个。他想藏住笑意，水中的倒影却出卖了他。你带他回到营地，让 %scholar% 暂时别再教了。}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_15.png[/img]{You come across %scholar% and %dumbguy% staring at a patch of dirt. Along the brown canvas you see that %scholar_short% has drawn geometric shapes, letters, numbers, and what look like constellations. It appears that they've been at this for hours now. \n\nA teaching stick in hand, %scholar% madly points at one of the star clusters and demands to know what it is. %dumbguy%, with a pained expression, guesses a sheep. %scholar% snaps the teaching stick in half and kicks dirt all over his drawings. It's a horse! A horse! %scholar% sighs heavily before marching off to the beat of endless profanity. Personally, you thought it was a crab. | You find %scholar% standing over %dumbguy%. Count the beetles, don't smash them, the learned man says with exasperation. %dumbguy% looks down at his beetle-juiced hands where {fragments of insect carapaces | carapaces of once-insects} dot his flesh. He nods, understandingly, and turns to pulling the beetles' legs off instead. %scholar% lets out a string of swears you've never heard in your life. | You find %scholar% and %dumbguy% yelling at one another. It appears they're at a very red-faced crossroads. %dumbguy_short% says he doesn't care if he's dumb, and the %scholar_short% argues that every man should be learned. Well it appears %dumbguy_short% would prefer to be left to his devices for he shows %scholar_short% his back as he walks away. Guess that's the end of the lesson for both men. | You find %dumbguy% squatting beside a creek, staring at himself in the shimmering reflection. He must have been at it for a while now for he's showing signs of sunburn. You ask if everything is alright, to which he explains that he is not 'getting it' with %scholar%'s teachings, and that %scholar% nearly went mad today before finally giving up on the venture. You explain that %dumbguy% doesn't have to be smart, he just needs to know how to swing a sword and shoot a bow. That's what you hired him for, after all. The man tries to hide a smile, but the running water betrays him. You take him back to camp where you then tell %scholar% to lay off for a while.}\""
   },
   {
@@ -36,7 +36,7 @@
     "key": " anything",
     "original": " anything",
     "translation": "任何事情",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Scholar.worsenMood(2.0, 'Failed to teach ' + _event.m.DumbGuy.getName() + ' anything')"
   },
   {
@@ -44,7 +44,7 @@
     "key": " is no longer dumb",
     "original": " is no longer dumb",
     "translation": "不再傻了",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.DumbGuy.getName() + ' is no longer dumb'"
   },
   {
@@ -52,7 +52,7 @@
     "key": " something",
     "original": " something",
     "translation": "某些东西",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Scholar.improveMood(2.0, 'Taught ' + _event.m.DumbGuy.getName() + ' something')"
   },
   {
@@ -68,7 +68,7 @@
     "key": "[img]gfx/ui/events/event_15.png[/img]During your travels, %scholar% has taken some interest in %dumbguy%'s intellectual shortcomings. %scholar_short% says that, with some time, he could learn the man a thing or two. %dumbguy_short% can put one foot in fro",
     "original": "[img]gfx/ui/events/event_15.png[/img]During your travels, %scholar% has taken some interest in %dumbguy%'s intellectual shortcomings. %scholar_short% says that, with some time, he could learn the man a thing or two. %dumbguy_short% can put one foot in front of the other - and sometimes quite confidently - but you think that's about where his aptitude for all things comes to an end. Not only that, but %scholar_short% has gotten easily frustrated in the past. Teaching the dumb brother might just be an exercise in inflating his own ego.",
     "translation": "[img]gfx/ui/events/event_15.png[/img]旅途之中，%scholar% 对 %dumbguy%的弱智现象产生了某种兴趣。%scholar_short% 说，给他一些时间，他可以教那个蠢货多学点东西。%dumbguy_short% 会把一只脚迈到另一只脚前面去，有时走得还相当自信。不过你觉得，他的本事大概也就到此为止了。 不仅如此，%scholar_short% 以往的表现显示其性格属于不太禁得起挫折的类型。 因此他这种好为人师的表现也许只是为了满足自己的虚荣心。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_15.png[/img]During your travels, %scholar% has taken some interest in %dumbguy%'s intellectual shortcomings. %scholar_short% says that, with some time, he could learn the man a thing or two. %dumbguy_short% can put one foot in front of the other - and sometimes quite confidently - but you think that's about where his aptitude for all things comes to an end. Not only that, but %scholar_short% has gotten easily frustrated in the past. Teaching the dumb brother might just be an exercise in inflating his own ego.\""
   },
   {
@@ -76,7 +76,7 @@
     "key": "Leave %dumbguy% alone.",
     "original": "Leave %dumbguy% alone.",
     "translation": "别管 %dumbguy% 了。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Leave %dumbguy% alone.'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "{Why will you not learn?! | Ignorance is bliss.}",
     "original": "{Why will you not learn?! | Ignorance is bliss.}",
     "translation": "{你为什么不学？！ | 无知是福。}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = '{Why will you not learn?! | Ignorance is bliss.}'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Failed to teach ",
     "original": "Failed to teach ",
     "translation": "没能教会",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Scholar.worsenMood(2.0, 'Failed to teach ' + _event.m.DumbGuy.getName() + ' anything')"
   },
   {
@@ -100,7 +100,7 @@
     "key": "sha256:8c0fe2615e44db7e0f9708047193f6eea5e90331873812d64a08baec7fd89757",
     "original": "Fascinating.",
     "translation": "真不错。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Fascinating.\""
   }
 ]

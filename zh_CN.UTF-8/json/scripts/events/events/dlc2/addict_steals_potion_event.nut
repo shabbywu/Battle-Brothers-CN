@@ -4,7 +4,7 @@
     "key": "Was flogged on your orders",
     "original": "Was flogged on your orders",
     "translation": "按你的命令受了鞭刑",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Addict.worsenMood(2.5, 'Was flogged on your orders')"
   },
   {
@@ -12,7 +12,7 @@
     "key": "This needs to stop now, %addict%.",
     "original": "This needs to stop now, %addict%.",
     "translation": "现在需要停止，%addict%。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'This needs to stop now, %addict%.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": " receives an injury",
     "original": " receives an injury",
     "translation": "受到一处创伤",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Addict.getName() + ' receives an injury'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Enough. I'll have this bloody demon whipped out of you!",
     "original": "Enough. I'll have this bloody demon whipped out of you!",
     "translation": "够了。我要用鞭子把这个该死的恶魔从你身上抽出去！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Enough. I'll have this bloody demon whipped out of you!\""
   },
   {
@@ -36,7 +36,7 @@
     "key": "Appalled by your order to have ",
     "original": "Appalled by your order to have ",
     "translation": "对你下令将",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.worsenMood(1.0, 'Appalled by your order to have ' + _event.m.Addict.getName() + ' flogged')"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Get him out of my sight.",
     "original": "Get him out of my sight.",
     "translation": "让他滚出我的视线。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Get him out of my sight.'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Nice talking.",
     "original": "Nice talking.",
     "translation": "说得好。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Nice talking.'"
   },
   {
@@ -60,7 +60,7 @@
     "key": " is no longer an addict",
     "original": " is no longer an addict",
     "translation": "不再药物成瘾",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Addict.getName() + ' is no longer an addict'"
   },
   {
@@ -68,7 +68,7 @@
     "key": " flogged",
     "original": " flogged",
     "translation": "处以鞭刑感到震惊",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.worsenMood(1.0, 'Appalled by your order to have ' + _event.m.Addict.getName() + ' flogged')"
   },
   {
@@ -76,7 +76,7 @@
     "key": "[img]gfx/ui/events/event_05.png[/img]{You go to check the inventory only to find %addict% splayed half-assed into a barrel, all four limbs hanging over the lip. There's a number of vials collected onto his belly. He stares at you with dim, reddened eyes, ",
     "original": "[img]gfx/ui/events/event_05.png[/img]{You go to check the inventory only to find %addict% splayed half-assed into a barrel, all four limbs hanging over the lip. There's a number of vials collected onto his belly. He stares at you with dim, reddened eyes, and the sockets holding them are purple as though all the blood had rushed there. You ask what the hell is going on and %addict% only smiles.%SPEECH_ON%Do, uh, do what you must. Er, captain. For I have already won.%SPEECH_OFF%}",
     "translation": "[img]gfx/ui/events/event_05.png[/img]{你去查看库存，却发现%addict%半个身子陷在桶里，四肢悬在桶外，肚子上堆了好些药瓶。他用昏暗、红肿的眼睛盯着你，眼窝发紫，就像所有的血液都涌到那里一样。你问他到底发生了什么，%addict%只是微笑着说。%SPEECH_ON%做吧，队长，做你必须做的事情。因为我已经赢了。%SPEECH_OFF%}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]{You go to check the inventory only to find %addict% splayed half-assed into a barrel, all four limbs hanging over the lip. There's a number of vials collected onto his belly. He stares at you with dim, reddened eyes, and the sockets holding them are purple as though all the blood had rushed there. You ask what the hell is going on and %addict% only smiles.%SPEECH_ON%Do, uh, do what you must. Er, captain. For I have already won.%SPEECH_OFF%}\""
   },
   {
@@ -100,7 +100,7 @@
     "key": "I just hope you'll heal in time.",
     "original": "I just hope you'll heal in time.",
     "translation": "我只希望你能及时康复。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"I just hope you'll heal in time.\""
   },
   {
@@ -108,7 +108,7 @@
     "key": "[img]gfx/ui/events/event_05.png[/img]{You pull %addict% out of the barrel and throw him to the ground. He wobbles there as though the earth was a staircase and he was looking down the top step's precipice.%SPEECH_ON%Oy, sir, careful, it's just down and do",
     "original": "[img]gfx/ui/events/event_05.png[/img]{You pull %addict% out of the barrel and throw him to the ground. He wobbles there as though the earth was a staircase and he was looking down the top step's precipice.%SPEECH_ON%Oy, sir, careful, it's just down and down!%SPEECH_OFF%At first you think to kick his arse, but relent. You crouch and set down next to the man as he rolls over to stare at the clouds. Time passes, and after a while %addict% purses his lips and you can see clarity has returned to his eyes.%SPEECH_ON%I got a problem, sir.%SPEECH_OFF%You nod and tell him to ease up on the potions, that you can't trust him in this state. If he's got a problem with being a sellsword, if that's why he's like this, then that's okay, but it is a problem. He purses his lips again and nods.%SPEECH_ON%Thank you, sir. I'll do my best to unfark myself and set things straight.%SPEECH_OFF%}",
     "translation": "[img]gfx/ui/events/event_05.png[/img]{你从酒桶里拉出%addict%并将他摔倒在地。他在那里摇摇晃晃，好像脚下是一道楼梯，他正站在最高一级往下看。%SPEECH_ON%喂，先生，小心点，下面就是一直往下，不停地往下！%SPEECH_OFF%起初，你想踢他的屁股，但最终放弃了。你蹲下来坐在他旁边，等着他翻身仰望云霄。时间过去了一会儿，%addict%抿起嘴唇，你能看到他的眼睛恢复了清明。%SPEECH_ON%我有问题，先生。%SPEECH_OFF%你点了点头，告诉他要减少药剂的使用量，因为他这副模样实在叫你信不过。要是因为受不了当佣兵才变成这样，你能理解，但这问题总得解决。他再次抿起嘴唇点头。%SPEECH_ON%谢谢你，先生。我会尽力解决自己的问题，把事情理顺的。%SPEECH_OFF%}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]{You pull %addict% out of the barrel and throw him to the ground. He wobbles there as though the earth was a staircase and he was looking down the top step's precipice.%SPEECH_ON%Oy, sir, careful, it's just down and down!%SPEECH_OFF%At first you think to kick his arse, but relent. You crouch and set down next to the man as he rolls over to stare at the clouds. Time passes, and after a while %addict% purses his lips and you can see clarity has returned to his eyes.%SPEECH_ON%I got a problem, sir.%SPEECH_OFF%You nod and tell him to ease up on the potions, that you can't trust him in this state. If he's got a problem with being a sellsword, if that's why he's like this, then that's okay, but it is a problem. He purses his lips again and nods.%SPEECH_ON%Thank you, sir. I'll do my best to unfark myself and set things straight.%SPEECH_OFF%}\""
   },
   {
@@ -116,7 +116,7 @@
     "key": "[img]gfx/ui/events/event_38.png[/img]{You have %addict% taken to an ad-hoc whipping post. He lays limply against the wood, his fingers splayed out and pinching and clenching. He looks like he's chasing butterflies, and he carries that absent look when %ot",
     "original": "[img]gfx/ui/events/event_38.png[/img]{You have %addict% taken to an ad-hoc whipping post. He lays limply against the wood, his fingers splayed out and pinching and clenching. He looks like he's chasing butterflies, and he carries that absent look when %otherbrother% hides him fierce with the whip.\n\n At first, the whipping does nothing, not even as it snaps across the man's back, leaving crescents of crimson. But after a few strikes, he wakes to reality and begins to scream. You come around to face him and ask if he'll swallow his addiction. He nods hurriedly. You let him get whipped again, and ask again, and again he nods. Another whipping, another question, another answer. So this goes, until he is broken and whatever ailed him is gone.}",
     "translation": "[img]gfx/ui/events/event_38.png[/img]{你们把%addict%带到了一个临时的鞭刑柱前。他瘫软地躺在木头上，手指张开，不停地拧动着。他的眼神像在追逐蝴蝶，当%otherbrother%用鞭子抽打他时，他带着茫然的表情。\n\n起初，鞭打似乎无济于事，即使鞭子呼啸着抽在他的背上，也只残留了一道道红斑。但几次抽打之后，他渐渐清醒，开始尖叫。你绕到他面前，问他愿不愿意戒掉药瘾，他急忙点头。你让他再次挨鞭子，然后问他同样的问题，他再次点头。又来一轮的鞭打、问题和回答，这样不断重复着，直到他彻底崩溃，那折磨他的瘾头也消失了。}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_38.png[/img]{You have %addict% taken to an ad-hoc whipping post. He lays limply against the wood, his fingers splayed out and pinching and clenching. He looks like he's chasing butterflies, and he carries that absent look when %otherbrother% hides him fierce with the whip.\n\n At first, the whipping does nothing, not even as it snaps across the man's back, leaving crescents of crimson. But after a few strikes, he wakes to reality and begins to scream. You come around to face him and ask if he'll swallow his addiction. He nods hurriedly. You let him get whipped again, and ask again, and again he nods. Another whipping, another question, another answer. So this goes, until he is broken and whatever ailed him is gone.}\""
   },
   {
@@ -124,7 +124,7 @@
     "key": "sha256:2b42eb2d1982ee5b3aa7aae6234890879a0ea65904d00a99fe8d29ef2e5ec018",
     "original": "Goddammit.",
     "translation": "该死。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Goddammit.\""
   },
   {
@@ -132,7 +132,7 @@
     "key": "sha256:876cf592ffca227a70d4ba5f376f84372345484c4729c9f6537ade7124e84ea5",
     "original": "[img]gfx/ui/events/event_05.png[/img]{You pull %addict% out of the barrel and throw him to the ground. He wobbles there as though the earth was a staircase and he was looking down the top step's precipice.%SPEECH_ON%Oy, sir, careful, it's just down and down!%SPEECH_OFF%At first you think to kick his arse, but relent. You crouch and set down next to the man as he rolls over to stare at the clouds. After a while he looks over.%SPEECH_ON%You trying to help me?%SPEECH_OFF%You nod and say you are, but %addict% simply smiles and shakes his head.%SPEECH_ON%Ain't talking to you, I'm talking to you!%SPEECH_OFF%He points behind you at the barrel, and by the time you look back the man is up to his feet and charging forward.%SPEECH_ON%Fat sumbitch gon' be smart with me huh!%SPEECH_OFF%The sellsword tackles the barrel and it splinters from top to bottom and a number of items within spill out and shatter. A few mercenaries rush over and get the man and take him away while you count what's been lost.}",
     "translation": "[img]gfx/ui/events/event_05.png[/img]{你将%addict%从桶里拖了出来，把他摔到了地上。他在那里摇摇晃晃，好像脚下是一道楼梯，他正站在最高一级往下看。%SPEECH_ON%喂，先生，小心点，这只是往下，一直往下！%SPEECH_OFF%一开始你想踢他的屁股，但还是放弃了。你蹲下身子，坐在那个人旁边，他翻了个身，看着云彩。过了一会儿，他转过头来。%SPEECH_ON%你要帮我？%SPEECH_OFF%你点了点头，说你是的，但%addict%只是微笑着摇了摇头。%SPEECH_ON%没跟你说话，我说的是你呢！%SPEECH_OFF%他指着你身后的桶，当你回头看的时候，那个人已经站起来向前冲了过去。%SPEECH_ON%你个胖混蛋，敢跟我耍嘴皮子啊！%SPEECH_OFF%佣兵扑向桶，它从上到下裂开了，里面的一些物品散落开来并碎了。几个佣兵跑过来把这个人带走，与此同时，你正在数着失去了什么。}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]{You pull %addict% out of the barrel and throw him to the ground. He wobbles there as though the earth was a staircase and he was looking down the top step's precipice.%SPEECH_ON%Oy, sir, careful, it's just down and down!%SPEECH_OFF%At first you think to kick his arse, but relent. You crouch and set down next to the man as he rolls over to stare at the clouds. After a while he looks over.%SPEECH_ON%You trying to help me?%SPEECH_OFF%You nod and say you are, but %addict% simply smiles and shakes his head.%SPEECH_ON%Ain't talking to you, I'm talking to you!%SPEECH_OFF%He points behind you at the barrel, and by the time you look back the man is up to his feet and charging forward.%SPEECH_ON%Fat sumbitch gon' be smart with me huh!%SPEECH_OFF%The sellsword tackles the barrel and it splinters from top to bottom and a number of items within spill out and shatter. A few mercenaries rush over and get the man and take him away while you count what's been lost.}\""
   }
 ]

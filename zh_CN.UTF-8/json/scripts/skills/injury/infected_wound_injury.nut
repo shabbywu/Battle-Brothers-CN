@@ -20,7 +20,7 @@
     "key": "An unclean wound has painfully festered, draining this character's constitution.",
     "original": "An unclean wound has painfully festered, draining this character's constitution.",
     "translation": "伤口受到污染，已经化脓，疼痛难忍，也让该角色的体质日渐衰弱。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = \"An unclean wound has painfully festered, draining this character's constitution.\""
   },
   {

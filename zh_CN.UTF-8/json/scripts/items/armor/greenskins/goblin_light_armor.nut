@@ -4,7 +4,7 @@
     "key": "Light Armor",
     "original": "Light Armor",
     "translation": "轻甲",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Light Armor'"
   }
 ]

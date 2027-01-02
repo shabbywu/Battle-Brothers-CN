@@ -12,7 +12,7 @@
     "key": "Contains [color=",
     "original": "Contains [color=",
     "translation": "装有[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Contains [color=' + this.Const.UI.Color.PositiveValue + ']' + this.m.Ammo + '[/color] bolts'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "A quiver of bolts, required to use crossbows. Is automatically refilled after each battle if you have enough ammunition.",
     "original": "A quiver of bolts, required to use crossbows. Is automatically refilled after each battle if you have enough ammunition.",
     "translation": "一整袋弩矢，使用弩时必备。弹药充足时，会在战斗后自动补充。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A quiver of bolts, required to use crossbows. Is automatically refilled after each battle if you have enough ammunition.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "[/color] bolts",
     "original": "[/color] bolts",
     "translation": "[/color]支弩矢",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Contains [color=' + this.Const.UI.Color.PositiveValue + ']' + this.m.Ammo + '[/color] bolts'"
   },
   {

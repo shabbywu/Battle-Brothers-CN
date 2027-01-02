@@ -20,7 +20,7 @@
     "key": "Broken Ancient Bladed Pike",
     "original": "Broken Ancient Bladed Pike",
     "translation": "断刃古代刃枪",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Broken Ancient Bladed Pike'"
   }
 ]

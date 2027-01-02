@@ -4,7 +4,7 @@
     "key": "Once a barbarian armor broken in battle, this piece has been bathed in the blood of the legendary Ijirok. Powers beyond your understanding mended it whole again, and will likewise mend any wounds of the wearer as well.",
     "original": "Once a barbarian armor broken in battle, this piece has been bathed in the blood of the legendary Ijirok. Powers beyond your understanding mended it whole again, and will likewise mend any wounds of the wearer as well.",
     "translation": "曾在战斗中破损的野蛮人铠甲，在传说中伊吉罗克的鲜血中重生。超越你理解的力量再次修复了它，也会让穿戴者的伤口愈合。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Once a barbarian armor broken in battle, this piece has been bathed in the blood of the legendary Ijirok. Powers beyond your understanding mended it whole again, and will likewise mend any wounds of the wearer as well.'"
   },
   {
@@ -12,7 +12,7 @@
     "key": " points",
     "original": " points",
     "translation": "点生命值",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(actor) + ' heals for ' + healthAdded + ' points')"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Heals [color=",
     "original": "Heals [color=",
     "translation": "每回合回复穿戴者[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Heals [color=' + this.Const.UI.Color.PositiveValue + ']10[/color] hitpoints of the wearer each turn'"
   },
   {
@@ -28,7 +28,7 @@
     "key": " heals for ",
     "original": " heals for ",
     "translation": "恢复了",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(actor) + ' heals for ' + healthAdded + ' points')"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Armor of the Ijirok",
     "original": "Armor of the Ijirok",
     "translation": "伊吉罗克铠甲",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Armor of the Ijirok'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "]10[/color] hitpoints of the wearer each turn",
     "original": "]10[/color] hitpoints of the wearer each turn",
     "translation": "]10[/color]点生命值",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Heals [color=' + this.Const.UI.Color.PositiveValue + ']10[/color] hitpoints of the wearer each turn'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "c3d5b233cb8c9dfc99498b541069e1da16857984482025dfec50caaf8f0eda95",
     "original": "]10[/color] Hitpoints of the wearer each turn",
     "translation": "]10[/color]点生命值",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Heals [color=\" + this.Const.UI.Color.PositiveValue + \"]10[/color] Hitpoints of the wearer each turn\""
   }
 ]

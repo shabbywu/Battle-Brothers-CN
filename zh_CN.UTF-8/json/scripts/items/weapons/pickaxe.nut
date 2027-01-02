@@ -4,7 +4,7 @@
     "key": "Pickaxe",
     "original": "Pickaxe",
     "translation": "鹤嘴镐",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Pickaxe'"
   },
   {

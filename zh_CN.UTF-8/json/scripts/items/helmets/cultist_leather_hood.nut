@@ -4,7 +4,7 @@
     "key": "A thick leather hood that covers the head and neck but limits vision.",
     "original": "A thick leather hood that covers the head and neck but limits vision.",
     "translation": "一顶遮住了头颈部却限制了视野的厚皮兜帽。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A thick leather hood that covers the head and neck but limits vision.'"
   },
   {

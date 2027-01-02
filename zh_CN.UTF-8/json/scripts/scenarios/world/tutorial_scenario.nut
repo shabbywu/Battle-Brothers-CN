@@ -4,7 +4,7 @@
     "key": "[p=c][img]gfx/ui/events/event_21.png[/img][/p][p]You are second-in-command in a mercenary company that has been tracking a brigand named Hoggart for some time now. An unexpected turn of events leaves the company in shatters, and you in charge to rebuild i",
     "original": "[p=c][img]gfx/ui/events/event_21.png[/img][/p][p]You are second-in-command in a mercenary company that has been tracking a brigand named Hoggart for some time now. An unexpected turn of events leaves the company in shatters, and you in charge to rebuild it to its former glory.\n\n[color=#bcad8c]Recommended for new players as it includes some helpful guidance in the beginning.[/color][/p]",
     "translation": "[p=c][img]gfx/ui/events/event_21.png[/img][/p][p]你是一支佣兵战团的副手。战团追踪一名叫霍加特的强盗已有些时日，一场突如其来的变故却让战团支离破碎。现在，重建战团、重现昔日辉煌的重任落在了你肩上。\n\n[color=#bcad8c]推荐新玩家游玩，在游戏初期提供了一些指引。[/color][/p]",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = '[p=c][img]gfx/ui/events/event_21.png[/img][/p][p]You are second-in-command in a mercenary company that has been tracking a brigand named Hoggart for some time now. An unexpected turn of events leaves the company in shatters, and you in charge to rebuild it to its former glory.\n\n[color=#bcad8c]Recommended for new players as it includes some helpful guidance in the beginning.[/color][/p]'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Rebuilding a Company (Tutorial)",
     "original": "Rebuilding a Company (Tutorial)",
     "translation": "重建战团（教程）",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Rebuilding a Company (Tutorial)'"
   }
 ]

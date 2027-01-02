@@ -4,7 +4,7 @@
     "key": "]2[/color] Additional Action Point per tile moved",
     "original": "]2[/color] Additional Action Point per tile moved",
     "translation": "]+2[/color] 每移动一格的行动点消耗",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + ']2[/color] Additional Action Point per tile moved'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Broken Leg",
     "original": "Broken Leg",
     "translation": "腿骨骨折",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Broken Leg'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "]-40%[/color] Initiative",
     "original": "]-40%[/color] Initiative",
     "translation": "]-40%[/color]主动值",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + ']-40%[/color] Initiative'"
   }
 ]

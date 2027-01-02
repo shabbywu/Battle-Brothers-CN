@@ -20,7 +20,7 @@
     "key": "A massive iron chain with a spiked full metal head at the end. Too heavy to be used effectively by the average human.",
     "original": "A massive iron chain with a spiked full metal head at the end. Too heavy to be used effectively by the average human.",
     "translation": "末端连着带尖全金属锤头的大铁链，沉到了一般人用不好的地步。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A massive iron chain with a spiked full metal head at the end. Too heavy to be used effectively by the average human.'"
   }
 ]

@@ -4,7 +4,7 @@
     "key": "This character is prepared to immediately counter-attack on any failed attempt to attack him in melee.",
     "original": "This character is prepared to immediately counter-attack on any failed attempt to attack him in melee.",
     "translation": "该角色已经做好准备，会立即还击所有失败的近战攻击。",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'This character is prepared to immediately counter-attack on any failed attempt to attack him in melee.';"
   },
   {

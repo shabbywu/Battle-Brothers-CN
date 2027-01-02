@@ -12,7 +12,7 @@
     "key": "Don't choose an ambition right now. You'll be asked to choose again after three days.",
     "original": "Don't choose an ambition right now. You'll be asked to choose again after three days.",
     "translation": "暂不选择野心。三天后，你会再次被要求选择。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = \"Don't choose an ambition right now. You'll be asked to choose again after three days.\""
   },
   {

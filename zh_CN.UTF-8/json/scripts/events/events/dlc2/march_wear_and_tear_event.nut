@@ -4,7 +4,7 @@
     "key": "You've traveled the world, %travelbro%. Suggestions?",
     "original": "You've traveled the world, %travelbro%. Suggestions?",
     "translation": "你周游了世界，%travelbro%。建议？",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"You've traveled the world, %travelbro%. Suggestions?\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "Put your boots back on.",
     "original": "Put your boots back on.",
     "translation": "穿上你的靴子。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Put your boots back on.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "%terrainImage%{%thief% the thief sidles up to you. Stepping away and putting your hands in your pockets, you ask what he wants. He smirks and answers.%SPEECH_ON%Alright I'll be honest with you, captain. Last time we stopped in town I helped myself to a bl",
     "original": "%terrainImage%{%thief% the thief sidles up to you. Stepping away and putting your hands in your pockets, you ask what he wants. He smirks and answers.%SPEECH_ON%Alright I'll be honest with you, captain. Last time we stopped in town I helped myself to a blind peacemaker's wares. What? I'd a sore tooth. No reason to pay to fix what the old gods gave me. Anyway, I fixed my tooth. See? What a smile, right? But then I thought I felt some aches, man, aches all over the place! So I visited the peacemaker again and...%SPEECH_OFF%You interrupt the man and ask just how much he stole. He produces a sack of medicinal goods. He proudly puts his hands to his hips and stare out at the world with his crooked grin.%SPEECH_ON%Suffice it to say I ain't hurtin' no more.%SPEECH_OFF%} ",
     "translation": "%terrainImage%{小偷%thief%悄悄凑到你身旁。你往旁边挪了挪，把手放进口袋里，问他想干啥。他咧嘴一笑，回答道。%SPEECH_ON%好吧，队长，我跟你说实话。上次我们在镇上停留时，我顺了个瞎眼和事佬的货。什么？我牙疼。旧神给的牙，凭什么还得花钱修？反正我的牙是治好了。看见没？这笑容多好看，对吧？但是，之后我觉得浑身都疼，真的哪儿都疼！所以我又去拜访了那个和事佬，然后……%SPEECH_OFF%你打断了这个男人，询问他偷了多少东西。他拿出了一袋药物。他骄傲地双手叉腰，用他扭曲的笑容凝视着这个世界。%SPEECH_ON%不用多说，我现在不再疼了。%SPEECH_OFF%} ",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"%terrainImage%{%thief% the thief sidles up to you. Stepping away and putting your hands in your pockets, you ask what he wants. He smirks and answers.%SPEECH_ON%Alright I'll be honest with you, captain. Last time we stopped in town I helped myself to a blind peacemaker's wares. What? I'd a sore tooth. No reason to pay to fix what the old gods gave me. Anyway, I fixed my tooth. See? What a smile, right? But then I thought I felt some aches, man, aches all over the place! So I visited the peacemaker again and...%SPEECH_OFF%You interrupt the man and ask just how much he stole. He produces a sack of medicinal goods. He proudly puts his hands to his hips and stare out at the world with his crooked grin.%SPEECH_ON%Suffice it to say I ain't hurtin' no more.%SPEECH_OFF%} \""
   },
   {
@@ -36,7 +36,7 @@
     "key": "What were we complaining about again?",
     "original": "What were we complaining about again?",
     "translation": "我们又在抱怨什么了？",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'What were we complaining about again?'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Fashioned himself something nice from cloth scraps",
     "original": "Fashioned himself something nice from cloth scraps",
     "translation": "用碎布给自己做了件好衣裳",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Tailor.improveMood(1.0, 'Fashioned himself something nice from cloth scraps')"
   },
   {
@@ -60,7 +60,7 @@
     "key": " suffers light wounds",
     "original": " suffers light wounds",
     "translation": "受到了轻微伤",
-    "stage": 1,
+    "stage": 5,
     "context": "text = bro.getName() + ' suffers light wounds'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "%terrainImage%{When it comes to walking the earth, %travelbro% is longer in the tooth than anyone. He laughs at the plight of his fellow sellswords.%SPEECH_ON%Ah, now this is what I'm talking about! Nevermind the pain, men, embrace the soreness!%SPEECH_OF",
     "original": "%terrainImage%{When it comes to walking the earth, %travelbro% is longer in the tooth than anyone. He laughs at the plight of his fellow sellswords.%SPEECH_ON%Ah, now this is what I'm talking about! Nevermind the pain, men, embrace the soreness!%SPEECH_OFF%The company collectively tells him to stuff it, but the roadman happily wiggles his toes around. You didn't even realize he had his boots off before that, his feet are so calloused you thought the bony figures but folds of leather!}",
     "translation": "%terrainImage%{论起走南闯北，没人比%travelbro%更有经验。他看着同伴的窘态笑了起来。%SPEECH_ON%啊，这才像话！别管疼痛，伙计们，拥抱酸痛吧！%SPEECH_OFF%队员们异口同声地叫他闭嘴，可这老行家还在乐呵呵地扭着脚趾。你这才发现他早就脱了靴子。他脚上的茧子厚得让你把那些骨节分明的脚趾当成了靴皮上的褶子！}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"%terrainImage%{When it comes to walking the earth, %travelbro% is longer in the tooth than anyone. He laughs at the plight of his fellow sellswords.%SPEECH_ON%Ah, now this is what I'm talking about! Nevermind the pain, men, embrace the soreness!%SPEECH_OFF%The company collectively tells him to stuff it, but the roadman happily wiggles his toes around. You didn't even realize he had his boots off before that, his feet are so calloused you thought the bony figures but folds of leather!}\""
   },
   {
@@ -76,7 +76,7 @@
     "key": "%terrainImage%{The next stop ain't far. You hope the men can keep it together until they get there. What bandages you have are applied as necessary.}",
     "original": "%terrainImage%{The next stop ain't far. You hope the men can keep it together until they get there. What bandages you have are applied as necessary.}",
     "translation": "%terrainImage%{下一站并不远。你希望士兵们能够一直坚持走到那里。你会根据需要使用你所拥有的绷带。}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"%terrainImage%{The next stop ain't far. You hope the men can keep it together until they get there. What bandages you have are applied as necessary.}\""
   },
   {
@@ -84,7 +84,7 @@
     "key": "%terrainImage%{Marching all around the world has put some wear and tear on the men. Whenever a mercenary takes off a boot you can see the blood seeping through his sock. They've accumulated sores and boils. One man peels the flesh off his toe and says he ",
     "original": "%terrainImage%{Marching all around the world has put some wear and tear on the men. Whenever a mercenary takes off a boot you can see the blood seeping through his sock. They've accumulated sores and boils. One man peels the flesh off his toe and says he regrets doing that and you nod. All in all, this is the price to pay for being on the road so much.}",
     "translation": "%terrainImage%{连日四处行军，队员们的脚都磨坏了。每当雇佣兵脱下靴子时，你都能看到血液透过他的袜子渗出来。他们脚上生满了疮和疖子。一个队员从脚趾上撕下一块皮肉，随即就说后悔了，你点了点头。总的来说，这是长期在路上付出的代价。}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"%terrainImage%{Marching all around the world has put some wear and tear on the men. Whenever a mercenary takes off a boot you can see the blood seeping through his sock. They've accumulated sores and boils. One man peels the flesh off his toe and says he regrets doing that and you nod. All in all, this is the price to pay for being on the road so much.}\""
   },
   {
@@ -92,7 +92,7 @@
     "key": "Now that's a magician if I've ever see one.",
     "original": "Now that's a magician if I've ever see one.",
     "translation": "这可真是个变戏法的高手。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Now that's a magician if I've ever see one.\""
   },
   {
@@ -100,7 +100,7 @@
     "key": "Enjoyed life on the road",
     "original": "Enjoyed life on the road",
     "translation": "在路上享受生活",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Vagabond.improveMood(1.0, 'Enjoyed life on the road')"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Suck it up.",
     "original": "Suck it up.",
     "translation": "忍一时，风平浪静。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Suck it up.'"
   },
   {
@@ -116,7 +116,7 @@
     "key": "Wait. %streetrat%, you look like you have something to say?",
     "original": "Wait. %streetrat%, you look like you have something to say?",
     "translation": "等等，%streetrat%，你看起来有话要说？",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Wait. %streetrat%, you look like you have something to say?'"
   },
   {
@@ -124,7 +124,7 @@
     "key": "%terrainImage%{%tailor% the tailor rubs his chin with two fingers. He finally points them forward.%SPEECH_ON%I've got it. Gentlemen, give me every scrap of unused or trashy clothing you have. Every article you got. Hand it over. There you go. Yes, that's ",
     "original": "%terrainImage%{%tailor% the tailor rubs his chin with two fingers. He finally points them forward.%SPEECH_ON%I've got it. Gentlemen, give me every scrap of unused or trashy clothing you have. Every article you got. Hand it over. There you go. Yes, that's absolutely trash, %otherbrother%. Your favorite shirt? By the gods, just give it to me already. Thank you.%SPEECH_OFF%The tailor collects armfuls of discarded clothing and gets to work with his scissors. He slices and dices and pauses. He pauses a lot, always unsure of his work. But finally he presents the results. A pile of fresh socks and enough left over scraps to furnish some extra bandages. He's also wearing a surprisingly flashy new garb that you've no clue how he created.}",
     "translation": "%terrainImage%{裁缝%tailor%用两根手指摩擦下巴，终于伸手指向前方。%SPEECH_ON%我想到了！各位，把你们所有没用或破烂的衣服都给我。每一件都要。拿过来。没错，那确实是破烂，%otherbrother%。你最喜欢的衬衫？诸神在上，赶紧给我吧。谢谢。%SPEECH_OFF%裁缝收集了一大堆废弃的衣服，并开始他的工作。他剪剪停停，总是拿不定主意。最后他终于亮出了成果——一堆新袜子，剩下的布头还够再做些绷带。他还穿着一套令人惊讶的花哨新装，你完全不知道他是如何制造的。}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"%terrainImage%{%tailor% the tailor rubs his chin with two fingers. He finally points them forward.%SPEECH_ON%I've got it. Gentlemen, give me every scrap of unused or trashy clothing you have. Every article you got. Hand it over. There you go. Yes, that's absolutely trash, %otherbrother%. Your favorite shirt? By the gods, just give it to me already. Thank you.%SPEECH_OFF%The tailor collects armfuls of discarded clothing and gets to work with his scissors. He slices and dices and pauses. He pauses a lot, always unsure of his work. But finally he presents the results. A pile of fresh socks and enough left over scraps to furnish some extra bandages. He's also wearing a surprisingly flashy new garb that you've no clue how he created.}\""
   },
   {
@@ -140,7 +140,7 @@
     "key": "Put your damn boots back on.",
     "original": "Put your damn boots back on.",
     "translation": "穿上你那该死的靴子。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Put your damn boots back on.'"
   },
   {
@@ -148,7 +148,7 @@
     "key": "Maybe we can fashion some fresh wrappings from what we've got?",
     "original": "Maybe we can fashion some fresh wrappings from what we've got?",
     "translation": "要不就用手头的东西做些新裹脚布？",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Maybe we can fashion some fresh wrappings from what we've got?\""
   },
   {

@@ -12,7 +12,7 @@
     "key": "A masterfully crafted spear that feels surprisingly light, yet sturdy.",
     "original": "A masterfully crafted spear that feels surprisingly light, yet sturdy.",
     "translation": "这是一支制作精良的矛，出奇轻盈，却很结实。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A masterfully crafted spear that feels surprisingly light, yet sturdy.'"
   }
 ]

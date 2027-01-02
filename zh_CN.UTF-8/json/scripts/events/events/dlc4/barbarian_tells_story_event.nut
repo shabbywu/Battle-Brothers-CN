@@ -4,7 +4,7 @@
     "key": "Felt entertained",
     "original": "Felt entertained",
     "translation": "感到愉快",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(1.0, 'Felt entertained')"
   },
   {
@@ -28,7 +28,7 @@
     "key": "sha256:08c13a55d0a0869af42459874be689843f5dddd152992f7c1b3aa227ed9d1279",
     "original": "Captivating.",
     "translation": "引人入胜啊。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Captivating.\""
   }
 ]

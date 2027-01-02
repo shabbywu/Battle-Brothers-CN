@@ -12,7 +12,7 @@
     "key": "A noble at heart, the disowned nobleman %name% returned to his family. Word has it he kicked in the doors and demanded a royal seat. An usurper challenged him in combat and, well, %name% learned a lot in his days with the %companyname% and he now sits on ",
     "original": "A noble at heart, the disowned nobleman %name% returned to his family. Word has it he kicked in the doors and demanded a royal seat. An usurper challenged him in combat and, well, %name% learned a lot in his days with the %companyname% and he now sits on a very, very comfortable throne.",
     "translation": "即便被断绝关系，%name%还是遵循内心的贵族情怀，回到了家族。相传他踢门而入，要求登上王位。篡位者向他发起了挑战，不过，%name%在%companyname%学到了很多，现在他坐在一把非常、非常舒适的王座上。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.GoodEnding = 'A noble at heart, the disowned nobleman %name% returned to his family. Word has it he kicked in the doors and demanded a royal seat. An usurper challenged him in combat and, well, %name% learned a lot in his days with the %companyname% and he now sits on a very, very comfortable throne.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "the Disowned",
     "original": "the Disowned",
     "translation": "被断绝关系者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Disowned'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "the Exiled",
     "original": "the Exiled",
     "translation": "流放者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Exiled'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "the Disgraced",
     "original": "the Disgraced",
     "translation": "受辱者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Disgraced'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Disowned nobles often have profited from some training in melee fighting at court.",
     "original": "Disowned nobles often have profited from some training in melee fighting at court.",
     "translation": "废嗣贵族从宫廷格斗训练中受益良多。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.BackgroundDescription = 'Disowned nobles often have profited from some training in melee fighting at court.'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Disowned Noble",
     "original": "Disowned Noble",
     "translation": "废嗣贵族",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Disowned Noble'"
   }
 ]

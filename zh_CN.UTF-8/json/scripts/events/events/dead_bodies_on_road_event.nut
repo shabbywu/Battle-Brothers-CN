@@ -12,7 +12,7 @@
     "key": "Rest in peace.",
     "original": "Rest in peace.",
     "translation": "安息吧。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Rest in peace.'"
   },
   {

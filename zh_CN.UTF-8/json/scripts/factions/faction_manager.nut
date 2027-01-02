@@ -4,7 +4,7 @@
     "key": "STARTING GREATER EVIL - LIVE PHASE!",
     "original": "STARTING GREATER EVIL - LIVE PHASE!",
     "translation": "后期危机进入爆发阶段！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logInfo('STARTING GREATER EVIL - LIVE PHASE!')"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Running simulation for ",
     "original": "Running simulation for ",
     "translation": "正在运行模拟 ",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logInfo('Running simulation for ' + this.Const.Factions.CyclesOnNewCampaign + ' cycles...')"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Goblins",
     "original": "Goblins",
     "translation": "地精",
-    "stage": 1,
+    "stage": 5,
     "context": "f.setName('Goblins')"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Bandits",
     "original": "Bandits",
     "translation": "土匪",
-    "stage": 1,
+    "stage": 5,
     "context": "f.setName('Bandits')"
   },
   {
@@ -36,7 +36,7 @@
     "key": " cycles...",
     "original": " cycles...",
     "translation": "周期...",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logInfo('Running simulation for ' + this.Const.Factions.CyclesOnNewCampaign + ' cycles...')"
   },
   {
@@ -44,7 +44,7 @@
     "key": "STARTING GREATER EVIL - WARNING PHASE!",
     "original": "STARTING GREATER EVIL - WARNING PHASE!",
     "translation": "后期危机进入预警阶段！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logInfo('STARTING GREATER EVIL - WARNING PHASE!')"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Necromancers",
     "original": "Necromancers",
     "translation": "死灵法师",
-    "stage": 1,
+    "stage": 5,
     "context": "f.setName('Necromancers')"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Arena",
     "original": "Arena",
     "translation": "竞技场",
-    "stage": 1,
+    "stage": 5,
     "context": "f.setName('Arena')"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Orcs",
     "original": "Orcs",
     "translation": "兽人",
-    "stage": 1,
+    "stage": 5,
     "context": "f.setName('Orcs')"
   },
   {
@@ -76,7 +76,7 @@
     "key": "Undead",
     "original": "Undead",
     "translation": "亡灵",
-    "stage": 1,
+    "stage": 5,
     "context": "f.setName('Undead')"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Barbarians",
     "original": "Barbarians",
     "translation": "野蛮人",
-    "stage": 1,
+    "stage": 5,
     "context": "f.setName('Barbarians')"
   },
   {
@@ -100,7 +100,7 @@
     "key": "Enemy",
     "original": "Enemy",
     "translation": "敌人",
-    "stage": 1,
+    "stage": 5,
     "context": "f.setName('Enemy')"
   }
 ]

@@ -12,7 +12,7 @@
     "key": "Engineer's Hat",
     "original": "Engineer's Hat",
     "translation": "工程师帽",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = \"Engineer's Hat\""
   }
 ]

@@ -20,7 +20,7 @@
     "key": "Like taking candy from a child.",
     "original": "Like taking candy from a child.",
     "translation": "就像从孩子手里抢糖果一样。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.SuccessButtonText = 'Like taking candy from a child.'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Raid trade or supply caravans",
     "original": "Raid trade or supply caravans",
     "translation": "袭击贸易或补给车队",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.UIText = 'Raid trade or supply caravans'"
   }
 ]

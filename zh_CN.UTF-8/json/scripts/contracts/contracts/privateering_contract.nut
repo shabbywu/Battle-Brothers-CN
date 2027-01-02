@@ -140,7 +140,7 @@
     "key": "Destroy ",
     "original": "Destroy ",
     "translation": "摧毁 ",
-    "stage": 2,
+    "stage": 5,
     "context": "this.Contract.m.BulletpointsObjectives.push('Destroy ' + obj.getName() + ' near ' + obj.getSettlement().getName())"
   },
   {
@@ -292,7 +292,7 @@
     "key": "Destroy any caravans or patrols",
     "original": "Destroy any caravans or patrols",
     "translation": "摧毁车队或巡逻队",
-    "stage": 1,
+    "stage": 5,
     "context": "'Destroy any caravans or patrols'"
   },
   {
@@ -316,7 +316,7 @@
     "key": " near ",
     "original": " near ",
     "translation": "，位置靠近",
-    "stage": 2,
+    "stage": 5,
     "context": "this.Contract.m.BulletpointsObjectives.push('Destroy ' + obj.getName() + ' near ' + obj.getSettlement().getName())"
   },
   {

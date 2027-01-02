@@ -4,7 +4,7 @@
     "key": "A metal bascinet worn atop a thick mail coif.",
     "original": "A metal bascinet worn atop a thick mail coif.",
     "translation": "一顶内衬厚实链甲头肩巾的金属中盔。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A metal bascinet worn atop a thick mail coif.'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Bascinet with Mail",
     "original": "Bascinet with Mail",
     "translation": "链甲中盔",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Bascinet with Mail'"
   }
 ]

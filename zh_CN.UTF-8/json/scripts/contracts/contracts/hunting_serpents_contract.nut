@@ -108,7 +108,7 @@
     "key": "Hunt down Serpents around ",
     "original": "Hunt down Serpents around ",
     "translation": "猎杀大蛇，大概在 ",
-    "stage": 2,
+    "stage": 5,
     "context": "'Hunt down Serpents around ' + this.Contract.m.Home.getName()"
   },
   {

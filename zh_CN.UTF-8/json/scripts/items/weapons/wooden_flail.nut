@@ -4,7 +4,7 @@
     "key": "Flail, One-Handed",
     "original": "Flail, One-Handed",
     "translation": "链枷, 单手持",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Categories = 'Flail, One-Handed'"
   },
   {

@@ -12,7 +12,7 @@
     "key": "Ruins",
     "original": "Ruins",
     "translation": "废墟",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'Ruins';"
   }
 ]

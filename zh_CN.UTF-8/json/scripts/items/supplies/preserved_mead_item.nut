@@ -4,7 +4,7 @@
     "key": "Preserved Mead",
     "original": "Preserved Mead",
     "translation": "防腐蜜酒",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Preserved Mead'"
   },
   {

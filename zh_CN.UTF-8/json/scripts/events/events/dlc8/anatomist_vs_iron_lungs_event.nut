@@ -4,7 +4,7 @@
     "key": " gains Iron Lungs",
     "original": " gains Iron Lungs",
     "translation": "获得铁肺。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Anatomist.getName() + ' gains Iron Lungs'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Not a chance.",
     "original": "Not a chance.",
     "translation": "绝不可能。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Not a chance.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Hey, it's your body.",
     "original": "Hey, it's your body.",
     "translation": "嘿，这是你的身体。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Hey, it's your body.\""
   },
   {
@@ -28,7 +28,7 @@
     "key": "His experimental surgery didn't work",
     "original": "His experimental surgery didn't work",
     "translation": "他的实验性手术没有成功。",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Anatomist.worsenMood(0.5, \"His experimental surgery didn't work\")"
   },
   {
@@ -44,7 +44,7 @@
     "key": "I am now breathing manually.",
     "original": "I am now breathing manually.",
     "translation": "我现在正在手动呼吸。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'I am now breathing manually.'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "[img]gfx/ui/events/event_05.png[/img]{%anatomist% is given the go ahead and he hurriedly retreats to his tent with a bag of tools and %ironlungs% in tow. You wander into the tent to find %anatomist% sitting upright with immaculate posture, and he then ben",
     "original": "[img]gfx/ui/events/event_05.png[/img]{%anatomist% is given the go ahead and he hurriedly retreats to his tent with a bag of tools and %ironlungs% in tow. You wander into the tent to find %anatomist% sitting upright with immaculate posture, and he then bends like an old man with a spine crumpled from old age, then straight again.\n\nSuddenly, he takes one of his tools and punctures himself with it. %ironlungs% reels backward, a bit shocked at such a self-destructive act. He reaches out to help the anatomist, but the man waves him off. Gritting his teeth, %anatomist% starts writing notes as blood spits out of his mouth and onto the pages. Then he repeats the process again, this time from another angle.\n\nEven from a distance you can now see the blood pumping out in ropes of dark red, then now and again spraying in bright crimson. He grits his teeth and commits to another strike. This time a great gush of red spews out. You've seen enough, but before you can finally intervene the anatomist's eyes roll to the back of his head and he passes out %ironlungs% looks shocked.%SPEECH_ON%What the fark? Did you okay this, captain? What did he hope to learn?%SPEECH_OFF%You don't get paid enough to put with these morons. Looking at the anatomist's notes, you can see through the bloodied page that he simply wrote 'not working' again and again.}",
     "translation": "[img]gfx/ui/events/event_05.png[/img]{%anatomist%得到了批准，他匆匆跑回帐篷，带着工具袋和%ironlungs%。你走进帐篷，发现%anatomist%端端正正地坐着，接着弯下背去，活像个脊背佝偻的老人，然后又挺直腰板。\n\n突然，他拿起一个工具，刺向自己。%ironlungs%向后一仰，有点惊讶于这种自残的行为。他向解剖学家伸出援手，但是被挥手拒绝。%anatomist%咬紧牙关开始记笔记，鲜血从他的嘴里向纸张上喷射出来。然后他又来了一次，这次从另一个角度开始。\n\n隔着老远，你都能看见暗红色的血一股股往外涌，间或喷出几道鲜红的血花。他一咬牙，又扎了一下。这回血如泉涌。你已经看够了，可还来不及上前制止，解剖学家就两眼一翻晕了过去。%ironlungs%惊呆了。%SPEECH_ON%这是什么鬼？队长，你批准了这个吗？他希望学到什么？%SPEECH_OFF%就给你这点钱，还得让你忍着这帮白痴。看着解剖学家的笔记，你可以透过被血染红的页面看到，他只是一遍又一遍地写着“不起作用”。}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]{%anatomist% is given the go ahead and he hurriedly retreats to his tent with a bag of tools and %ironlungs% in tow. You wander into the tent to find %anatomist% sitting upright with immaculate posture, and he then bends like an old man with a spine crumpled from old age, then straight again.\n\nSuddenly, he takes one of his tools and punctures himself with it. %ironlungs% reels backward, a bit shocked at such a self-destructive act. He reaches out to help the anatomist, but the man waves him off. Gritting his teeth, %anatomist% starts writing notes as blood spits out of his mouth and onto the pages. Then he repeats the process again, this time from another angle.\n\nEven from a distance you can now see the blood pumping out in ropes of dark red, then now and again spraying in bright crimson. He grits his teeth and commits to another strike. This time a great gush of red spews out. You've seen enough, but before you can finally intervene the anatomist's eyes roll to the back of his head and he passes out %ironlungs% looks shocked.%SPEECH_ON%What the fark? Did you okay this, captain? What did he hope to learn?%SPEECH_OFF%You don't get paid enough to put with these morons. Looking at the anatomist's notes, you can see through the bloodied page that he simply wrote 'not working' again and again.}\""
   },
   {
@@ -60,7 +60,7 @@
     "key": "Was denied a research opportunity",
     "original": "Was denied a research opportunity",
     "translation": "被剥夺了研究机会",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Anatomist.worsenMood(1.0, 'Was denied a research opportunity')"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Damn eggheads.",
     "original": "Damn eggheads.",
     "translation": "该死的书呆子。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Damn eggheads.'"
   },
   {
@@ -100,7 +100,7 @@
     "key": "[img]gfx/ui/events/event_05.png[/img]{You tell the anatomist to mind his own business. When he puts up a fuss, which is getting dangerously close to making it your business, you tell him that %ironlungs% is his own man, and wholly his own, and that there'",
     "original": "[img]gfx/ui/events/event_05.png[/img]{You tell the anatomist to mind his own business. When he puts up a fuss, which is getting dangerously close to making it your business, you tell him that %ironlungs% is his own man, and wholly his own, and that there's nothing to be taken from his existence aside from a modicum of admiration. And that's that. %anatomist% opens his mouth in response, then closes it. Instead, whatever he was thinking is put down in his notes. You hope any drama behind it dries alongside his ink.}",
     "translation": "[img]gfx/ui/events/event_05.png[/img]{你告诉解剖学家少管闲事。他闹腾起来，眼看就要闹到非得你管的地步。你告诉他，%ironlungs%这人从头到脚都只属于他自己，他身上除了几分让人佩服的地方，别的什么都休想拿走。就这么定了。%anatomist%张嘴想回话，随即又闭上了嘴，把心里想说的都记在了本子上。你只盼这场风波也能随着墨迹风干而平息。}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]{You tell the anatomist to mind his own business. When he puts up a fuss, which is getting dangerously close to making it your business, you tell him that %ironlungs% is his own man, and wholly his own, and that there's nothing to be taken from his existence aside from a modicum of admiration. And that's that. %anatomist% opens his mouth in response, then closes it. Instead, whatever he was thinking is put down in his notes. You hope any drama behind it dries alongside his ink.}\""
   },
   {
@@ -108,7 +108,7 @@
     "key": "When just breathing makes you a dull boy.",
     "original": "When just breathing makes you a dull boy.",
     "translation": "连喘口气都能把人变成个无趣的家伙。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'When just breathing makes you a dull boy.'"
   }
 ]

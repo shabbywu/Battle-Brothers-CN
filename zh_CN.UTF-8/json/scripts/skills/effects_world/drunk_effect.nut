@@ -12,7 +12,7 @@
     "key": "Drunk",
     "original": "Drunk",
     "translation": "醉酒",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Drunk'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Hicks. This character is intoxicated with alcoholic liquor to the point of impairment of physical and mental faculties.",
     "original": "Hicks. This character is intoxicated with alcoholic liquor to the point of impairment of physical and mental faculties.",
     "translation": "嗝。该角色喝得酩酊大醉，身手和头脑都不如平时灵光了。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Hicks. This character is intoxicated with alcoholic liquor to the point of impairment of physical and mental faculties.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "]-25%[/color] Initiative",
     "original": "]-25%[/color] Initiative",
     "translation": "]-25%[/color]主动值",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + ']-25%[/color] Initiative'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "]50%[/color] chance to be followed by a hangover",
     "original": "]50%[/color] chance to be followed by a hangover",
     "translation": "]50%[/color] 的几率在酒醒后出现宿醉",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Has a [color=' + this.Const.UI.Color.NegativeValue + ']50%[/color] chance to be followed by a hangover'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "Has a [color=",
     "original": "Has a [color=",
     "translation": "有 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Has a [color=' + this.Const.UI.Color.NegativeValue + ']50%[/color] chance to be followed by a hangover'"
   }
 ]

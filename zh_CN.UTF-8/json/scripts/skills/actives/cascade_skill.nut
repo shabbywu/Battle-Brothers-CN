@@ -20,7 +20,7 @@
     "key": "Cascade",
     "original": "Cascade",
     "translation": "连环打击",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Cascade'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Ignores the bonus to Melee Defense granted by shields",
     "original": "Ignores the bonus to Melee Defense granted by shields",
     "translation": "无视盾牌提供的近战防御加成",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Ignores the bonus to Melee Defense granted by shields'"
   },
   {

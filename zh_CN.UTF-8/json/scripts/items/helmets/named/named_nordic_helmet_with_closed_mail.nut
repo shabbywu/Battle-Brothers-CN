@@ -20,7 +20,7 @@
     "key": "Nordic Noble Helmet",
     "original": "Nordic Noble Helmet",
     "translation": "贵族北欧盔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nordic Noble Helmet'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Chieftain Helmet",
     "original": "Chieftain Helmet",
     "translation": "酋长盔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Chieftain Helmet'"
   }
 ]

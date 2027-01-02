@@ -20,7 +20,7 @@
     "key": "A powerful chopping attack that bears full force on any target.",
     "original": "A powerful chopping attack that bears full force on any target.",
     "translation": "一记强力斩击，用尽全力打击任何目标。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A powerful chopping attack that bears full force on any target.'"
   },
   {

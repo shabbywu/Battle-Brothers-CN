@@ -4,7 +4,7 @@
     "key": "Jagged Fangs",
     "original": "Jagged Fangs",
     "translation": "锯齿尖牙",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Jagged Fangs'"
   },
   {

@@ -12,7 +12,7 @@
     "key": "Failed to secure the ",
     "original": "Failed to secure the ",
     "translation": "没能保护好",
-    "stage": 2,
+    "stage": 5,
     "context": "this.World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation(this.Const.World.Assets.RelationCivilianContractFail, 'Failed to secure the ' + this.Contract.m.Location.getName())"
   },
   {
@@ -300,7 +300,7 @@
     "key": "A caravan of workers and building materials from ",
     "original": "A caravan of workers and building materials from ",
     "translation": "一支携带建筑材料的建筑工车队，来自",
-    "stage": 2,
+    "stage": 5,
     "context": "party.setDescription('A caravan of workers and building materials from ' + this.m.Home.getName() + '.')"
   },
   {

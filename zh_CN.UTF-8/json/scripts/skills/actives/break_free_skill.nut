@@ -4,7 +4,7 @@
     "key": "Has a [color=",
     "original": "Has a [color=",
     "translation": "基于近战技能，成功率为 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Has a [color=' + this.Const.UI.Color.PositiveValue + ']' + chance + '%[/color] chance to succeed, based on Melee Skill. Each failed attempt will increase the chance to succeed for subsequent attempts.'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Use everything at your disposal to free yourself from what is holding you in place. Hack, slash, cut or gnaw at it if need be!",
     "original": "Use everything at your disposal to free yourself from what is holding you in place. Hack, slash, cut or gnaw at it if need be!",
     "translation": "用上手头的一切，把自己从束缚中解放出来。砍它、劈它、割它、实在不行就啃！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Use everything at your disposal to free yourself from what is holding you in place. Hack, slash, cut or gnaw at it if need be!'"
   },
   {

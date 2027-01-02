@@ -4,7 +4,7 @@
     "key": "The Glimpse of Davkul is a gift bestowed upon man by ancient and dark powers, a helmet merged with human skin and bones through the most unspeakable of rituals. A glimpse of a future where man shall become one with creations from a realm beyond. It shall ",
     "original": "The Glimpse of Davkul is a gift bestowed upon man by ancient and dark powers, a helmet merged with human skin and bones through the most unspeakable of rituals. A glimpse of a future where man shall become one with creations from a realm beyond. It shall never break, but instead keep regrowing its scarred skin on the spot.",
     "translation": "达库尔的凝视是远古黑暗力量赐给人类的礼物。一场不可言说的仪式将这顶头盔与人的皮肉骨骼融为一体。透过它，人们得以窥见未来的一角，届时人类将与异界的造物合而为一。它永不破损，伤痕累累的皮肤总能当即再生。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'The Glimpse of Davkul is a gift bestowed upon man by ancient and dark powers, a helmet merged with human skin and bones through the most unspeakable of rituals. A glimpse of a future where man shall become one with creations from a realm beyond. It shall never break, but instead keep regrowing its scarred skin on the spot.'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Glimpse of Davkul",
     "original": "Glimpse of Davkul",
     "translation": "达库尔的凝视",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Glimpse of Davkul'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Regenerates itself by [color=",
     "original": "Regenerates itself by [color=",
     "translation": "每回合回复自身 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Regenerates itself by [color=' + this.Const.UI.Color.PositiveValue + ']90[/color] points of durability each turn.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "]90[/color] points of durability each turn.",
     "original": "]90[/color] points of durability each turn.",
     "translation": "]90[/color] 点耐久。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Regenerates itself by [color=' + this.Const.UI.Color.PositiveValue + ']90[/color] points of durability each turn.'"
   }
 ]

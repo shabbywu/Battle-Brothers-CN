@@ -4,7 +4,7 @@
     "key": "Bog King's Draught",
     "original": "Bog King's Draught",
     "translation": "沼地霸主灵药",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = \"Bog King's Draught\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "Book of Legends",
     "original": "Book of Legends",
     "translation": "传奇故事大典",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Book of Legends'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Lorekeeper",
     "original": "Lorekeeper",
     "translation": "博学者",
-    "stage": 1,
+    "stage": 5,
     "context": "creatureName = 'Lorekeeper'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "A slim journal bound in fine leather, containing your meager scientific notes on creatures of myth and legend.",
     "original": "A slim journal bound in fine leather, containing your meager scientific notes on creatures of myth and legend.",
     "translation": "这是一本薄薄的日志，用精致的皮革装订而成，里面记载着那些一度被认为只存在于神话和传说中的生物的寥寥数页研究笔记。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A slim journal bound in fine leather, containing your meager scientific notes on creatures of myth and legend.'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Kraken",
     "original": "Kraken",
     "translation": "克拉肯",
-    "stage": 1,
+    "stage": 5,
     "context": "creatureName = 'Kraken'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Ijirok",
     "original": "Ijirok",
     "translation": "伊吉罗克",
-    "stage": 1,
+    "stage": 5,
     "context": "creatureName = 'Ijirok'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Tracks your research into mythical creatures, should you discover any",
     "original": "Tracks your research into mythical creatures, should you discover any",
     "translation": "记录着战团对传奇生物的研究成果……如果你真能找得到它们的话",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Tracks your research into mythical creatures, should you discover any'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Rachegeist",
     "original": "Rachegeist",
     "translation": "复仇之魂",
-    "stage": 1,
+    "stage": 5,
     "context": "creatureName = 'Rachegeist'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "Elixir of the Mad God",
     "original": "Elixir of the Mad God",
     "translation": "疯嚣之神灵药",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = 'Elixir of the Mad God'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Knife Edge Potion",
     "original": "Knife Edge Potion",
     "translation": "复仇刀锋灵药",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = 'Knife Edge Potion'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "a46b85a15cbfb13749c9ebca4030953e5208a753f4d1077454411b5394dd2859",
     "original": "Elixir of Enlightenment",
     "translation": "启迪灵药",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = \"Elixir of Enlightenment\""
   },
   {
@@ -100,7 +100,7 @@
     "key": "c792b98ce2885032124558cfb1a0d5ebb9a589b52c49e1706aee7ddfb16e3c30",
     "original": "Greater Flesh Golem",
     "translation": "大型血肉魔像",
-    "stage": 1,
+    "stage": 5,
     "context": "creatureName = \"Greater Flesh Golem\""
   },
   {
@@ -108,7 +108,7 @@
     "key": "e4f279d45b4860544dce65d8796fc0ea69e94f6b0ed9d80cf7fa3756249e1298",
     "original": "Lesser Flesh Golem",
     "translation": "小型血肉魔像",
-    "stage": 1,
+    "stage": 5,
     "context": "creatureName = \"Lesser Flesh Golem\""
   },
   {
@@ -116,7 +116,7 @@
     "key": "dc0f713ff9a345b91b9893789c19b9d3530783150e43c012133b6f20ada8002d",
     "original": "Potion of Change",
     "translation": "变化药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = \"Potion of Change\""
   },
   {
@@ -124,7 +124,7 @@
     "key": "9e4a1d2d97a3af93cac24603889fe1c71e51022f0cedd05660e069ca4ffae51a",
     "original": "Potion of Progress",
     "translation": "卓越药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = \"Potion of Progress\""
   },
   {
@@ -132,7 +132,7 @@
     "key": "542f1b926a1aa23a2e3f08abf8b6075e7b01e4d7e064539f6bdcb40937b0c0d6",
     "original": "The Grand Diviner",
     "translation": "大先知",
-    "stage": 1,
+    "stage": 5,
     "context": "creatureName = \"The Grand Diviner\""
   }
 ]

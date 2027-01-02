@@ -12,7 +12,7 @@
     "key": "Olive Tree",
     "original": "Olive Tree",
     "translation": "橄榄树",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'Olive Tree';"
   }
 ]

@@ -4,7 +4,7 @@
     "key": "A Wolf",
     "original": "A Wolf",
     "translation": "一头狼",
-    "stage": 1,
+    "stage": 5,
     "context": "corpse.CorpseName = 'A Wolf'"
   }
 ]

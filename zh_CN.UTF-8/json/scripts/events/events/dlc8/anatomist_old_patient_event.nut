@@ -4,7 +4,7 @@
     "key": "You gain ",
     "original": "You gain ",
     "translation": "你获得了",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain ' + weapon.getName()"
   },
   {
@@ -20,7 +20,7 @@
     "key": "You'll find plenty of black masses to research elsewhere.",
     "original": "You'll find plenty of black masses to research elsewhere.",
     "translation": "别的地方有的是黑乎乎的瘤子供你研究。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"You'll find plenty of black masses to research elsewhere.\""
   },
   {
@@ -28,7 +28,7 @@
     "key": "An old patient thanked him for his medical help",
     "original": "An old patient thanked him for his medical help",
     "translation": "一位老病人向他道谢，感激他当年的医治",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Anatomist.improveMood(0.5, 'An old patient thanked him for his medical help')"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Saw living proof that his past work was successful",
     "original": "Saw living proof that his past work was successful",
     "translation": "看到了过去工作成功的活生生的证明。",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Anatomist.improveMood(0.75, 'Saw living proof that his past work was successful')"
   }
 ]

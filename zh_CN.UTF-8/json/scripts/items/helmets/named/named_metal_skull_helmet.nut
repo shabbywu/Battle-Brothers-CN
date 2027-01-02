@@ -4,7 +4,7 @@
     "key": "Pillager Gaze",
     "original": "Pillager Gaze",
     "translation": "劫掠之凝",
-    "stage": 1,
+    "stage": 5,
     "context": "'Pillager Gaze'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Tribal Visage",
     "original": "Tribal Visage",
     "translation": "部落之容",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tribal Visage'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Mask",
     "original": "Mask",
     "translation": "面具",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mask'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Face of the North",
     "original": "Face of the North",
     "translation": "北地之貌",
-    "stage": 1,
+    "stage": 5,
     "context": "'Face of the North'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Steel Veil",
     "original": "Steel Veil",
     "translation": "铁面",
-    "stage": 1,
+    "stage": 5,
     "context": "'Steel Veil'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Aspect of the Clans",
     "original": "Aspect of the Clans",
     "translation": "氏族之面",
-    "stage": 1,
+    "stage": 5,
     "context": "'Aspect of the Clans'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "A heavy helmet typical of the northern barbarians with a skull-like facemask. This piece is as massive as it is impressive.",
     "original": "A heavy helmet typical of the northern barbarians with a skull-like facemask. This piece is as massive as it is impressive.",
     "translation": "一顶安装了颅状面具的典型北方野蛮人重头盔。它带给人的震撼足以和其重量相称。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A heavy helmet typical of the northern barbarians with a skull-like facemask. This piece is as massive as it is impressive.'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Metal Skull",
     "original": "Metal Skull",
     "translation": "铁颅",
-    "stage": 1,
+    "stage": 5,
     "context": "'Metal Skull'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Facemask",
     "original": "Facemask",
     "translation": "面罩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Facemask'"
   }
 ]

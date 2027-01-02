@@ -12,7 +12,7 @@
     "key": "Hochgrube",
     "original": "Hochgrube",
     "translation": "矿顶镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hochgrube','Erzgrube','Schachtheim','Erzheim','Schmelzheim','Eisenstein','Erzfels','Gemmenschacht','Salzbruch','Salzfels','Erzbruch','Hohenbruch','Eisenheim','Grubenheim','Eisenberg','Erzberg','Havelberg','Goldbruch','Wolkenstein','Goldstein','Gemmenstein','Grafenschacht','Kahlengrube','Trogenschacht','Adlerstollen','Reinbruch','Hammererden','Schneefels','Weissenschacht','Ellengrube'])"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Kahlengrube",
     "original": "Kahlengrube",
     "translation": "秃矿镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hochgrube','Erzgrube','Schachtheim','Erzheim','Schmelzheim','Eisenstein','Erzfels','Gemmenschacht','Salzbruch','Salzfels','Erzbruch','Hohenbruch','Eisenheim','Grubenheim','Eisenberg','Erzberg','Havelberg','Goldbruch','Wolkenstein','Goldstein','Gemmenstein','Grafenschacht','Kahlengrube','Trogenschacht','Adlerstollen','Reinbruch','Hammererden','Schneefels','Weissenschacht','Ellengrube'])"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Trogenschacht",
     "original": "Trogenschacht",
     "translation": "长井镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hochgrube','Erzgrube','Schachtheim','Erzheim','Schmelzheim','Eisenstein','Erzfels','Gemmenschacht','Salzbruch','Salzfels','Erzbruch','Hohenbruch','Eisenheim','Grubenheim','Eisenberg','Erzberg','Havelberg','Goldbruch','Wolkenstein','Goldstein','Gemmenstein','Grafenschacht','Kahlengrube','Trogenschacht','Adlerstollen','Reinbruch','Hammererden','Schneefels','Weissenschacht','Ellengrube'])"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Schachtheim",
     "original": "Schachtheim",
     "translation": "井矿乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hochgrube','Erzgrube','Schachtheim','Erzheim','Schmelzheim','Eisenstein','Erzfels','Gemmenschacht','Salzbruch','Salzfels','Erzbruch','Hohenbruch','Eisenheim','Grubenheim','Eisenberg','Erzberg','Havelberg','Goldbruch','Wolkenstein','Goldstein','Gemmenstein','Grafenschacht','Kahlengrube','Trogenschacht','Adlerstollen','Reinbruch','Hammererden','Schneefels','Weissenschacht','Ellengrube'])"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Erzheim",
     "original": "Erzheim",
     "translation": "铁矿乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hochgrube','Erzgrube','Schachtheim','Erzheim','Schmelzheim','Eisenstein','Erzfels','Gemmenschacht','Salzbruch','Salzfels','Erzbruch','Hohenbruch','Eisenheim','Grubenheim','Eisenberg','Erzberg','Havelberg','Goldbruch','Wolkenstein','Goldstein','Gemmenstein','Grafenschacht','Kahlengrube','Trogenschacht','Adlerstollen','Reinbruch','Hammererden','Schneefels','Weissenschacht','Ellengrube'])"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Erzgrube",
     "original": "Erzgrube",
     "translation": "铁矿镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hochgrube','Erzgrube','Schachtheim','Erzheim','Schmelzheim','Eisenstein','Erzfels','Gemmenschacht','Salzbruch','Salzfels','Erzbruch','Hohenbruch','Eisenheim','Grubenheim','Eisenberg','Erzberg','Havelberg','Goldbruch','Wolkenstein','Goldstein','Gemmenstein','Grafenschacht','Kahlengrube','Trogenschacht','Adlerstollen','Reinbruch','Hammererden','Schneefels','Weissenschacht','Ellengrube'])"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Eisenstein",
     "original": "Eisenstein",
     "translation": "铁石镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hochgrube','Erzgrube','Schachtheim','Erzheim','Schmelzheim','Eisenstein','Erzfels','Gemmenschacht','Salzbruch','Salzfels','Erzbruch','Hohenbruch','Eisenheim','Grubenheim','Eisenberg','Erzberg','Havelberg','Goldbruch','Wolkenstein','Goldstein','Gemmenstein','Grafenschacht','Kahlengrube','Trogenschacht','Adlerstollen','Reinbruch','Hammererden','Schneefels','Weissenschacht','Ellengrube'])"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Gemmenschacht",
     "original": "Gemmenschacht",
     "translation": "宝井镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hochgrube','Erzgrube','Schachtheim','Erzheim','Schmelzheim','Eisenstein','Erzfels','Gemmenschacht','Salzbruch','Salzfels','Erzbruch','Hohenbruch','Eisenheim','Grubenheim','Eisenberg','Erzberg','Havelberg','Goldbruch','Wolkenstein','Goldstein','Gemmenstein','Grafenschacht','Kahlengrube','Trogenschacht','Adlerstollen','Reinbruch','Hammererden','Schneefels','Weissenschacht','Ellengrube'])"
   },
   {
@@ -76,7 +76,7 @@
     "key": "Hohenbruch",
     "original": "Hohenbruch",
     "translation": "裂山镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hochgrube','Erzgrube','Schachtheim','Erzheim','Schmelzheim','Eisenstein','Erzfels','Gemmenschacht','Salzbruch','Salzfels','Erzbruch','Hohenbruch','Eisenheim','Grubenheim','Eisenberg','Erzberg','Havelberg','Goldbruch','Wolkenstein','Goldstein','Gemmenstein','Grafenschacht','Kahlengrube','Trogenschacht','Adlerstollen','Reinbruch','Hammererden','Schneefels','Weissenschacht','Ellengrube'])"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Adlerstollen",
     "original": "Adlerstollen",
     "translation": "鹰巢井",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hochgrube','Erzgrube','Schachtheim','Erzheim','Schmelzheim','Eisenstein','Erzfels','Gemmenschacht','Salzbruch','Salzfels','Erzbruch','Hohenbruch','Eisenheim','Grubenheim','Eisenberg','Erzberg','Havelberg','Goldbruch','Wolkenstein','Goldstein','Gemmenstein','Grafenschacht','Kahlengrube','Trogenschacht','Adlerstollen','Reinbruch','Hammererden','Schneefels','Weissenschacht','Ellengrube'])"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Erzbruch",
     "original": "Erzbruch",
     "translation": "铁裂镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hochgrube','Erzgrube','Schachtheim','Erzheim','Schmelzheim','Eisenstein','Erzfels','Gemmenschacht','Salzbruch','Salzfels','Erzbruch','Hohenbruch','Eisenheim','Grubenheim','Eisenberg','Erzberg','Havelberg','Goldbruch','Wolkenstein','Goldstein','Gemmenstein','Grafenschacht','Kahlengrube','Trogenschacht','Adlerstollen','Reinbruch','Hammererden','Schneefels','Weissenschacht','Ellengrube'])"
   },
   {
@@ -100,7 +100,7 @@
     "key": "Grafenschacht",
     "original": "Grafenschacht",
     "translation": "晋爵井",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hochgrube','Erzgrube','Schachtheim','Erzheim','Schmelzheim','Eisenstein','Erzfels','Gemmenschacht','Salzbruch','Salzfels','Erzbruch','Hohenbruch','Eisenheim','Grubenheim','Eisenberg','Erzberg','Havelberg','Goldbruch','Wolkenstein','Goldstein','Gemmenstein','Grafenschacht','Kahlengrube','Trogenschacht','Adlerstollen','Reinbruch','Hammererden','Schneefels','Weissenschacht','Ellengrube'])"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Reinbruch",
     "original": "Reinbruch",
     "translation": "莱因布鲁赫",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hochgrube','Erzgrube','Schachtheim','Erzheim','Schmelzheim','Eisenstein','Erzfels','Gemmenschacht','Salzbruch','Salzfels','Erzbruch','Hohenbruch','Eisenheim','Grubenheim','Eisenberg','Erzberg','Havelberg','Goldbruch','Wolkenstein','Goldstein','Gemmenstein','Grafenschacht','Kahlengrube','Trogenschacht','Adlerstollen','Reinbruch','Hammererden','Schneefels','Weissenschacht','Ellengrube'])"
   },
   {
@@ -116,7 +116,7 @@
     "key": "Goldbruch",
     "original": "Goldbruch",
     "translation": "金裂镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hochgrube','Erzgrube','Schachtheim','Erzheim','Schmelzheim','Eisenstein','Erzfels','Gemmenschacht','Salzbruch','Salzfels','Erzbruch','Hohenbruch','Eisenheim','Grubenheim','Eisenberg','Erzberg','Havelberg','Goldbruch','Wolkenstein','Goldstein','Gemmenstein','Grafenschacht','Kahlengrube','Trogenschacht','Adlerstollen','Reinbruch','Hammererden','Schneefels','Weissenschacht','Ellengrube'])"
   },
   {
@@ -124,7 +124,7 @@
     "key": "Salzbruch",
     "original": "Salzbruch",
     "translation": "盐矿城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hochgrube','Erzgrube','Schachtheim','Erzheim','Schmelzheim','Eisenstein','Erzfels','Gemmenschacht','Salzbruch','Salzfels','Erzbruch','Hohenbruch','Eisenheim','Grubenheim','Eisenberg','Erzberg','Havelberg','Goldbruch','Wolkenstein','Goldstein','Gemmenstein','Grafenschacht','Kahlengrube','Trogenschacht','Adlerstollen','Reinbruch','Hammererden','Schneefels','Weissenschacht','Ellengrube'])"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Erzfels",
     "original": "Erzfels",
     "translation": "铁矿岩",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hochgrube','Erzgrube','Schachtheim','Erzheim','Schmelzheim','Eisenstein','Erzfels','Gemmenschacht','Salzbruch','Salzfels','Erzbruch','Hohenbruch','Eisenheim','Grubenheim','Eisenberg','Erzberg','Havelberg','Goldbruch','Wolkenstein','Goldstein','Gemmenstein','Grafenschacht','Kahlengrube','Trogenschacht','Adlerstollen','Reinbruch','Hammererden','Schneefels','Weissenschacht','Ellengrube'])"
   },
   {
@@ -140,7 +140,7 @@
     "key": "Schneefels",
     "original": "Schneefels",
     "translation": "雪岩镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hochgrube','Erzgrube','Schachtheim','Erzheim','Schmelzheim','Eisenstein','Erzfels','Gemmenschacht','Salzbruch','Salzfels','Erzbruch','Hohenbruch','Eisenheim','Grubenheim','Eisenberg','Erzberg','Havelberg','Goldbruch','Wolkenstein','Goldstein','Gemmenstein','Grafenschacht','Kahlengrube','Trogenschacht','Adlerstollen','Reinbruch','Hammererden','Schneefels','Weissenschacht','Ellengrube'])"
   },
   {
@@ -148,7 +148,7 @@
     "key": "Weissenschacht",
     "original": "Weissenschacht",
     "translation": "白井镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hochgrube','Erzgrube','Schachtheim','Erzheim','Schmelzheim','Eisenstein','Erzfels','Gemmenschacht','Salzbruch','Salzfels','Erzbruch','Hohenbruch','Eisenheim','Grubenheim','Eisenberg','Erzberg','Havelberg','Goldbruch','Wolkenstein','Goldstein','Gemmenstein','Grafenschacht','Kahlengrube','Trogenschacht','Adlerstollen','Reinbruch','Hammererden','Schneefels','Weissenschacht','Ellengrube'])"
   },
   {
@@ -156,7 +156,7 @@
     "key": "Salzfels",
     "original": "Salzfels",
     "translation": "盐石镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hochgrube','Erzgrube','Schachtheim','Erzheim','Schmelzheim','Eisenstein','Erzfels','Gemmenschacht','Salzbruch','Salzfels','Erzbruch','Hohenbruch','Eisenheim','Grubenheim','Eisenberg','Erzberg','Havelberg','Goldbruch','Wolkenstein','Goldstein','Gemmenstein','Grafenschacht','Kahlengrube','Trogenschacht','Adlerstollen','Reinbruch','Hammererden','Schneefels','Weissenschacht','Ellengrube'])"
   },
   {
@@ -164,7 +164,7 @@
     "key": "Wolkenstein",
     "original": "Wolkenstein",
     "translation": "云岩镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hochgrube','Erzgrube','Schachtheim','Erzheim','Schmelzheim','Eisenstein','Erzfels','Gemmenschacht','Salzbruch','Salzfels','Erzbruch','Hohenbruch','Eisenheim','Grubenheim','Eisenberg','Erzberg','Havelberg','Goldbruch','Wolkenstein','Goldstein','Gemmenstein','Grafenschacht','Kahlengrube','Trogenschacht','Adlerstollen','Reinbruch','Hammererden','Schneefels','Weissenschacht','Ellengrube'])"
   },
   {
@@ -172,7 +172,7 @@
     "key": "Eisenberg",
     "original": "Eisenberg",
     "translation": "铁石丘",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hochgrube','Erzgrube','Schachtheim','Erzheim','Schmelzheim','Eisenstein','Erzfels','Gemmenschacht','Salzbruch','Salzfels','Erzbruch','Hohenbruch','Eisenheim','Grubenheim','Eisenberg','Erzberg','Havelberg','Goldbruch','Wolkenstein','Goldstein','Gemmenstein','Grafenschacht','Kahlengrube','Trogenschacht','Adlerstollen','Reinbruch','Hammererden','Schneefels','Weissenschacht','Ellengrube'])"
   },
   {
@@ -180,7 +180,7 @@
     "key": "Havelberg",
     "original": "Havelberg",
     "translation": "哈弗陵",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hochgrube','Erzgrube','Schachtheim','Erzheim','Schmelzheim','Eisenstein','Erzfels','Gemmenschacht','Salzbruch','Salzfels','Erzbruch','Hohenbruch','Eisenheim','Grubenheim','Eisenberg','Erzberg','Havelberg','Goldbruch','Wolkenstein','Goldstein','Gemmenstein','Grafenschacht','Kahlengrube','Trogenschacht','Adlerstollen','Reinbruch','Hammererden','Schneefels','Weissenschacht','Ellengrube'])"
   },
   {
@@ -188,7 +188,7 @@
     "key": "Ellengrube",
     "original": "Ellengrube",
     "translation": "浅矿镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hochgrube','Erzgrube','Schachtheim','Erzheim','Schmelzheim','Eisenstein','Erzfels','Gemmenschacht','Salzbruch','Salzfels','Erzbruch','Hohenbruch','Eisenheim','Grubenheim','Eisenberg','Erzberg','Havelberg','Goldbruch','Wolkenstein','Goldstein','Gemmenstein','Grafenschacht','Kahlengrube','Trogenschacht','Adlerstollen','Reinbruch','Hammererden','Schneefels','Weissenschacht','Ellengrube'])"
   },
   {
@@ -212,7 +212,7 @@
     "key": "Hammererden",
     "original": "Hammererden",
     "translation": "镐锤镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hochgrube','Erzgrube','Schachtheim','Erzheim','Schmelzheim','Eisenstein','Erzfels','Gemmenschacht','Salzbruch','Salzfels','Erzbruch','Hohenbruch','Eisenheim','Grubenheim','Eisenberg','Erzberg','Havelberg','Goldbruch','Wolkenstein','Goldstein','Gemmenstein','Grafenschacht','Kahlengrube','Trogenschacht','Adlerstollen','Reinbruch','Hammererden','Schneefels','Weissenschacht','Ellengrube'])"
   },
   {
@@ -220,7 +220,7 @@
     "key": "Eisenheim",
     "original": "Eisenheim",
     "translation": "铁石乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hochgrube','Erzgrube','Schachtheim','Erzheim','Schmelzheim','Eisenstein','Erzfels','Gemmenschacht','Salzbruch','Salzfels','Erzbruch','Hohenbruch','Eisenheim','Grubenheim','Eisenberg','Erzberg','Havelberg','Goldbruch','Wolkenstein','Goldstein','Gemmenstein','Grafenschacht','Kahlengrube','Trogenschacht','Adlerstollen','Reinbruch','Hammererden','Schneefels','Weissenschacht','Ellengrube'])"
   },
   {
@@ -228,7 +228,7 @@
     "key": "Schmelzheim",
     "original": "Schmelzheim",
     "translation": "珐琅乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hochgrube','Erzgrube','Schachtheim','Erzheim','Schmelzheim','Eisenstein','Erzfels','Gemmenschacht','Salzbruch','Salzfels','Erzbruch','Hohenbruch','Eisenheim','Grubenheim','Eisenberg','Erzberg','Havelberg','Goldbruch','Wolkenstein','Goldstein','Gemmenstein','Grafenschacht','Kahlengrube','Trogenschacht','Adlerstollen','Reinbruch','Hammererden','Schneefels','Weissenschacht','Ellengrube'])"
   },
   {
@@ -236,7 +236,7 @@
     "key": "Goldstein",
     "original": "Goldstein",
     "translation": "金石镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hochgrube','Erzgrube','Schachtheim','Erzheim','Schmelzheim','Eisenstein','Erzfels','Gemmenschacht','Salzbruch','Salzfels','Erzbruch','Hohenbruch','Eisenheim','Grubenheim','Eisenberg','Erzberg','Havelberg','Goldbruch','Wolkenstein','Goldstein','Gemmenstein','Grafenschacht','Kahlengrube','Trogenschacht','Adlerstollen','Reinbruch','Hammererden','Schneefels','Weissenschacht','Ellengrube'])"
   },
   {
@@ -244,7 +244,7 @@
     "key": "Grubenheim",
     "original": "Grubenheim",
     "translation": "矿山乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hochgrube','Erzgrube','Schachtheim','Erzheim','Schmelzheim','Eisenstein','Erzfels','Gemmenschacht','Salzbruch','Salzfels','Erzbruch','Hohenbruch','Eisenheim','Grubenheim','Eisenberg','Erzberg','Havelberg','Goldbruch','Wolkenstein','Goldstein','Gemmenstein','Grafenschacht','Kahlengrube','Trogenschacht','Adlerstollen','Reinbruch','Hammererden','Schneefels','Weissenschacht','Ellengrube'])"
   },
   {
@@ -252,7 +252,7 @@
     "key": "Gemmenstein",
     "original": "Gemmenstein",
     "translation": "宝石镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hochgrube','Erzgrube','Schachtheim','Erzheim','Schmelzheim','Eisenstein','Erzfels','Gemmenschacht','Salzbruch','Salzfels','Erzbruch','Hohenbruch','Eisenheim','Grubenheim','Eisenberg','Erzberg','Havelberg','Goldbruch','Wolkenstein','Goldstein','Gemmenstein','Grafenschacht','Kahlengrube','Trogenschacht','Adlerstollen','Reinbruch','Hammererden','Schneefels','Weissenschacht','Ellengrube'])"
   },
   {
@@ -260,7 +260,7 @@
     "key": "Erzberg",
     "original": "Erzberg",
     "translation": "铁陵",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hochgrube','Erzgrube','Schachtheim','Erzheim','Schmelzheim','Eisenstein','Erzfels','Gemmenschacht','Salzbruch','Salzfels','Erzbruch','Hohenbruch','Eisenheim','Grubenheim','Eisenberg','Erzberg','Havelberg','Goldbruch','Wolkenstein','Goldstein','Gemmenstein','Grafenschacht','Kahlengrube','Trogenschacht','Adlerstollen','Reinbruch','Hammererden','Schneefels','Weissenschacht','Ellengrube'])"
   }
 ]

@@ -4,7 +4,7 @@
     "key": "[img]gfx/ui/events/event_26.png[/img]You find %disowned% sitting by himself outside the camp. As the jeers and cheers of the men around the campfire crackle behind you, you approach the man and ask what he's sulking for. He shrugs.%SPEECH_ON%Not sulking, ",
     "original": "[img]gfx/ui/events/event_26.png[/img]You find %disowned% sitting by himself outside the camp. As the jeers and cheers of the men around the campfire crackle behind you, you approach the man and ask what he's sulking for. He shrugs.%SPEECH_ON%Not sulking, sir, just thinking. Though I suppose one could be easily mistaken for the other.%SPEECH_OFF%Chuckling, he offers a bit of his drink, which you take. Settling down beside him, you ask what it is he is 'thinking' about. The disowned nobleman shrugs again.%SPEECH_ON%Ahh, nothing really. Just thinking about home. I'm a long ways away from it now, and the last I remember of it isn't exactly the best, yet I still find myself wishing to be there now and again. Homesick for a land that thinks me a sort of noble sickness, go figure.%SPEECH_OFF%You hand him back to his drink as he probably needs it more than you. While you're still clearheaded, you try and speak your mind...",
     "translation": "[img]gfx/ui/events/event_26.png[/img]你发现 %disowned% 独自坐在营地外。 当营火周围的人在你身后发出叽叽喳喳的嘲笑和欢呼时，你走近那个人，问他在生气什么。他耸耸肩。%SPEECH_ON%我不是在生闷气，先生，我只是在思考。 尽管我认为其中一个很容易被误认为另一个。%SPEECH_OFF%轻声笑着，他提供了一点酒，你接过去了。 在他身边坐下，你问他在“想”什么。 那个废嗣贵族又耸耸肩。%SPEECH_ON%啊，其实没什么。只是想家。 我现在离家很远，我记得的最后一次也不是最好的，但我仍然觉得自己时不时地想去那里。 我得了思乡病，故乡的人却拿我这贵族当瘟神，真是怪事。%SPEECH_OFF%你把酒还给他，因为他可能比你更需要。 趁你头脑还清醒，你试着说出你的想法…",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_26.png[/img]You find %disowned% sitting by himself outside the camp. As the jeers and cheers of the men around the campfire crackle behind you, you approach the man and ask what he's sulking for. He shrugs.%SPEECH_ON%Not sulking, sir, just thinking. Though I suppose one could be easily mistaken for the other.%SPEECH_OFF%Chuckling, he offers a bit of his drink, which you take. Settling down beside him, you ask what it is he is 'thinking' about. The disowned nobleman shrugs again.%SPEECH_ON%Ahh, nothing really. Just thinking about home. I'm a long ways away from it now, and the last I remember of it isn't exactly the best, yet I still find myself wishing to be there now and again. Homesick for a land that thinks me a sort of noble sickness, go figure.%SPEECH_OFF%You hand him back to his drink as he probably needs it more than you. While you're still clearheaded, you try and speak your mind...\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "[img]gfx/ui/events/event_26.png[/img]You clap the man on his shoulder and speak.%SPEECH_ON%Hey, thinking of the old is good for the soul, even if it's through a thicket of shit and cruelty and evil and all else that makes any man stay up at night. But it'",
     "original": "[img]gfx/ui/events/event_26.png[/img]You clap the man on his shoulder and speak.%SPEECH_ON%Hey, thinking of the old is good for the soul, even if it's through a thicket of shit and cruelty and evil and all else that makes any man stay up at night. But it's only good for a time. You look at the past, you acknowledge it, and then you move on. You have to be sure to only visit the past, not dwell in it. Everyone here has a past, %disowned%, and in that respect you will never be alone.%SPEECH_OFF%The disowned nobleman stares at the ground for a time. He slowly starts to nod.%SPEECH_ON%Yeah, yeah, that's right. I guess a part of me was worried that I was genuinely wanting to return there. I was picturing it with the hearth alight, smoke out of the chimney, soft candlelight beyond the windows, and my family there awaiting me. I was ignoring the locked door, the guard dogs squatting outside, and those I love telling me to never come back lest it's in a box to bury far beneath the earth. I wasn't thinking of my past so much as dreaming of it, and I think you've helped me realize that, captain. Thank you. I know that, one day, I shan't have to dream about the %companyname%, but instead remember it clearly and fondly.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_26.png[/img]你拍拍他的肩膀说。%SPEECH_ON%嘿，思念过去对灵魂是有好处的，即使它是通过一堆狗屎，残忍，邪恶和其他让人夜不能寐的东西。 但这只是暂时的。 你回顾过去，承认它，然后继续前进。 你必须确保只回顾过去，而不是停留在过去。 这里的每个人都有自己的过去，%disowned%，在这方面，你永远不会孤单。%SPEECH_OFF%这个废嗣贵族盯着地面看了一会儿。 他慢慢地开始点头。%SPEECH_ON%是的，是的，没错。 我想我的一部分担心是我真的想回到那里。 我想象着炉火烧得很旺，烟囱冒着烟，窗前是柔和的烛光，我的家人在那儿等着我。 我不去理会那扇锁着的门，门外蹲着的看门狗，还有我爱的人说过的那些话。他们叫我永远别回来，除非是躺在棺材里回来下葬。与其说我是在回忆往事，倒不如说是在做梦。队长，是你帮我明白了这一点。 谢谢你。我知道，总有一天，我不必靠做梦来怀念 %companyname%，因为我会清清楚楚地记得它的好。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_26.png[/img]You clap the man on his shoulder and speak.%SPEECH_ON%Hey, thinking of the old is good for the soul, even if it's through a thicket of shit and cruelty and evil and all else that makes any man stay up at night. But it's only good for a time. You look at the past, you acknowledge it, and then you move on. You have to be sure to only visit the past, not dwell in it. Everyone here has a past, %disowned%, and in that respect you will never be alone.%SPEECH_OFF%The disowned nobleman stares at the ground for a time. He slowly starts to nod.%SPEECH_ON%Yeah, yeah, that's right. I guess a part of me was worried that I was genuinely wanting to return there. I was picturing it with the hearth alight, smoke out of the chimney, soft candlelight beyond the windows, and my family there awaiting me. I was ignoring the locked door, the guard dogs squatting outside, and those I love telling me to never come back lest it's in a box to bury far beneath the earth. I wasn't thinking of my past so much as dreaming of it, and I think you've helped me realize that, captain. Thank you. I know that, one day, I shan't have to dream about the %companyname%, but instead remember it clearly and fondly.%SPEECH_OFF%\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "Fark the old home, you're with us now.",
     "original": "Fark the old home, you're with us now.",
     "translation": "去他妈的老家，你现在是和我们在一起。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Fark the old home, you're with us now.\""
   },
   {
@@ -28,7 +28,7 @@
     "key": "The company appreciates it.",
     "original": "The company appreciates it.",
     "translation": "战团感激你的心意。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'The company appreciates it.'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "[/color] Resolve",
     "original": "[/color] Resolve",
     "translation": "[/color] 决心",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Disowned.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+' + resolve + '[/color] Resolve'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "[img]gfx/ui/events/event_26.png[/img]You speak.%SPEECH_ON%Where you're from is a house, not a home. You yearn for a different place in a different time, when you're in this place, right here, right now. The %companyname% looks after you, and you it, and o",
     "original": "[img]gfx/ui/events/event_26.png[/img]You speak.%SPEECH_ON%Where you're from is a house, not a home. You yearn for a different place in a different time, when you're in this place, right here, right now. The %companyname% looks after you, and you it, and only together will we persevere.%SPEECH_OFF%The man stares into his drink for a time. He chuckles, sips, and wipes the froth away.%SPEECH_ON%Yeah, I suppose that's one way to look at it. Thank you, captain.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_26.png[/img]你说。%SPEECH_ON%你离开的地方是一所房子，不是一个家。 你怀念的是另一个时候、另一个地方，可此时此刻，你就在这里。%companyname% 照应你，你也照应战团，只有齐心协力，我们才能坚持下去。%SPEECH_OFF%这个男人盯着酒杯看了一会儿。 他低声笑着，抿着酒，擦去了嘴边的泡沫。%SPEECH_ON%是的，我想这也是一种看法。谢谢你，队长。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_26.png[/img]You speak.%SPEECH_ON%Where you're from is a house, not a home. You yearn for a different place in a different time, when you're in this place, right here, right now. The %companyname% looks after you, and you it, and only together will we persevere.%SPEECH_OFF%The man stares into his drink for a time. He chuckles, sips, and wipes the froth away.%SPEECH_ON%Yeah, I suppose that's one way to look at it. Thank you, captain.%SPEECH_OFF%\""
   },
   {
@@ -52,7 +52,7 @@
     "key": "Had a good talk with you",
     "original": "Had a good talk with you",
     "translation": "和你谈得很愉快",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Disowned.improveMood(1.0, 'Had a good talk with you')"
   },
   {
@@ -60,7 +60,7 @@
     "key": " gains [color=",
     "original": " gains [color=",
     "translation": " 获得了 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Disowned.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+' + resolve + '[/color] Resolve'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "It's alright to think of home now and again.",
     "original": "It's alright to think of home now and again.",
     "translation": "偶尔想家也没啥大不了的。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"It's alright to think of home now and again.\""
   },
   {
@@ -84,7 +84,7 @@
     "key": "sha256:cfb34cd37ffae3d674cdb2dd5d82faabbf48dc5cd4bb5f2581cdd1660da573ff",
     "original": "Anytime.",
     "translation": "随时可以。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Anytime.\""
   }
 ]

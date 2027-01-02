@@ -4,7 +4,7 @@
     "key": "]25%[/color] of damage taken in melee back to the attacker",
     "original": "]25%[/color] of damage taken in melee back to the attacker",
     "translation": "]25%[/color]反弹给攻击者",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Reflects [color=' + this.Const.UI.Color.PositiveValue + ']25%[/color] of damage taken in melee back to the attacker'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Reflects [color=",
     "original": "Reflects [color=",
     "translation": "将所受近战伤害的[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Reflects [color=' + this.Const.UI.Color.PositiveValue + ']25%[/color] of damage taken in melee back to the attacker'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "A golden helmet and facemask, showing the visage of an emperor from an age long past, imbued with mystical energies. When you hold it into the light, it almost looks as if the face were moving and making expressions of disgust.",
     "original": "A golden helmet and facemask, showing the visage of an emperor from an age long past, imbued with mystical energies. When you hold it into the light, it almost looks as if the face were moving and making expressions of disgust.",
     "translation": "金制的头盔和面具，展示着远古皇帝的容貌，充满了神秘力量。放到光下仔细打量，那面部似乎在动，流露出鄙夷之情。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A golden helmet and facemask, showing the visage of an emperor from an age long past, imbued with mystical energies. When you hold it into the light, it almost looks as if the face were moving and making expressions of disgust.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "The Emperor's Countenance",
     "original": "The Emperor's Countenance",
     "translation": "帝王威仪",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = \"The Emperor's Countenance\""
   }
 ]

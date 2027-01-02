@@ -12,7 +12,7 @@
     "key": "Provisions. Dried roots and berries are not the most exciting of rations but easy to come by and durable.",
     "original": "Provisions. Dried roots and berries are not the most exciting of rations but easy to come by and durable.",
     "translation": "食物。晒干的根茎和浆果并不能激起人们的食欲，却容易获得也很好保存。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Provisions. Dried roots and berries are not the most exciting of rations but easy to come by and durable.'"
   }
 ]

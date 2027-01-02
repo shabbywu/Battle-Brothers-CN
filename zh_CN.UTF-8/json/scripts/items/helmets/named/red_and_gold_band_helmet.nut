@@ -4,7 +4,7 @@
     "key": "Crown of the Sand King",
     "original": "Crown of the Sand King",
     "translation": "沙王之冠",
-    "stage": 1,
+    "stage": 5,
     "context": "'Crown of the Sand King'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Splinted Helmet",
     "original": "Splinted Helmet",
     "translation": "板条盔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Splinted Helmet'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Splinted Feathered Helmet",
     "original": "Splinted Feathered Helmet",
     "translation": "羽饰板条盔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Splinted Feathered Helmet'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Blazing Dome",
     "original": "Blazing Dome",
     "translation": "炽穹",
-    "stage": 1,
+    "stage": 5,
     "context": "'Blazing Dome'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Nomad's Crown",
     "original": "Nomad's Crown",
     "translation": "游牧王冠",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Nomad's Crown\""
   },
   {
@@ -44,7 +44,7 @@
     "key": "Segmented Helmet",
     "original": "Segmented Helmet",
     "translation": "多层盔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Segmented Helmet'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "This southern style helmet is not only richly decorated, but also well balanced and made from extremely high quality metals.",
     "original": "This southern style helmet is not only richly decorated, but also well balanced and made from extremely high quality metals.",
     "translation": "这顶南方风头盔可不只是看着气派，它配重得当，用的更是上等金属。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'This southern style helmet is not only richly decorated, but also well balanced and made from extremely high quality metals.'"
   }
 ]

@@ -4,7 +4,7 @@
     "key": ": Using Split!",
     "original": ": Using Split!",
     "translation": ": 使用竖劈！",
-    "stage": 1,
+    "stage": 5,
     "context": "\"* \" + _entity.getName() + \": Using Split!\""
   }
 ]

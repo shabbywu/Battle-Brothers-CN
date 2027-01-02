@@ -4,7 +4,7 @@
     "key": "Heavy Wardog Armor",
     "original": "Heavy Wardog Armor",
     "translation": "重型战犬盔甲",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Heavy Wardog Armor'"
   }
 ]

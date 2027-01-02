@@ -4,7 +4,7 @@
     "key": "A Lindwurm is a wingless bipedal dragon resembling a large snake.",
     "original": "A Lindwurm is a wingless bipedal dragon resembling a large snake.",
     "translation": "林德蠕龙是一种无翼的双足龙，形似一条巨蛇。",
-    "stage": 1,
+    "stage": 5,
     "context": "'A Lindwurm is a wingless bipedal dragon resembling a large snake.'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "A Hexe can curse one of your men to suffer the same wounds as she does.",
     "original": "A Hexe can curse one of your men to suffer the same wounds as she does.",
     "translation": "女巫可以诅咒你的人，让他受和她一样的伤。",
-    "stage": 1,
+    "stage": 5,
     "context": "'A Hexe can curse one of your men to suffer the same wounds as she does.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Potions, despite their colorful descriptions, are essentially drugs, and characters can get addicted to them.",
     "original": "Potions, despite their colorful descriptions, are essentially drugs, and characters can get addicted to them.",
     "translation": "药剂，描述天花乱坠，本质却是毒品，角色可能会对它们上瘾。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Potions, despite their colorful descriptions, are essentially drugs, and characters can get addicted to them.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Explore the world to find legendary locations with legendary treasure.",
     "original": "Explore the world to find legendary locations with legendary treasure.",
     "translation": "探索世界，寻找传说中的地点和传奇宝藏。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Explore the world to find legendary locations with legendary treasure.'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Fencing swords are most powerful in the hands of characters with high initiative.",
     "original": "Fencing swords are most powerful in the hands of characters with high initiative.",
     "translation": "刺剑在具有高主动值的角色手中最为强大。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fencing swords are most powerful in the hands of characters with high initiative.'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "The Webknecht is a large arachnid that lives in sizable colonies in the dark areas of forests throughout the world.",
     "original": "The Webknecht is a large arachnid that lives in sizable colonies in the dark areas of forests throughout the world.",
     "translation": "蛛魔是一种大型蜘蛛，大群聚居在各地森林深处的黑暗地带。",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Webknecht is a large arachnid that lives in sizable colonies in the dark areas of forests throughout the world.'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Alps feed on the fear and agony of people having nightmares.",
     "original": "Alps feed on the fear and agony of people having nightmares.",
     "translation": "梦魇以人们噩梦中的恐惧和痛苦为食。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Alps feed on the fear and agony of people having nightmares.'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "A Hexe appears as a youthful lady with radiant beauty to those she enthralls.",
     "original": "A Hexe appears as a youthful lady with radiant beauty to those she enthralls.",
     "translation": "女巫在她迷住的人眼里，是光彩照人的年轻女性。",
-    "stage": 1,
+    "stage": 5,
     "context": "'A Hexe appears as a youthful lady with radiant beauty to those she enthralls.'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "There are different regional variants of the Unhold.",
     "original": "There are different regional variants of the Unhold.",
     "translation": "巨魔有不同的地区变种。",
-    "stage": 1,
+    "stage": 5,
     "context": "'There are different regional variants of the Unhold.'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Trees move slowly.",
     "original": "Trees move slowly.",
     "translation": "树木缓缓移动。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Trees move slowly.'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Use armor attachments to further improve and specialize the equipment of your men.",
     "original": "Use armor attachments to further improve and specialize the equipment of your men.",
     "translation": "使用盔甲附件，进一步改进和专门化你士兵的装备。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Use armor attachments to further improve and specialize the equipment of your men.'"
   },
   {
@@ -100,7 +100,7 @@
     "key": "A Schrat is a living tree, a being of bark and wood, with a mind truly alien.",
     "original": "A Schrat is a living tree, a being of bark and wood, with a mind truly alien.",
     "translation": "树人是一棵活着的树，是树皮和木材组成的生命，其思维方式完全异于人类。",
-    "stage": 1,
+    "stage": 5,
     "context": "'A Schrat is a living tree, a being of bark and wood, with a mind truly alien.'"
   },
   {
@@ -116,7 +116,7 @@
     "key": "Webknechts are more confident, the larger the group they are in.",
     "original": "Webknechts are more confident, the larger the group they are in.",
     "translation": "蛛魔以大群行动时更有信心。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Webknechts are more confident, the larger the group they are in.'"
   },
   {
@@ -124,7 +124,7 @@
     "key": "The further away from civilization, the more dangerous the beasts that roam the land.",
     "original": "The further away from civilization, the more dangerous the beasts that roam the land.",
     "translation": "离文明越远的土地上，游荡的野兽就越危险。",
-    "stage": 1,
+    "stage": 5,
     "context": "'The further away from civilization, the more dangerous the beasts that roam the land.'"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Nachzehrers are found more often in the southern parts of the world.",
     "original": "Nachzehrers are found more often in the southern parts of the world.",
     "translation": "食尸鬼多见于世界南部地区。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nachzehrers are found more often in the southern parts of the world.'"
   },
   {
@@ -140,7 +140,7 @@
     "key": "Unholds can heal wounds quickly, even in combat.",
     "original": "Unholds can heal wounds quickly, even in combat.",
     "translation": "即使是战斗中，巨魔的伤口也可以快速愈合。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Unholds can heal wounds quickly, even in combat.'"
   },
   {
@@ -148,7 +148,7 @@
     "key": "Collect trophies from slain beasts and have the taxidermist craft useful items from them.",
     "original": "Collect trophies from slain beasts and have the taxidermist craft useful items from them.",
     "translation": "从被杀死的野兽身上收集战利品，让剥制师制成有用的物品。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Collect trophies from slain beasts and have the taxidermist craft useful items from them.'"
   },
   {
@@ -156,7 +156,7 @@
     "key": "Use throwing spears to destroy the shields of your most dangerous opponents from afar.",
     "original": "Use throwing spears to destroy the shields of your most dangerous opponents from afar.",
     "translation": "使用投矛远程击破最具威胁对手的盾牌。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Use throwing spears to destroy the shields of your most dangerous opponents from afar.'"
   },
   {
@@ -164,7 +164,7 @@
     "key": "Two-handed maces excel in disabling single opponents.",
     "original": "Two-handed maces excel in disabling single opponents.",
     "translation": "双手棒在瘫痪单个对手方面表现出色。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Two-handed maces excel in disabling single opponents.'"
   },
   {
@@ -172,7 +172,7 @@
     "key": "Overdosing on potions can lead to characters vomiting and getting sick.",
     "original": "Overdosing on potions can lead to characters vomiting and getting sick.",
     "translation": "过量服用药剂会导致角色呕吐和生病。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Overdosing on potions can lead to characters vomiting and getting sick.'"
   },
   {
@@ -180,7 +180,7 @@
     "key": "Webknechts inflict additional damage to targets trapped in their webs.",
     "original": "Webknechts inflict additional damage to targets trapped in their webs.",
     "translation": "蛛魔能够对困在网中的目标造成额外伤害。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Webknechts inflict additional damage to targets trapped in their webs.'"
   },
   {
@@ -188,7 +188,7 @@
     "key": "Axes are particularly effective against trees.",
     "original": "Axes are particularly effective against trees.",
     "translation": "斧头特别适合砍树。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Axes are particularly effective against trees.'"
   },
   {
@@ -196,7 +196,7 @@
     "key": "Alps are almost exclusively encountered at night.",
     "original": "Alps are almost exclusively encountered at night.",
     "translation": "梦魇几乎只在夜间出现。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Alps are almost exclusively encountered at night.'"
   },
   {
@@ -204,7 +204,7 @@
     "key": "Hexen are known to strike ill-omened deals that people come to regret.",
     "original": "Hexen are known to strike ill-omened deals that people come to regret.",
     "translation": "女巫惯于和人做些不祥的交易，往往让人事后追悔莫及。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hexen are known to strike ill-omened deals that people come to regret.'"
   },
   {
@@ -212,7 +212,7 @@
     "key": "The frozen wasteland of the north is home to a giant beast not seen anywhere else.",
     "original": "The frozen wasteland of the north is home to a giant beast not seen anywhere else.",
     "translation": "北方的冰冻废土栖居着一种其他地方见不到的巨兽。",
-    "stage": 1,
+    "stage": 5,
     "context": "'The frozen wasteland of the north is home to a giant beast not seen anywhere else.'"
   }
 ]

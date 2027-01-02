@@ -4,7 +4,7 @@
     "key": "Acid Blood",
     "original": "Acid Blood",
     "translation": "酸性血液",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Acid Blood'"
   }
 ]

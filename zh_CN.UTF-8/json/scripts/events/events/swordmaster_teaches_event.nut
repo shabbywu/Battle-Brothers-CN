@@ -4,7 +4,7 @@
     "key": "[img]gfx/ui/events/event_17.png[/img]An old man's voice is heard quietly issuing orders.%SPEECH_ON%The foot leads, the body follows. Again.%SPEECH_OFF%You find %swordmaster% the swordmaster and %swordstudent% practicing in a field. The elder shakes his he",
     "original": "[img]gfx/ui/events/event_17.png[/img]An old man's voice is heard quietly issuing orders.%SPEECH_ON%The foot leads, the body follows. Again.%SPEECH_OFF%You find %swordmaster% the swordmaster and %swordstudent% practicing in a field. The elder shakes his head at the most recent display of swordsmanship.%SPEECH_ON%The foot leads, the body follows. Again!%SPEECH_OFF%The student practices what he is taught. Nodding, the swordmaster barks another order.%SPEECH_ON%Now do it in reverse. The foot retreats, the body follows. Do not retreat with your mind. Let your feet do the thinking for you. Instinct is survival! Thinking is death! Move as though the world demanded it. If a wind blows are you faster than the leaves which hear its call? I see. Good... you are learning. Now... again.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_17.png[/img]你听见一位老人低声发号施令。%SPEECH_ON%脚步为先，身体跟上。再来一遍。%SPEECH_OFF%你发现 %swordmaster% 这个剑术大师和 %swordstudent% 正在旷野中练习。 看到徒弟刚使出的那一招，老人摇了摇头。%SPEECH_ON%脚步为先，身体跟上。再来一遍！%SPEECH_OFF%这个学生正在练习他所学的东西。 剑术大师点了点头，又吼着下命令。%SPEECH_ON%现在，反过来做。 脚步后退，身体跟上。 后退时别动脑子。让双脚替你思考。凭本能才能活！一动脑子就得死！动起来，就像天地都催着你动一样。一阵风吹来，你能快过应声而动的树叶吗？ 我看到了。很好…你正在学。现在…再来一次。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_17.png[/img]An old man's voice is heard quietly issuing orders.%SPEECH_ON%The foot leads, the body follows. Again.%SPEECH_OFF%You find %swordmaster% the swordmaster and %swordstudent% practicing in a field. The elder shakes his head at the most recent display of swordsmanship.%SPEECH_ON%The foot leads, the body follows. Again!%SPEECH_OFF%The student practices what he is taught. Nodding, the swordmaster barks another order.%SPEECH_ON%Now do it in reverse. The foot retreats, the body follows. Do not retreat with your mind. Let your feet do the thinking for you. Instinct is survival! Thinking is death! Move as though the world demanded it. If a wind blows are you faster than the leaves which hear its call? I see. Good... you are learning. Now... again.%SPEECH_OFF%\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "Has taught ",
     "original": "Has taught ",
     "translation": "教授了",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Teacher.improveMood(1.0, 'Has taught ' + _event.m.Student.getName() + ' something')"
   },
   {
@@ -20,7 +20,7 @@
     "key": " something",
     "original": " something",
     "translation": "某些东西",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Teacher.improveMood(1.0, 'Has taught ' + _event.m.Student.getName() + ' something')"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Now put it to good use.",
     "original": "Now put it to good use.",
     "translation": "现在好好利用它。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Now put it to good use.'"
   },
   {
@@ -36,7 +36,7 @@
     "key": " gains [color=",
     "original": " gains [color=",
     "translation": " 获得了 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Student.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+' + meleeDefense + '[/color] Melee Defense'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "[/color] Melee Defense",
     "original": "[/color] Melee Defense",
     "translation": "[/color] 近战防御",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Student.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+' + meleeDefense + '[/color] Melee Defense'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Learned from ",
     "original": "Learned from ",
     "translation": "受教于",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Student.improveMood(0.5, 'Learned from ' + _event.m.Teacher.getName())"
   }
 ]

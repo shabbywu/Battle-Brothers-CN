@@ -4,7 +4,7 @@
     "key": "A flask filled with water blessed by a man of the gods. Can be thrown at short ranges.",
     "original": "A flask filled with water blessed by a man of the gods. Can be thrown at short ranges.",
     "translation": "一瓶经神职人员赐福的圣水。可以短距离投掷。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A flask filled with water blessed by a man of the gods. Can be thrown at short ranges.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "]3[/color] turns to any undead target hit",
     "original": "]3[/color] turns to any undead target hit",
     "translation": "]3[/color] 回合",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Damage of [color=' + this.Const.UI.Color.DamageValue + ']20[/color] for [color=' + this.Const.UI.Color.DamageValue + ']3[/color] turns to any undead target hit'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Is destroyed on use",
     "original": "Is destroyed on use",
     "translation": "使用即摧毁",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Is destroyed on use'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Damage of [color=",
     "original": "Damage of [color=",
     "translation": "每回合对击中的亡灵目标造成 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Damage of [color=' + this.Const.UI.Color.DamageValue + ']20[/color] for [color=' + this.Const.UI.Color.DamageValue + ']3[/color] turns to any undead target hit'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Worn in Offhand",
     "original": "Worn in Offhand",
     "translation": "副手持用",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Worn in Offhand'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Range of [color=",
     "original": "Range of [color=",
     "translation": "能投出 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Range of [color=' + this.Const.UI.Color.PositiveValue + ']' + this.m.RangeMax + '[/color] tiles'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "]20[/color] for [color=",
     "original": "]20[/color] for [color=",
     "translation": "]20[/color] 生命值伤害，持续 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Damage of [color=' + this.Const.UI.Color.DamageValue + ']20[/color] for [color=' + this.Const.UI.Color.DamageValue + ']3[/color] turns to any undead target hit'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "]100%[/color] of damage ignores armor",
     "original": "]100%[/color] of damage ignores armor",
     "translation": "]100%[/color] 伤害无视护甲",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.DamageValue + ']100%[/color] of damage ignores armor'"
   },
   {
@@ -100,7 +100,7 @@
     "key": "[/color] tiles",
     "original": "[/color] tiles",
     "translation": "[/color] 格远",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Range of [color=' + this.Const.UI.Color.PositiveValue + ']' + this.m.RangeMax + '[/color] tiles'"
   }
 ]

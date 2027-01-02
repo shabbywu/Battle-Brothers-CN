@@ -4,7 +4,7 @@
     "key": "Missing Hand",
     "original": "Missing Hand",
     "translation": "手缺失",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Missing Hand'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "A missing hand prevents this character from using shields and two-handed weapons.",
     "original": "A missing hand prevents this character from using shields and two-handed weapons.",
     "translation": "缺一只手让这个角色无法使用盾牌和双手武器。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A missing hand prevents this character from using shields and two-handed weapons.'"
   }
 ]

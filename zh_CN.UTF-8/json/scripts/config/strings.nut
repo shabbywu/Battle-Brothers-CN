@@ -4,7 +4,7 @@
     "key": "Recognized",
     "original": "Recognized",
     "translation": "初露锋芒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Recognized'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "]15%[/color] of the character's current Initiative as a bonus to Melee and Ranged Defense.",
     "original": "]15%[/color] of the character's current Initiative as a bonus to Melee and Ranged Defense.",
     "translation": "]15%[/color]。",
-    "stage": 1,
+    "stage": 5,
     "context": "Dodge = 'Too fast for you! Gain [color=' + this.Const.UI.Color.PositiveValue + \"]15%[/color] of the character's current Initiative as a bonus to Melee and Ranged Defense.\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "Throwing Mastery",
     "original": "Throwing Mastery",
     "translation": "投掷精通",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecThrowing = 'Throwing Mastery'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "One",
     "original": "One",
     "translation": "1",
-    "stage": 1,
+    "stage": 5,
     "context": "'One'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Harkon",
     "original": "Harkon",
     "translation": "哈康",
-    "stage": 1,
+    "stage": 5,
     "context": "'Harkon'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Steppe",
     "original": "Steppe",
     "translation": "草地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Steppe'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Poundmaker",
     "original": "Poundmaker",
     "translation": "庞德梅克号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Poundmaker'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Chillwind Flatlands",
     "original": "Chillwind Flatlands",
     "translation": "寒风原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Chillwind Flatlands'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Vanity",
     "original": "Vanity",
     "translation": "浮华号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Vanity'"
   },
   {
@@ -100,7 +100,7 @@
     "key": "Pathfinder",
     "original": "Pathfinder",
     "translation": "探路者",
-    "stage": 1,
+    "stage": 5,
     "context": "Pathfinder = 'Pathfinder'"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Barbarian Reavers",
     "original": "Barbarian Reavers",
     "translation": "野蛮人掠夺者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Barbarian Reavers'"
   },
   {
@@ -116,7 +116,7 @@
     "key": "Karrakan",
     "original": "Karrakan",
     "translation": "卡拉坎",
-    "stage": 1,
+    "stage": 5,
     "context": "'Karrakan'"
   },
   {
@@ -124,7 +124,7 @@
     "key": "Sharp Rocks",
     "original": "Sharp Rocks",
     "translation": "锐岩坡",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sharp Rocks'"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Silver Sands",
     "original": "Silver Sands",
     "translation": "银沙",
-    "stage": 1,
+    "stage": 5,
     "context": "'Silver Sands'"
   },
   {
@@ -156,7 +156,7 @@
     "key": "Eighteen",
     "original": "Eighteen",
     "translation": "18",
-    "stage": 1,
+    "stage": 5,
     "context": "'Eighteen'"
   },
   {
@@ -164,7 +164,7 @@
     "key": "Windlands",
     "original": "Windlands",
     "translation": "风袭之地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Windlands'"
   },
   {
@@ -180,7 +180,7 @@
     "key": "Tempest Ocean",
     "original": "Tempest Ocean",
     "translation": "狂澜洋",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tempest Ocean'"
   },
   {
@@ -196,7 +196,7 @@
     "key": "Protectorate of",
     "original": "Protectorate of",
     "translation": "藩属国·",
-    "stage": 1,
+    "stage": 5,
     "context": "'Protectorate of'"
   },
   {
@@ -204,7 +204,7 @@
     "key": "Black Mole Woods",
     "original": "Black Mole Woods",
     "translation": "黑鼹林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Black Mole Woods'"
   },
   {
@@ -228,7 +228,7 @@
     "key": "Eiglof",
     "original": "Eiglof",
     "translation": "伊格洛夫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Eiglof'"
   },
   {
@@ -236,7 +236,7 @@
     "key": "Twenty-nine",
     "original": "Twenty-nine",
     "translation": "29",
-    "stage": 1,
+    "stage": 5,
     "context": "'Twenty-nine'"
   },
   {
@@ -252,7 +252,7 @@
     "key": "Nomad Cutthroat",
     "original": "Nomad Cutthroat",
     "translation": "游牧割喉者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nomad Cutthroat'"
   },
   {
@@ -260,7 +260,7 @@
     "key": "Merry Mist",
     "original": "Merry Mist",
     "translation": "醉人薄雾号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Merry Mist'"
   },
   {
@@ -292,7 +292,7 @@
     "key": "Baleford",
     "original": "Baleford",
     "translation": "悲河",
-    "stage": 1,
+    "stage": 5,
     "context": "'Baleford'"
   },
   {
@@ -300,7 +300,7 @@
     "key": "Frozen Plains",
     "original": "Frozen Plains",
     "translation": "冰封原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Frozen Plains'"
   },
   {
@@ -308,7 +308,7 @@
     "key": "Grassland",
     "original": "Grassland",
     "translation": "草原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grassland'"
   },
   {
@@ -316,7 +316,7 @@
     "key": "Middlemark",
     "original": "Middlemark",
     "translation": "中央标地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Middlemark'"
   },
   {
@@ -332,7 +332,7 @@
     "key": "Golden Flats",
     "original": "Golden Flats",
     "translation": "一片金",
-    "stage": 1,
+    "stage": 5,
     "context": "'Golden Flats'"
   },
   {
@@ -340,7 +340,7 @@
     "key": "]20%[/color] damage against targets that have sustained any injury effects, like a broken arm.",
     "original": "]20%[/color] damage against targets that have sustained any injury effects, like a broken arm.",
     "translation": "]20%[/color]的额外伤害。",
-    "stage": 1,
+    "stage": 5,
     "context": "CoupDeGrace = 'Inflict additional [color=' + this.Const.UI.Color.PositiveValue + ']20%[/color] damage against targets that have sustained any injury effects, like a broken arm.'"
   },
   {
@@ -348,7 +348,7 @@
     "key": "Bags and Belts",
     "original": "Bags and Belts",
     "translation": "包和腰带",
-    "stage": 1,
+    "stage": 5,
     "context": "BagsAndBelts = 'Bags and Belts'"
   },
   {
@@ -356,7 +356,7 @@
     "key": "Gnarlheim",
     "original": "Gnarlheim",
     "translation": "树瘿地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gnarlheim'"
   },
   {
@@ -380,7 +380,7 @@
     "key": "Desert of Mirrors",
     "original": "Desert of Mirrors",
     "translation": "明镜漠",
-    "stage": 1,
+    "stage": 5,
     "context": "'Desert of Mirrors'"
   },
   {
@@ -388,7 +388,7 @@
     "key": "Dark Thorn Wilds",
     "original": "Dark Thorn Wilds",
     "translation": "荆棘暗野",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dark Thorn Wilds'"
   },
   {
@@ -396,7 +396,7 @@
     "key": "Cloudcrest",
     "original": "Cloudcrest",
     "translation": "攀云顶",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cloudcrest'"
   },
   {
@@ -404,7 +404,7 @@
     "key": "]-25%[/color] of the base maximum fatigue (before penalties due to armor are applied).",
     "original": "]-25%[/color] of the base maximum fatigue (before penalties due to armor are applied).",
     "translation": "]25%[/color]消除疲劳。",
-    "stage": 1,
+    "stage": 5,
     "context": "BattleFlow = 'Once per turn, killing an opponent reduces current fatigue by [color=' + this.Const.UI.Color.NegativeValue + ']-25%[/color] of the base maximum fatigue (before penalties due to armor are applied).'"
   },
   {
@@ -412,7 +412,7 @@
     "key": "Clan's Claim",
     "original": "Clan's Claim",
     "translation": "氏族领地",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Clan's Claim\""
   },
   {
@@ -420,7 +420,7 @@
     "key": "The Bronze Hills",
     "original": "The Bronze Hills",
     "translation": "铜陵",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Bronze Hills'"
   },
   {
@@ -428,7 +428,7 @@
     "key": "Green Sea",
     "original": "Green Sea",
     "translation": "碧绿海",
-    "stage": 1,
+    "stage": 5,
     "context": "'Green Sea'"
   },
   {
@@ -436,7 +436,7 @@
     "key": "Nine",
     "original": "Nine",
     "translation": "9",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nine'"
   },
   {
@@ -444,7 +444,7 @@
     "key": "Wanderer's Boon",
     "original": "Wanderer's Boon",
     "translation": "漂泊者之赐",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Wanderer's Boon\""
   },
   {
@@ -452,7 +452,7 @@
     "key": "Peasant",
     "original": "Peasant",
     "translation": "农民",
-    "stage": 1,
+    "stage": 5,
     "context": "'Peasant'"
   },
   {
@@ -468,7 +468,7 @@
     "key": "13th",
     "original": "13th",
     "translation": "第13",
-    "stage": 1,
+    "stage": 5,
     "context": "'13th'"
   },
   {
@@ -476,7 +476,7 @@
     "key": "Cruel Sea",
     "original": "Cruel Sea",
     "translation": "冷厉海",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cruel Sea'"
   },
   {
@@ -484,7 +484,7 @@
     "key": "Grand View Pastures",
     "original": "Grand View Pastures",
     "translation": "广览甸",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grand View Pastures'"
   },
   {
@@ -492,7 +492,7 @@
     "key": "Sylvan Woods",
     "original": "Sylvan Woods",
     "translation": "葱郁林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sylvan Woods'"
   },
   {
@@ -516,7 +516,7 @@
     "key": "Howling Sea",
     "original": "Howling Sea",
     "translation": "呼嚎海",
-    "stage": 1,
+    "stage": 5,
     "context": "'Howling Sea'"
   },
   {
@@ -524,7 +524,7 @@
     "key": "Cursed Lands",
     "original": "Cursed Lands",
     "translation": "诅咒之地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cursed Lands'"
   },
   {
@@ -548,7 +548,7 @@
     "key": "Wailing Ocean",
     "original": "Wailing Ocean",
     "translation": "哀泣洋",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wailing Ocean'"
   },
   {
@@ -556,7 +556,7 @@
     "key": "Belzebub",
     "original": "Belzebub",
     "translation": "别西卜号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Belzebub'"
   },
   {
@@ -572,7 +572,7 @@
     "key": "Two",
     "original": "Two",
     "translation": "2",
-    "stage": 1,
+    "stage": 5,
     "context": "'Two'"
   },
   {
@@ -580,7 +580,7 @@
     "key": "Northurst",
     "original": "Northurst",
     "translation": "北地之刺",
-    "stage": 1,
+    "stage": 5,
     "context": "'Northurst'"
   },
   {
@@ -588,7 +588,7 @@
     "key": "Tickbrake",
     "original": "Tickbrake",
     "translation": "扁虱灌",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tickbrake'"
   },
   {
@@ -596,7 +596,7 @@
     "key": "A few",
     "original": "A few",
     "translation": "几个(2-3)",
-    "stage": 1,
+    "stage": 5,
     "context": "'A few'"
   },
   {
@@ -604,7 +604,7 @@
     "key": "Bloodcut Growth",
     "original": "Bloodcut Growth",
     "translation": "血痕丛",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bloodcut Growth'"
   },
   {
@@ -612,7 +612,7 @@
     "key": "11th",
     "original": "11th",
     "translation": "第11",
-    "stage": 1,
+    "stage": 5,
     "context": "'11th'"
   },
   {
@@ -620,7 +620,7 @@
     "key": "Nightingale Valley",
     "original": "Nightingale Valley",
     "translation": "夜莺谷",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nightingale Valley'"
   },
   {
@@ -652,7 +652,7 @@
     "key": "The Emptiness",
     "original": "The Emptiness",
     "translation": "空无之地",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Emptiness'"
   },
   {
@@ -668,7 +668,7 @@
     "key": "Goblin Overseers",
     "original": "Goblin Overseers",
     "translation": "地精督军",
-    "stage": 1,
+    "stage": 5,
     "context": "'Goblin Overseers'"
   },
   {
@@ -692,7 +692,7 @@
     "key": "Misty Covert",
     "original": "Misty Covert",
     "translation": "雾隐迷地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Misty Covert'"
   },
   {
@@ -700,7 +700,7 @@
     "key": "The Pale Expanse",
     "original": "The Pale Expanse",
     "translation": "苍白漫",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Pale Expanse'"
   },
   {
@@ -708,7 +708,7 @@
     "key": "The Powder Plains",
     "original": "The Powder Plains",
     "translation": "雪末原",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Powder Plains'"
   },
   {
@@ -716,7 +716,7 @@
     "key": "Webknecht Eggs",
     "original": "Webknecht Eggs",
     "translation": "蛛魔卵",
-    "stage": 1,
+    "stage": 5,
     "context": "'Webknecht Eggs'"
   },
   {
@@ -724,7 +724,7 @@
     "key": "Steinwall",
     "original": "Steinwall",
     "translation": "斯坦沃尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Steinwall'"
   },
   {
@@ -732,7 +732,7 @@
     "key": "19th",
     "original": "19th",
     "translation": "第19",
-    "stage": 1,
+    "stage": 5,
     "context": "'19th'"
   },
   {
@@ -740,7 +740,7 @@
     "key": "Shield Expert",
     "original": "Shield Expert",
     "translation": "盾牌专家",
-    "stage": 1,
+    "stage": 5,
     "context": "ShieldExpert = 'Shield Expert'"
   },
   {
@@ -748,7 +748,7 @@
     "key": "fourteen",
     "original": "fourteen",
     "translation": "14",
-    "stage": 1,
+    "stage": 5,
     "context": "'fourteen'"
   },
   {
@@ -756,7 +756,7 @@
     "key": "Muddy Earth",
     "original": "Muddy Earth",
     "translation": "泥泞的地面",
-    "stage": 1,
+    "stage": 5,
     "context": "'Muddy Earth'"
   },
   {
@@ -764,7 +764,7 @@
     "key": "The range penalty to hitchance is reduced by [color=",
     "original": "The range penalty to hitchance is reduced by [color=",
     "translation": "命中率的距离惩罚每格调整[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "Ballistics = 'The range penalty to hitchance is reduced by [color=' + this.Const.UI.Color.NegativeValue + ']-1[/color] per tile.'"
   },
   {
@@ -772,7 +772,7 @@
     "key": "Getting hit by regular attacks does not cause a loss of fatigue anymore. Attacks that specifically target fatigue are unaffected.",
     "original": "Getting hit by regular attacks does not cause a loss of fatigue anymore. Attacks that specifically target fatigue are unaffected.",
     "translation": "被常规攻击击中不会再导致疲劳值积累。专门针对疲劳值的攻击不受影响。",
-    "stage": 1,
+    "stage": 5,
     "context": "Steadfast = 'Getting hit by regular attacks does not cause a loss of fatigue anymore. Attacks that specifically target fatigue are unaffected.'"
   },
   {
@@ -796,7 +796,7 @@
     "key": "Many",
     "original": "Many",
     "translation": "许多(7-10)",
-    "stage": 1,
+    "stage": 5,
     "context": "'Many'"
   },
   {
@@ -804,7 +804,7 @@
     "key": "Desert Stalkers",
     "original": "Desert Stalkers",
     "translation": "沙漠追猎者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Desert Stalkers'"
   },
   {
@@ -812,7 +812,7 @@
     "key": "Spiderwood",
     "original": "Spiderwood",
     "translation": "蜘蛛林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Spiderwood'"
   },
   {
@@ -820,7 +820,7 @@
     "key": "Militia Veterans",
     "original": "Militia Veterans",
     "translation": "民兵精锐",
-    "stage": 1,
+    "stage": 5,
     "context": "'Militia Veterans'"
   },
   {
@@ -828,7 +828,7 @@
     "key": "16th",
     "original": "16th",
     "translation": "第16",
-    "stage": 1,
+    "stage": 5,
     "context": "'16th'"
   },
   {
@@ -844,7 +844,7 @@
     "key": "]100%[/color] chance to stun the target if not immune.\n\nThe Polemace no longer has a penalty for attacking targets directly adjacent.",
     "original": "]100%[/color] chance to stun the target if not immune.\n\nThe Polemace no longer has a penalty for attacking targets directly adjacent.",
     "translation": "]100%[/color] 的几率使其昏迷。\n\n使用长棒攻击近身敌人不再有命中率惩罚。",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecMace = 'Master maces to beat your opponents into submission, armored or not. Skills build up [color=' + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nKnock Out, Knock Over and Strike Down have a [color=' + this.Const.UI.Color.PositiveValue + ']100%[/color] chance to stun the target if not immune.\n\nThe Polemace no longer has a penalty for attacking targets directly adjacent.'"
   },
   {
@@ -852,7 +852,7 @@
     "key": "Dry Steppe",
     "original": "Dry Steppe",
     "translation": "干燥草地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dry Steppe'"
   },
   {
@@ -860,7 +860,7 @@
     "key": "Dangerous",
     "original": "Dangerous",
     "translation": "危险的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dangerous'"
   },
   {
@@ -868,7 +868,7 @@
     "key": "Ancient Cairns",
     "original": "Ancient Cairns",
     "translation": "古石冢",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ancient Cairns'"
   },
   {
@@ -876,7 +876,7 @@
     "key": "Black Fumes Polder",
     "original": "Black Fumes Polder",
     "translation": "黑烟圩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Black Fumes Polder'"
   },
   {
@@ -884,7 +884,7 @@
     "key": "Undead",
     "original": "Undead",
     "translation": "亡灵",
-    "stage": 1,
+    "stage": 5,
     "context": "'Undead'"
   },
   {
@@ -892,7 +892,7 @@
     "key": "Vibrant Grove",
     "original": "Vibrant Grove",
     "translation": "生境林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Vibrant Grove'"
   },
   {
@@ -900,7 +900,7 @@
     "key": "Angbride",
     "original": "Angbride",
     "translation": "环回坳",
-    "stage": 1,
+    "stage": 5,
     "context": "'Angbride'"
   },
   {
@@ -956,7 +956,7 @@
     "key": "Ashen Wetlands",
     "original": "Ashen Wetlands",
     "translation": "灰湿地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ashen Wetlands'"
   },
   {
@@ -964,7 +964,7 @@
     "key": "A primitve road consisting of tamped clay.",
     "original": "A primitve road consisting of tamped clay.",
     "translation": "一条由夯实粘土组成的原始道路。",
-    "stage": 1,
+    "stage": 5,
     "context": "'A primitve road consisting of tamped clay.'"
   },
   {
@@ -980,7 +980,7 @@
     "key": "]15%[/color] bonus to Melee Skill, Ranged Skill, Melee Defense, Ranged Defense, and Resolve.",
     "original": "]15%[/color] bonus to Melee Skill, Ranged Skill, Melee Defense, Ranged Defense, and Resolve.",
     "translation": "]15%[/color]。",
-    "stage": 1,
+    "stage": 5,
     "context": "LoneWolf = 'I work best alone. With no ally within 3 tiles of distance, gain a [color=' + this.Const.UI.Color.PositiveValue + ']15%[/color] bonus to Melee Skill, Ranged Skill, Melee Defense, Ranged Defense, and Resolve.'"
   },
   {
@@ -996,7 +996,7 @@
     "key": "]30%[/color] when attacking at 2 tiles of distance.\n\nDamage is increased by [color=",
     "original": "]30%[/color] when attacking at 2 tiles of distance.\n\nDamage is increased by [color=",
     "translation": "]30%[/color]\n\n攻击3格距离的目标时，伤害增加 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecThrowing = 'Master throwing weapons to wound or kill the enemy before they even get close. Skills build up [color=' + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nDamage is increased by [color=' + this.Const.UI.Color.PositiveValue + ']30%[/color] when attacking at 2 tiles of distance.\n\nDamage is increased by [color=' + this.Const.UI.Color.PositiveValue + ']20%[/color] when attacking at 3 tiles of distance.'"
   },
   {
@@ -1004,7 +1004,7 @@
     "key": "Mortar",
     "original": "Mortar",
     "translation": "臼炮",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mortar'"
   },
   {
@@ -1012,7 +1012,7 @@
     "key": "Summer Daze",
     "original": "Summer Daze",
     "translation": "夏日风情号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Summer Daze'"
   },
   {
@@ -1020,7 +1020,7 @@
     "key": "Green Shallows",
     "original": "Green Shallows",
     "translation": "绿色浅滩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Green Shallows'"
   },
   {
@@ -1052,7 +1052,7 @@
     "key": "Dire Woods",
     "original": "Dire Woods",
     "translation": "骇然林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dire Woods'"
   },
   {
@@ -1060,7 +1060,7 @@
     "key": "A donkey used for pulling heavy carts.",
     "original": "A donkey used for pulling heavy carts.",
     "translation": "用来拉重车的驴。",
-    "stage": 1,
+    "stage": 5,
     "context": "Donkey = 'A donkey used for pulling heavy carts.'"
   },
   {
@@ -1068,7 +1068,7 @@
     "key": "Dawn",
     "original": "Dawn",
     "translation": "黎明",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dawn'"
   },
   {
@@ -1076,7 +1076,7 @@
     "key": "Ravenhold",
     "original": "Ravenhold",
     "translation": "栖鸦林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ravenhold'"
   },
   {
@@ -1092,7 +1092,7 @@
     "key": "Morning",
     "original": "Morning",
     "translation": "早晨",
-    "stage": 1,
+    "stage": 5,
     "context": "'Morning'"
   },
   {
@@ -1100,7 +1100,7 @@
     "key": "Mammothshoulders",
     "original": "Mammothshoulders",
     "translation": "巨象肩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mammothshoulders'"
   },
   {
@@ -1108,7 +1108,7 @@
     "key": "Inspiring Presence",
     "original": "Inspiring Presence",
     "translation": "鼓舞人心的存在",
-    "stage": 1,
+    "stage": 5,
     "context": "InspiringPresence = 'Inspiring Presence'"
   },
   {
@@ -1116,7 +1116,7 @@
     "key": "Fast Adaptation",
     "original": "Fast Adaptation",
     "translation": "快速适应",
-    "stage": 1,
+    "stage": 5,
     "context": "FastAdaption = 'Fast Adaptation'"
   },
   {
@@ -1132,7 +1132,7 @@
     "key": "Mount Bulkhead",
     "original": "Mount Bulkhead",
     "translation": "两割山",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mount Bulkhead'"
   },
   {
@@ -1140,7 +1140,7 @@
     "key": "The Conqueror",
     "original": "The Conqueror",
     "translation": "征服者",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Conqueror'"
   },
   {
@@ -1148,7 +1148,7 @@
     "key": "Rabenholt",
     "original": "Rabenholt",
     "translation": "拉本霍尔特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rabenholt'"
   },
   {
@@ -1156,7 +1156,7 @@
     "key": "Sunreach",
     "original": "Sunreach",
     "translation": "日抚原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sunreach'"
   },
   {
@@ -1164,7 +1164,7 @@
     "key": "Twelve",
     "original": "Twelve",
     "translation": "12",
-    "stage": 1,
+    "stage": 5,
     "context": "'Twelve'"
   },
   {
@@ -1196,7 +1196,7 @@
     "key": "]+10[/color] to Ranged Defense.",
     "original": "]+10[/color] to Ranged Defense.",
     "translation": "]+10[/color]点。",
-    "stage": 1,
+    "stage": 5,
     "context": "Anticipation = 'When being attacked with ranged weapons, gain [color=' + this.Const.UI.Color.PositiveValue + ']1 + 10% of your base Ranged Defense[/color] as additional Ranged Defense per tile that the attacker is away, and always at least [color=' + this.Const.UI.Color.PositiveValue + ']+10[/color] to Ranged Defense.'"
   },
   {
@@ -1212,7 +1212,7 @@
     "key": "Phylactery",
     "original": "Phylactery",
     "translation": "护命匣",
-    "stage": 1,
+    "stage": 5,
     "context": "'Phylactery'"
   },
   {
@@ -1220,7 +1220,7 @@
     "key": "Eerie Marshes",
     "original": "Eerie Marshes",
     "translation": "诡异泽",
-    "stage": 1,
+    "stage": 5,
     "context": "'Eerie Marshes'"
   },
   {
@@ -1244,7 +1244,7 @@
     "key": "Greenskin Catapults",
     "original": "Greenskin Catapults",
     "translation": "绿皮投石机",
-    "stage": 1,
+    "stage": 5,
     "context": "'Greenskin Catapults'"
   },
   {
@@ -1260,7 +1260,7 @@
     "key": "Silver Ridge",
     "original": "Silver Ridge",
     "translation": "银脊岭",
-    "stage": 1,
+    "stage": 5,
     "context": "'Silver Ridge'"
   },
   {
@@ -1268,7 +1268,7 @@
     "key": "Markland",
     "original": "Markland",
     "translation": "边境地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Markland'"
   },
   {
@@ -1276,7 +1276,7 @@
     "key": "Old Forest",
     "original": "Old Forest",
     "translation": "长老林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Old Forest'"
   },
   {
@@ -1284,7 +1284,7 @@
     "key": "Rally the Troops",
     "original": "Rally the Troops",
     "translation": "集结部队",
-    "stage": 1,
+    "stage": 5,
     "context": "RallyTheTroops = 'Rally the Troops'"
   },
   {
@@ -1308,7 +1308,7 @@
     "key": "Wretched Woods",
     "original": "Wretched Woods",
     "translation": "惨号林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wretched Woods'"
   },
   {
@@ -1316,7 +1316,7 @@
     "key": "]25%[/color] less Fatigue.\n\nRiposte no longer has a penalty to hitchance.\n\nGash has a [color=",
     "original": "]25%[/color] less Fatigue.\n\nRiposte no longer has a penalty to hitchance.\n\nGash has a [color=",
     "translation": "]25%[/color]\n\n“还击”不再有命中率惩罚。\n\n“拖割”造成创伤的阈值降低 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecSword = \"Master the art of swordfighting and using your opponent's mistakes to your advantage. Skills build up [color=\" + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nRiposte no longer has a penalty to hitchance.\n\nGash has a [color=' + this.Const.UI.Color.NegativeValue + ']50%[/color] lower threshold to inflict injuries.\n\nSplit and Swing no longer have a penalty to hitchance and gain [color=' + this.Const.UI.Color.PositiveValue + ']+5%[/color] chance to hit.'"
   },
   {
@@ -1332,7 +1332,7 @@
     "key": "Stag's Grounds",
     "original": "Stag's Grounds",
     "translation": "雄鹿领",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Stag's Grounds\""
   },
   {
@@ -1340,7 +1340,7 @@
     "key": "Swellpike Heights",
     "original": "Swellpike Heights",
     "translation": "突矛顶",
-    "stage": 1,
+    "stage": 5,
     "context": "'Swellpike Heights'"
   },
   {
@@ -1348,7 +1348,7 @@
     "key": "Wardogs",
     "original": "Wardogs",
     "translation": "战犬",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wardogs'"
   },
   {
@@ -1364,7 +1364,7 @@
     "key": "]50%[/color] damage reduction and immunity to being stunned, knocked back or grabbed for one turn.",
     "original": "]50%[/color] damage reduction and immunity to being stunned, knocked back or grabbed for one turn.",
     "translation": "]50%[/color]的伤害减免，以及对昏迷、击退或钩拽的免疫，持续一回合。",
-    "stage": 1,
+    "stage": 5,
     "context": "Indomitable = \"Unlocks the 'Indomitable' skill which grants a [color=\" + this.Const.UI.Color.PositiveValue + ']50%[/color] damage reduction and immunity to being stunned, knocked back or grabbed for one turn.'"
   },
   {
@@ -1396,7 +1396,7 @@
     "key": "Bloodbloom Woods",
     "original": "Bloodbloom Woods",
     "translation": "溅血林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bloodbloom Woods'"
   },
   {
@@ -1404,7 +1404,7 @@
     "key": "Redbark Forest",
     "original": "Redbark Forest",
     "translation": "红皮林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Redbark Forest'"
   },
   {
@@ -1412,7 +1412,7 @@
     "key": "Southern Steppe",
     "original": "Southern Steppe",
     "translation": "南部草原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Southern Steppe'"
   },
   {
@@ -1420,7 +1420,7 @@
     "key": "4th",
     "original": "4th",
     "translation": "第4",
-    "stage": 1,
+    "stage": 5,
     "context": "'4th'"
   },
   {
@@ -1428,7 +1428,7 @@
     "key": "Bleak Moon",
     "original": "Bleak Moon",
     "translation": "凄凉月光号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bleak Moon'"
   },
   {
@@ -1436,7 +1436,7 @@
     "key": "Hyena",
     "original": "Hyena",
     "translation": "鬣狗",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hyena'"
   },
   {
@@ -1444,7 +1444,7 @@
     "key": "14th",
     "original": "14th",
     "translation": "第14",
-    "stage": 1,
+    "stage": 5,
     "context": "'14th'"
   },
   {
@@ -1452,7 +1452,7 @@
     "key": "Old Cartwheel",
     "original": "Old Cartwheel",
     "translation": "旧车轮",
-    "stage": 1,
+    "stage": 5,
     "context": "Cartwheel = 'Old Cartwheel'"
   },
   {
@@ -1460,7 +1460,7 @@
     "key": "Foamy Shallows",
     "original": "Foamy Shallows",
     "translation": "泡沫涂",
-    "stage": 1,
+    "stage": 5,
     "context": "'Foamy Shallows'"
   },
   {
@@ -1468,7 +1468,7 @@
     "key": "Mooseridge",
     "original": "Mooseridge",
     "translation": "麋鹿角",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mooseridge'"
   },
   {
@@ -1476,7 +1476,7 @@
     "key": "Howling Wastes",
     "original": "Howling Wastes",
     "translation": "嚎风废土",
-    "stage": 1,
+    "stage": 5,
     "context": "'Howling Wastes'"
   },
   {
@@ -1484,7 +1484,7 @@
     "key": "Indomitable",
     "original": "Indomitable",
     "translation": "不屈",
-    "stage": 1,
+    "stage": 5,
     "context": "Indomitable = 'Indomitable'"
   },
   {
@@ -1500,7 +1500,7 @@
     "key": "Antlerfold",
     "original": "Antlerfold",
     "translation": "匿鹿林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Antlerfold'"
   },
   {
@@ -1508,7 +1508,7 @@
     "key": "Master cleavers to inflict gruesome wounds. Skills build up [color=",
     "original": "Master cleavers to inflict gruesome wounds. Skills build up [color=",
     "translation": "精通砍刀，造成可怕的伤口。砍刀技能积累的疲劳值减少 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecCleaver = 'Master cleavers to inflict gruesome wounds. Skills build up [color=' + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nBleeding damage inflicted by cleavers and whips is doubled to [color=' + this.Const.UI.Color.PositiveValue + ']10[/color] and [color=' + this.Const.UI.Color.PositiveValue + ']20[/color] per turn, respectively.\n\nDisarm only has half the penalty to hit.'"
   },
   {
@@ -1524,7 +1524,7 @@
     "key": "White Horses Sea",
     "original": "White Horses Sea",
     "translation": "白驹海",
-    "stage": 1,
+    "stage": 5,
     "context": "'White Horses Sea'"
   },
   {
@@ -1532,7 +1532,7 @@
     "key": "Sea of Turning Tides",
     "original": "Sea of Turning Tides",
     "translation": "回潮海",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sea of Turning Tides'"
   },
   {
@@ -1540,7 +1540,7 @@
     "key": "Pearl Sea",
     "original": "Pearl Sea",
     "translation": "珍珠海",
-    "stage": 1,
+    "stage": 5,
     "context": "'Pearl Sea'"
   },
   {
@@ -1548,7 +1548,7 @@
     "key": "Knowesfold",
     "original": "Knowesfold",
     "translation": "褶丘",
-    "stage": 1,
+    "stage": 5,
     "context": "'Knowesfold'"
   },
   {
@@ -1556,7 +1556,7 @@
     "key": "Sycamore",
     "original": "Sycamore",
     "translation": "梧桐号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sycamore'"
   },
   {
@@ -1564,7 +1564,7 @@
     "key": "Caravan Cart",
     "original": "Caravan Cart",
     "translation": "商队货车",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cart' = 'Caravan Cart'"
   },
   {
@@ -1572,7 +1572,7 @@
     "key": "You soak in the cool morning air. As the sun slowly rises, so does a new chapter in your life begin. After years of bloodying your sword for meager pay you've saved up enough crowns to start your very own mercenary company. With you are %allbrothers% with",
     "original": "You soak in the cool morning air. As the sun slowly rises, so does a new chapter in your life begin. After years of bloodying your sword for meager pay you've saved up enough crowns to start your very own mercenary company. With you are %allbrothers% with whom you've fought before side by side in the shieldwall. You are their commander now, the leader of the %companyname%.\n\nAs you travel the lands you should hire new men in the villages and cities to fill your ranks. Many who offer their services will have never picked up a real weapon before. Maybe they are desperate, maybe they are greedy for quick spoils of war. Most of them will die on the battlefield. But do not be discouraged. Such is the mercenary life, and the next village will always have new men eagerly looking for a new start in life.\n\nThe lands are dangerous these times. Robbers and pillagers lay in ambush by the roads, wild beasts roam the dark forests and orc tribes are restless in the swamps to the east. There are rumors even of dark magic being at work, the dead rising from their graves and walking again. There is plenty of opportunity to earn good money, whether by taking on contracts you can find in the villages, cities and strongholds all over the land, or by venturing out on your own to explore and raid.\n\nYour men look to you to give a command. They live and die for the %companyname% now.\n\n[color=#bd9d71]EARLY ACCESS DISCLAIMER: This version is still heavily work in progress and does not represent the final quality of the product. Features may be incomplete or missing, the UI is unskinned as of yet, there will be bugs, and the balancing and progression of the economy, resources and enemies may need tweaking and can be too challenging or easy occasionally. A lot of additional content will be added over the course of the Early Access, including more enemies, items, contracts, terrain types, unique locations, story events and other features.[/color]",
     "translation": "你沐浴在凉爽的清晨之中。伴随着新升的太阳，你的生活也翻开了新的篇章。为一点微薄的薪水刀口舔血多年，你终于攒够了钱，创办了自己的佣兵战团。和你在一起的，是曾经盾墙里的战友%allbrothers%。你现在是他们的指挥官，是%companyname%的领导者。\n\n当你在这片土地上旅行时，你应该在村庄和城市招募新人，充实队伍。许多前来应募的人以前从未拿起过真正的武器。他们或许是走投无路，或许是想赶紧捞到一笔战利品。他们中的大多数会死在战场上。但不要气馁。这就是佣兵的生活，下一个村庄总会有新人热切地寻找重新开始的机会。\n\n如今这片土地危机四伏。强盗和掠夺者埋伏在路边，野兽在黑暗的森林中游荡，兽人部落在东部的沼泽中躁动不安。甚至有传言说黑魔法在起作用，死者从坟墓中复活并再次行走。无论是在各地的村庄、城市和要塞接下合同，还是自行出外探险劫掠，都有大把的赚钱机会。\n\n你的手下期待着你下达命令。从今往后，他们将为%companyname%出生入死。\n\n[color=#bd9d71]抢先体验免责声明：此版本仍在开发中，并不代表产品的最终质量。功能可能不完整或缺失，界面尚未完成美术设计，游戏也难免存在错误。经济、资源和敌人强度随游戏进程的变化仍需平衡，有时难度可能过高或过低。抢先体验期间将添加许多额外内容，包括更多敌人、物品、合同、地形类型、独特位置、故事事件和其他功能。[/color]",
-    "stage": 1,
+    "stage": 5,
     "context": "Introduction = \"You soak in the cool morning air. As the sun slowly rises, so does a new chapter in your life begin. After years of bloodying your sword for meager pay you've saved up enough crowns to start your very own mercenary company. With you are %allbrothers% with whom you've fought before side by side in the shieldwall. You are their commander now, the leader of the %companyname%.\n\nAs you travel the lands you should hire new men in the villages and cities to fill your ranks. Many who offer their services will have never picked up a real weapon before. Maybe they are desperate, maybe they are greedy for quick spoils of war. Most of them will die on the battlefield. But do not be discouraged. Such is the mercenary life, and the next village will always have new men eagerly looking for a new start in life.\n\nThe lands are dangerous these times. Robbers and pillagers lay in ambush by the roads, wild beasts roam the dark forests and orc tribes are restless in the swamps to the east. There are rumors even of dark magic being at work, the dead rising from their graves and walking again. There is plenty of opportunity to earn good money, whether by taking on contracts you can find in the villages, cities and strongholds all over the land, or by venturing out on your own to explore and raid.\n\nYour men look to you to give a command. They live and die for the %companyname% now.\n\n[color=#bd9d71]EARLY ACCESS DISCLAIMER: This version is still heavily work in progress and does not represent the final quality of the product. Features may be incomplete or missing, the UI is unskinned as of yet, there will be bugs, and the balancing and progression of the economy, resources and enemies may need tweaking and can be too challenging or easy occasionally. A lot of additional content will be added over the course of the Early Access, including more enemies, items, contracts, terrain types, unique locations, story events and other features.[/color]\""
   },
   {
@@ -1580,7 +1580,7 @@
     "key": "Al-Anwar",
     "original": "Al-Anwar",
     "translation": "阿尔·安瓦尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Anwar'"
   },
   {
@@ -1588,7 +1588,7 @@
     "key": "Donkey",
     "original": "Donkey",
     "translation": "驴",
-    "stage": 1,
+    "stage": 5,
     "context": "Donkey = 'Donkey'"
   },
   {
@@ -1596,7 +1596,7 @@
     "key": "Parcheim",
     "original": "Parcheim",
     "translation": "燥郊",
-    "stage": 1,
+    "stage": 5,
     "context": "'Parcheim'"
   },
   {
@@ -1620,7 +1620,7 @@
     "key": "Grimestone Peaks",
     "original": "Grimestone Peaks",
     "translation": "灰岩峰",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grimestone Peaks'"
   },
   {
@@ -1628,7 +1628,7 @@
     "key": "Smallriver Hold",
     "original": "Smallriver Hold",
     "translation": "小河栖",
-    "stage": 1,
+    "stage": 5,
     "context": "'Smallriver Hold'"
   },
   {
@@ -1636,7 +1636,7 @@
     "key": "Solsweald",
     "original": "Solsweald",
     "translation": "日头原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Solsweald'"
   },
   {
@@ -1644,7 +1644,7 @@
     "key": "A plethora of",
     "original": "A plethora of",
     "translation": "大量(14以上)",
-    "stage": 1,
+    "stage": 5,
     "context": "'A plethora of'"
   },
   {
@@ -1652,7 +1652,7 @@
     "key": "Weilburg",
     "original": "Weilburg",
     "translation": "魏尔堡",
-    "stage": 1,
+    "stage": 5,
     "context": "'Weilburg'"
   },
   {
@@ -1660,7 +1660,7 @@
     "key": "The Gloomy Hills",
     "original": "The Gloomy Hills",
     "translation": "阴郁陵",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Gloomy Hills'"
   },
   {
@@ -1676,7 +1676,7 @@
     "key": "Grimroof",
     "original": "Grimroof",
     "translation": "峻顶",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grimroof'"
   },
   {
@@ -1684,7 +1684,7 @@
     "key": "Rosenving",
     "original": "Rosenving",
     "translation": "罗森文",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rosenving'"
   },
   {
@@ -1700,7 +1700,7 @@
     "key": "Militia Captains",
     "original": "Militia Captains",
     "translation": "民兵队长",
-    "stage": 1,
+    "stage": 5,
     "context": "'Militia Captains'"
   },
   {
@@ -1708,7 +1708,7 @@
     "key": "Lorekeeper's Apparition",
     "original": "Lorekeeper's Apparition",
     "translation": "博学者的幻影",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Lorekeeper's Apparition\""
   },
   {
@@ -1716,7 +1716,7 @@
     "key": "The Lorekeeper",
     "original": "The Lorekeeper",
     "translation": "博学者",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Lorekeeper'"
   },
   {
@@ -1724,7 +1724,7 @@
     "key": "Gunbald",
     "original": "Gunbald",
     "translation": "冈巴尔德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gunbald'"
   },
   {
@@ -1732,7 +1732,7 @@
     "key": "Oldlock Hills",
     "original": "Oldlock Hills",
     "translation": "老关山",
-    "stage": 1,
+    "stage": 5,
     "context": "'Oldlock Hills'"
   },
   {
@@ -1740,7 +1740,7 @@
     "key": "Adapt to your opponent's moves! Gain an additional stacking [color=",
     "original": "Adapt to your opponent's moves! Gain an additional stacking [color=",
     "translation": "适应对手的动作！每次攻击落空后，提高[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "FastAdaption = \"Adapt to your opponent's moves! Gain an additional stacking [color=\" + this.Const.UI.Color.PositiveValue + ']+10%[/color] chance to hit with each attack that misses an opponent. Bonus is reset upon landing a hit.'"
   },
   {
@@ -1748,7 +1748,7 @@
     "key": "Grand Hare Woods",
     "original": "Grand Hare Woods",
     "translation": "硕兔林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grand Hare Woods'"
   },
   {
@@ -1756,7 +1756,7 @@
     "key": "The fatigue and initiative penalty from wearing armor and helmet is reduced by [color=",
     "original": "The fatigue and initiative penalty from wearing armor and helmet is reduced by [color=",
     "translation": "穿着盔甲和头盔的疲劳和主动值惩罚降低[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "Brawny = 'The fatigue and initiative penalty from wearing armor and helmet is reduced by [color=' + this.Const.UI.Color.NegativeValue + ']30%[/color].'"
   },
   {
@@ -1764,7 +1764,7 @@
     "key": "Dahab",
     "original": "Dahab",
     "translation": "达哈卜",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dahab'"
   },
   {
@@ -1780,7 +1780,7 @@
     "key": "Mortun",
     "original": "Mortun",
     "translation": "冒泡塘",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mortun'"
   },
   {
@@ -1788,7 +1788,7 @@
     "key": "Hits to the head no longer cause critical damage to this character, which also lowers the risk of sustaining debilitating head injuries significantly.",
     "original": "Hits to the head no longer cause critical damage to this character, which also lowers the risk of sustaining debilitating head injuries significantly.",
     "translation": "该角色头部受到攻击时不再承受暴击伤害，遭受严重头部创伤的风险也随之大幅降低。",
-    "stage": 1,
+    "stage": 5,
     "context": "SteelBrow = 'Hits to the head no longer cause critical damage to this character, which also lowers the risk of sustaining debilitating head injuries significantly.'"
   },
   {
@@ -1796,7 +1796,7 @@
     "key": "I'm used to it. The defense malus due to being surrounded by opponents no longer applies to this character. If an attacker has the Backstabber perk, the effect of that perk is negated, and the normal defense malus due to being surrounded is applied instea",
     "original": "I'm used to it. The defense malus due to being surrounded by opponents no longer applies to this character. If an attacker has the Backstabber perk, the effect of that perk is negated, and the normal defense malus due to being surrounded is applied instead.",
     "translation": "我已经习惯了。陷入围攻带来的防御减益不再适用于该角色。若攻击方有“背刺者”特技，则抵消特技效果，常规的围攻防御减益生效。",
-    "stage": 1,
+    "stage": 5,
     "context": "Underdog = \"I'm used to it. The defense malus due to being surrounded by opponents no longer applies to this character. If an attacker has the Backstabber perk, the effect of that perk is negated, and the normal defense malus due to being surrounded is applied instead.\""
   },
   {
@@ -1804,7 +1804,7 @@
     "key": "Master flails and circumvent your opponent's shield. Skills build up [color=",
     "original": "Master flails and circumvent your opponent's shield. Skills build up [color=",
     "translation": "精通链枷，绕过对手的盾牌。链枷技能积累的疲劳值减少 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecFlail = \"Master flails and circumvent your opponent's shield. Skills build up [color=\" + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nLash and Hail ignore the defense bonus of shields.\n\nPound ignores an additional [color=' + this.Const.UI.Color.PositiveValue + ']+10%[/color] of armor on head hits.\n\nThresh gains [color=' + this.Const.UI.Color.PositiveValue + ']+5%[/color] chance to hit.'"
   },
   {
@@ -1812,7 +1812,7 @@
     "key": "Greenskin Catapult",
     "original": "Greenskin Catapult",
     "translation": "绿皮投石机",
-    "stage": 1,
+    "stage": 5,
     "context": "'Greenskin Catapult'"
   },
   {
@@ -1828,7 +1828,7 @@
     "key": "]10[/color] and [color=",
     "original": "]10[/color] and [color=",
     "translation": "]10[/color]点和每回合[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecCleaver = 'Master cleavers to inflict gruesome wounds. Skills build up [color=' + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nBleeding damage inflicted by cleavers and whips is doubled to [color=' + this.Const.UI.Color.PositiveValue + ']10[/color] and [color=' + this.Const.UI.Color.PositiveValue + ']20[/color] per turn, respectively.\n\nDisarm only has half the penalty to hit.'"
   },
   {
@@ -1844,7 +1844,7 @@
     "key": "Fallen Hero",
     "original": "Fallen Hero",
     "translation": "堕落英雄",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fallen Hero'"
   },
   {
@@ -1852,7 +1852,7 @@
     "key": "sixteen",
     "original": "sixteen",
     "translation": "16",
-    "stage": 1,
+    "stage": 5,
     "context": "'sixteen'"
   },
   {
@@ -1860,7 +1860,7 @@
     "key": "Orc Warriors",
     "original": "Orc Warriors",
     "translation": "兽人战士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Orc Warriors'"
   },
   {
@@ -1868,7 +1868,7 @@
     "key": "Officers",
     "original": "Officers",
     "translation": "军官",
-    "stage": 1,
+    "stage": 5,
     "context": "'Officers'"
   },
   {
@@ -1876,7 +1876,7 @@
     "key": "Bullseye",
     "original": "Bullseye",
     "translation": "神射",
-    "stage": 1,
+    "stage": 5,
     "context": "Bullseye = 'Bullseye'"
   },
   {
@@ -1892,7 +1892,7 @@
     "key": "Lots of",
     "original": "Lots of",
     "translation": "很多(11-13)",
-    "stage": 1,
+    "stage": 5,
     "context": "'Lots of'"
   },
   {
@@ -1900,7 +1900,7 @@
     "key": "Master fighting with spears and keeping the enemy at bay. Skills build up [color=",
     "original": "Master fighting with spears and keeping the enemy at bay. Skills build up [color=",
     "translation": "精通长矛，拒敌于外。矛技能积累的疲劳值减少 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecSpear = 'Master fighting with spears and keeping the enemy at bay. Skills build up [color=' + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nSpearwall is no longer disabled once an opponent manages to overcome it. Instead, Spearwall can still be used and continues to give free attacks on any further opponent attempting to enter the Zone of Control.\n\nThe Spetum and Warfork no longer have a penalty for attacking targets directly adjacent.'"
   },
   {
@@ -1908,7 +1908,7 @@
     "key": "Red Lowlands",
     "original": "Red Lowlands",
     "translation": "红衍",
-    "stage": 1,
+    "stage": 5,
     "context": "'Red Lowlands'"
   },
   {
@@ -1916,7 +1916,7 @@
     "key": "Nomad Slingers",
     "original": "Nomad Slingers",
     "translation": "游牧投石手",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nomad Slingers'"
   },
   {
@@ -1932,7 +1932,7 @@
     "key": "3rd",
     "original": "3rd",
     "translation": "第3",
-    "stage": 1,
+    "stage": 5,
     "context": "'3rd'"
   },
   {
@@ -1956,7 +1956,7 @@
     "key": "Barbarian Drummer",
     "original": "Barbarian Drummer",
     "translation": "野蛮人鼓手",
-    "stage": 1,
+    "stage": 5,
     "context": "'Barbarian Drummer'"
   },
   {
@@ -1964,7 +1964,7 @@
     "key": "Thornvale",
     "original": "Thornvale",
     "translation": "荆棘谷",
-    "stage": 1,
+    "stage": 5,
     "context": "'Thornvale'"
   },
   {
@@ -1972,7 +1972,7 @@
     "key": "Gritstone",
     "original": "Gritstone",
     "translation": "砾岩地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gritstone'"
   },
   {
@@ -1980,7 +1980,7 @@
     "key": "Incompetent",
     "original": "Incompetent",
     "translation": "难担重任",
-    "stage": 1,
+    "stage": 5,
     "context": "'Incompetent'"
   },
   {
@@ -1988,7 +1988,7 @@
     "key": "Afternoon",
     "original": "Afternoon",
     "translation": "下午",
-    "stage": 1,
+    "stage": 5,
     "context": "'Afternoon'"
   },
   {
@@ -1996,7 +1996,7 @@
     "key": "Existing mostly in dreams",
     "original": "Existing mostly in dreams",
     "translation": "在梦中清晰可见",
-    "stage": 1,
+    "stage": 5,
     "context": "'Existing mostly in dreams'"
   },
   {
@@ -2004,7 +2004,7 @@
     "key": "Hexenwald",
     "original": "Hexenwald",
     "translation": "女巫森",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hexenwald'"
   },
   {
@@ -2012,7 +2012,7 @@
     "key": "Springs of Life",
     "original": "Springs of Life",
     "translation": "生命之泉",
-    "stage": 1,
+    "stage": 5,
     "context": "'Springs of Life'"
   },
   {
@@ -2028,7 +2028,7 @@
     "key": "Vermillion Woods",
     "original": "Vermillion Woods",
     "translation": "朱红林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Vermillion Woods'"
   },
   {
@@ -2036,7 +2036,7 @@
     "key": "18th",
     "original": "18th",
     "translation": "第18",
-    "stage": 1,
+    "stage": 5,
     "context": "'18th'"
   },
   {
@@ -2052,7 +2052,7 @@
     "key": "Caravan Guard",
     "original": "Caravan Guard",
     "translation": "商队护卫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Caravan Guard'"
   },
   {
@@ -2060,7 +2060,7 @@
     "key": "The Glazed Valley",
     "original": "The Glazed Valley",
     "translation": "琉璃谷",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Glazed Valley'"
   },
   {
@@ -2068,7 +2068,7 @@
     "key": "Smooth stone ground granting a good footing.",
     "original": "Smooth stone ground granting a good footing.",
     "translation": "平整的石头地面提供了良好的立足点。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Smooth stone ground granting a good footing.'"
   },
   {
@@ -2076,7 +2076,7 @@
     "key": "Brakel",
     "original": "Brakel",
     "translation": "呼啸号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Brakel'"
   },
   {
@@ -2092,7 +2092,7 @@
     "key": "Quickmatch",
     "original": "Quickmatch",
     "translation": "竞速号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Quickmatch'"
   },
   {
@@ -2100,7 +2100,7 @@
     "key": "Dismal Woods",
     "original": "Dismal Woods",
     "translation": "忧郁林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dismal Woods'"
   },
   {
@@ -2108,7 +2108,7 @@
     "key": "Frozen ground covered in a thick layer of snow.",
     "original": "Frozen ground covered in a thick layer of snow.",
     "translation": "冰冻的地面覆盖着厚厚的雪层。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Frozen ground covered in a thick layer of snow.'"
   },
   {
@@ -2124,7 +2124,7 @@
     "key": "nine",
     "original": "nine",
     "translation": "9",
-    "stage": 1,
+    "stage": 5,
     "context": "'nine'"
   },
   {
@@ -2132,7 +2132,7 @@
     "key": "Hunter's Bosk",
     "original": "Hunter's Bosk",
     "translation": "猎人林",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Hunter's Bosk\""
   },
   {
@@ -2140,7 +2140,7 @@
     "key": "twenty-five",
     "original": "twenty-five",
     "translation": "25",
-    "stage": 1,
+    "stage": 5,
     "context": "'twenty-five'"
   },
   {
@@ -2148,7 +2148,7 @@
     "key": "Northern soldiers",
     "original": "Northern soldiers",
     "translation": "北方士兵",
-    "stage": 1,
+    "stage": 5,
     "context": "'Northern soldiers'"
   },
   {
@@ -2156,7 +2156,7 @@
     "key": "Goblin Wolfriders",
     "original": "Goblin Wolfriders",
     "translation": "地精狼骑兵",
-    "stage": 1,
+    "stage": 5,
     "context": "'Goblin Wolfriders'"
   },
   {
@@ -2164,7 +2164,7 @@
     "key": "]+20%[/color] for any weapon used. What could stand before you now?",
     "original": "]+20%[/color] for any weapon used. What could stand before you now?",
     "translation": "]+20%[/color]。谁能挡你？",
-    "stage": 1,
+    "stage": 5,
     "context": "DevastatingStrikes = 'All damage inflicted is increased by [color=' + this.Const.UI.Color.PositiveValue + ']+20%[/color] for any weapon used. What could stand before you now?'"
   },
   {
@@ -2196,7 +2196,7 @@
     "key": "Gloomy Woods",
     "original": "Gloomy Woods",
     "translation": "阴郁森",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gloomy Woods'"
   },
   {
@@ -2204,7 +2204,7 @@
     "key": "]4[/color] Action Points are immediately regained. Characters can not regain more than their maximum Action Points and no more than 4 for a single attack.",
     "original": "]4[/color] Action Points are immediately regained. Characters can not regain more than their maximum Action Points and no more than 4 for a single attack.",
     "translation": "]4[/color]行动点数。恢复后的行动点数不能超过角色的行动点数上限，一次攻击击杀多名敌人也只恢复4行动点数。",
-    "stage": 1,
+    "stage": 5,
     "context": "Berserk = 'RAAARGH! Once per turn, upon killing an enemy, [color=' + this.Const.UI.Color.PositiveValue + ']4[/color] Action Points are immediately regained. Characters can not regain more than their maximum Action Points and no more than 4 for a single attack.'"
   },
   {
@@ -2212,7 +2212,7 @@
     "key": "Unlocks the 'Debilitate' skill which can prime your next attack to cripple a target for one turn, reducing their ability to inflict damage by [color=",
     "original": "Unlocks the 'Debilitate' skill which can prime your next attack to cripple a target for one turn, reducing their ability to inflict damage by [color=",
     "translation": "解锁“衰弱”技能。该技能可以使你的下一次攻击削弱目标一回合，使其伤害输出[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "Debilitate = \"Unlocks the 'Debilitate' skill which can prime your next attack to cripple a target for one turn, reducing their ability to inflict damage by [color=\" + this.Const.UI.Color.NegativeValue + ']-50%[/color].'"
   },
   {
@@ -2220,7 +2220,7 @@
     "key": "Autumn Wind",
     "original": "Autumn Wind",
     "translation": "秋风号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Autumn Wind'"
   },
   {
@@ -2228,7 +2228,7 @@
     "key": "Whale's Voyage",
     "original": "Whale's Voyage",
     "translation": "鲸游号",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Whale's Voyage\""
   },
   {
@@ -2244,7 +2244,7 @@
     "key": "King's Bounty",
     "original": "King's Bounty",
     "translation": "国王之赐号",
-    "stage": 1,
+    "stage": 5,
     "context": "\"King's Bounty\""
   },
   {
@@ -2252,7 +2252,7 @@
     "key": "Willowshire Hillside",
     "original": "Willowshire Hillside",
     "translation": "逢柳坡",
-    "stage": 1,
+    "stage": 5,
     "context": "'Willowshire Hillside'"
   },
   {
@@ -2260,7 +2260,7 @@
     "key": "Gilded soldiers",
     "original": "Gilded soldiers",
     "translation": "镀金者的士兵",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gilded soldiers'"
   },
   {
@@ -2268,7 +2268,7 @@
     "key": "Azure Marsh",
     "original": "Azure Marsh",
     "translation": "蔚蓝沼",
-    "stage": 1,
+    "stage": 5,
     "context": "'Azure Marsh'"
   },
   {
@@ -2276,7 +2276,7 @@
     "key": "Serpent",
     "original": "Serpent",
     "translation": "大蛇",
-    "stage": 1,
+    "stage": 5,
     "context": "'Serpent'"
   },
   {
@@ -2284,7 +2284,7 @@
     "key": "Misty Barrows",
     "original": "Misty Barrows",
     "translation": "雾隐丘",
-    "stage": 1,
+    "stage": 5,
     "context": "'Misty Barrows'"
   },
   {
@@ -2292,7 +2292,7 @@
     "key": "Royal Grounds",
     "original": "Royal Grounds",
     "translation": "王狩地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Royal Grounds'"
   },
   {
@@ -2300,7 +2300,7 @@
     "key": "Eleven",
     "original": "Eleven",
     "translation": "11",
-    "stage": 1,
+    "stage": 5,
     "context": "'Eleven'"
   },
   {
@@ -2308,7 +2308,7 @@
     "key": "Skauna",
     "original": "Skauna",
     "translation": "疏林原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Skauna'"
   },
   {
@@ -2316,7 +2316,7 @@
     "key": "Murky Water",
     "original": "Murky Water",
     "translation": "浑浊的水",
-    "stage": 1,
+    "stage": 5,
     "context": "'Murky Water'"
   },
   {
@@ -2332,7 +2332,7 @@
     "key": "Scree Barrows",
     "original": "Scree Barrows",
     "translation": "石砾丘",
-    "stage": 1,
+    "stage": 5,
     "context": "'Scree Barrows'"
   },
   {
@@ -2340,7 +2340,7 @@
     "key": "Glistening Flats",
     "original": "Glistening Flats",
     "translation": "灿光滩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Glistening Flats'"
   },
   {
@@ -2348,7 +2348,7 @@
     "key": "Horn",
     "original": "Horn",
     "translation": "霍恩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Horn'"
   },
   {
@@ -2364,7 +2364,7 @@
     "key": "Adrenaline",
     "original": "Adrenaline",
     "translation": "肾上腺素",
-    "stage": 1,
+    "stage": 5,
     "context": "Adrenaline = 'Adrenaline'"
   },
   {
@@ -2372,7 +2372,7 @@
     "key": "Duelist",
     "original": "Duelist",
     "translation": "决斗者",
-    "stage": 1,
+    "stage": 5,
     "context": "Duelist = 'Duelist'"
   },
   {
@@ -2380,7 +2380,7 @@
     "key": "]50%[/color] of your accumulated Fatigue, instead of all of it. In addition, using the 'Wait' command will no longer give you a penalty to Initiative in the next round.",
     "original": "]50%[/color] of your accumulated Fatigue, instead of all of it. In addition, using the 'Wait' command will no longer give you a penalty to Initiative in the next round.",
     "translation": "]50%[/color]，不再全额扣减。此外，使用“等待”指令将不再使你在下回合受到主动值惩罚。",
-    "stage": 1,
+    "stage": 5,
     "context": "Relentless = \"Don't slow down! At all times your Initiative is reduced only by [color=\" + this.Const.UI.Color.NegativeValue + \"]50%[/color] of your accumulated Fatigue, instead of all of it. In addition, using the 'Wait' command will no longer give you a penalty to Initiative in the next round.\""
   },
   {
@@ -2388,7 +2388,7 @@
     "key": "The Narrow Quag",
     "original": "The Narrow Quag",
     "translation": "逼仄潭",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Narrow Quag'"
   },
   {
@@ -2396,7 +2396,7 @@
     "key": "Froglickers Grove",
     "original": "Froglickers Grove",
     "translation": "吮蛙林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Froglickers Grove'"
   },
   {
@@ -2404,7 +2404,7 @@
     "key": "Norenford",
     "original": "Norenford",
     "translation": "北围",
-    "stage": 1,
+    "stage": 5,
     "context": "'Norenford'"
   },
   {
@@ -2412,7 +2412,7 @@
     "key": "8th",
     "original": "8th",
     "translation": "第8",
-    "stage": 1,
+    "stage": 5,
     "context": "'8th'"
   },
   {
@@ -2420,7 +2420,7 @@
     "key": "Ancient Legionary",
     "original": "Ancient Legionary",
     "translation": "古代军团士兵",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ancient Legionary'"
   },
   {
@@ -2436,7 +2436,7 @@
     "key": "Fleetfeet's Range",
     "original": "Fleetfeet's Range",
     "translation": "快步长廊",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Fleetfeet's Range\""
   },
   {
@@ -2444,7 +2444,7 @@
     "key": "Peasants",
     "original": "Peasants",
     "translation": "农民",
-    "stage": 1,
+    "stage": 5,
     "context": "'Peasants'"
   },
   {
@@ -2452,7 +2452,7 @@
     "key": "Grasslands",
     "original": "Grasslands",
     "translation": "大草原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grasslands'"
   },
   {
@@ -2460,7 +2460,7 @@
     "key": "Highrise",
     "original": "Highrise",
     "translation": "弥高仰",
-    "stage": 1,
+    "stage": 5,
     "context": "'Highrise'"
   },
   {
@@ -2468,7 +2468,7 @@
     "key": "An iron will is not swayed from the true path easily. Resolve is increased by [color=",
     "original": "An iron will is not swayed from the true path easily. Resolve is increased by [color=",
     "translation": "钢铁般的意志不会轻易偏离正道。决心提高[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "FortifiedMind = 'An iron will is not swayed from the true path easily. Resolve is increased by [color=' + this.Const.UI.Color.PositiveValue + ']25%[/color].'"
   },
   {
@@ -2476,7 +2476,7 @@
     "key": "two",
     "original": "two",
     "translation": "2",
-    "stage": 1,
+    "stage": 5,
     "context": "'two'"
   },
   {
@@ -2484,7 +2484,7 @@
     "key": "20th",
     "original": "20th",
     "translation": "第20",
-    "stage": 1,
+    "stage": 5,
     "context": "'20th'"
   },
   {
@@ -2492,7 +2492,7 @@
     "key": "Friendly",
     "original": "Friendly",
     "translation": "友好",
-    "stage": 1,
+    "stage": 5,
     "context": "'Friendly'"
   },
   {
@@ -2500,7 +2500,7 @@
     "key": "Springwood",
     "original": "Springwood",
     "translation": "常春林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Springwood'"
   },
   {
@@ -2508,7 +2508,7 @@
     "key": "Desert Stalker",
     "original": "Desert Stalker",
     "translation": "沙漠追猎者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Desert Stalker'"
   },
   {
@@ -2516,7 +2516,7 @@
     "key": "The Burning Barrens",
     "original": "The Burning Barrens",
     "translation": "燃火砾",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Burning Barrens'"
   },
   {
@@ -2524,7 +2524,7 @@
     "key": "Orc Berserkers",
     "original": "Orc Berserkers",
     "translation": "兽人狂战士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Orc Berserkers'"
   },
   {
@@ -2540,7 +2540,7 @@
     "key": "Forest",
     "original": "Forest",
     "translation": "森林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Forest'"
   },
   {
@@ -2548,7 +2548,7 @@
     "key": "Southbloom",
     "original": "Southbloom",
     "translation": "南花绽",
-    "stage": 1,
+    "stage": 5,
     "context": "'Southbloom'"
   },
   {
@@ -2564,7 +2564,7 @@
     "key": "The Dryweeds",
     "original": "The Dryweeds",
     "translation": "大荒原",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Dryweeds'"
   },
   {
@@ -2572,7 +2572,7 @@
     "key": "Oathbringer",
     "original": "Oathbringer",
     "translation": "渡誓者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Oathbringer'"
   },
   {
@@ -2580,7 +2580,7 @@
     "key": "Donkeys",
     "original": "Donkeys",
     "translation": "驴",
-    "stage": 1,
+    "stage": 5,
     "context": "'Donkeys'"
   },
   {
@@ -2588,7 +2588,7 @@
     "key": "Grimdowns",
     "original": "Grimdowns",
     "translation": "无情淖",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grimdowns'"
   },
   {
@@ -2596,7 +2596,7 @@
     "key": "Reach Advantage",
     "original": "Reach Advantage",
     "translation": "双手优势",
-    "stage": 1,
+    "stage": 5,
     "context": "ReachAdvantage = 'Reach Advantage'"
   },
   {
@@ -2604,7 +2604,7 @@
     "key": "Griffon",
     "original": "Griffon",
     "translation": "狮鹫号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Griffon'"
   },
   {
@@ -2612,7 +2612,7 @@
     "key": "Very Friendly",
     "original": "Very Friendly",
     "translation": "非常友好",
-    "stage": 1,
+    "stage": 5,
     "context": "'Very Friendly'"
   },
   {
@@ -2620,7 +2620,7 @@
     "key": "The Ijirok",
     "original": "The Ijirok",
     "translation": "伊吉罗克",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Ijirok'"
   },
   {
@@ -2628,7 +2628,7 @@
     "key": "Barbarian Reaver",
     "original": "Barbarian Reaver",
     "translation": "野蛮人掠夺者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Barbarian Reaver'"
   },
   {
@@ -2652,7 +2652,7 @@
     "key": "Cripple your enemies! Lowers the threshold to inflict injuries by [color=",
     "original": "Cripple your enemies! Lowers the threshold to inflict injuries by [color=",
     "translation": "致残你的敌人！近战、远程攻击造成创伤的阈值降低[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "CripplingStrikes = 'Cripple your enemies! Lowers the threshold to inflict injuries by [color=' + this.Const.UI.Color.NegativeValue + ']33%[/color] for both melee and ranged attacks.'"
   },
   {
@@ -2660,7 +2660,7 @@
     "key": "Shinglehumps",
     "original": "Shinglehumps",
     "translation": "卵石丘",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shinglehumps'"
   },
   {
@@ -2668,7 +2668,7 @@
     "key": "Click to focus location",
     "original": "Click to focus location",
     "translation": "点击聚焦位置",
-    "stage": 1,
+    "stage": 5,
     "context": "Hint_FocusLocation = 'Click to focus location'"
   },
   {
@@ -2684,7 +2684,7 @@
     "key": "buy a big wagon",
     "original": "buy a big wagon",
     "translation": "购置大货车",
-    "stage": 1,
+    "stage": 5,
     "context": "'buy a big wagon'"
   },
   {
@@ -2692,7 +2692,7 @@
     "key": "Four",
     "original": "Four",
     "translation": "4",
-    "stage": 1,
+    "stage": 5,
     "context": "'Four'"
   },
   {
@@ -2708,7 +2708,7 @@
     "key": "]20%[/color] when attacking at 3 tiles of distance.",
     "original": "]20%[/color] when attacking at 3 tiles of distance.",
     "translation": "]20%[/color]。",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecThrowing = 'Master throwing weapons to wound or kill the enemy before they even get close. Skills build up [color=' + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nDamage is increased by [color=' + this.Const.UI.Color.PositiveValue + ']30%[/color] when attacking at 2 tiles of distance.\n\nDamage is increased by [color=' + this.Const.UI.Color.PositiveValue + ']20%[/color] when attacking at 3 tiles of distance.'"
   },
   {
@@ -2716,7 +2716,7 @@
     "key": "Seven",
     "original": "Seven",
     "translation": "7",
-    "stage": 1,
+    "stage": 5,
     "context": "'Seven'"
   },
   {
@@ -2724,7 +2724,7 @@
     "key": "Knights",
     "original": "Knights",
     "translation": "骑士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Knights'"
   },
   {
@@ -2732,7 +2732,7 @@
     "key": "Fallen Betrayers",
     "original": "Fallen Betrayers",
     "translation": "堕落背叛者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fallen Betrayers'"
   },
   {
@@ -2740,7 +2740,7 @@
     "key": "twenty-six",
     "original": "twenty-six",
     "translation": "26",
-    "stage": 1,
+    "stage": 5,
     "context": "'twenty-six'"
   },
   {
@@ -2748,7 +2748,7 @@
     "key": "Al-Hazif",
     "original": "Al-Hazif",
     "translation": "阿尔·哈齐夫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Hazif'"
   },
   {
@@ -2756,7 +2756,7 @@
     "key": "Skyreach",
     "original": "Skyreach",
     "translation": "通天径",
-    "stage": 1,
+    "stage": 5,
     "context": "'Skyreach'"
   },
   {
@@ -2764,7 +2764,7 @@
     "key": "Everything can be learned if you put your mind to it. Gain additional [color=",
     "original": "Everything can be learned if you put your mind to it. Gain additional [color=",
     "translation": "世上无难事，只怕有心人。战斗中获得的经验提升[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "Student = 'Everything can be learned if you put your mind to it. Gain additional [color=' + this.Const.UI.Color.PositiveValue + \"]20%[/color] experience from battle. At the eleventh character level, you gain an additional perk point and this perk becomes inert.\n\nPlaying the 'Manhunters' origin, your indebted get the perk point refunded at the seventh character level.\""
   },
   {
@@ -2772,7 +2772,7 @@
     "key": "Glades of Decay",
     "original": "Glades of Decay",
     "translation": "腐草地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Glades of Decay'"
   },
   {
@@ -2780,7 +2780,7 @@
     "key": "]25%[/color] less Fatigue.\n\nDamage is increased by [color=",
     "original": "]25%[/color] less Fatigue.\n\nDamage is increased by [color=",
     "translation": "]25%[/color]\n\n攻击2格距离的目标时，伤害增加 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecThrowing = 'Master throwing weapons to wound or kill the enemy before they even get close. Skills build up [color=' + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nDamage is increased by [color=' + this.Const.UI.Color.PositiveValue + ']30%[/color] when attacking at 2 tiles of distance.\n\nDamage is increased by [color=' + this.Const.UI.Color.PositiveValue + ']20%[/color] when attacking at 3 tiles of distance.'"
   },
   {
@@ -2796,7 +2796,7 @@
     "key": "Clear and shallow water.",
     "original": "Clear and shallow water.",
     "translation": "清澈而浅的水。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Clear and shallow water.'"
   },
   {
@@ -2804,7 +2804,7 @@
     "key": "Kindon",
     "original": "Kindon",
     "translation": "温墩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Kindon'"
   },
   {
@@ -2812,7 +2812,7 @@
     "key": "Bleakwolds",
     "original": "Bleakwolds",
     "translation": "荒凉丘",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bleakwolds'"
   },
   {
@@ -2820,7 +2820,7 @@
     "key": "Jagged Summit",
     "original": "Jagged Summit",
     "translation": "错落峰",
-    "stage": 1,
+    "stage": 5,
     "context": "'Jagged Summit'"
   },
   {
@@ -2828,7 +2828,7 @@
     "key": "Zweihanders",
     "original": "Zweihanders",
     "translation": "双手剑士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Zweihanders'"
   },
   {
@@ -2836,7 +2836,7 @@
     "key": "Bartholin",
     "original": "Bartholin",
     "translation": "巴托兰",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bartholin'"
   },
   {
@@ -2844,7 +2844,7 @@
     "key": "Fifteen",
     "original": "Fifteen",
     "translation": "15",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fifteen'"
   },
   {
@@ -2852,7 +2852,7 @@
     "key": "Goblin Skirmishers",
     "original": "Goblin Skirmishers",
     "translation": "地精散兵",
-    "stage": 1,
+    "stage": 5,
     "context": "'Goblin Skirmishers'"
   },
   {
@@ -2860,7 +2860,7 @@
     "key": "Bertha",
     "original": "Bertha",
     "translation": "伯莎号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bertha'"
   },
   {
@@ -2868,7 +2868,7 @@
     "key": "Unfriendly",
     "original": "Unfriendly",
     "translation": "不友好",
-    "stage": 1,
+    "stage": 5,
     "context": "'Unfriendly'"
   },
   {
@@ -2884,7 +2884,7 @@
     "key": "Arching Tides Ocean",
     "original": "Arching Tides Ocean",
     "translation": "拱潮洋",
-    "stage": 1,
+    "stage": 5,
     "context": "'Arching Tides Ocean'"
   },
   {
@@ -2892,7 +2892,7 @@
     "key": "The Shimmering Depths",
     "original": "The Shimmering Depths",
     "translation": "粼波渊",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Shimmering Depths'"
   },
   {
@@ -2900,7 +2900,7 @@
     "key": "Juniper Hills",
     "original": "Juniper Hills",
     "translation": "杜松丘",
-    "stage": 1,
+    "stage": 5,
     "context": "'Juniper Hills'"
   },
   {
@@ -2916,7 +2916,7 @@
     "key": "Nomad Leaders",
     "original": "Nomad Leaders",
     "translation": "游牧领袖",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nomad Leaders'"
   },
   {
@@ -2924,7 +2924,7 @@
     "key": "Head Hunter",
     "original": "Head Hunter",
     "translation": "猎头者",
-    "stage": 1,
+    "stage": 5,
     "context": "HeadHunter = 'Head Hunter'"
   },
   {
@@ -2932,7 +2932,7 @@
     "key": "A caravan",
     "original": "A caravan",
     "translation": "一支商队",
-    "stage": 1,
+    "stage": 5,
     "context": "'A caravan'"
   },
   {
@@ -2940,7 +2940,7 @@
     "key": "Master combat with axes and destroying shields. Skills build up [color=",
     "original": "Master combat with axes and destroying shields. Skills build up [color=",
     "translation": "精通斧头，摧毁盾牌。斧技能积累的疲劳值减少 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecAxe = 'Master combat with axes and destroying shields. Skills build up [color=' + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nSplit Shield damage to shields is increased by [color=' + this.Const.UI.Color.PositiveValue + ']50%[/color] when used with axes.\n\nRound Swing gains [color=' + this.Const.UI.Color.PositiveValue + ']+5%[/color] chance to hit.\n\nThe Longaxe no longer has a penalty for attacking targets directly adjacent.'"
   },
   {
@@ -2948,7 +2948,7 @@
     "key": "Adelheim",
     "original": "Adelheim",
     "translation": "阿德尔海姆",
-    "stage": 1,
+    "stage": 5,
     "context": "'Adelheim'"
   },
   {
@@ -2964,7 +2964,7 @@
     "key": "Unbroken Third",
     "original": "Unbroken Third",
     "translation": "不灭三人众",
-    "stage": 1,
+    "stage": 5,
     "context": "'Unbroken Third'"
   },
   {
@@ -2972,7 +2972,7 @@
     "key": "Oak Wood Meadows",
     "original": "Oak Wood Meadows",
     "translation": "橡木甸",
-    "stage": 1,
+    "stage": 5,
     "context": "'Oak Wood Meadows'"
   },
   {
@@ -2980,7 +2980,7 @@
     "key": "Niedergard",
     "original": "Niedergard",
     "translation": "尼德加德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Niedergard'"
   },
   {
@@ -2988,7 +2988,7 @@
     "key": "Icemark",
     "original": "Icemark",
     "translation": "冰陲",
-    "stage": 1,
+    "stage": 5,
     "context": "'Icemark'"
   },
   {
@@ -2996,7 +2996,7 @@
     "key": "Orc Berserker",
     "original": "Orc Berserker",
     "translation": "兽人狂战士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Orc Berserker'"
   },
   {
@@ -3004,7 +3004,7 @@
     "key": "Black Mud",
     "original": "Black Mud",
     "translation": "黑泥潭",
-    "stage": 1,
+    "stage": 5,
     "context": "'Black Mud'"
   },
   {
@@ -3012,7 +3012,7 @@
     "key": "Heartsong's Range",
     "original": "Heartsong's Range",
     "translation": "心歌长廊",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Heartsong's Range\""
   },
   {
@@ -3020,7 +3020,7 @@
     "key": "Prowlers Woods",
     "original": "Prowlers Woods",
     "translation": "绰影林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Prowlers Woods'"
   },
   {
@@ -3028,7 +3028,7 @@
     "key": "Twenty-one",
     "original": "Twenty-one",
     "translation": "21",
-    "stage": 1,
+    "stage": 5,
     "context": "'Twenty-one'"
   },
   {
@@ -3036,7 +3036,7 @@
     "key": "Iron Peaks",
     "original": "Iron Peaks",
     "translation": "铁峰",
-    "stage": 1,
+    "stage": 5,
     "context": "'Iron Peaks'"
   },
   {
@@ -3060,7 +3060,7 @@
     "key": "Fallen Heroes",
     "original": "Fallen Heroes",
     "translation": "堕落的英雄",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fallen Heroes'"
   },
   {
@@ -3076,7 +3076,7 @@
     "key": "Student",
     "original": "Student",
     "translation": "学生",
-    "stage": 1,
+    "stage": 5,
     "context": "Student = 'Student'"
   },
   {
@@ -3084,7 +3084,7 @@
     "key": "Tanwir",
     "original": "Tanwir",
     "translation": "坦维尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tanwir'"
   },
   {
@@ -3092,7 +3092,7 @@
     "key": "Winterhall",
     "original": "Winterhall",
     "translation": "温特霍尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Winterhall'"
   },
   {
@@ -3100,7 +3100,7 @@
     "key": "Brigands",
     "original": "Brigands",
     "translation": "强盗",
-    "stage": 1,
+    "stage": 5,
     "context": "'Brigands'"
   },
   {
@@ -3108,7 +3108,7 @@
     "key": "Peatfold",
     "original": "Peatfold",
     "translation": "泥炭地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Peatfold'"
   },
   {
@@ -3116,7 +3116,7 @@
     "key": "Orcs",
     "original": "Orcs",
     "translation": "兽人",
-    "stage": 1,
+    "stage": 5,
     "context": "'Orcs'"
   },
   {
@@ -3124,7 +3124,7 @@
     "key": "Golden Horse",
     "original": "Golden Horse",
     "translation": "金马号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Golden Horse'"
   },
   {
@@ -3132,7 +3132,7 @@
     "key": "Phylacteries",
     "original": "Phylacteries",
     "translation": "护命匣",
-    "stage": 1,
+    "stage": 5,
     "context": "'Phylacteries'"
   },
   {
@@ -3156,7 +3156,7 @@
     "key": "Brittle Branch Woods",
     "original": "Brittle Branch Woods",
     "translation": "脆枝林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Brittle Branch Woods'"
   },
   {
@@ -3180,7 +3180,7 @@
     "key": "Sergeant",
     "original": "Sergeant",
     "translation": "军士",
-    "stage": 1,
+    "stage": 5,
     "context": "Captain = 'Sergeant'"
   },
   {
@@ -3188,7 +3188,7 @@
     "key": "White Wolf's Home",
     "original": "White Wolf's Home",
     "translation": "白狼栖",
-    "stage": 1,
+    "stage": 5,
     "context": "\"White Wolf's Home\""
   },
   {
@@ -3204,7 +3204,7 @@
     "key": "Greenwood Forest",
     "original": "Greenwood Forest",
     "translation": "绿木森",
-    "stage": 1,
+    "stage": 5,
     "context": "'Greenwood Forest'"
   },
   {
@@ -3212,7 +3212,7 @@
     "key": "Mercenaries",
     "original": "Mercenaries",
     "translation": "雇佣兵",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mercenaries'"
   },
   {
@@ -3220,7 +3220,7 @@
     "key": "Strong",
     "original": "Strong",
     "translation": "强的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Strong'"
   },
   {
@@ -3244,7 +3244,7 @@
     "key": "Berserk",
     "original": "Berserk",
     "translation": "狂暴",
-    "stage": 1,
+    "stage": 5,
     "context": "Berserk = 'Berserk'"
   },
   {
@@ -3260,7 +3260,7 @@
     "key": "Rainy Ocean",
     "original": "Rainy Ocean",
     "translation": "常雨洋",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rainy Ocean'"
   },
   {
@@ -3276,7 +3276,7 @@
     "key": "Golden Valley",
     "original": "Golden Valley",
     "translation": "烁金谷",
-    "stage": 1,
+    "stage": 5,
     "context": "'Golden Valley'"
   },
   {
@@ -3300,7 +3300,7 @@
     "key": "Three",
     "original": "Three",
     "translation": "3",
-    "stage": 1,
+    "stage": 5,
     "context": "'Three'"
   },
   {
@@ -3316,7 +3316,7 @@
     "key": "Dreaded Mire",
     "original": "Dreaded Mire",
     "translation": "可怖潭",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dreaded Mire'"
   },
   {
@@ -3324,7 +3324,7 @@
     "key": "Red Worm Woods",
     "original": "Red Worm Woods",
     "translation": "红虫林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Red Worm Woods'"
   },
   {
@@ -3332,7 +3332,7 @@
     "key": "Thirteen",
     "original": "Thirteen",
     "translation": "13",
-    "stage": 1,
+    "stage": 5,
     "context": "'Thirteen'"
   },
   {
@@ -3340,7 +3340,7 @@
     "key": "Deadbottom",
     "original": "Deadbottom",
     "translation": "沉尸底",
-    "stage": 1,
+    "stage": 5,
     "context": "'Deadbottom'"
   },
   {
@@ -3348,7 +3348,7 @@
     "key": "The Howling Desert",
     "original": "The Howling Desert",
     "translation": "呼风漠",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Howling Desert'"
   },
   {
@@ -3356,7 +3356,7 @@
     "key": "Shield Bash",
     "original": "Shield Bash",
     "translation": "盾牌猛击",
-    "stage": 1,
+    "stage": 5,
     "context": "ShieldBash = 'Shield Bash'"
   },
   {
@@ -3364,7 +3364,7 @@
     "key": "Nomad Leader",
     "original": "Nomad Leader",
     "translation": "游牧领袖",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nomad Leader'"
   },
   {
@@ -3372,7 +3372,7 @@
     "key": "Sparkling Sands",
     "original": "Sparkling Sands",
     "translation": "粼光滩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sparkling Sands'"
   },
   {
@@ -3380,7 +3380,7 @@
     "key": "Bandit's Rest",
     "original": "Bandit's Rest",
     "translation": "黑窝",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Bandit's Rest\""
   },
   {
@@ -3388,7 +3388,7 @@
     "key": "Yellowleaf's Range",
     "original": "Yellowleaf's Range",
     "translation": "黄叶长廊",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Yellowleaf's Range\""
   },
   {
@@ -3396,7 +3396,7 @@
     "key": "Blackfly",
     "original": "Blackfly",
     "translation": "墨蚊号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Blackfly'"
   },
   {
@@ -3404,7 +3404,7 @@
     "key": "Frozen North",
     "original": "Frozen North",
     "translation": "冰封北地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Frozen North'"
   },
   {
@@ -3412,7 +3412,7 @@
     "key": "Cultist",
     "original": "Cultist",
     "translation": "邪教徒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cultist'"
   },
   {
@@ -3420,7 +3420,7 @@
     "key": "Al-Hazred",
     "original": "Al-Hazred",
     "translation": "阿尔·哈萨德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Al-Hazred'"
   },
   {
@@ -3428,7 +3428,7 @@
     "key": "Thousand Gulls Sea",
     "original": "Thousand Gulls Sea",
     "translation": "千鸥海",
-    "stage": 1,
+    "stage": 5,
     "context": "'Thousand Gulls Sea'"
   },
   {
@@ -3444,7 +3444,7 @@
     "key": "Dunspike",
     "original": "Dunspike",
     "translation": "褐刺峰",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dunspike'"
   },
   {
@@ -3452,7 +3452,7 @@
     "key": "Hammer Mastery",
     "original": "Hammer Mastery",
     "translation": "锤精通",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecHammer = 'Hammer Mastery'"
   },
   {
@@ -3460,7 +3460,7 @@
     "key": "Concord",
     "original": "Concord",
     "translation": "和睦号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Concord'"
   },
   {
@@ -3468,7 +3468,7 @@
     "key": "Once per turn, killing an opponent reduces current fatigue by [color=",
     "original": "Once per turn, killing an opponent reduces current fatigue by [color=",
     "translation": "每回合第一次击杀，会按照基础疲劳值上限（即应用护甲惩罚之前的疲劳值）的[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "BattleFlow = 'Once per turn, killing an opponent reduces current fatigue by [color=' + this.Const.UI.Color.NegativeValue + ']-25%[/color] of the base maximum fatigue (before penalties due to armor are applied).'"
   },
   {
@@ -3476,7 +3476,7 @@
     "key": "The old and broken wheel of an oxcart.",
     "original": "The old and broken wheel of an oxcart.",
     "translation": "牛车的破旧车轮。",
-    "stage": 1,
+    "stage": 5,
     "context": "Cartwheel = 'The old and broken wheel of an oxcart.'"
   },
   {
@@ -3484,7 +3484,7 @@
     "key": "A cobblestone road used for carriages and larger vehicles.",
     "original": "A cobblestone road used for carriages and larger vehicles.",
     "translation": "供马车等大型车辆通行的鹅卵石道路。",
-    "stage": 1,
+    "stage": 5,
     "context": "'A cobblestone road used for carriages and larger vehicles.'"
   },
   {
@@ -3492,7 +3492,7 @@
     "key": "Militia",
     "original": "Militia",
     "translation": "民兵",
-    "stage": 1,
+    "stage": 5,
     "context": "'Militia'"
   },
   {
@@ -3508,7 +3508,7 @@
     "key": "Twenty-five",
     "original": "Twenty-five",
     "translation": "25",
-    "stage": 1,
+    "stage": 5,
     "context": "'Twenty-five'"
   },
   {
@@ -3516,7 +3516,7 @@
     "key": "Body",
     "original": "Body",
     "translation": "身体",
-    "stage": 1,
+    "stage": 5,
     "context": "'Body'"
   },
   {
@@ -3524,7 +3524,7 @@
     "key": "buy a wagon",
     "original": "buy a wagon",
     "translation": "购置货车",
-    "stage": 1,
+    "stage": 5,
     "context": "'buy a wagon'"
   },
   {
@@ -3532,7 +3532,7 @@
     "key": "Plashy Grass",
     "original": "Plashy Grass",
     "translation": "草泽",
-    "stage": 1,
+    "stage": 5,
     "context": "'Plashy Grass'"
   },
   {
@@ -3540,7 +3540,7 @@
     "key": "Comet",
     "original": "Comet",
     "translation": "彗星号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Comet'"
   },
   {
@@ -3564,7 +3564,7 @@
     "key": "Ancient Auxiliaries",
     "original": "Ancient Auxiliaries",
     "translation": "古代辅兵",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ancient Auxiliaries'"
   },
   {
@@ -3572,7 +3572,7 @@
     "key": "Goblin Shamans",
     "original": "Goblin Shamans",
     "translation": "地精萨满",
-    "stage": 1,
+    "stage": 5,
     "context": "'Goblin Shamans'"
   },
   {
@@ -3588,7 +3588,7 @@
     "key": "Bald Crown",
     "original": "Bald Crown",
     "translation": "秃山冠",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bald Crown'"
   },
   {
@@ -3596,7 +3596,7 @@
     "key": "Battle Forged",
     "original": "Battle Forged",
     "translation": "战斗锻造",
-    "stage": 1,
+    "stage": 5,
     "context": "BattleForged = 'Battle Forged'"
   },
   {
@@ -3604,7 +3604,7 @@
     "key": "Battering Ram",
     "original": "Battering Ram",
     "translation": "攻城锤",
-    "stage": 1,
+    "stage": 5,
     "context": "BatteringRam = 'Battering Ram'"
   },
   {
@@ -3628,7 +3628,7 @@
     "key": "The Vast Rise",
     "original": "The Vast Rise",
     "translation": "大崛",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Vast Rise'"
   },
   {
@@ -3636,7 +3636,7 @@
     "key": "Beginner",
     "original": "Beginner",
     "translation": "初学者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Beginner'"
   },
   {
@@ -3644,7 +3644,7 @@
     "key": "Dreaded Rocks",
     "original": "Dreaded Rocks",
     "translation": "却步岩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dreaded Rocks'"
   },
   {
@@ -3652,7 +3652,7 @@
     "key": "Ancient Forest",
     "original": "Ancient Forest",
     "translation": "古林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ancient Forest'"
   },
   {
@@ -3668,7 +3668,7 @@
     "key": "Irrlicht",
     "original": "Irrlicht",
     "translation": "幻光之触",
-    "stage": 1,
+    "stage": 5,
     "context": "'Irrlicht'"
   },
   {
@@ -3684,7 +3684,7 @@
     "key": "eighteen",
     "original": "eighteen",
     "translation": "18",
-    "stage": 1,
+    "stage": 5,
     "context": "'eighteen'"
   },
   {
@@ -3692,7 +3692,7 @@
     "key": "Threatening",
     "original": "Threatening",
     "translation": "威胁",
-    "stage": 1,
+    "stage": 5,
     "context": "'Threatening'"
   },
   {
@@ -3700,7 +3700,7 @@
     "key": "Tetrarch",
     "original": "Tetrarch",
     "translation": "藩王号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tetrarch'"
   },
   {
@@ -3716,7 +3716,7 @@
     "key": "Dead Ponds",
     "original": "Dead Ponds",
     "translation": "死水塘",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dead Ponds'"
   },
   {
@@ -3732,7 +3732,7 @@
     "key": "Goblin Overseer",
     "original": "Goblin Overseer",
     "translation": "地精督军",
-    "stage": 1,
+    "stage": 5,
     "context": "'Goblin Overseer'"
   },
   {
@@ -3740,7 +3740,7 @@
     "key": "Ancient Priests",
     "original": "Ancient Priests",
     "translation": "古代祭司",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ancient Priests'"
   },
   {
@@ -3748,7 +3748,7 @@
     "key": "Tarwa",
     "original": "Tarwa",
     "translation": "塔尔瓦",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tarwa'"
   },
   {
@@ -3764,7 +3764,7 @@
     "key": "Sticky Wallow",
     "original": "Sticky Wallow",
     "translation": "黏人塘",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sticky Wallow'"
   },
   {
@@ -3772,7 +3772,7 @@
     "key": "Froghold",
     "original": "Froghold",
     "translation": "蛤蟆城",
-    "stage": 1,
+    "stage": 5,
     "context": "'Froghold'"
   },
   {
@@ -3780,7 +3780,7 @@
     "key": "Cobblestone Road",
     "original": "Cobblestone Road",
     "translation": "卵石路",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cobblestone Road'"
   },
   {
@@ -3804,7 +3804,7 @@
     "key": "Frozen ground covered in a light layer of snow.",
     "original": "Frozen ground covered in a light layer of snow.",
     "translation": "冰冻的地面覆盖着一层薄薄的雪。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Frozen ground covered in a light layer of snow.'"
   },
   {
@@ -3812,7 +3812,7 @@
     "key": "Flaming Comet Company",
     "original": "Flaming Comet Company",
     "translation": "燃星战团",
-    "stage": 1,
+    "stage": 5,
     "context": "'Flaming Comet Company'"
   },
   {
@@ -3820,7 +3820,7 @@
     "key": "thirteen",
     "original": "thirteen",
     "translation": "13",
-    "stage": 1,
+    "stage": 5,
     "context": "'thirteen'"
   },
   {
@@ -3828,7 +3828,7 @@
     "key": "Bounty Hunter",
     "original": "Bounty Hunter",
     "translation": "赏金猎人",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bounty Hunter'"
   },
   {
@@ -3836,7 +3836,7 @@
     "key": "The Scarlet Hills",
     "original": "The Scarlet Hills",
     "translation": "猩红丘",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Scarlet Hills'"
   },
   {
@@ -3844,7 +3844,7 @@
     "key": "Unlocks the 'Rally' skill which can rally fleeing allies, and raise morale of all nearby allies to a steady level. The higher the Resolve of the character using the skill, the higher the chance to succeed.",
     "original": "Unlocks the 'Rally' skill which can rally fleeing allies, and raise morale of all nearby allies to a steady level. The higher the Resolve of the character using the skill, the higher the chance to succeed.",
     "translation": "解锁“集结”技能，可以召回溃逃的友军，并将附近所有友军的士气提升至稳定。使用者的决心越高，成功率就越高。",
-    "stage": 1,
+    "stage": 5,
     "context": "RallyTheTroops = \"Unlocks the 'Rally' skill which can rally fleeing allies, and raise morale of all nearby allies to a steady level. The higher the Resolve of the character using the skill, the higher the chance to succeed.\""
   },
   {
@@ -3876,7 +3876,7 @@
     "key": "Master crossbows and firearms, and learn where to aim best. Skills build up [color=",
     "original": "Master crossbows and firearms, and learn where to aim best. Skills build up [color=",
     "translation": "精通弩和火器，一发破的。弩和火器技能积累的疲劳值减少 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecCrossbow = 'Master crossbows and firearms, and learn where to aim best. Skills build up [color=' + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nAn additional [color=' + this.Const.UI.Color.PositiveValue + ']20%[/color] of damage inflicted with crossbows ignores armor.\n\nHandgonnes now require [color=' + this.Const.UI.Color.NegativeValue + ']6[/color] Action Points to reload and can be fired every turn instead of every other turn.'"
   },
   {
@@ -3884,7 +3884,7 @@
     "key": "Big Wagon",
     "original": "Big Wagon",
     "translation": "大货车",
-    "stage": 1,
+    "stage": 5,
     "context": "'Big Wagon'"
   },
   {
@@ -3892,7 +3892,7 @@
     "key": "Ancient Legionaries",
     "original": "Ancient Legionaries",
     "translation": "古代军团士兵",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ancient Legionaries'"
   },
   {
@@ -3908,7 +3908,7 @@
     "key": "Drylands",
     "original": "Drylands",
     "translation": "旱原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Drylands'"
   },
   {
@@ -3916,7 +3916,7 @@
     "key": "Unknown",
     "original": "Unknown",
     "translation": "籍籍无名",
-    "stage": 1,
+    "stage": 5,
     "context": "'Unknown'"
   },
   {
@@ -3924,7 +3924,7 @@
     "key": "Mace Mastery",
     "original": "Mace Mastery",
     "translation": "骨朵精通",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecMace = 'Mace Mastery'"
   },
   {
@@ -3932,7 +3932,7 @@
     "key": "Arbalesters",
     "original": "Arbalesters",
     "translation": "弩手",
-    "stage": 1,
+    "stage": 5,
     "context": "'Arbalesters'"
   },
   {
@@ -3940,7 +3940,7 @@
     "key": "2nd",
     "original": "2nd",
     "translation": "第2",
-    "stage": 1,
+    "stage": 5,
     "context": "'2nd'"
   },
   {
@@ -3948,7 +3948,7 @@
     "key": "Tar Fields",
     "original": "Tar Fields",
     "translation": "沥青场",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tar Fields'"
   },
   {
@@ -3956,7 +3956,7 @@
     "key": "Wintermore",
     "original": "Wintermore",
     "translation": "深冬原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wintermore'"
   },
   {
@@ -3964,7 +3964,7 @@
     "key": "twenty-four",
     "original": "twenty-four",
     "translation": "24",
-    "stage": 1,
+    "stage": 5,
     "context": "'twenty-four'"
   },
   {
@@ -3972,7 +3972,7 @@
     "key": "Eisenstein",
     "original": "Eisenstein",
     "translation": "埃森斯坦",
-    "stage": 1,
+    "stage": 5,
     "context": "'Eisenstein'"
   },
   {
@@ -3980,7 +3980,7 @@
     "key": "Iceblade Dale",
     "original": "Iceblade Dale",
     "translation": "冰刃谷",
-    "stage": 1,
+    "stage": 5,
     "context": "'Iceblade Dale'"
   },
   {
@@ -3988,7 +3988,7 @@
     "key": "Dark and muddy earth.",
     "original": "Dark and muddy earth.",
     "translation": "黑暗和泥泞的地面。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dark and muddy earth.'"
   },
   {
@@ -3996,7 +3996,7 @@
     "key": "Warhound",
     "original": "Warhound",
     "translation": "战獒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Warhound'"
   },
   {
@@ -4012,7 +4012,7 @@
     "key": "Nordlands",
     "original": "Nordlands",
     "translation": "北地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nordlands'"
   },
   {
@@ -4020,7 +4020,7 @@
     "key": "Stalwart",
     "original": "Stalwart",
     "translation": "坚实",
-    "stage": 1,
+    "stage": 5,
     "context": "Stalwart = 'Stalwart'"
   },
   {
@@ -4028,7 +4028,7 @@
     "key": "Giant's Pebbles",
     "original": "Giant's Pebbles",
     "translation": "巨人石",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Giant's Pebbles\""
   },
   {
@@ -4044,7 +4044,7 @@
     "key": "White Goat Mounds",
     "original": "White Goat Mounds",
     "translation": "白羊丘",
-    "stage": 1,
+    "stage": 5,
     "context": "'White Goat Mounds'"
   },
   {
@@ -4052,7 +4052,7 @@
     "key": "Somerhurst",
     "original": "Somerhurst",
     "translation": "夏色林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Somerhurst'"
   },
   {
@@ -4060,7 +4060,7 @@
     "key": "Only the character whose turn it is right now can change items",
     "original": "Only the character whose turn it is right now can change items",
     "translation": "只有现在轮到的角色才能更换物品",
-    "stage": 1,
+    "stage": 5,
     "context": "Hint_OnlyActiveCharacterCanChangeItemsInCombat = 'Only the character whose turn it is right now can change items'"
   },
   {
@@ -4076,7 +4076,7 @@
     "key": "Stormy Woods",
     "original": "Stormy Woods",
     "translation": "风暴林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Stormy Woods'"
   },
   {
@@ -4084,7 +4084,7 @@
     "key": "Gunners",
     "original": "Gunners",
     "translation": "火铳手",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gunners'"
   },
   {
@@ -4092,7 +4092,7 @@
     "key": "Axe Mastery",
     "original": "Axe Mastery",
     "translation": "斧精通",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecAxe = 'Axe Mastery'"
   },
   {
@@ -4100,7 +4100,7 @@
     "key": "Golden Sun",
     "original": "Golden Sun",
     "translation": "金日号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Golden Sun'"
   },
   {
@@ -4108,7 +4108,7 @@
     "key": "Polearm Mastery",
     "original": "Polearm Mastery",
     "translation": "长柄精通",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecPolearm = 'Polearm Mastery'"
   },
   {
@@ -4116,7 +4116,7 @@
     "key": "Northmark",
     "original": "Northmark",
     "translation": "北陲",
-    "stage": 1,
+    "stage": 5,
     "context": "'Northmark'"
   },
   {
@@ -4132,7 +4132,7 @@
     "key": "Honor doesn't win you fights, stabbing the enemy where it hurts does. The bonus to hitchance in melee is doubled to [color=",
     "original": "Honor doesn't win you fights, stabbing the enemy where it hurts does. The bonus to hitchance in melee is doubled to [color=",
     "translation": "堂堂正正并不能带来胜利，而戳人痛处恰恰可以。在近战中，每名参与包围目标、分散其注意力的友军提供的命中率加成都翻倍至[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "Backstabber = \"Honor doesn't win you fights, stabbing the enemy where it hurts does. The bonus to hitchance in melee is doubled to [color=\" + this.Const.UI.Color.PositiveValue + ']+10%[/color] for each ally surrounding and distracting your target.'"
   },
   {
@@ -4140,7 +4140,7 @@
     "key": "Evening",
     "original": "Evening",
     "translation": "傍晚",
-    "stage": 1,
+    "stage": 5,
     "context": "'Evening'"
   },
   {
@@ -4156,7 +4156,7 @@
     "key": "Vendland",
     "original": "Vendland",
     "translation": "行商途",
-    "stage": 1,
+    "stage": 5,
     "context": "'Vendland'"
   },
   {
@@ -4164,7 +4164,7 @@
     "key": "Learn to better deflect hits to the side instead of blocking them head on.\n\nThe shield defense bonus is increased by [color=",
     "original": "Learn to better deflect hits to the side instead of blocking them head on.\n\nThe shield defense bonus is increased by [color=",
     "translation": "学会偏转攻击，而非正面硬扛。\n\n盾牌防御加成提高[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "ShieldExpert = 'Learn to better deflect hits to the side instead of blocking them head on.\n\nThe shield defense bonus is increased by [color=' + this.Const.UI.Color.PositiveValue + ']25%[/color]. This also applies to the additional defense bonus of the Shieldwall skill.\n\nShield damage received is reduced by [color=' + this.Const.UI.Color.NegativeValue + \"]50%[/color] to a minimum of 1.\n\nThe 'Knock Back' skill gains [color=\" + this.Const.UI.Color.PositiveValue + ']+15%[/color] chance to hit.'"
   },
   {
@@ -4188,7 +4188,7 @@
     "key": "Nomad Cutthroats",
     "original": "Nomad Cutthroats",
     "translation": "游牧割喉者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nomad Cutthroats'"
   },
   {
@@ -4196,7 +4196,7 @@
     "key": "Goblin Wolfrider",
     "original": "Goblin Wolfrider",
     "translation": "地精狼骑",
-    "stage": 1,
+    "stage": 5,
     "context": "'Goblin Wolfrider'"
   },
   {
@@ -4204,7 +4204,7 @@
     "key": "Razorshrub",
     "original": "Razorshrub",
     "translation": "刺棘丛",
-    "stage": 1,
+    "stage": 5,
     "context": "'Razorshrub'"
   },
   {
@@ -4212,7 +4212,7 @@
     "key": "Solitaire",
     "original": "Solitaire",
     "translation": "明珠号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Solitaire'"
   },
   {
@@ -4220,7 +4220,7 @@
     "key": "Gota",
     "original": "Gota",
     "translation": "戈塔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gota'"
   },
   {
@@ -4228,7 +4228,7 @@
     "key": "Auburn Woods",
     "original": "Auburn Woods",
     "translation": "褐红林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Auburn Woods'"
   },
   {
@@ -4244,7 +4244,7 @@
     "key": "four",
     "original": "four",
     "translation": "4",
-    "stage": 1,
+    "stage": 5,
     "context": "'four'"
   },
   {
@@ -4260,7 +4260,7 @@
     "key": "17th",
     "original": "17th",
     "translation": "第17",
-    "stage": 1,
+    "stage": 5,
     "context": "'17th'"
   },
   {
@@ -4276,7 +4276,7 @@
     "key": "Pearl of the South",
     "original": "Pearl of the South",
     "translation": "南地明珠",
-    "stage": 1,
+    "stage": 5,
     "context": "'Pearl of the South'"
   },
   {
@@ -4284,7 +4284,7 @@
     "key": "Giant's Slopes",
     "original": "Giant's Slopes",
     "translation": "巨人坡",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Giant's Slopes\""
   },
   {
@@ -4292,7 +4292,7 @@
     "key": "Northern Clanlands",
     "original": "Northern Clanlands",
     "translation": "北族地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Northern Clanlands'"
   },
   {
@@ -4300,7 +4300,7 @@
     "key": "Lofjord",
     "original": "Lofjord",
     "translation": "荣光之地号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Lofjord'"
   },
   {
@@ -4324,7 +4324,7 @@
     "key": "Nomad Archers",
     "original": "Nomad Archers",
     "translation": "游牧弓箭手",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nomad Archers'"
   },
   {
@@ -4340,7 +4340,7 @@
     "key": "Murky Tide Ocean",
     "original": "Murky Tide Ocean",
     "translation": "暗潮海",
-    "stage": 1,
+    "stage": 5,
     "context": "'Murky Tide Ocean'"
   },
   {
@@ -4348,7 +4348,7 @@
     "key": "Muskena",
     "original": "Muskena",
     "translation": "麝香滩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Muskena'"
   },
   {
@@ -4364,7 +4364,7 @@
     "key": "Sea of Snow",
     "original": "Sea of Snow",
     "translation": "雪海",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sea of Snow'"
   },
   {
@@ -4372,7 +4372,7 @@
     "key": "Spine of the World",
     "original": "Spine of the World",
     "translation": "世界之脊",
-    "stage": 1,
+    "stage": 5,
     "context": "'Spine of the World'"
   },
   {
@@ -4380,7 +4380,7 @@
     "key": "Buy a Wagon",
     "original": "Buy a Wagon",
     "translation": "购置货车",
-    "stage": 1,
+    "stage": 5,
     "context": "'Buy a Wagon'"
   },
   {
@@ -4388,7 +4388,7 @@
     "key": "Meadowcove",
     "original": "Meadowcove",
     "translation": "草甸湾",
-    "stage": 1,
+    "stage": 5,
     "context": "'Meadowcove'"
   },
   {
@@ -4396,7 +4396,7 @@
     "key": "Barbarians",
     "original": "Barbarians",
     "translation": "野蛮人",
-    "stage": 1,
+    "stage": 5,
     "context": "'Barbarians'"
   },
   {
@@ -4404,7 +4404,7 @@
     "key": "Assassin",
     "original": "Assassin",
     "translation": "刺客",
-    "stage": 1,
+    "stage": 5,
     "context": "'Assassin'"
   },
   {
@@ -4412,7 +4412,7 @@
     "key": "Goathorns",
     "original": "Goathorns",
     "translation": "羊角峰",
-    "stage": 1,
+    "stage": 5,
     "context": "'Goathorns'"
   },
   {
@@ -4420,7 +4420,7 @@
     "key": "When being attacked with ranged weapons, gain [color=",
     "original": "When being attacked with ranged weapons, gain [color=",
     "translation": "受到远程武器攻击时，每距离攻击者一格远，获得[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "Anticipation = 'When being attacked with ranged weapons, gain [color=' + this.Const.UI.Color.PositiveValue + ']1 + 10% of your base Ranged Defense[/color] as additional Ranged Defense per tile that the attacker is away, and always at least [color=' + this.Const.UI.Color.PositiveValue + ']+10[/color] to Ranged Defense.'"
   },
   {
@@ -4436,7 +4436,7 @@
     "key": "]33%[/color] for both melee and ranged attacks.",
     "original": "]33%[/color] for both melee and ranged attacks.",
     "translation": "]33%[/color]。",
-    "stage": 1,
+    "stage": 5,
     "context": "CripplingStrikes = 'Cripple your enemies! Lowers the threshold to inflict injuries by [color=' + this.Const.UI.Color.NegativeValue + ']33%[/color] for both melee and ranged attacks.'"
   },
   {
@@ -4444,7 +4444,7 @@
     "key": "Footwork",
     "original": "Footwork",
     "translation": "步法",
-    "stage": 1,
+    "stage": 5,
     "context": "Footwork = 'Footwork'"
   },
   {
@@ -4452,7 +4452,7 @@
     "key": "Black Forest",
     "original": "Black Forest",
     "translation": "暗林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Black Forest'"
   },
   {
@@ -4460,7 +4460,7 @@
     "key": "Mainhand",
     "original": "Mainhand",
     "translation": "主手",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mainhand'"
   },
   {
@@ -4468,7 +4468,7 @@
     "key": "Ruined Pillar",
     "original": "Ruined Pillar",
     "translation": "毁坏的柱子",
-    "stage": 1,
+    "stage": 5,
     "context": "RuinedPillar = 'Ruined Pillar'"
   },
   {
@@ -4476,7 +4476,7 @@
     "key": "Stone",
     "original": "Stone",
     "translation": "石头",
-    "stage": 1,
+    "stage": 5,
     "context": "'Stone'"
   },
   {
@@ -4484,7 +4484,7 @@
     "key": "1st",
     "original": "1st",
     "translation": "第1",
-    "stage": 1,
+    "stage": 5,
     "context": "'1st'"
   },
   {
@@ -4500,7 +4500,7 @@
     "key": "three",
     "original": "three",
     "translation": "3",
-    "stage": 1,
+    "stage": 5,
     "context": "'three'"
   },
   {
@@ -4508,7 +4508,7 @@
     "key": "Bogwood Grove",
     "original": "Bogwood Grove",
     "translation": "沼木林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bogwood Grove'"
   },
   {
@@ -4516,7 +4516,7 @@
     "key": "]+5%[/color] chance to hit.\n\nThe Longaxe no longer has a penalty for attacking targets directly adjacent.",
     "original": "]+5%[/color] chance to hit.\n\nThe Longaxe no longer has a penalty for attacking targets directly adjacent.",
     "translation": "]5%[/color]\n\n使用长斧攻击近身敌人不再有命中率惩罚。",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecAxe = 'Master combat with axes and destroying shields. Skills build up [color=' + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nSplit Shield damage to shields is increased by [color=' + this.Const.UI.Color.PositiveValue + ']50%[/color] when used with axes.\n\nRound Swing gains [color=' + this.Const.UI.Color.PositiveValue + ']+5%[/color] chance to hit.\n\nThe Longaxe no longer has a penalty for attacking targets directly adjacent.'"
   },
   {
@@ -4524,7 +4524,7 @@
     "key": "Militia Veteran",
     "original": "Militia Veteran",
     "translation": "民兵老兵",
-    "stage": 1,
+    "stage": 5,
     "context": "'Militia Veteran'"
   },
   {
@@ -4532,7 +4532,7 @@
     "key": "Schrats",
     "original": "Schrats",
     "translation": "树人",
-    "stage": 1,
+    "stage": 5,
     "context": "'Schrats'"
   },
   {
@@ -4548,7 +4548,7 @@
     "key": "Goblin Ambushers",
     "original": "Goblin Ambushers",
     "translation": "地精伏击者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Goblin Ambushers'"
   },
   {
@@ -4556,7 +4556,7 @@
     "key": "Goblins",
     "original": "Goblins",
     "translation": "地精",
-    "stage": 1,
+    "stage": 5,
     "context": "'Goblins'"
   },
   {
@@ -4564,7 +4564,7 @@
     "key": "Dead Men",
     "original": "Dead Men",
     "translation": "死士团",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dead Men'"
   },
   {
@@ -4572,7 +4572,7 @@
     "key": "Battle Flow",
     "original": "Battle Flow",
     "translation": "行云流水",
-    "stage": 1,
+    "stage": 5,
     "context": "BattleFlow = 'Battle Flow'"
   },
   {
@@ -4580,7 +4580,7 @@
     "key": "Riverland Glades",
     "original": "Riverland Glades",
     "translation": "流草涂",
-    "stage": 1,
+    "stage": 5,
     "context": "'Riverland Glades'"
   },
   {
@@ -4588,7 +4588,7 @@
     "key": "Willow's Fields",
     "original": "Willow's Fields",
     "translation": "摆柳野",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Willow's Fields\""
   },
   {
@@ -4604,7 +4604,7 @@
     "key": "Caravan Guards",
     "original": "Caravan Guards",
     "translation": "商队护卫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Caravan Guards'"
   },
   {
@@ -4612,7 +4612,7 @@
     "key": "a ",
     "original": "a ",
     "translation": "一个",
-    "stage": 1,
+    "stage": 5,
     "context": "return this.isFirstCharacter(_object, ['A','E','I','O','U']) ? 'an ' : 'a ';"
   },
   {
@@ -4620,7 +4620,7 @@
     "key": "Spikewind",
     "original": "Spikewind",
     "translation": "刺骨风原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Spikewind'"
   },
   {
@@ -4644,7 +4644,7 @@
     "key": "Snake's Covert",
     "original": "Snake's Covert",
     "translation": "隐蛇盖",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Snake's Covert\""
   },
   {
@@ -4652,7 +4652,7 @@
     "key": "Seagull",
     "original": "Seagull",
     "translation": "海鸥号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Seagull'"
   },
   {
@@ -4660,7 +4660,7 @@
     "key": "Hexe",
     "original": "Hexe",
     "translation": "女巫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hexe'"
   },
   {
@@ -4676,7 +4676,7 @@
     "key": "Sapling",
     "original": "Sapling",
     "translation": "树苗",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sapling'"
   },
   {
@@ -4684,7 +4684,7 @@
     "key": "Engineers",
     "original": "Engineers",
     "translation": "工程师",
-    "stage": 1,
+    "stage": 5,
     "context": "'Engineers'"
   },
   {
@@ -4692,7 +4692,7 @@
     "key": "Earthwatch Hills",
     "original": "Earthwatch Hills",
     "translation": "望乡陵",
-    "stage": 1,
+    "stage": 5,
     "context": "'Earthwatch Hills'"
   },
   {
@@ -4700,7 +4700,7 @@
     "key": "9th",
     "original": "9th",
     "translation": "第9",
-    "stage": 1,
+    "stage": 5,
     "context": "'9th'"
   },
   {
@@ -4716,7 +4716,7 @@
     "key": "Steadfast",
     "original": "Steadfast",
     "translation": "坚定不移",
-    "stage": 1,
+    "stage": 5,
     "context": "Steadfast = 'Steadfast'"
   },
   {
@@ -4732,7 +4732,7 @@
     "key": "Caravan Hand",
     "original": "Caravan Hand",
     "translation": "商队帮工",
-    "stage": 1,
+    "stage": 5,
     "context": "'Caravan Hand'"
   },
   {
@@ -4748,7 +4748,7 @@
     "key": "The Reach",
     "original": "The Reach",
     "translation": "远望陵",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Reach'"
   },
   {
@@ -4756,7 +4756,7 @@
     "key": "A treetrunk half covered in foul water.",
     "original": "A treetrunk half covered in foul water.",
     "translation": "一段半淹在脏水里的树桩。",
-    "stage": 1,
+    "stage": 5,
     "context": "TreeTrunk = 'A treetrunk half covered in foul water.'"
   },
   {
@@ -4764,7 +4764,7 @@
     "key": "Mercenary life comes easy when you're naturally gifted. Instantly gain a levelup to increase this character's attributes with maximum rolls, but without talents.",
     "original": "Mercenary life comes easy when you're naturally gifted. Instantly gain a levelup to increase this character's attributes with maximum rolls, but without talents.",
     "translation": "天资过人，佣兵生涯也会轻松不少。立即获得一次提升属性的升级机会，各项属性的提升值均取最大值，不计天赋加成。",
-    "stage": 1,
+    "stage": 5,
     "context": "Gifted = \"Mercenary life comes easy when you're naturally gifted. Instantly gain a levelup to increase this character's attributes with maximum rolls, but without talents.\""
   },
   {
@@ -4772,7 +4772,7 @@
     "key": "12th",
     "original": "12th",
     "translation": "第12",
-    "stage": 1,
+    "stage": 5,
     "context": "'12th'"
   },
   {
@@ -4780,7 +4780,7 @@
     "key": "Once per battle, upon receiving a killing blow, survive instead with a few hitpoints left and have all damage over time effects (e.g. bleeding, poisoned) cured. The next hit is likely to kill you for good, of course, but improved defensive stats until you",
     "original": "Once per battle, upon receiving a killing blow, survive instead with a few hitpoints left and have all damage over time effects (e.g. bleeding, poisoned) cured. The next hit is likely to kill you for good, of course, but improved defensive stats until your next turn help you to survive until then.",
     "translation": "每场战斗限一次，遭受致命伤害时，你会以少量的生命值存活下来，并治愈所有的持续伤害效果（例如流血、中毒）。当然，下一击很可能置你于死地，但直到你的下个回合，提升的防御属性会助你挺过难关。",
-    "stage": 1,
+    "stage": 5,
     "context": "NineLives = 'Once per battle, upon receiving a killing blow, survive instead with a few hitpoints left and have all damage over time effects (e.g. bleeding, poisoned) cured. The next hit is likely to kill you for good, of course, but improved defensive stats until your next turn help you to survive until then.'"
   },
   {
@@ -4788,7 +4788,7 @@
     "key": "Neumark",
     "original": "Neumark",
     "translation": "新陲",
-    "stage": 1,
+    "stage": 5,
     "context": "'Neumark'"
   },
   {
@@ -4796,7 +4796,7 @@
     "key": "Master the art of swordfighting and using your opponent's mistakes to your advantage. Skills build up [color=",
     "original": "Master the art of swordfighting and using your opponent's mistakes to your advantage. Skills build up [color=",
     "translation": "精通剑术，将对手失误化为自身优势。剑技能积累的疲劳值减少 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecSword = \"Master the art of swordfighting and using your opponent's mistakes to your advantage. Skills build up [color=\" + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nRiposte no longer has a penalty to hitchance.\n\nGash has a [color=' + this.Const.UI.Color.NegativeValue + ']50%[/color] lower threshold to inflict injuries.\n\nSplit and Swing no longer have a penalty to hitchance and gain [color=' + this.Const.UI.Color.PositiveValue + ']+5%[/color] chance to hit.'"
   },
   {
@@ -4804,7 +4804,7 @@
     "key": "I work best alone. With no ally within 3 tiles of distance, gain a [color=",
     "original": "I work best alone. With no ally within 3 tiles of distance, gain a [color=",
     "translation": "我最好单独行动。如果3格范围内没有队友，近战技能、远程技能、近战防御、远程防御和决心均提高[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "LoneWolf = 'I work best alone. With no ally within 3 tiles of distance, gain a [color=' + this.Const.UI.Color.PositiveValue + ']15%[/color] bonus to Melee Skill, Ranged Skill, Melee Defense, Ranged Defense, and Resolve.'"
   },
   {
@@ -4812,7 +4812,7 @@
     "key": "Great Sea",
     "original": "Great Sea",
     "translation": "浩海",
-    "stage": 1,
+    "stage": 5,
     "context": "'Great Sea'"
   },
   {
@@ -4820,7 +4820,7 @@
     "key": "The Hummocks",
     "original": "The Hummocks",
     "translation": "绵延丘",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Hummocks'"
   },
   {
@@ -4828,7 +4828,7 @@
     "key": "Ragwilds",
     "original": "Ragwilds",
     "translation": "荒原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ragwilds'"
   },
   {
@@ -4836,7 +4836,7 @@
     "key": "Reputable",
     "original": "Reputable",
     "translation": "声名斐然",
-    "stage": 1,
+    "stage": 5,
     "context": "'Reputable'"
   },
   {
@@ -4844,7 +4844,7 @@
     "key": "Five",
     "original": "Five",
     "translation": "5",
-    "stage": 1,
+    "stage": 5,
     "context": "'Five'"
   },
   {
@@ -4852,7 +4852,7 @@
     "key": "Immunity against being stunned.",
     "original": "Immunity against being stunned.",
     "translation": "免疫昏迷。",
-    "stage": 1,
+    "stage": 5,
     "context": "BatteringRam = 'Immunity against being stunned.'"
   },
   {
@@ -4860,7 +4860,7 @@
     "key": "Plainshire",
     "original": "Plainshire",
     "translation": "平原郊",
-    "stage": 1,
+    "stage": 5,
     "context": "'Plainshire'"
   },
   {
@@ -4868,7 +4868,7 @@
     "key": "twenty",
     "original": "twenty",
     "translation": "20",
-    "stage": 1,
+    "stage": 5,
     "context": "'twenty'"
   },
   {
@@ -4876,7 +4876,7 @@
     "key": "Decayed Heights",
     "original": "Decayed Heights",
     "translation": "败落顶",
-    "stage": 1,
+    "stage": 5,
     "context": "'Decayed Heights'"
   },
   {
@@ -4884,7 +4884,7 @@
     "key": "This tree is rotten and long dead.",
     "original": "This tree is rotten and long dead.",
     "translation": "这棵树已经腐烂，早已枯死。",
-    "stage": 1,
+    "stage": 5,
     "context": "TreeSwamp = 'This tree is rotten and long dead.'"
   },
   {
@@ -4892,7 +4892,7 @@
     "key": "Bulwark",
     "original": "Bulwark",
     "translation": "磐岩之障",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bulwark'"
   },
   {
@@ -4916,7 +4916,7 @@
     "key": "Hero's Fall",
     "original": "Hero's Fall",
     "translation": "陨英峰",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Hero's Fall\""
   },
   {
@@ -4932,7 +4932,7 @@
     "key": "Master polearms and keeping the enemy at bay. Skills build up [color=",
     "original": "Master polearms and keeping the enemy at bay. Skills build up [color=",
     "translation": "精通长柄，拒敌于外。长柄技能积累的疲劳值减少 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecPolearm = 'Master polearms and keeping the enemy at bay. Skills build up [color=' + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nPolearm skills have their Action Point cost reduced to [color=' + this.Const.UI.Color.NegativeValue + ']5[/color], and no longer have a penalty for attacking targets directly adjacent.'"
   },
   {
@@ -4940,7 +4940,7 @@
     "key": "Fair Range",
     "original": "Fair Range",
     "translation": "丽日长廊",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fair Range'"
   },
   {
@@ -4948,7 +4948,7 @@
     "key": "Wolf",
     "original": "Wolf",
     "translation": "狼",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wolf'"
   },
   {
@@ -4956,7 +4956,7 @@
     "key": "]5[/color], and no longer have a penalty for attacking targets directly adjacent.",
     "original": "]5[/color], and no longer have a penalty for attacking targets directly adjacent.",
     "translation": "]5[/color]，并且使用长柄武器攻击近身敌人不再有命中率惩罚。",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecPolearm = 'Master polearms and keeping the enemy at bay. Skills build up [color=' + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nPolearm skills have their Action Point cost reduced to [color=' + this.Const.UI.Color.NegativeValue + ']5[/color], and no longer have a penalty for attacking targets directly adjacent.'"
   },
   {
@@ -4964,7 +4964,7 @@
     "key": "The Scald",
     "original": "The Scald",
     "translation": "灼原",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Scald'"
   },
   {
@@ -4972,7 +4972,7 @@
     "key": "Grauwall",
     "original": "Grauwall",
     "translation": "格劳沃尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grauwall'"
   },
   {
@@ -4980,7 +4980,7 @@
     "key": "Minceacre",
     "original": "Minceacre",
     "translation": "参差垄",
-    "stage": 1,
+    "stage": 5,
     "context": "'Minceacre'"
   },
   {
@@ -4988,7 +4988,7 @@
     "key": "Hyenas",
     "original": "Hyenas",
     "translation": "鬣狗",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hyenas'"
   },
   {
@@ -4996,7 +4996,7 @@
     "key": "]75%[/color] to [color=",
     "original": "]75%[/color] to [color=",
     "translation": "]75%[/color]减少到[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "Bullseye = 'Nailed it! The penalty to hitchance when shooting at a target you have no clear line of fire to is reduced from [color=' + this.Const.UI.Color.NegativeValue + ']75%[/color] to [color=' + this.Const.UI.Color.NegativeValue + ']50%[/color] for ranged weapons.'"
   },
   {
@@ -5028,7 +5028,7 @@
     "key": "The Ashen Pinnacle",
     "original": "The Ashen Pinnacle",
     "translation": "灰巅",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Ashen Pinnacle'"
   },
   {
@@ -5036,7 +5036,7 @@
     "key": "Scrublands",
     "original": "Scrublands",
     "translation": "木棘野",
-    "stage": 1,
+    "stage": 5,
     "context": "'Scrublands'"
   },
   {
@@ -5052,7 +5052,7 @@
     "key": "Dagger Mastery",
     "original": "Dagger Mastery",
     "translation": "匕首精通",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecDagger = 'Dagger Mastery'"
   },
   {
@@ -5060,7 +5060,7 @@
     "key": "]+20%[/color] for any weapon used.",
     "original": "]+20%[/color] for any weapon used.",
     "translation": "]+20%[/color]。",
-    "stage": 1,
+    "stage": 5,
     "context": "SunderingStrikes = 'Effectiveness vs. Armor is increased by [color=' + this.Const.UI.Color.PositiveValue + ']+20%[/color] for any weapon used.'"
   },
   {
@@ -5076,7 +5076,7 @@
     "key": "The Reeds",
     "original": "The Reeds",
     "translation": "大芦荡",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Reeds'"
   },
   {
@@ -5084,7 +5084,7 @@
     "key": "]50%[/color] when used with axes.\n\nRound Swing gains [color=",
     "original": "]50%[/color] when used with axes.\n\nRound Swing gains [color=",
     "translation": "]50%[/color]\n\n“回旋斩”的命中率提高 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecAxe = 'Master combat with axes and destroying shields. Skills build up [color=' + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nSplit Shield damage to shields is increased by [color=' + this.Const.UI.Color.PositiveValue + ']50%[/color] when used with axes.\n\nRound Swing gains [color=' + this.Const.UI.Color.PositiveValue + ']+5%[/color] chance to hit.\n\nThe Longaxe no longer has a penalty for attacking targets directly adjacent.'"
   },
   {
@@ -5100,7 +5100,7 @@
     "key": "The Dreary Barrens",
     "original": "The Dreary Barrens",
     "translation": "凄荒",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Dreary Barrens'"
   },
   {
@@ -5124,7 +5124,7 @@
     "key": "twenty-one",
     "original": "twenty-one",
     "translation": "21",
-    "stage": 1,
+    "stage": 5,
     "context": "'twenty-one'"
   },
   {
@@ -5132,7 +5132,7 @@
     "key": "Footman",
     "original": "Footman",
     "translation": "步兵",
-    "stage": 1,
+    "stage": 5,
     "context": "'Footman'"
   },
   {
@@ -5140,7 +5140,7 @@
     "key": "Deep Depths",
     "original": "Deep Depths",
     "translation": "无底渊",
-    "stage": 1,
+    "stage": 5,
     "context": "'Deep Depths'"
   },
   {
@@ -5148,7 +5148,7 @@
     "key": "Peat Basin",
     "original": "Peat Basin",
     "translation": "泥炭淖",
-    "stage": 1,
+    "stage": 5,
     "context": "'Peat Basin'"
   },
   {
@@ -5164,7 +5164,7 @@
     "key": "Indebted",
     "original": "Indebted",
     "translation": "负债者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Indebted'"
   },
   {
@@ -5172,7 +5172,7 @@
     "key": "Coral Secret",
     "original": "Coral Secret",
     "translation": "珊礁秘宝号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Coral Secret'"
   },
   {
@@ -5180,7 +5180,7 @@
     "key": "Fiery Woods",
     "original": "Fiery Woods",
     "translation": "热火林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fiery Woods'"
   },
   {
@@ -5188,7 +5188,7 @@
     "key": "six",
     "original": "six",
     "translation": "6",
-    "stage": 1,
+    "stage": 5,
     "context": "'six'"
   },
   {
@@ -5204,7 +5204,7 @@
     "key": "Weaponmaster",
     "original": "Weaponmaster",
     "translation": "武器大师",
-    "stage": 1,
+    "stage": 5,
     "context": "Weaponmaster = 'Weaponmaster'"
   },
   {
@@ -5212,7 +5212,7 @@
     "key": "Bow Mastery",
     "original": "Bow Mastery",
     "translation": "弓精通",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecBow = 'Bow Mastery'"
   },
   {
@@ -5220,7 +5220,7 @@
     "key": "Unlock two extra bag slots to carry all your favorite things. Items placed in bags no longer give a penalty to Maximum Fatigue, except for two-handed weapons.",
     "original": "Unlock two extra bag slots to carry all your favorite things. Items placed in bags no longer give a penalty to Maximum Fatigue, except for two-handed weapons.",
     "translation": "解锁两个额外的背包槽位，好带上所有喜爱的物品。放在背包里的物品不再对疲劳值上限造成惩罚，双手武器除外。",
-    "stage": 1,
+    "stage": 5,
     "context": "BagsAndBelts = 'Unlock two extra bag slots to carry all your favorite things. Items placed in bags no longer give a penalty to Maximum Fatigue, except for two-handed weapons.'"
   },
   {
@@ -5228,7 +5228,7 @@
     "key": "Seven Stars",
     "original": "Seven Stars",
     "translation": "七星号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Seven Stars'"
   },
   {
@@ -5236,7 +5236,7 @@
     "key": "Glendale",
     "original": "Glendale",
     "translation": "绿谷",
-    "stage": 1,
+    "stage": 5,
     "context": "'Glendale'"
   },
   {
@@ -5244,7 +5244,7 @@
     "key": "Buy a Big Wagon",
     "original": "Buy a Big Wagon",
     "translation": "购置大货车",
-    "stage": 1,
+    "stage": 5,
     "context": "'Buy a Big Wagon'"
   },
   {
@@ -5252,7 +5252,7 @@
     "key": "Noble Runner",
     "original": "Noble Runner",
     "translation": "赫渡号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Noble Runner'"
   },
   {
@@ -5260,7 +5260,7 @@
     "key": "Six",
     "original": "Six",
     "translation": "6",
-    "stage": 1,
+    "stage": 5,
     "context": "'Six'"
   },
   {
@@ -5268,7 +5268,7 @@
     "key": "Orc Warlords",
     "original": "Orc Warlords",
     "translation": "兽人军阀",
-    "stage": 1,
+    "stage": 5,
     "context": "'Orc Warlords'"
   },
   {
@@ -5284,7 +5284,7 @@
     "key": "7th",
     "original": "7th",
     "translation": "第7",
-    "stage": 1,
+    "stage": 5,
     "context": "'7th'"
   },
   {
@@ -5300,7 +5300,7 @@
     "key": "Snapping Twig Forest",
     "original": "Snapping Twig Forest",
     "translation": "折枝林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Snapping Twig Forest'"
   },
   {
@@ -5308,7 +5308,7 @@
     "key": "]25%[/color], which also reduces the chance to sustain debilitating injuries when being hit.",
     "original": "]25%[/color], which also reduces the chance to sustain debilitating injuries when being hit.",
     "translation": "]25%[/color]，也有赖于此，降低了受创伤削弱的风险。",
-    "stage": 1,
+    "stage": 5,
     "context": "Colossus = 'Bring it on! Hitpoints are increased by [color=' + this.Const.UI.Color.PositiveValue + ']25%[/color], which also reduces the chance to sustain debilitating injuries when being hit.'"
   },
   {
@@ -5316,7 +5316,7 @@
     "key": "Orc Warrior",
     "original": "Orc Warrior",
     "translation": "兽人战士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Orc Warrior'"
   },
   {
@@ -5324,7 +5324,7 @@
     "key": "Militia Marksmen",
     "original": "Militia Marksmen",
     "translation": "民兵射手",
-    "stage": 1,
+    "stage": 5,
     "context": "'Militia Marksmen'"
   },
   {
@@ -5332,7 +5332,7 @@
     "key": "Engineer",
     "original": "Engineer",
     "translation": "工程师",
-    "stage": 1,
+    "stage": 5,
     "context": "'Engineer'"
   },
   {
@@ -5348,7 +5348,7 @@
     "key": "Moss Valley",
     "original": "Moss Valley",
     "translation": "覆苔谷",
-    "stage": 1,
+    "stage": 5,
     "context": "'Moss Valley'"
   },
   {
@@ -5356,7 +5356,7 @@
     "key": "Browslopes",
     "original": "Browslopes",
     "translation": "眉坡",
-    "stage": 1,
+    "stage": 5,
     "context": "'Browslopes'"
   },
   {
@@ -5364,7 +5364,7 @@
     "key": "Silver Plains",
     "original": "Silver Plains",
     "translation": "白银原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Silver Plains'"
   },
   {
@@ -5372,7 +5372,7 @@
     "key": "Slaughtermount",
     "original": "Slaughtermount",
     "translation": "戮山",
-    "stage": 1,
+    "stage": 5,
     "context": "'Slaughtermount'"
   },
   {
@@ -5380,7 +5380,7 @@
     "key": "The Lost Oasis",
     "original": "The Lost Oasis",
     "translation": "失落的绿洲",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Lost Oasis'"
   },
   {
@@ -5388,7 +5388,7 @@
     "key": "]25%[/color]. This also applies to the additional defense bonus of the Shieldwall skill.\n\nShield damage received is reduced by [color=",
     "original": "]25%[/color]. This also applies to the additional defense bonus of the Shieldwall skill.\n\nShield damage received is reduced by [color=",
     "translation": "]25%[/color]，也适用于“盾墙”技能提供的额外防御加成。\n\n盾牌受到的伤害降低[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "ShieldExpert = 'Learn to better deflect hits to the side instead of blocking them head on.\n\nThe shield defense bonus is increased by [color=' + this.Const.UI.Color.PositiveValue + ']25%[/color]. This also applies to the additional defense bonus of the Shieldwall skill.\n\nShield damage received is reduced by [color=' + this.Const.UI.Color.NegativeValue + \"]50%[/color] to a minimum of 1.\n\nThe 'Knock Back' skill gains [color=\" + this.Const.UI.Color.PositiveValue + ']+15%[/color] chance to hit.'"
   },
   {
@@ -5396,7 +5396,7 @@
     "key": "Thousand Mirrors Bog",
     "original": "Thousand Mirrors Bog",
     "translation": "千镜迷沼",
-    "stage": 1,
+    "stage": 5,
     "context": "'Thousand Mirrors Bog'"
   },
   {
@@ -5404,7 +5404,7 @@
     "key": "Specialize in heavy armor! Armor damage taken is reduced by a percentage equal to [color=",
     "original": "Specialize in heavy armor! Armor damage taken is reduced by a percentage equal to [color=",
     "translation": "重甲专精！受到的护甲伤害减少，减少的百分比等于盔甲和头盔实时总护甲值之和的[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "BattleForged = 'Specialize in heavy armor! Armor damage taken is reduced by a percentage equal to [color=' + this.Const.UI.Color.PositiveValue + ']5%[/color] of the current total armor value of both body and head armor. The heavier your armor and helmet, the more you benefit.\n\nDoes not affect damage from mental attacks or status effects, but can help to avoid receiving them.'"
   },
   {
@@ -5436,7 +5436,7 @@
     "key": "Ancient Priest",
     "original": "Ancient Priest",
     "translation": "古代祭司",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ancient Priest'"
   },
   {
@@ -5444,7 +5444,7 @@
     "key": "Midday",
     "original": "Midday",
     "translation": "中午",
-    "stage": 1,
+    "stage": 5,
     "context": "'Midday'"
   },
   {
@@ -5452,7 +5452,7 @@
     "key": "Forefathers' Highlands",
     "original": "Forefathers' Highlands",
     "translation": "先祖高原",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Forefathers' Highlands\""
   },
   {
@@ -5468,7 +5468,7 @@
     "key": "five",
     "original": "five",
     "translation": "5",
-    "stage": 1,
+    "stage": 5,
     "context": "'five'"
   },
   {
@@ -5484,7 +5484,7 @@
     "key": "White Wilderness",
     "original": "White Wilderness",
     "translation": "白色荒野",
-    "stage": 1,
+    "stage": 5,
     "context": "'White Wilderness'"
   },
   {
@@ -5492,7 +5492,7 @@
     "key": "Goblin Skirmisher",
     "original": "Goblin Skirmisher",
     "translation": "地精散兵",
-    "stage": 1,
+    "stage": 5,
     "context": "'Goblin Skirmisher'"
   },
   {
@@ -5500,7 +5500,7 @@
     "key": "Hard patches of earth completely dried out by sun and heat.",
     "original": "Hard patches of earth completely dried out by sun and heat.",
     "translation": "被烈日彻底晒干的坚硬土块。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hard patches of earth completely dried out by sun and heat.'"
   },
   {
@@ -5508,7 +5508,7 @@
     "key": "Azure Expanse",
     "original": "Azure Expanse",
     "translation": "无垠碧波",
-    "stage": 1,
+    "stage": 5,
     "context": "'Azure Expanse'"
   },
   {
@@ -5524,7 +5524,7 @@
     "key": "Wildman",
     "original": "Wildman",
     "translation": "野人",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wildman'"
   },
   {
@@ -5532,7 +5532,7 @@
     "key": "Nine Lives",
     "original": "Nine Lives",
     "translation": "九命猫",
-    "stage": 1,
+    "stage": 5,
     "context": "NineLives = 'Nine Lives'"
   },
   {
@@ -5556,7 +5556,7 @@
     "key": "Fast Clouds County",
     "original": "Fast Clouds County",
     "translation": "流云郊",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fast Clouds County'"
   },
   {
@@ -5564,7 +5564,7 @@
     "key": "Taunt",
     "original": "Taunt",
     "translation": "嘲讽",
-    "stage": 1,
+    "stage": 5,
     "context": "Taunt = 'Taunt'"
   },
   {
@@ -5580,7 +5580,7 @@
     "key": "twenty-eight",
     "original": "twenty-eight",
     "translation": "28",
-    "stage": 1,
+    "stage": 5,
     "context": "'twenty-eight'"
   },
   {
@@ -5596,7 +5596,7 @@
     "key": "Saplings",
     "original": "Saplings",
     "translation": "树苗",
-    "stage": 1,
+    "stage": 5,
     "context": "'Saplings'"
   },
   {
@@ -5604,7 +5604,7 @@
     "key": "Some",
     "original": "Some",
     "translation": "一些(4-6)",
-    "stage": 1,
+    "stage": 5,
     "context": "'Some'"
   },
   {
@@ -5620,7 +5620,7 @@
     "key": "Brigand Leader",
     "original": "Brigand Leader",
     "translation": "强盗首领",
-    "stage": 1,
+    "stage": 5,
     "context": "'Brigand Leader'"
   },
   {
@@ -5636,7 +5636,7 @@
     "key": "The Glistening Heights",
     "original": "The Glistening Heights",
     "translation": "斑斓顶",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Glistening Heights'"
   },
   {
@@ -5652,7 +5652,7 @@
     "key": "Durum",
     "original": "Durum",
     "translation": "锥麦野",
-    "stage": 1,
+    "stage": 5,
     "context": "'Durum'"
   },
   {
@@ -5668,7 +5668,7 @@
     "key": "Barbarian Madman",
     "original": "Barbarian Madman",
     "translation": "狂暴野蛮人",
-    "stage": 1,
+    "stage": 5,
     "context": "'Barbarian Madman'"
   },
   {
@@ -5684,7 +5684,7 @@
     "key": "seven",
     "original": "seven",
     "translation": "7",
-    "stage": 1,
+    "stage": 5,
     "context": "'seven'"
   },
   {
@@ -5692,7 +5692,7 @@
     "key": "Whispering Waves Sea",
     "original": "Whispering Waves Sea",
     "translation": "轻涛海",
-    "stage": 1,
+    "stage": 5,
     "context": "'Whispering Waves Sea'"
   },
   {
@@ -5700,7 +5700,7 @@
     "key": "Ancient Honor Guard",
     "original": "Ancient Honor Guard",
     "translation": "古代仪仗兵",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ancient Honor Guard'"
   },
   {
@@ -5708,7 +5708,7 @@
     "key": "Sand",
     "original": "Sand",
     "translation": "沙地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sand'"
   },
   {
@@ -5716,7 +5716,7 @@
     "key": "Webknecht",
     "original": "Webknecht",
     "translation": "蛛魔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Webknecht'"
   },
   {
@@ -5724,7 +5724,7 @@
     "key": "Deadly",
     "original": "Deadly",
     "translation": "致命",
-    "stage": 1,
+    "stage": 5,
     "context": "'Deadly'"
   },
   {
@@ -5732,7 +5732,7 @@
     "key": "Warhounds",
     "original": "Warhounds",
     "translation": "战獒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Warhounds'"
   },
   {
@@ -5748,7 +5748,7 @@
     "key": "Cultists",
     "original": "Cultists",
     "translation": "邪教徒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cultists'"
   },
   {
@@ -5756,7 +5756,7 @@
     "key": "A ",
     "original": "A ",
     "translation": "一个",
-    "stage": 1,
+    "stage": 5,
     "context": "return this.isFirstCharacter(_object, ['A','E','I','O','U']) ? 'An ' : 'A ';"
   },
   {
@@ -5764,7 +5764,7 @@
     "key": "Azure Boars",
     "original": "Azure Boars",
     "translation": "蓝猪团",
-    "stage": 1,
+    "stage": 5,
     "context": "'Azure Boars'"
   },
   {
@@ -5772,7 +5772,7 @@
     "key": "The Bare Peaks",
     "original": "The Bare Peaks",
     "translation": "裸峰",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Bare Peaks'"
   },
   {
@@ -5780,7 +5780,7 @@
     "key": "Brillfold",
     "original": "Brillfold",
     "translation": "碧褶谷",
-    "stage": 1,
+    "stage": 5,
     "context": "'Brillfold'"
   },
   {
@@ -5788,7 +5788,7 @@
     "key": "Flail Mastery",
     "original": "Flail Mastery",
     "translation": "链枷精通",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecFlail = 'Flail Mastery'"
   },
   {
@@ -5796,7 +5796,7 @@
     "key": "Nightmares",
     "original": "Nightmares",
     "translation": "噩梦",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nightmares'"
   },
   {
@@ -5804,7 +5804,7 @@
     "key": "Knight",
     "original": "Knight",
     "translation": "骑士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Knight'"
   },
   {
@@ -5820,7 +5820,7 @@
     "key": "Mossy Woods",
     "original": "Mossy Woods",
     "translation": "青苔林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mossy Woods'"
   },
   {
@@ -5828,7 +5828,7 @@
     "key": "Ruin",
     "original": "Ruin",
     "translation": "废墟",
-    "stage": 1,
+    "stage": 5,
     "context": "Ruin = 'Ruin'"
   },
   {
@@ -5836,7 +5836,7 @@
     "key": "Elder Woods",
     "original": "Elder Woods",
     "translation": "长老森",
-    "stage": 1,
+    "stage": 5,
     "context": "'Elder Woods'"
   },
   {
@@ -5852,7 +5852,7 @@
     "key": "seventeen",
     "original": "seventeen",
     "translation": "17",
-    "stage": 1,
+    "stage": 5,
     "context": "'seventeen'"
   },
   {
@@ -5860,7 +5860,7 @@
     "key": "]1[/color] turn. Status effects that have their effects grow weaker over several turns (e.g. Goblin Poison) are at their weakest state from the start.",
     "original": "]1[/color] turn. Status effects that have their effects grow weaker over several turns (e.g. Goblin Poison) are at their weakest state from the start.",
     "translation": "]1[/color]回合。那些效果在几个回合内逐渐减弱的状态效果（例如地精毒药）从一开始就处于最弱的状态。",
-    "stage": 1,
+    "stage": 5,
     "context": "HoldOut = 'Keep it together! Any negative status effect with a finite duration (e.g. Bleeding, Charmed) has its duration reduced to [color=' + this.Const.UI.Color.NegativeValue + ']1[/color] turn. Status effects that have their effects grow weaker over several turns (e.g. Goblin Poison) are at their weakest state from the start.'"
   },
   {
@@ -5868,7 +5868,7 @@
     "key": "Ghost Hills",
     "original": "Ghost Hills",
     "translation": "鬼丘",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ghost Hills'"
   },
   {
@@ -5876,7 +5876,7 @@
     "key": "twenty-seven",
     "original": "twenty-seven",
     "translation": "27",
-    "stage": 1,
+    "stage": 5,
     "context": "'twenty-seven'"
   },
   {
@@ -5884,7 +5884,7 @@
     "key": "Cart",
     "original": "Cart",
     "translation": "板车",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cart'"
   },
   {
@@ -5892,7 +5892,7 @@
     "key": "Krieger",
     "original": "Krieger",
     "translation": "克里格",
-    "stage": 1,
+    "stage": 5,
     "context": "'Krieger'"
   },
   {
@@ -5900,7 +5900,7 @@
     "key": "Ballistics",
     "original": "Ballistics",
     "translation": "弹道学",
-    "stage": 1,
+    "stage": 5,
     "context": "Ballistics = 'Ballistics'"
   },
   {
@@ -5908,7 +5908,7 @@
     "key": "Twenty",
     "original": "Twenty",
     "translation": "20",
-    "stage": 1,
+    "stage": 5,
     "context": "'Twenty'"
   },
   {
@@ -5916,7 +5916,7 @@
     "key": "Droughtshire",
     "original": "Droughtshire",
     "translation": "旱郊",
-    "stage": 1,
+    "stage": 5,
     "context": "'Droughtshire'"
   },
   {
@@ -5924,7 +5924,7 @@
     "key": "Bottomless Pits",
     "original": "Bottomless Pits",
     "translation": "无底坑",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bottomless Pits'"
   },
   {
@@ -5932,7 +5932,7 @@
     "key": "Ridland",
     "original": "Ridland",
     "translation": "坎坷原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ridland'"
   },
   {
@@ -5940,7 +5940,7 @@
     "key": "Rustling Thicket",
     "original": "Rustling Thicket",
     "translation": "沙声灌",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rustling Thicket'"
   },
   {
@@ -5948,7 +5948,7 @@
     "key": "Markland Pikes",
     "original": "Markland Pikes",
     "translation": "略地之矛",
-    "stage": 1,
+    "stage": 5,
     "context": "'Markland Pikes'"
   },
   {
@@ -5964,7 +5964,7 @@
     "key": "Learn to use the superior reach of large weapons to keep the enemy from getting close enough to land a good hit.\n\nEach hit with a two-handed melee weapon adds a stack of Reach Advantage that increases your Melee Defense by [color=",
     "original": "Learn to use the superior reach of large weapons to keep the enemy from getting close enough to land a good hit.\n\nEach hit with a two-handed melee weapon adds a stack of Reach Advantage that increases your Melee Defense by [color=",
     "translation": "学会利用大型武器的长度优势，让敌人难以近身击中你。\n\n每用双手近战武器命中一个目标，就获得一层“双手优势”，使你的近战防御增加[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "ReachAdvantage = 'Learn to use the superior reach of large weapons to keep the enemy from getting close enough to land a good hit.\n\nEach hit with a two-handed melee weapon adds a stack of Reach Advantage that increases your Melee Defense by [color=' + this.Const.UI.Color.PositiveValue + \"]+5[/color], up to a maximum of 5 stacks, until this character's next turn. A single attack hitting multiple targets can add several stacks at once.\n\nIf you put away your weapon, you lose all stacks.\""
   },
   {
@@ -5972,7 +5972,7 @@
     "key": "Deserted Rise",
     "original": "Deserted Rise",
     "translation": "无人顶",
-    "stage": 1,
+    "stage": 5,
     "context": "'Deserted Rise'"
   },
   {
@@ -5988,7 +5988,7 @@
     "key": "Forest ground covered in a thick and soft mossy layer.",
     "original": "Forest ground covered in a thick and soft mossy layer.",
     "translation": "森林地面覆盖着一层又厚又软的苔藓。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Forest ground covered in a thick and soft mossy layer.'"
   },
   {
@@ -5996,7 +5996,7 @@
     "key": "Serpents",
     "original": "Serpents",
     "translation": "大蛇",
-    "stage": 1,
+    "stage": 5,
     "context": "'Serpents'"
   },
   {
@@ -6004,7 +6004,7 @@
     "key": "Fallen Betrayer",
     "original": "Fallen Betrayer",
     "translation": "堕落背叛者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fallen Betrayer'"
   },
   {
@@ -6020,7 +6020,7 @@
     "key": "Nomad Archer",
     "original": "Nomad Archer",
     "translation": "游牧弓箭手",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nomad Archer'"
   },
   {
@@ -6028,7 +6028,7 @@
     "key": "Citizens",
     "original": "Citizens",
     "translation": "市民",
-    "stage": 1,
+    "stage": 5,
     "context": "'Citizens'"
   },
   {
@@ -6036,7 +6036,7 @@
     "key": "Officer",
     "original": "Officer",
     "translation": "军官",
-    "stage": 1,
+    "stage": 5,
     "context": "'Officer'"
   },
   {
@@ -6044,7 +6044,7 @@
     "key": "6th",
     "original": "6th",
     "translation": "第6",
-    "stage": 1,
+    "stage": 5,
     "context": "'6th'"
   },
   {
@@ -6052,7 +6052,7 @@
     "key": "Macaw Woods",
     "original": "Macaw Woods",
     "translation": "寒皋林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Macaw Woods'"
   },
   {
@@ -6060,7 +6060,7 @@
     "key": "Ammondt",
     "original": "Ammondt",
     "translation": "阿蒙特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ammondt'"
   },
   {
@@ -6076,7 +6076,7 @@
     "key": "Webknechts",
     "original": "Webknechts",
     "translation": "蛛魔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Webknechts'"
   },
   {
@@ -6084,7 +6084,7 @@
     "key": "Fatigue costs for all two-handed weapon skills are reduced by [color=",
     "original": "Fatigue costs for all two-handed weapon skills are reduced by [color=",
     "translation": "所有双手武器技能积累的疲劳值 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "Zweihander = 'Fatigue costs for all two-handed weapon skills are reduced by [color=' + this.Const.UI.Color.NegativeValue + ']-20%[/color].'"
   },
   {
@@ -6092,7 +6092,7 @@
     "key": "The Great Desert",
     "original": "The Great Desert",
     "translation": "大沙漠",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Great Desert'"
   },
   {
@@ -6100,7 +6100,7 @@
     "key": "Shifting Sands",
     "original": "Shifting Sands",
     "translation": "流沙",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shifting Sands'"
   },
   {
@@ -6116,7 +6116,7 @@
     "key": "Wolfwood",
     "original": "Wolfwood",
     "translation": "野狼森",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wolfwood'"
   },
   {
@@ -6132,7 +6132,7 @@
     "key": "Barbarian Drummers",
     "original": "Barbarian Drummers",
     "translation": "野蛮人鼓手",
-    "stage": 1,
+    "stage": 5,
     "context": "'Barbarian Drummers'"
   },
   {
@@ -6148,7 +6148,7 @@
     "key": "Glenmore Barrows",
     "original": "Glenmore Barrows",
     "translation": "绿原丘",
-    "stage": 1,
+    "stage": 5,
     "context": "'Glenmore Barrows'"
   },
   {
@@ -6164,7 +6164,7 @@
     "key": "Iron Mountains",
     "original": "Iron Mountains",
     "translation": "铁山",
-    "stage": 1,
+    "stage": 5,
     "context": "'Iron Mountains'"
   },
   {
@@ -6180,7 +6180,7 @@
     "key": "Eight",
     "original": "Eight",
     "translation": "8",
-    "stage": 1,
+    "stage": 5,
     "context": "'Eight'"
   },
   {
@@ -6188,7 +6188,7 @@
     "key": "Sommerwein",
     "original": "Sommerwein",
     "translation": "萨默温",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sommerwein'"
   },
   {
@@ -6196,7 +6196,7 @@
     "key": "Skullsbreath Mound",
     "original": "Skullsbreath Mound",
     "translation": "颅息冈",
-    "stage": 1,
+    "stage": 5,
     "context": "'Skullsbreath Mound'"
   },
   {
@@ -6204,7 +6204,7 @@
     "key": "Hedin",
     "original": "Hedin",
     "translation": "赫定",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hedin'"
   },
   {
@@ -6212,7 +6212,7 @@
     "key": "Ranger's Rest",
     "original": "Ranger's Rest",
     "translation": "巡林客之歇",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Ranger's Rest\""
   },
   {
@@ -6220,7 +6220,7 @@
     "key": "Moonlit Peaks",
     "original": "Moonlit Peaks",
     "translation": "照月峰",
-    "stage": 1,
+    "stage": 5,
     "context": "'Moonlit Peaks'"
   },
   {
@@ -6236,7 +6236,7 @@
     "key": "Dirt Road",
     "original": "Dirt Road",
     "translation": "泥路",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dirt Road'"
   },
   {
@@ -6244,7 +6244,7 @@
     "key": "Brush",
     "original": "Brush",
     "translation": "灌木",
-    "stage": 1,
+    "stage": 5,
     "context": "Brush = 'Brush'"
   },
   {
@@ -6276,7 +6276,7 @@
     "key": "Caravan Hands",
     "original": "Caravan Hands",
     "translation": "商队帮工",
-    "stage": 1,
+    "stage": 5,
     "context": "'Caravan Hands'"
   },
   {
@@ -6284,7 +6284,7 @@
     "key": "Silversage Fields",
     "original": "Silversage Fields",
     "translation": "银艾原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Silversage Fields'"
   },
   {
@@ -6292,7 +6292,7 @@
     "key": "Emerald Bassin",
     "original": "Emerald Bassin",
     "translation": "翡翠盆地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Emerald Bassin'"
   },
   {
@@ -6308,7 +6308,7 @@
     "key": "Glittering Sands",
     "original": "Glittering Sands",
     "translation": "荧荧沙",
-    "stage": 1,
+    "stage": 5,
     "context": "'Glittering Sands'"
   },
   {
@@ -6316,7 +6316,7 @@
     "key": "Blazing Forest",
     "original": "Blazing Forest",
     "translation": "炽燃森",
-    "stage": 1,
+    "stage": 5,
     "context": "'Blazing Forest'"
   },
   {
@@ -6340,7 +6340,7 @@
     "key": "Barbarian King",
     "original": "Barbarian King",
     "translation": "蛮王",
-    "stage": 1,
+    "stage": 5,
     "context": "'Barbarian King'"
   },
   {
@@ -6348,7 +6348,7 @@
     "key": "Berengar",
     "original": "Berengar",
     "translation": "贝伦加尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Berengar'"
   },
   {
@@ -6356,7 +6356,7 @@
     "key": "Dawn's March",
     "original": "Dawn's March",
     "translation": "黎明行者",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Dawn's March\""
   },
   {
@@ -6372,7 +6372,7 @@
     "key": "Sometimes it's better to do a tactical retreat in order to live and fight another day. The men will attempt to reach the edges of the map by themselves and then safely retreat. However, the enemy may catch up, and anyone currently engaged may not be able ",
     "original": "Sometimes it's better to do a tactical retreat in order to live and fight another day. The men will attempt to reach the edges of the map by themselves and then safely retreat. However, the enemy may catch up, and anyone currently engaged may not be able to get away unscathed or even alive.",
     "translation": "所谓留得青山在，不怕没柴烧，有时战术撤退或许是更好的选择。你的人会自行尝试到达地图的边缘，安全撤退。但是，他们也可能被敌人追上，已经陷入近战中的人未必能做到毫发无损，甚至可能没法活着离开。",
-    "stage": 1,
+    "stage": 5,
     "context": "FleeDialogueConsequences = \"Sometimes it's better to do a tactical retreat in order to live and fight another day. The men will attempt to reach the edges of the map by themselves and then safely retreat. However, the enemy may catch up, and anyone currently engaged may not be able to get away unscathed or even alive.\""
   },
   {
@@ -6380,7 +6380,7 @@
     "key": "Smoldering Woods",
     "original": "Smoldering Woods",
     "translation": "阴燃林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Smoldering Woods'"
   },
   {
@@ -6388,7 +6388,7 @@
     "key": "Redwood",
     "original": "Redwood",
     "translation": "红林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Redwood'"
   },
   {
@@ -6396,7 +6396,7 @@
     "key": "Militia Captain",
     "original": "Militia Captain",
     "translation": "民兵队长",
-    "stage": 1,
+    "stage": 5,
     "context": "'Militia Captain'"
   },
   {
@@ -6420,7 +6420,7 @@
     "key": "Adelreich",
     "original": "Adelreich",
     "translation": "阿德尔赖希",
-    "stage": 1,
+    "stage": 5,
     "context": "'Adelreich'"
   },
   {
@@ -6428,7 +6428,7 @@
     "key": "Savage Bog",
     "original": "Savage Bog",
     "translation": "野沼",
-    "stage": 1,
+    "stage": 5,
     "context": "'Savage Bog'"
   },
   {
@@ -6436,7 +6436,7 @@
     "key": "Scoundrels' Forest",
     "original": "Scoundrels' Forest",
     "translation": "贼窝林",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Scoundrels' Forest\""
   },
   {
@@ -6444,7 +6444,7 @@
     "key": "Foxfold Forest",
     "original": "Foxfold Forest",
     "translation": "狐巢森",
-    "stage": 1,
+    "stage": 5,
     "context": "'Foxfold Forest'"
   },
   {
@@ -6460,7 +6460,7 @@
     "key": "Tablelands",
     "original": "Tablelands",
     "translation": "秃桌原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tablelands'"
   },
   {
@@ -6476,7 +6476,7 @@
     "key": "Can not be changed in combat",
     "original": "Can not be changed in combat",
     "translation": "无法在战斗中更换",
-    "stage": 1,
+    "stage": 5,
     "context": "Hint_CannotChangeItemInCombat = 'Can not be changed in combat'"
   },
   {
@@ -6492,7 +6492,7 @@
     "key": "Seventeen",
     "original": "Seventeen",
     "translation": "17",
-    "stage": 1,
+    "stage": 5,
     "context": "'Seventeen'"
   },
   {
@@ -6508,7 +6508,7 @@
     "key": "Witchmount Hills",
     "original": "Witchmount Hills",
     "translation": "女巫山",
-    "stage": 1,
+    "stage": 5,
     "context": "'Witchmount Hills'"
   },
   {
@@ -6516,7 +6516,7 @@
     "key": "Suderos",
     "original": "Suderos",
     "translation": "丰裕原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Suderos'"
   },
   {
@@ -6524,7 +6524,7 @@
     "key": "Fabled",
     "original": "Fabled",
     "translation": "留名青史",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fabled'"
   },
   {
@@ -6532,7 +6532,7 @@
     "key": "Borderdale",
     "original": "Borderdale",
     "translation": "边谷",
-    "stage": 1,
+    "stage": 5,
     "context": "'Borderdale'"
   },
   {
@@ -6540,7 +6540,7 @@
     "key": "Mostly firm ground covered in tall and soft grass.",
     "original": "Mostly firm ground covered in tall and soft grass.",
     "translation": "大部分坚硬的地面覆盖着又高又软的草。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mostly firm ground covered in tall and soft grass.'"
   },
   {
@@ -6548,7 +6548,7 @@
     "key": "Looking for this? Swapping any item in battle except for shields becomes a free action with no Action Point cost once every turn.",
     "original": "Looking for this? Swapping any item in battle except for shields becomes a free action with no Action Point cost once every turn.",
     "translation": "找这个？战斗中，每回合第一次替换物品视为免费动作，不需要行动点数，盾牌除外。",
-    "stage": 1,
+    "stage": 5,
     "context": "QuickHands = 'Looking for this? Swapping any item in battle except for shields becomes a free action with no Action Point cost once every turn.'"
   },
   {
@@ -6556,7 +6556,7 @@
     "key": "Bring it on! Hitpoints are increased by [color=",
     "original": "Bring it on! Hitpoints are increased by [color=",
     "translation": "放马过来！生命值提高[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "Colossus = 'Bring it on! Hitpoints are increased by [color=' + this.Const.UI.Color.PositiveValue + ']25%[/color], which also reduces the chance to sustain debilitating injuries when being hit.'"
   },
   {
@@ -6564,7 +6564,7 @@
     "key": "Fourteen",
     "original": "Fourteen",
     "translation": "14",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fourteen'"
   },
   {
@@ -6580,7 +6580,7 @@
     "key": "Frozen Burrows",
     "original": "Frozen Burrows",
     "translation": "冰封洞",
-    "stage": 1,
+    "stage": 5,
     "context": "'Frozen Burrows'"
   },
   {
@@ -6588,7 +6588,7 @@
     "key": "Rustyblade Mesa",
     "original": "Rustyblade Mesa",
     "translation": "锈刃台",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rustyblade Mesa'"
   },
   {
@@ -6596,7 +6596,7 @@
     "key": "Accessory",
     "original": "Accessory",
     "translation": "配饰",
-    "stage": 1,
+    "stage": 5,
     "context": "'Accessory'"
   },
   {
@@ -6604,7 +6604,7 @@
     "key": "Caskain",
     "original": "Caskain",
     "translation": "背篓原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Caskain'"
   },
   {
@@ -6612,7 +6612,7 @@
     "key": "Ragnar's Range",
     "original": "Ragnar's Range",
     "translation": "拉格纳长廊",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Ragnar's Range\""
   },
   {
@@ -6620,7 +6620,7 @@
     "key": "one",
     "original": "one",
     "translation": "1",
-    "stage": 1,
+    "stage": 5,
     "context": "'one'"
   },
   {
@@ -6628,7 +6628,7 @@
     "key": "Everwoods",
     "original": "Everwoods",
     "translation": "亘古林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Everwoods'"
   },
   {
@@ -6644,7 +6644,7 @@
     "key": "Mathilda",
     "original": "Mathilda",
     "translation": "玛蒂尔达号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mathilda'"
   },
   {
@@ -6660,7 +6660,7 @@
     "key": "Crows Nest",
     "original": "Crows Nest",
     "translation": "鸦巢林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Crows Nest'"
   },
   {
@@ -6668,7 +6668,7 @@
     "key": "Average",
     "original": "Average",
     "translation": "一般",
-    "stage": 1,
+    "stage": 5,
     "context": "'Average'"
   },
   {
@@ -6684,7 +6684,7 @@
     "key": "Conscripts",
     "original": "Conscripts",
     "translation": "征召兵",
-    "stage": 1,
+    "stage": 5,
     "context": "'Conscripts'"
   },
   {
@@ -6692,7 +6692,7 @@
     "key": "Twenty-four",
     "original": "Twenty-four",
     "translation": "24",
-    "stage": 1,
+    "stage": 5,
     "context": "'Twenty-four'"
   },
   {
@@ -6700,7 +6700,7 @@
     "key": "Crowned Oak Forest",
     "original": "Crowned Oak Forest",
     "translation": "橡盖林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Crowned Oak Forest'"
   },
   {
@@ -6708,7 +6708,7 @@
     "key": "Black Morass",
     "original": "Black Morass",
     "translation": "漆黑潭",
-    "stage": 1,
+    "stage": 5,
     "context": "'Black Morass'"
   },
   {
@@ -6716,7 +6716,7 @@
     "key": "Murmuring Woods",
     "original": "Murmuring Woods",
     "translation": "低语丛林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Murmuring Woods'"
   },
   {
@@ -6724,7 +6724,7 @@
     "key": "Recover",
     "original": "Recover",
     "translation": "深呼吸",
-    "stage": 1,
+    "stage": 5,
     "context": "Recover = 'Recover'"
   },
   {
@@ -6732,7 +6732,7 @@
     "key": "Blackwood Forest",
     "original": "Blackwood Forest",
     "translation": "黑木林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Blackwood Forest'"
   },
   {
@@ -6740,7 +6740,7 @@
     "key": "Brimstone Shoulders",
     "original": "Brimstone Shoulders",
     "translation": "硫磺峦",
-    "stage": 1,
+    "stage": 5,
     "context": "'Brimstone Shoulders'"
   },
   {
@@ -6748,7 +6748,7 @@
     "key": "Dire Hold",
     "original": "Dire Hold",
     "translation": "恶栖",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dire Hold'"
   },
   {
@@ -6756,7 +6756,7 @@
     "key": "Assassins",
     "original": "Assassins",
     "translation": "刺客",
-    "stage": 1,
+    "stage": 5,
     "context": "'Assassins'"
   },
   {
@@ -6764,7 +6764,7 @@
     "key": "ten",
     "original": "ten",
     "translation": "10",
-    "stage": 1,
+    "stage": 5,
     "context": "'ten'"
   },
   {
@@ -6772,7 +6772,7 @@
     "key": "Cloddheads",
     "original": "Cloddheads",
     "translation": "叠山尖",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cloddheads'"
   },
   {
@@ -6788,7 +6788,7 @@
     "key": "Misty Summit",
     "original": "Misty Summit",
     "translation": "雾隐峰",
-    "stage": 1,
+    "stage": 5,
     "context": "'Misty Summit'"
   },
   {
@@ -6804,7 +6804,7 @@
     "key": "]50%[/color] to a minimum of 1.\n\nThe 'Knock Back' skill gains [color=",
     "original": "]50%[/color] to a minimum of 1.\n\nThe 'Knock Back' skill gains [color=",
     "translation": "]50%[/color]，但至少为 1。\n\n“击退”技能的命中率提高 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "ShieldExpert = 'Learn to better deflect hits to the side instead of blocking them head on.\n\nThe shield defense bonus is increased by [color=' + this.Const.UI.Color.PositiveValue + ']25%[/color]. This also applies to the additional defense bonus of the Shieldwall skill.\n\nShield damage received is reduced by [color=' + this.Const.UI.Color.NegativeValue + \"]50%[/color] to a minimum of 1.\n\nThe 'Knock Back' skill gains [color=\" + this.Const.UI.Color.PositiveValue + ']+15%[/color] chance to hit.'"
   },
   {
@@ -6812,7 +6812,7 @@
     "key": "Buy a Cart",
     "original": "Buy a Cart",
     "translation": "购置板车",
-    "stage": 1,
+    "stage": 5,
     "context": "'Buy a Cart'"
   },
   {
@@ -6820,7 +6820,7 @@
     "key": "]20[/color] per turn, respectively.\n\nDisarm only has half the penalty to hit.",
     "original": "]20[/color] per turn, respectively.\n\nDisarm only has half the penalty to hit.",
     "translation": "]20[/color]点。\n\n“缴械”的命中率惩罚减半。",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecCleaver = 'Master cleavers to inflict gruesome wounds. Skills build up [color=' + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nBleeding damage inflicted by cleavers and whips is doubled to [color=' + this.Const.UI.Color.PositiveValue + ']10[/color] and [color=' + this.Const.UI.Color.PositiveValue + ']20[/color] per turn, respectively.\n\nDisarm only has half the penalty to hit.'"
   },
   {
@@ -6828,7 +6828,7 @@
     "key": "An ",
     "original": "An ",
     "translation": "一个",
-    "stage": 1,
+    "stage": 5,
     "context": "return this.isFirstCharacter(_object, ['A','E','I','O','U']) ? 'An ' : 'A ';"
   },
   {
@@ -6836,7 +6836,7 @@
     "key": "Quick Hands",
     "original": "Quick Hands",
     "translation": "快手",
-    "stage": 1,
+    "stage": 5,
     "context": "QuickHands = 'Quick Hands'"
   },
   {
@@ -6852,7 +6852,7 @@
     "key": "Silver Flats",
     "original": "Silver Flats",
     "translation": "一片银",
-    "stage": 1,
+    "stage": 5,
     "context": "'Silver Flats'"
   },
   {
@@ -6876,7 +6876,7 @@
     "key": "Effectiveness vs. Armor is increased by [color=",
     "original": "Effectiveness vs. Armor is increased by [color=",
     "translation": "无论使用任何武器，对盔甲的伤害均会增加[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "SunderingStrikes = 'Effectiveness vs. Armor is increased by [color=' + this.Const.UI.Color.PositiveValue + ']+20%[/color] for any weapon used.'"
   },
   {
@@ -6884,7 +6884,7 @@
     "key": "Quadim",
     "original": "Quadim",
     "translation": "夸丁",
-    "stage": 1,
+    "stage": 5,
     "context": "'Quadim'"
   },
   {
@@ -6892,7 +6892,7 @@
     "key": "Pyrewood",
     "original": "Pyrewood",
     "translation": "篝火林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Pyrewood'"
   },
   {
@@ -6900,7 +6900,7 @@
     "key": "Whispering Hills",
     "original": "Whispering Hills",
     "translation": "耳语丘",
-    "stage": 1,
+    "stage": 5,
     "context": "'Whispering Hills'"
   },
   {
@@ -6908,7 +6908,7 @@
     "key": "Twenty-three",
     "original": "Twenty-three",
     "translation": "23",
-    "stage": 1,
+    "stage": 5,
     "context": "'Twenty-three'"
   },
   {
@@ -6916,7 +6916,7 @@
     "key": "Gladiators",
     "original": "Gladiators",
     "translation": "角斗士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gladiators'"
   },
   {
@@ -6924,7 +6924,7 @@
     "key": "Elderberry Woods",
     "original": "Elderberry Woods",
     "translation": "忍冬林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Elderberry Woods'"
   },
   {
@@ -6932,7 +6932,7 @@
     "key": "Boulderhills",
     "original": "Boulderhills",
     "translation": "巨石丘",
-    "stage": 1,
+    "stage": 5,
     "context": "'Boulderhills'"
   },
   {
@@ -6940,7 +6940,7 @@
     "key": "Scorching Desert",
     "original": "Scorching Desert",
     "translation": "灼漠",
-    "stage": 1,
+    "stage": 5,
     "context": "'Scorching Desert'"
   },
   {
@@ -6948,7 +6948,7 @@
     "key": "Gift of God",
     "original": "Gift of God",
     "translation": "上帝的礼物",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gift of God'"
   },
   {
@@ -6956,7 +6956,7 @@
     "key": "Master the art of archery and pelting your opponents with arrows from afar. Skills build up [color=",
     "original": "Master the art of archery and pelting your opponents with arrows from afar. Skills build up [color=",
     "translation": "精通射箭，百步穿杨。弓技能积累的疲劳值减少 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecBow = 'Master the art of archery and pelting your opponents with arrows from afar. Skills build up [color=' + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nView range and maximum firing range with bows is increased by [color=' + this.Const.UI.Color.PositiveValue + ']+1[/color].'"
   },
   {
@@ -6964,7 +6964,7 @@
     "key": "]25%[/color] less Fatigue.\n\nStab, Puncture and Deathblow have a reduced Action Point cost to allow for an additional attack each turn.",
     "original": "]25%[/color] less Fatigue.\n\nStab, Puncture and Deathblow have a reduced Action Point cost to allow for an additional attack each turn.",
     "translation": "]25%[/color]。\n\n“刺击”、“穿刺”和“致命一击”的行动点消耗降低1，从而可在每回合中额外攻击一次。",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecDagger = 'Master swift and deadly daggers. Skills build up [color=' + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nStab, Puncture and Deathblow have a reduced Action Point cost to allow for an additional attack each turn.'"
   },
   {
@@ -6972,7 +6972,7 @@
     "key": "Brigand Marksmen",
     "original": "Brigand Marksmen",
     "translation": "强盗射手",
-    "stage": 1,
+    "stage": 5,
     "context": "'Brigand Marksmen'"
   },
   {
@@ -6980,7 +6980,7 @@
     "key": "Go for the head! Hitting the head of a target will give you a guaranteed hit to the head also with your next attack. Connecting with your hit will reset the effect.",
     "original": "Go for the head! Hitting the head of a target will give you a guaranteed hit to the head also with your next attack. Connecting with your hit will reset the effect.",
     "translation": "照头打！击中目标头部后，你下一次命中也必定击中头部。命中后效果重置。",
-    "stage": 1,
+    "stage": 5,
     "context": "HeadHunter = 'Go for the head! Hitting the head of a target will give you a guaranteed hit to the head also with your next attack. Connecting with your hit will reset the effect.'"
   },
   {
@@ -6988,7 +6988,7 @@
     "key": "Brigand Marksman",
     "original": "Brigand Marksman",
     "translation": "强盗射手",
-    "stage": 1,
+    "stage": 5,
     "context": "'Brigand Marksman'"
   },
   {
@@ -6996,7 +6996,7 @@
     "key": "Grimmund",
     "original": "Grimmund",
     "translation": "格里蒙德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grimmund'"
   },
   {
@@ -7004,7 +7004,7 @@
     "key": "Houndsmarsh",
     "original": "Houndsmarsh",
     "translation": "猎犬沼",
-    "stage": 1,
+    "stage": 5,
     "context": "'Houndsmarsh'"
   },
   {
@@ -7012,7 +7012,7 @@
     "key": "Neverending Sands",
     "original": "Neverending Sands",
     "translation": "无垠金沙",
-    "stage": 1,
+    "stage": 5,
     "context": "'Neverending Sands'"
   },
   {
@@ -7028,7 +7028,7 @@
     "key": "Burning hot desert sand.",
     "original": "Burning hot desert sand.",
     "translation": "炙热的沙漠沙地。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Burning hot desert sand.'"
   },
   {
@@ -7036,7 +7036,7 @@
     "key": "All damage inflicted is increased by [color=",
     "original": "All damage inflicted is increased by [color=",
     "translation": "使用任意武器时，造成的伤害均提高[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "DevastatingStrikes = 'All damage inflicted is increased by [color=' + this.Const.UI.Color.PositiveValue + ']+20%[/color] for any weapon used. What could stand before you now?'"
   },
   {
@@ -7044,7 +7044,7 @@
     "key": "Twenty-eight",
     "original": "Twenty-eight",
     "translation": "28",
-    "stage": 1,
+    "stage": 5,
     "context": "'Twenty-eight'"
   },
   {
@@ -7052,7 +7052,7 @@
     "key": "Howl of the Sea",
     "original": "Howl of the Sea",
     "translation": "海啸号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Howl of the Sea'"
   },
   {
@@ -7060,7 +7060,7 @@
     "key": "Splinterdale",
     "original": "Splinterdale",
     "translation": "枝条谷",
-    "stage": 1,
+    "stage": 5,
     "context": "'Splinterdale'"
   },
   {
@@ -7068,7 +7068,7 @@
     "key": "]25%[/color] less Fatigue.\n\nSplit Shield damage to shields is increased by [color=",
     "original": "]25%[/color] less Fatigue.\n\nSplit Shield damage to shields is increased by [color=",
     "translation": "]25%[/color]\n\n斧技能“裂盾”造成的盾牌伤害提高 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecAxe = 'Master combat with axes and destroying shields. Skills build up [color=' + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nSplit Shield damage to shields is increased by [color=' + this.Const.UI.Color.PositiveValue + ']50%[/color] when used with axes.\n\nRound Swing gains [color=' + this.Const.UI.Color.PositiveValue + ']+5%[/color] chance to hit.\n\nThe Longaxe no longer has a penalty for attacking targets directly adjacent.'"
   },
   {
@@ -7076,7 +7076,7 @@
     "key": "Ten",
     "original": "Ten",
     "translation": "10",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ten'"
   },
   {
@@ -7092,7 +7092,7 @@
     "key": "Suffocating Bog",
     "original": "Suffocating Bog",
     "translation": "闷息沼",
-    "stage": 1,
+    "stage": 5,
     "context": "'Suffocating Bog'"
   },
   {
@@ -7100,7 +7100,7 @@
     "key": "Druid's Grove",
     "original": "Druid's Grove",
     "translation": "德鲁伊之林",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Druid's Grove\""
   },
   {
@@ -7116,7 +7116,7 @@
     "key": "Kaltenborn",
     "original": "Kaltenborn",
     "translation": "卡尔滕伯恩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Kaltenborn'"
   },
   {
@@ -7148,7 +7148,7 @@
     "key": "]-20%[/color] Fatigue to use and weapon condition degrades only half as fast. Dance gracefully with your weapon and make every hit count. ",
     "original": "]-20%[/color] Fatigue to use and weapon condition degrades only half as fast. Dance gracefully with your weapon and make every hit count. ",
     "translation": "]-20%[/color]，并且武器损坏速度减半。用你的武器优雅地跳舞，让每一击都算数。",
-    "stage": 1,
+    "stage": 5,
     "context": "Weaponmaster = 'All attacks cost [color=' + this.Const.UI.Color.NegativeValue + ']-20%[/color] Fatigue to use and weapon condition degrades only half as fast. Dance gracefully with your weapon and make every hit count. '"
   },
   {
@@ -7156,7 +7156,7 @@
     "key": "Desolate Moor",
     "original": "Desolate Moor",
     "translation": "荒凉泽",
-    "stage": 1,
+    "stage": 5,
     "context": "'Desolate Moor'"
   },
   {
@@ -7180,7 +7180,7 @@
     "key": "RAAARGH! Once per turn, upon killing an enemy, [color=",
     "original": "RAAARGH! Once per turn, upon killing an enemy, [color=",
     "translation": "呃啊啊啊！每回合第一次击杀敌人时，立即恢复[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "Berserk = 'RAAARGH! Once per turn, upon killing an enemy, [color=' + this.Const.UI.Color.PositiveValue + ']4[/color] Action Points are immediately regained. Characters can not regain more than their maximum Action Points and no more than 4 for a single attack.'"
   },
   {
@@ -7188,7 +7188,7 @@
     "key": "Ancient Honor Guards",
     "original": "Ancient Honor Guards",
     "translation": "古代仪仗兵",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ancient Honor Guards'"
   },
   {
@@ -7204,7 +7204,7 @@
     "key": "Shimmering Expanse",
     "original": "Shimmering Expanse",
     "translation": "无垠水光",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shimmering Expanse'"
   },
   {
@@ -7212,7 +7212,7 @@
     "key": "Night",
     "original": "Night",
     "translation": "夜晚",
-    "stage": 1,
+    "stage": 5,
     "context": "'Night'"
   },
   {
@@ -7220,7 +7220,7 @@
     "key": "Militia Marksman",
     "original": "Militia Marksman",
     "translation": "民兵神射手",
-    "stage": 1,
+    "stage": 5,
     "context": "'Militia Marksman'"
   },
   {
@@ -7228,7 +7228,7 @@
     "key": "Mossy Pine Woods",
     "original": "Mossy Pine Woods",
     "translation": "松苔林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mossy Pine Woods'"
   },
   {
@@ -7236,7 +7236,7 @@
     "key": "Sea Nymph",
     "original": "Sea Nymph",
     "translation": "海中仙女号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sea Nymph'"
   },
   {
@@ -7244,7 +7244,7 @@
     "key": "Buried Snake Hills",
     "original": "Buried Snake Hills",
     "translation": "掩蛇山",
-    "stage": 1,
+    "stage": 5,
     "context": "'Buried Snake Hills'"
   },
   {
@@ -7268,7 +7268,7 @@
     "key": "Thirty",
     "original": "Thirty",
     "translation": "30",
-    "stage": 1,
+    "stage": 5,
     "context": "'Thirty'"
   },
   {
@@ -7276,7 +7276,7 @@
     "key": "Beatroot Wilds",
     "original": "Beatroot Wilds",
     "translation": "红根野",
-    "stage": 1,
+    "stage": 5,
     "context": "'Beatroot Wilds'"
   },
   {
@@ -7284,7 +7284,7 @@
     "key": "Holmburn",
     "original": "Holmburn",
     "translation": "大河原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Holmburn'"
   },
   {
@@ -7292,7 +7292,7 @@
     "key": "Sixteen",
     "original": "Sixteen",
     "translation": "16",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sixteen'"
   },
   {
@@ -7300,7 +7300,7 @@
     "key": "The Rift",
     "original": "The Rift",
     "translation": "大裂谷",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Rift'"
   },
   {
@@ -7308,7 +7308,7 @@
     "key": "Torched Plains",
     "original": "Torched Plains",
     "translation": "焦原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Torched Plains'"
   },
   {
@@ -7316,7 +7316,7 @@
     "key": "Kraken",
     "original": "Kraken",
     "translation": "克拉肯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Kraken'"
   },
   {
@@ -7324,7 +7324,7 @@
     "key": "Shipreath Marsh",
     "original": "Shipreath Marsh",
     "translation": "船息沼",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shipreath Marsh'"
   },
   {
@@ -7332,7 +7332,7 @@
     "key": "Crossbow & Firearms Mastery",
     "original": "Crossbow & Firearms Mastery",
     "translation": "弩和火器精通",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecCrossbow = 'Crossbow & Firearms Mastery'"
   },
   {
@@ -7348,7 +7348,7 @@
     "key": "Sandy Bay",
     "original": "Sandy Bay",
     "translation": "沙湾号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sandy Bay'"
   },
   {
@@ -7356,7 +7356,7 @@
     "key": "eight",
     "original": "eight",
     "translation": "8",
-    "stage": 1,
+    "stage": 5,
     "context": "'eight'"
   },
   {
@@ -7388,7 +7388,7 @@
     "key": "Bleached Bone Dale",
     "original": "Bleached Bone Dale",
     "translation": "白骨谷",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bleached Bone Dale'"
   },
   {
@@ -7396,7 +7396,7 @@
     "key": "Forbidden Waters",
     "original": "Forbidden Waters",
     "translation": "避忌泊",
-    "stage": 1,
+    "stage": 5,
     "context": "'Forbidden Waters'"
   },
   {
@@ -7404,7 +7404,7 @@
     "key": "None",
     "original": "None",
     "translation": "无",
-    "stage": 1,
+    "stage": 5,
     "context": "'None'"
   },
   {
@@ -7412,7 +7412,7 @@
     "key": "Sword Mastery",
     "original": "Sword Mastery",
     "translation": "剑精通",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecSword = 'Sword Mastery'"
   },
   {
@@ -7428,7 +7428,7 @@
     "key": "Snowbank",
     "original": "Snowbank",
     "translation": "雪洲",
-    "stage": 1,
+    "stage": 5,
     "context": "'Snowbank'"
   },
   {
@@ -7436,7 +7436,7 @@
     "key": "Ancient Knolls",
     "original": "Ancient Knolls",
     "translation": "古丘",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ancient Knolls'"
   },
   {
@@ -7452,7 +7452,7 @@
     "key": "Backstabber",
     "original": "Backstabber",
     "translation": "背刺者",
-    "stage": 1,
+    "stage": 5,
     "context": "Backstabber = 'Backstabber'"
   },
   {
@@ -7460,7 +7460,7 @@
     "key": "Oathbringers",
     "original": "Oathbringers",
     "translation": "渡誓者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Oathbringers'"
   },
   {
@@ -7468,7 +7468,7 @@
     "key": "The Sea of Trees",
     "original": "The Sea of Trees",
     "translation": "树海",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Sea of Trees'"
   },
   {
@@ -7476,7 +7476,7 @@
     "key": "Twenty-six",
     "original": "Twenty-six",
     "translation": "26",
-    "stage": 1,
+    "stage": 5,
     "context": "'Twenty-six'"
   },
   {
@@ -7508,7 +7508,7 @@
     "key": "Ejnar Erikson",
     "original": "Ejnar Erikson",
     "translation": "埃纳尔·埃里克森号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ejnar Erikson'"
   },
   {
@@ -7516,7 +7516,7 @@
     "key": "Competent",
     "original": "Competent",
     "translation": "能担其任",
-    "stage": 1,
+    "stage": 5,
     "context": "'Competent'"
   },
   {
@@ -7524,7 +7524,7 @@
     "key": "Lady of the Sea",
     "original": "Lady of the Sea",
     "translation": "海之女神号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Lady of the Sea'"
   },
   {
@@ -7540,7 +7540,7 @@
     "key": "Dusk",
     "original": "Dusk",
     "translation": "黄昏",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dusk'"
   },
   {
@@ -7556,7 +7556,7 @@
     "key": "Shallow Water",
     "original": "Shallow Water",
     "translation": "浅水",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shallow Water'"
   },
   {
@@ -7564,7 +7564,7 @@
     "key": "Citizen",
     "original": "Citizen",
     "translation": "市民",
-    "stage": 1,
+    "stage": 5,
     "context": "'Citizen'"
   },
   {
@@ -7572,7 +7572,7 @@
     "key": "Rough stone ground.",
     "original": "Rough stone ground.",
     "translation": "粗糙的石头地面。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rough stone ground.'"
   },
   {
@@ -7588,7 +7588,7 @@
     "key": "]+15%[/color] chance to hit.",
     "original": "]+15%[/color] chance to hit.",
     "translation": "]+15%[/color]。",
-    "stage": 1,
+    "stage": 5,
     "context": "ShieldExpert = 'Learn to better deflect hits to the side instead of blocking them head on.\n\nThe shield defense bonus is increased by [color=' + this.Const.UI.Color.PositiveValue + ']25%[/color]. This also applies to the additional defense bonus of the Shieldwall skill.\n\nShield damage received is reduced by [color=' + this.Const.UI.Color.NegativeValue + \"]50%[/color] to a minimum of 1.\n\nThe 'Knock Back' skill gains [color=\" + this.Const.UI.Color.PositiveValue + ']+15%[/color] chance to hit.'"
   },
   {
@@ -7596,7 +7596,7 @@
     "key": "Hostile",
     "original": "Hostile",
     "translation": "敌对",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hostile'"
   },
   {
@@ -7604,7 +7604,7 @@
     "key": "Head",
     "original": "Head",
     "translation": "头",
-    "stage": 1,
+    "stage": 5,
     "context": "'Head'"
   },
   {
@@ -7620,7 +7620,7 @@
     "key": "Wicked Woods",
     "original": "Wicked Woods",
     "translation": "邪气林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wicked Woods'"
   },
   {
@@ -7628,7 +7628,7 @@
     "key": "Greenfold",
     "original": "Greenfold",
     "translation": "绿褶谷",
-    "stage": 1,
+    "stage": 5,
     "context": "'Greenfold'"
   },
   {
@@ -7668,7 +7668,7 @@
     "key": "Unlocks the 'Adrenaline' skill which puts you first in the turn order for the next round, to have another turn before your enemies do. Feel the adrenaline rushing through your veins!",
     "original": "Unlocks the 'Adrenaline' skill which puts you first in the turn order for the next round, to have another turn before your enemies do. Feel the adrenaline rushing through your veins!",
     "translation": "解锁“肾上腺素”技能，让你在下一轮率先行动，抢在敌人之前再行动一次。感受肾上腺素在血管中奔涌！",
-    "stage": 1,
+    "stage": 5,
     "context": "Adrenaline = \"Unlocks the 'Adrenaline' skill which puts you first in the turn order for the next round, to have another turn before your enemies do. Feel the adrenaline rushing through your veins!\""
   },
   {
@@ -7676,7 +7676,7 @@
     "key": "]50%[/color] lower threshold to inflict injuries.\n\nSplit and Swing no longer have a penalty to hitchance and gain [color=",
     "original": "]50%[/color] lower threshold to inflict injuries.\n\nSplit and Swing no longer have a penalty to hitchance and gain [color=",
     "translation": "]50%[/color]\n\n剑技能“竖劈”和“挥斩”不再有命中率惩罚，并且命中率提高 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecSword = \"Master the art of swordfighting and using your opponent's mistakes to your advantage. Skills build up [color=\" + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nRiposte no longer has a penalty to hitchance.\n\nGash has a [color=' + this.Const.UI.Color.NegativeValue + ']50%[/color] lower threshold to inflict injuries.\n\nSplit and Swing no longer have a penalty to hitchance and gain [color=' + this.Const.UI.Color.PositiveValue + ']+5%[/color] chance to hit.'"
   },
   {
@@ -7684,7 +7684,7 @@
     "key": "Altmark",
     "original": "Altmark",
     "translation": "旧界",
-    "stage": 1,
+    "stage": 5,
     "context": "'Altmark'"
   },
   {
@@ -7692,7 +7692,7 @@
     "key": "]10%[/color] for one turn.\n\nThe effect stacks with each attack, and can be applied to multiple targets at once with a single attack.",
     "original": "]10%[/color] for one turn.\n\nThe effect stacks with each attack, and can be applied to multiple targets at once with a single attack.",
     "translation": "]10%[/color]，持续一回合。\n\n该效果在每次攻击中都会叠加，且可以通过一次攻击同时施加给多个目标。",
-    "stage": 1,
+    "stage": 5,
     "context": "Overwhelm = \"Learn to take advantage of your high Initiative and prevent the enemy from attacking effectively by overwhelming them with your attacks!\n\nWith every attack, hit or miss, against an opponent that acts after you in the current round, inflict the 'Overwhelmed' status effect which lowers both Melee Skill and Ranged Skill by [color=\" + this.Const.UI.Color.NegativeValue + ']10%[/color] for one turn.\n\nThe effect stacks with each attack, and can be applied to multiple targets at once with a single attack.'"
   },
   {
@@ -7700,7 +7700,7 @@
     "key": "Dusty Desert",
     "original": "Dusty Desert",
     "translation": "尘飞漠",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dusty Desert'"
   },
   {
@@ -7708,7 +7708,7 @@
     "key": "Direwolves",
     "original": "Direwolves",
     "translation": "恐狼",
-    "stage": 1,
+    "stage": 5,
     "context": "'Direwolves'"
   },
   {
@@ -7716,7 +7716,7 @@
     "key": "Twisted Fate",
     "original": "Twisted Fate",
     "translation": "一波三折号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Twisted Fate'"
   },
   {
@@ -7724,7 +7724,7 @@
     "key": "Rich Meadows",
     "original": "Rich Meadows",
     "translation": "丰饶甸",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rich Meadows'"
   },
   {
@@ -7732,7 +7732,7 @@
     "key": "Deep Covert",
     "original": "Deep Covert",
     "translation": "蔽目深林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Deep Covert'"
   },
   {
@@ -7756,7 +7756,7 @@
     "key": "Valeshire",
     "original": "Valeshire",
     "translation": "谷郊",
-    "stage": 1,
+    "stage": 5,
     "context": "'Valeshire'"
   },
   {
@@ -7764,7 +7764,7 @@
     "key": "Nailed it! The penalty to hitchance when shooting at a target you have no clear line of fire to is reduced from [color=",
     "original": "Nailed it! The penalty to hitchance when shooting at a target you have no clear line of fire to is reduced from [color=",
     "translation": "中！当瞄准弹道受阻的目标时，受到的命中惩罚从[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "Bullseye = 'Nailed it! The penalty to hitchance when shooting at a target you have no clear line of fire to is reduced from [color=' + this.Const.UI.Color.NegativeValue + ']75%[/color] to [color=' + this.Const.UI.Color.NegativeValue + ']50%[/color] for ranged weapons.'"
   },
   {
@@ -7772,7 +7772,7 @@
     "key": "Ruhmolt",
     "original": "Ruhmolt",
     "translation": "鲁姆特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ruhmolt'"
   },
   {
@@ -7780,7 +7780,7 @@
     "key": "]+10%[/color] of armor on head hits.\n\nThresh gains [color=",
     "original": "]+10%[/color] of armor on head hits.\n\nThresh gains [color=",
     "translation": "]+10%[/color]。\n\n“狂舞挥打”的命中率提高[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecFlail = \"Master flails and circumvent your opponent's shield. Skills build up [color=\" + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nLash and Hail ignore the defense bonus of shields.\n\nPound ignores an additional [color=' + this.Const.UI.Color.PositiveValue + ']+10%[/color] of armor on head hits.\n\nThresh gains [color=' + this.Const.UI.Color.PositiveValue + ']+5%[/color] chance to hit.'"
   },
   {
@@ -7788,7 +7788,7 @@
     "key": "Barescrub",
     "original": "Barescrub",
     "translation": "稀树裸土",
-    "stage": 1,
+    "stage": 5,
     "context": "'Barescrub'"
   },
   {
@@ -7796,7 +7796,7 @@
     "key": "Twenty-two",
     "original": "Twenty-two",
     "translation": "22",
-    "stage": 1,
+    "stage": 5,
     "context": "'Twenty-two'"
   },
   {
@@ -7804,7 +7804,7 @@
     "key": "twenty-nine",
     "original": "twenty-nine",
     "translation": "29",
-    "stage": 1,
+    "stage": 5,
     "context": "'twenty-nine'"
   },
   {
@@ -7812,7 +7812,7 @@
     "key": "Kinmere",
     "original": "Kinmere",
     "translation": "族人泊",
-    "stage": 1,
+    "stage": 5,
     "context": "'Kinmere'"
   },
   {
@@ -7828,7 +7828,7 @@
     "key": "Ravensbeak",
     "original": "Ravensbeak",
     "translation": "鸦喙峰",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ravensbeak'"
   },
   {
@@ -7836,7 +7836,7 @@
     "key": "eleven",
     "original": "eleven",
     "translation": "11",
-    "stage": 1,
+    "stage": 5,
     "context": "'eleven'"
   },
   {
@@ -7844,7 +7844,7 @@
     "key": "Barbarian Madmen",
     "original": "Barbarian Madmen",
     "translation": "野蛮人狂人",
-    "stage": 1,
+    "stage": 5,
     "context": "'Barbarian Madmen'"
   },
   {
@@ -7852,7 +7852,7 @@
     "key": "Two Fields",
     "original": "Two Fields",
     "translation": "泾渭原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Two Fields'"
   },
   {
@@ -7860,7 +7860,7 @@
     "key": "Misty Woods",
     "original": "Misty Woods",
     "translation": "雾隐森",
-    "stage": 1,
+    "stage": 5,
     "context": "'Misty Woods'"
   },
   {
@@ -7868,7 +7868,7 @@
     "key": "Jundland",
     "original": "Jundland",
     "translation": "新垦",
-    "stage": 1,
+    "stage": 5,
     "context": "'Jundland'"
   },
   {
@@ -7884,7 +7884,7 @@
     "key": "Master Archers",
     "original": "Master Archers",
     "translation": "射手大师",
-    "stage": 1,
+    "stage": 5,
     "context": "'Master Archers'"
   },
   {
@@ -7892,7 +7892,7 @@
     "key": "Invincible",
     "original": "Invincible",
     "translation": "举世无双",
-    "stage": 1,
+    "stage": 5,
     "context": "'Invincible'"
   },
   {
@@ -7900,7 +7900,7 @@
     "key": "Southwind Acres",
     "original": "Southwind Acres",
     "translation": "南风田",
-    "stage": 1,
+    "stage": 5,
     "context": "'Southwind Acres'"
   },
   {
@@ -7908,7 +7908,7 @@
     "key": "Birch Timberland",
     "original": "Birch Timberland",
     "translation": "桦材林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Birch Timberland'"
   },
   {
@@ -7916,7 +7916,7 @@
     "key": "Eberlin",
     "original": "Eberlin",
     "translation": "埃伯林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Eberlin'"
   },
   {
@@ -7924,7 +7924,7 @@
     "key": "Shallow, murky water covering a soft and muddy ground.",
     "original": "Shallow, murky water covering a soft and muddy ground.",
     "translation": "浅而浑浊的水覆盖着柔软而泥泞的地面。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shallow, murky water covering a soft and muddy ground.'"
   },
   {
@@ -7932,7 +7932,7 @@
     "key": "Poisonbreath Marshes",
     "original": "Poisonbreath Marshes",
     "translation": "毒息沼",
-    "stage": 1,
+    "stage": 5,
     "context": "'Poisonbreath Marshes'"
   },
   {
@@ -7940,7 +7940,7 @@
     "key": "Click to focus character",
     "original": "Click to focus character",
     "translation": "点击聚焦角色",
-    "stage": 1,
+    "stage": 5,
     "context": "Hint_FocusCharacter = 'Click to focus character'"
   },
   {
@@ -7956,7 +7956,7 @@
     "key": "Expert",
     "original": "Expert",
     "translation": "专家",
-    "stage": 1,
+    "stage": 5,
     "context": "'Expert'"
   },
   {
@@ -7964,7 +7964,7 @@
     "key": "]60%[/color], but lowered exponentially by the total penalty to Maximum Fatigue from body and head armor above [color=",
     "original": "]60%[/color], but lowered exponentially by the total penalty to Maximum Fatigue from body and head armor above [color=",
     "translation": "]60%[/color]，当盔甲和头盔对疲劳值上限的惩罚合计超过[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "Nimble = 'Specialize in light armor! By nimbly dodging or deflecting blows, convert any hits to glancing hits. Hitpoint damage taken is reduced by up to [color=' + this.Const.UI.Color.PositiveValue + ']60%[/color], but lowered exponentially by the total penalty to Maximum Fatigue from body and head armor above [color=' + this.Const.UI.Color.PositiveValue + ']15[/color]. The lighter your armor and helmet, the more you benefit.\n\nBrawny does not affect this perk.\n\nDoes not affect damage from mental attacks or status effects, but can help to avoid receiving them.'"
   },
   {
@@ -7972,7 +7972,7 @@
     "key": "Gray Toad Woodlands",
     "original": "Gray Toad Woodlands",
     "translation": "灰蟾林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gray Toad Woodlands'"
   },
   {
@@ -7980,7 +7980,7 @@
     "key": "Footmen",
     "original": "Footmen",
     "translation": "步兵",
-    "stage": 1,
+    "stage": 5,
     "context": "'Footmen'"
   },
   {
@@ -7988,7 +7988,7 @@
     "key": "Orc Warlord",
     "original": "Orc Warlord",
     "translation": "兽人军阀",
-    "stage": 1,
+    "stage": 5,
     "context": "'Orc Warlord'"
   },
   {
@@ -7996,7 +7996,7 @@
     "key": "Debilitate",
     "original": "Debilitate",
     "translation": "衰弱",
-    "stage": 1,
+    "stage": 5,
     "context": "Debilitate = 'Debilitate'"
   },
   {
@@ -8004,7 +8004,7 @@
     "key": "Hungry Hounds",
     "original": "Hungry Hounds",
     "translation": "饿犬团",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hungry Hounds'"
   },
   {
@@ -8012,7 +8012,7 @@
     "key": "Hikma",
     "original": "Hikma",
     "translation": "希克玛",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hikma'"
   },
   {
@@ -8020,7 +8020,7 @@
     "key": "Fruitful Shallows",
     "original": "Fruitful Shallows",
     "translation": "丰美滩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fruitful Shallows'"
   },
   {
@@ -8028,7 +8028,7 @@
     "key": "Inflict additional [color=",
     "original": "Inflict additional [color=",
     "translation": "对受到创伤效果影响（例如手臂骨折）的目标造成[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "CoupDeGrace = 'Inflict additional [color=' + this.Const.UI.Color.PositiveValue + ']20%[/color] damage against targets that have sustained any injury effects, like a broken arm.'"
   },
   {
@@ -8044,7 +8044,7 @@
     "key": "Axford",
     "original": "Axford",
     "translation": "阿克斯福德号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Axford'"
   },
   {
@@ -8068,7 +8068,7 @@
     "key": "twenty-two",
     "original": "twenty-two",
     "translation": "22",
-    "stage": 1,
+    "stage": 5,
     "context": "'twenty-two'"
   },
   {
@@ -8076,7 +8076,7 @@
     "key": "Osten",
     "original": "Osten",
     "translation": "奥斯滕",
-    "stage": 1,
+    "stage": 5,
     "context": "'Osten'"
   },
   {
@@ -8084,7 +8084,7 @@
     "key": "Unreliable",
     "original": "Unreliable",
     "translation": "庸庸碌碌",
-    "stage": 1,
+    "stage": 5,
     "context": "'Unreliable'"
   },
   {
@@ -8092,7 +8092,7 @@
     "key": "Offhand",
     "original": "Offhand",
     "translation": "副手",
-    "stage": 1,
+    "stage": 5,
     "context": "'Offhand'"
   },
   {
@@ -8100,7 +8100,7 @@
     "key": "Fairdale",
     "original": "Fairdale",
     "translation": "绝景谷",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fairdale'"
   },
   {
@@ -8116,7 +8116,7 @@
     "key": "Ruffmuir",
     "original": "Ruffmuir",
     "translation": "褶波原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ruffmuir'"
   },
   {
@@ -8124,7 +8124,7 @@
     "key": "Mire of the Whisp",
     "original": "Mire of the Whisp",
     "translation": "絮语潭",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mire of the Whisp'"
   },
   {
@@ -8132,7 +8132,7 @@
     "key": "All attacks cost [color=",
     "original": "All attacks cost [color=",
     "translation": "所有攻击积累的疲劳值[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "Weaponmaster = 'All attacks cost [color=' + this.Const.UI.Color.NegativeValue + ']-20%[/color] Fatigue to use and weapon condition degrades only half as fast. Dance gracefully with your weapon and make every hit count. '"
   },
   {
@@ -8140,7 +8140,7 @@
     "key": "Unbound Ocean",
     "original": "Unbound Ocean",
     "translation": "无垠之海",
-    "stage": 1,
+    "stage": 5,
     "context": "'Unbound Ocean'"
   },
   {
@@ -8156,7 +8156,7 @@
     "key": "Barum",
     "original": "Barum",
     "translation": "裸岩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Barum'"
   },
   {
@@ -8164,7 +8164,7 @@
     "key": "A dirt road originating from constant use by humans and animals.",
     "original": "A dirt road originating from constant use by humans and animals.",
     "translation": "源于人类和动物不断使用的土路。",
-    "stage": 1,
+    "stage": 5,
     "context": "'A dirt road originating from constant use by humans and animals.'"
   },
   {
@@ -8172,7 +8172,7 @@
     "key": "Overwhelm",
     "original": "Overwhelm",
     "translation": "压制",
-    "stage": 1,
+    "stage": 5,
     "context": "Overwhelm = 'Overwhelm'"
   },
   {
@@ -8180,7 +8180,7 @@
     "key": "]-1[/color] to a minimum of 2 Action Points per tile, and Fatigue cost is reduced to half. Changing height levels also has no additional Action Point cost anymore.",
     "original": "]-1[/color] to a minimum of 2 Action Points per tile, and Fatigue cost is reduced to half. Changing height levels also has no additional Action Point cost anymore.",
     "translation": "]1[/color]，每格最低消耗2点，同时疲劳值积累减半。高度变化不再消耗额外的行动点数。",
-    "stage": 1,
+    "stage": 5,
     "context": "Pathfinder = 'Learn to move on difficult terrain. Action Point costs for movement on all terrain is reduced by [color=' + this.Const.UI.Color.NegativeValue + ']-1[/color] to a minimum of 2 Action Points per tile, and Fatigue cost is reduced to half. Changing height levels also has no additional Action Point cost anymore.'"
   },
   {
@@ -8188,7 +8188,7 @@
     "key": "Go into a killing frenzy! A kill increases all damage by [color=",
     "original": "Go into a killing frenzy! A kill increases all damage by [color=",
     "translation": "杀戮时间到！获得击杀后，提高所有伤害[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "KillingFrenzy = 'Go into a killing frenzy! A kill increases all damage by [color=' + this.Const.UI.Color.PositiveValue + ']25%[/color] for 2 turns. Does not stack, but another kill will reset the timer.'"
   },
   {
@@ -8196,7 +8196,7 @@
     "key": "]50%[/color] for ranged weapons.",
     "original": "]50%[/color] for ranged weapons.",
     "translation": "]50%[/color]。",
-    "stage": 1,
+    "stage": 5,
     "context": "Bullseye = 'Nailed it! The penalty to hitchance when shooting at a target you have no clear line of fire to is reduced from [color=' + this.Const.UI.Color.NegativeValue + ']75%[/color] to [color=' + this.Const.UI.Color.NegativeValue + ']50%[/color] for ranged weapons.'"
   },
   {
@@ -8236,7 +8236,7 @@
     "key": "Treewalker Woodlands",
     "original": "Treewalker Woodlands",
     "translation": "攀猿林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Treewalker Woodlands'"
   },
   {
@@ -8244,7 +8244,7 @@
     "key": "Aurora Flats",
     "original": "Aurora Flats",
     "translation": "极光滩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Aurora Flats'"
   },
   {
@@ -8252,7 +8252,7 @@
     "key": "El-Hadet",
     "original": "El-Hadet",
     "translation": "埃尔哈代",
-    "stage": 1,
+    "stage": 5,
     "context": "'El-Hadet'"
   },
   {
@@ -8260,7 +8260,7 @@
     "key": "Bag",
     "original": "Bag",
     "translation": "背包",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bag'"
   },
   {
@@ -8268,7 +8268,7 @@
     "key": "15th",
     "original": "15th",
     "translation": "第15",
-    "stage": 1,
+    "stage": 5,
     "context": "'15th'"
   },
   {
@@ -8284,7 +8284,7 @@
     "key": "Evermist Mountains",
     "original": "Evermist Mountains",
     "translation": "永雾山",
-    "stage": 1,
+    "stage": 5,
     "context": "'Evermist Mountains'"
   },
   {
@@ -8292,7 +8292,7 @@
     "key": "Master hammers and fighting against heavily armored opponents. Skills build up [color=",
     "original": "Master hammers and fighting against heavily armored opponents. Skills build up [color=",
     "translation": "精通锤子，对抗重装敌手。锤技能积累的疲劳值减少 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecHammer = 'Master hammers and fighting against heavily armored opponents. Skills build up [color=' + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nDestroy Armor and Demolish Armor inflict [color=' + this.Const.UI.Color.PositiveValue + ']33%[/color] more damage against armor.\n\nShatter gains [color=' + this.Const.UI.Color.PositiveValue + ']+5%[/color] chance to hit.\n\nThe Polehammer no longer has a penalty for attacking targets directly adjacent.'"
   },
   {
@@ -8300,7 +8300,7 @@
     "key": "Southland Bowels",
     "original": "Southland Bowels",
     "translation": "南国腹地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Southland Bowels'"
   },
   {
@@ -8308,7 +8308,7 @@
     "key": "Rustcave Hills",
     "original": "Rustcave Hills",
     "translation": "锈洞山",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rustcave Hills'"
   },
   {
@@ -8316,7 +8316,7 @@
     "key": "Duke's Demise",
     "original": "Duke's Demise",
     "translation": "公爵没",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Duke's Demise\""
   },
   {
@@ -8324,7 +8324,7 @@
     "key": "an ",
     "original": "an ",
     "translation": "一个",
-    "stage": 1,
+    "stage": 5,
     "context": "return this.isFirstCharacter(_object, ['A','E','I','O','U']) ? 'an ' : 'a ';"
   },
   {
@@ -8332,7 +8332,7 @@
     "key": "The Knock Back skill now also inflicts [color=",
     "original": "The Knock Back skill now also inflicts [color=",
     "translation": "除了击退效果外，“击退”技能还会造成[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "ShieldBash = 'The Knock Back skill now also inflicts [color=' + this.Const.UI.Color.DamageValue + ']10 - 25[/color] Damage (50% effective against armor) and [color=' + this.Const.UI.Color.DamageValue + ']10[/color] Fatigue in addition to its normal effect, and costs 10 Fatigue less to use.'"
   },
   {
@@ -8340,7 +8340,7 @@
     "key": "Hedgehog Thicket",
     "original": "Hedgehog Thicket",
     "translation": "刺猬灌",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hedgehog Thicket'"
   },
   {
@@ -8348,7 +8348,7 @@
     "key": "Thunder Sea",
     "original": "Thunder Sea",
     "translation": "雷鸣海",
-    "stage": 1,
+    "stage": 5,
     "context": "'Thunder Sea'"
   },
   {
@@ -8356,7 +8356,7 @@
     "key": "Badger's Covert",
     "original": "Badger's Covert",
     "translation": "隐獾林",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Badger's Covert\""
   },
   {
@@ -8372,7 +8372,7 @@
     "key": "Flat and firm ground covered with dry and shriveled grass.",
     "original": "Flat and firm ground covered with dry and shriveled grass.",
     "translation": "平坦而坚实的地面覆盖着干枯的草。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Flat and firm ground covered with dry and shriveled grass.'"
   },
   {
@@ -8380,7 +8380,7 @@
     "key": "The Thundering Peaks",
     "original": "The Thundering Peaks",
     "translation": "雷鸣峰",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Thundering Peaks'"
   },
   {
@@ -8388,7 +8388,7 @@
     "key": "buy a cart",
     "original": "buy a cart",
     "translation": "购置板车",
-    "stage": 1,
+    "stage": 5,
     "context": "'buy a cart'"
   },
   {
@@ -8404,7 +8404,7 @@
     "key": "Beasts of Winter",
     "original": "Beasts of Winter",
     "translation": "寒冬猛兽",
-    "stage": 1,
+    "stage": 5,
     "context": "'Beasts of Winter'"
   },
   {
@@ -8412,7 +8412,7 @@
     "key": "Suderland",
     "original": "Suderland",
     "translation": "丰裕地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Suderland'"
   },
   {
@@ -8436,7 +8436,7 @@
     "key": "]25%[/color] less Fatigue.\n\nKnock Out, Knock Over and Strike Down have a [color=",
     "original": "]25%[/color] less Fatigue.\n\nKnock Out, Knock Over and Strike Down have a [color=",
     "translation": "]25%[/color]\n\n如果目标不免疫，“锤倒”、“锤翻”和“击倒”有 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecMace = 'Master maces to beat your opponents into submission, armored or not. Skills build up [color=' + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nKnock Out, Knock Over and Strike Down have a [color=' + this.Const.UI.Color.PositiveValue + ']100%[/color] chance to stun the target if not immune.\n\nThe Polemace no longer has a penalty for attacking targets directly adjacent.'"
   },
   {
@@ -8468,7 +8468,7 @@
     "key": "Armsberg",
     "original": "Armsberg",
     "translation": "阿姆斯贝格",
-    "stage": 1,
+    "stage": 5,
     "context": "'Armsberg'"
   },
   {
@@ -8492,7 +8492,7 @@
     "key": "Master Archer",
     "original": "Master Archer",
     "translation": "射手大师",
-    "stage": 1,
+    "stage": 5,
     "context": "'Master Archer'"
   },
   {
@@ -8500,7 +8500,7 @@
     "key": "Black Marshes",
     "original": "Black Marshes",
     "translation": "黑沼",
-    "stage": 1,
+    "stage": 5,
     "context": "'Black Marshes'"
   },
   {
@@ -8516,7 +8516,7 @@
     "key": "Twenty-seven",
     "original": "Twenty-seven",
     "translation": "27",
-    "stage": 1,
+    "stage": 5,
     "context": "'Twenty-seven'"
   },
   {
@@ -8524,7 +8524,7 @@
     "key": "Walther's Fellowship",
     "original": "Walther's Fellowship",
     "translation": "瓦尔特兄弟会",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Walther's Fellowship\""
   },
   {
@@ -8532,7 +8532,7 @@
     "key": "A cart full of trading goods.",
     "original": "A cart full of trading goods.",
     "translation": "满载贸易商品的货运驴车。",
-    "stage": 1,
+    "stage": 5,
     "context": "Cart = 'A cart full of trading goods.'"
   },
   {
@@ -8540,7 +8540,7 @@
     "key": "Dragonteeth",
     "original": "Dragonteeth",
     "translation": "龙牙顶",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dragonteeth'"
   },
   {
@@ -8548,7 +8548,7 @@
     "key": "Bounty Hunters",
     "original": "Bounty Hunters",
     "translation": "赏金猎人",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bounty Hunters'"
   },
   {
@@ -8556,7 +8556,7 @@
     "key": "Wardog",
     "original": "Wardog",
     "translation": "战犬",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wardog'"
   },
   {
@@ -8564,7 +8564,7 @@
     "key": "Caravan Carts",
     "original": "Caravan Carts",
     "translation": "商队货车",
-    "stage": 1,
+    "stage": 5,
     "context": "'Caravan Carts'"
   },
   {
@@ -8588,7 +8588,7 @@
     "key": "Dreadmoor",
     "original": "Dreadmoor",
     "translation": "骇人泊",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dreadmoor'"
   },
   {
@@ -8596,7 +8596,7 @@
     "key": "Vinland",
     "original": "Vinland",
     "translation": "美酒原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Vinland'"
   },
   {
@@ -8604,7 +8604,7 @@
     "key": "Rachegeists",
     "original": "Rachegeists",
     "translation": "复仇之魂",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rachegeists'"
   },
   {
@@ -8612,7 +8612,7 @@
     "key": "Brigand Leaders",
     "original": "Brigand Leaders",
     "translation": "强盗首领",
-    "stage": 1,
+    "stage": 5,
     "context": "'Brigand Leaders'"
   },
   {
@@ -8620,7 +8620,7 @@
     "key": "Blackfan",
     "original": "Blackfan",
     "translation": "黑鬼没",
-    "stage": 1,
+    "stage": 5,
     "context": "'Blackfan'"
   },
   {
@@ -8628,7 +8628,7 @@
     "key": "Crimson Forest",
     "original": "Crimson Forest",
     "translation": "赤红林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Crimson Forest'"
   },
   {
@@ -8636,7 +8636,7 @@
     "key": "Master maces to beat your opponents into submission, armored or not. Skills build up [color=",
     "original": "Master maces to beat your opponents into submission, armored or not. Skills build up [color=",
     "translation": "精通骨朵，不论护甲一通暴打。骨朵技能积累的疲劳值减少 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecMace = 'Master maces to beat your opponents into submission, armored or not. Skills build up [color=' + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nKnock Out, Knock Over and Strike Down have a [color=' + this.Const.UI.Color.PositiveValue + ']100%[/color] chance to stun the target if not immune.\n\nThe Polemace no longer has a penalty for attacking targets directly adjacent.'"
   },
   {
@@ -8644,7 +8644,7 @@
     "key": "Fortified Mind",
     "original": "Fortified Mind",
     "translation": "坚定意志",
-    "stage": 1,
+    "stage": 5,
     "context": "FortifiedMind = 'Fortified Mind'"
   },
   {
@@ -8652,7 +8652,7 @@
     "key": "Scorching Shire",
     "original": "Scorching Shire",
     "translation": "火灼郊",
-    "stage": 1,
+    "stage": 5,
     "context": "'Scorching Shire'"
   },
   {
@@ -8660,7 +8660,7 @@
     "key": "Chosen Few",
     "original": "Chosen Few",
     "translation": "天选团",
-    "stage": 1,
+    "stage": 5,
     "context": "'Chosen Few'"
   },
   {
@@ -8668,7 +8668,7 @@
     "key": "Ancient Auxiliary",
     "original": "Ancient Auxiliary",
     "translation": "古代辅兵",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ancient Auxiliary'"
   },
   {
@@ -8676,7 +8676,7 @@
     "key": "Nomad Slinger",
     "original": "Nomad Slinger",
     "translation": "游牧投石手",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nomad Slinger'"
   },
   {
@@ -8684,7 +8684,7 @@
     "key": "Everwinter",
     "original": "Everwinter",
     "translation": "永冬之地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Everwinter'"
   },
   {
@@ -8692,7 +8692,7 @@
     "key": "Relentless",
     "original": "Relentless",
     "translation": "不懈",
-    "stage": 1,
+    "stage": 5,
     "context": "Relentless = 'Relentless'"
   },
   {
@@ -8716,7 +8716,7 @@
     "key": "Humming Hills",
     "original": "Humming Hills",
     "translation": "嗡鸣冈",
-    "stage": 1,
+    "stage": 5,
     "context": "'Humming Hills'"
   },
   {
@@ -8732,7 +8732,7 @@
     "key": "The enemy is battered and beaten. Those few still alive scatter away in all directions. Will you hunt them down to claim their heads and possessions, or declare the battle won?",
     "original": "The enemy is battered and beaten. Those few still alive scatter away in all directions. Will you hunt them down to claim their heads and possessions, or declare the battle won?",
     "translation": "敌人死的死，伤的伤。少数幸存者抱头鼠窜。你是要追上他们，斩首夺财，还是就此宣布战斗的胜利？",
-    "stage": 1,
+    "stage": 5,
     "context": "RetreatDialogueConsequences = 'The enemy is battered and beaten. Those few still alive scatter away in all directions. Will you hunt them down to claim their heads and possessions, or declare the battle won?'"
   },
   {
@@ -8740,7 +8740,7 @@
     "key": "Glaucious Domain",
     "original": "Glaucious Domain",
     "translation": "碧蓝域",
-    "stage": 1,
+    "stage": 5,
     "context": "'Glaucious Domain'"
   },
   {
@@ -8748,7 +8748,7 @@
     "key": "Timberland",
     "original": "Timberland",
     "translation": "材林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Timberland'"
   },
   {
@@ -8756,7 +8756,7 @@
     "key": "Speedwell Fields",
     "original": "Speedwell Fields",
     "translation": "车前原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Speedwell Fields'"
   },
   {
@@ -8772,7 +8772,7 @@
     "key": "Weak",
     "original": "Weak",
     "translation": "虚弱的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Weak'"
   },
   {
@@ -8796,7 +8796,7 @@
     "key": "Prophet's Salvation",
     "original": "Prophet's Salvation",
     "translation": "先知的救赎",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Prophet's Salvation\""
   },
   {
@@ -8804,7 +8804,7 @@
     "key": "Rachegeist",
     "original": "Rachegeist",
     "translation": "复仇之魂",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rachegeist'"
   },
   {
@@ -8812,7 +8812,7 @@
     "key": "Solstein",
     "original": "Solstein",
     "translation": "日头岩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Solstein'"
   },
   {
@@ -8828,7 +8828,7 @@
     "key": "Snow",
     "original": "Snow",
     "translation": "积雪",
-    "stage": 1,
+    "stage": 5,
     "context": "'Snow'"
   },
   {
@@ -8836,7 +8836,7 @@
     "key": "Devastating Strikes",
     "original": "Devastating Strikes",
     "translation": "毁灭打击",
-    "stage": 1,
+    "stage": 5,
     "context": "DevastatingStrikes = 'Devastating Strikes'"
   },
   {
@@ -8844,7 +8844,7 @@
     "key": "Supreme",
     "original": "Supreme",
     "translation": "无上号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Supreme'"
   },
   {
@@ -8852,7 +8852,7 @@
     "key": "Greenmere",
     "original": "Greenmere",
     "translation": "绿泽",
-    "stage": 1,
+    "stage": 5,
     "context": "'Greenmere'"
   },
   {
@@ -8860,7 +8860,7 @@
     "key": "The Ghostly Plains",
     "original": "The Ghostly Plains",
     "translation": "鬼号原",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Ghostly Plains'"
   },
   {
@@ -8868,7 +8868,7 @@
     "key": "The Marshlands",
     "original": "The Marshlands",
     "translation": "大泽",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Marshlands'"
   },
   {
@@ -8876,7 +8876,7 @@
     "key": "Surging Sea",
     "original": "Surging Sea",
     "translation": "汹涌海",
-    "stage": 1,
+    "stage": 5,
     "context": "'Surging Sea'"
   },
   {
@@ -8884,7 +8884,7 @@
     "key": "Unlocks the 'Taunt' skill which makes the targeted opponent take offensive actions instead of defensive ones, and attack the taunting character over another, potentially more vulnerable one.",
     "original": "Unlocks the 'Taunt' skill which makes the targeted opponent take offensive actions instead of defensive ones, and attack the taunting character over another, potentially more vulnerable one.",
     "translation": "解锁“嘲讽”技能，使目标对手采取进攻行动而不是防御行动，攻击该角色而非更脆弱的其他角色。",
-    "stage": 1,
+    "stage": 5,
     "context": "Taunt = \"Unlocks the 'Taunt' skill which makes the targeted opponent take offensive actions instead of defensive ones, and attack the taunting character over another, potentially more vulnerable one.\""
   },
   {
@@ -8908,7 +8908,7 @@
     "key": "5th",
     "original": "5th",
     "translation": "第5",
-    "stage": 1,
+    "stage": 5,
     "context": "'5th'"
   },
   {
@@ -8916,7 +8916,7 @@
     "key": "Murky Swamplands",
     "original": "Murky Swamplands",
     "translation": "阴暗沼",
-    "stage": 1,
+    "stage": 5,
     "context": "'Murky Swamplands'"
   },
   {
@@ -8924,7 +8924,7 @@
     "key": "Bronze Flats",
     "original": "Bronze Flats",
     "translation": "铜青滩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bronze Flats'"
   },
   {
@@ -8940,7 +8940,7 @@
     "key": "Rampants",
     "original": "Rampants",
     "translation": "放浪林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rampants'"
   },
   {
@@ -8948,7 +8948,7 @@
     "key": "Bonefold Barrow",
     "original": "Bonefold Barrow",
     "translation": "累骨丘",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bonefold Barrow'"
   },
   {
@@ -8956,7 +8956,7 @@
     "key": "Waterwood Forest",
     "original": "Waterwood Forest",
     "translation": "水木森",
-    "stage": 1,
+    "stage": 5,
     "context": "'Waterwood Forest'"
   },
   {
@@ -8964,7 +8964,7 @@
     "key": "Nineteen",
     "original": "Nineteen",
     "translation": "19",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nineteen'"
   },
   {
@@ -8972,7 +8972,7 @@
     "key": "Existing partly in dreams",
     "original": "Existing partly in dreams",
     "translation": "在梦中若隐若现",
-    "stage": 1,
+    "stage": 5,
     "context": "'Existing partly in dreams'"
   },
   {
@@ -8980,7 +8980,7 @@
     "key": "10th",
     "original": "10th",
     "translation": "第10",
-    "stage": 1,
+    "stage": 5,
     "context": "'10th'"
   },
   {
@@ -9012,7 +9012,7 @@
     "key": "Dreadhorn",
     "original": "Dreadhorn",
     "translation": "却步角",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dreadhorn'"
   },
   {
@@ -9020,7 +9020,7 @@
     "key": "White Waste",
     "original": "White Waste",
     "translation": "白色荒原",
-    "stage": 1,
+    "stage": 5,
     "context": "'White Waste'"
   },
   {
@@ -9028,7 +9028,7 @@
     "key": "Nevermelting Hold",
     "original": "Nevermelting Hold",
     "translation": "永冻原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nevermelting Hold'"
   },
   {
@@ -9036,7 +9036,7 @@
     "key": "Mumbling Sands",
     "original": "Mumbling Sands",
     "translation": "呢喃漠",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mumbling Sands'"
   },
   {
@@ -9044,7 +9044,7 @@
     "key": "]25%[/color] for 2 turns. Does not stack, but another kill will reset the timer.",
     "original": "]25%[/color] for 2 turns. Does not stack, but another kill will reset the timer.",
     "translation": "]25%[/color]。持续 2 回合。再次击杀不会叠加效果，而是会刷新持续时间。",
-    "stage": 1,
+    "stage": 5,
     "context": "KillingFrenzy = 'Go into a killing frenzy! A kill increases all damage by [color=' + this.Const.UI.Color.PositiveValue + ']25%[/color] for 2 turns. Does not stack, but another kill will reset the timer.'"
   },
   {
@@ -9052,7 +9052,7 @@
     "key": "Dark Omen",
     "original": "Dark Omen",
     "translation": "黑暗预兆号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dark Omen'"
   },
   {
@@ -9060,7 +9060,7 @@
     "key": "The Wetlands",
     "original": "The Wetlands",
     "translation": "大湿地",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Wetlands'"
   },
   {
@@ -9068,7 +9068,7 @@
     "key": "The Collapsing Hills",
     "original": "The Collapsing Hills",
     "translation": "崩丘",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Collapsing Hills'"
   },
   {
@@ -9076,7 +9076,7 @@
     "key": "Blood Woods",
     "original": "Blood Woods",
     "translation": "血色林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Blood Woods'"
   },
   {
@@ -9092,7 +9092,7 @@
     "key": "Clay Road",
     "original": "Clay Road",
     "translation": "粘土路",
-    "stage": 1,
+    "stage": 5,
     "context": "'Clay Road'"
   },
   {
@@ -9100,7 +9100,7 @@
     "key": "Oldgrowth",
     "original": "Oldgrowth",
     "translation": "老林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Oldgrowth'"
   },
   {
@@ -9108,7 +9108,7 @@
     "key": "twelve",
     "original": "twelve",
     "translation": "12",
-    "stage": 1,
+    "stage": 5,
     "context": "'twelve'"
   },
   {
@@ -9116,7 +9116,7 @@
     "key": "Ember Forest",
     "original": "Ember Forest",
     "translation": "烬余林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ember Forest'"
   },
   {
@@ -9124,7 +9124,7 @@
     "key": "Frostfinger's Realm",
     "original": "Frostfinger's Realm",
     "translation": "没指霜",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Frostfinger's Realm\""
   },
   {
@@ -9156,7 +9156,7 @@
     "key": "]+10%[/color] chance to hit with each attack that misses an opponent. Bonus is reset upon landing a hit.",
     "original": "]+10%[/color] chance to hit with each attack that misses an opponent. Bonus is reset upon landing a hit.",
     "translation": "]10%[/color]命中率。效果可以叠加，命中后重置。",
-    "stage": 1,
+    "stage": 5,
     "context": "FastAdaption = \"Adapt to your opponent's moves! Gain an additional stacking [color=\" + this.Const.UI.Color.PositiveValue + ']+10%[/color] chance to hit with each attack that misses an opponent. Bonus is reset upon landing a hit.'"
   },
   {
@@ -9164,7 +9164,7 @@
     "key": "Bald Monk",
     "original": "Bald Monk",
     "translation": "秃僧号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bald Monk'"
   },
   {
@@ -9172,7 +9172,7 @@
     "key": "thirty",
     "original": "thirty",
     "translation": "30",
-    "stage": 1,
+    "stage": 5,
     "context": "'thirty'"
   },
   {
@@ -9180,7 +9180,7 @@
     "key": "Light Snow",
     "original": "Light Snow",
     "translation": "浅雪",
-    "stage": 1,
+    "stage": 5,
     "context": "'Light Snow'"
   },
   {
@@ -9188,7 +9188,7 @@
     "key": "Southern Reach",
     "original": "Southern Reach",
     "translation": "南至地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Southern Reach'"
   },
   {
@@ -9196,7 +9196,7 @@
     "key": "Mongrels",
     "original": "Mongrels",
     "translation": "野子团",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mongrels'"
   },
   {
@@ -9204,7 +9204,7 @@
     "key": "Folsach",
     "original": "Folsach",
     "translation": "福尔萨赫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Folsach'"
   },
   {
@@ -9212,7 +9212,7 @@
     "key": "Barrens",
     "original": "Barrens",
     "translation": "贫瘠之地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Barrens'"
   },
   {
@@ -9220,7 +9220,7 @@
     "key": "twenty-three",
     "original": "twenty-three",
     "translation": "23",
-    "stage": 1,
+    "stage": 5,
     "context": "'twenty-three'"
   },
   {
@@ -9236,7 +9236,7 @@
     "key": "Frostfold",
     "original": "Frostfold",
     "translation": "霜褶原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Frostfold'"
   },
   {
@@ -9244,7 +9244,7 @@
     "key": "Dodge",
     "original": "Dodge",
     "translation": "闪避",
-    "stage": 1,
+    "stage": 5,
     "context": "Dodge = 'Dodge'"
   },
   {
@@ -9252,7 +9252,7 @@
     "key": "Stormy Sea",
     "original": "Stormy Sea",
     "translation": "暴风海",
-    "stage": 1,
+    "stage": 5,
     "context": "'Stormy Sea'"
   },
   {
@@ -9268,7 +9268,7 @@
     "key": "Endless Polder",
     "original": "Endless Polder",
     "translation": "无边圩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Endless Polder'"
   },
   {
@@ -9276,7 +9276,7 @@
     "key": "Dungslump",
     "original": "Dungslump",
     "translation": "泥粪坑",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dungslump'"
   },
   {
@@ -9284,7 +9284,7 @@
     "key": "Woldwich",
     "original": "Woldwich",
     "translation": "咸水丘",
-    "stage": 1,
+    "stage": 5,
     "context": "'Woldwich'"
   },
   {
@@ -9292,7 +9292,7 @@
     "key": "Puny",
     "original": "Puny",
     "translation": "弱小的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Puny'"
   },
   {
@@ -9300,7 +9300,7 @@
     "key": "]5%[/color] of the current total armor value of both body and head armor. The heavier your armor and helmet, the more you benefit.\n\nDoes not affect damage from mental attacks or status effects, but can help to avoid receiving them.",
     "original": "]5%[/color] of the current total armor value of both body and head armor. The heavier your armor and helmet, the more you benefit.\n\nDoes not affect damage from mental attacks or status effects, but can help to avoid receiving them.",
     "translation": "]5%[/color]。你的盔甲和头盔越重，增益越高。\n\n无法减免精神攻击或状态效果造成的伤害，但有助于避免受到这类攻击或陷入这类状态。",
-    "stage": 1,
+    "stage": 5,
     "context": "BattleForged = 'Specialize in heavy armor! Armor damage taken is reduced by a percentage equal to [color=' + this.Const.UI.Color.PositiveValue + ']5%[/color] of the current total armor value of both body and head armor. The heavier your armor and helmet, the more you benefit.\n\nDoes not affect damage from mental attacks or status effects, but can help to avoid receiving them.'"
   },
   {
@@ -9308,7 +9308,7 @@
     "key": "Maraman",
     "original": "Maraman",
     "translation": "豚鼠野",
-    "stage": 1,
+    "stage": 5,
     "context": "'Maraman'"
   },
   {
@@ -9316,7 +9316,7 @@
     "key": "Burnend",
     "original": "Burnend",
     "translation": "火过林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Burnend'"
   },
   {
@@ -9324,7 +9324,7 @@
     "key": "Cold",
     "original": "Cold",
     "translation": "冷淡",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cold'"
   },
   {
@@ -9340,7 +9340,7 @@
     "key": "Goblin Ambusher",
     "original": "Goblin Ambusher",
     "translation": "地精伏击者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Goblin Ambusher'"
   },
   {
@@ -9364,7 +9364,7 @@
     "key": "Bed Load Knolls",
     "original": "Bed Load Knolls",
     "translation": "万泉冈",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bed Load Knolls'"
   },
   {
@@ -9372,7 +9372,7 @@
     "key": "Kingmill",
     "original": "Kingmill",
     "translation": "封王磨",
-    "stage": 1,
+    "stage": 5,
     "context": "'Kingmill'"
   },
   {
@@ -9380,7 +9380,7 @@
     "key": "Arbalester",
     "original": "Arbalester",
     "translation": "弩手",
-    "stage": 1,
+    "stage": 5,
     "context": "'Arbalester'"
   },
   {
@@ -9396,7 +9396,7 @@
     "key": "Perowinger",
     "original": "Perowinger",
     "translation": "佩罗温格",
-    "stage": 1,
+    "stage": 5,
     "context": "'Perowinger'"
   },
   {
@@ -9412,7 +9412,7 @@
     "key": "Gifted",
     "original": "Gifted",
     "translation": "天才",
-    "stage": 1,
+    "stage": 5,
     "context": "Gifted = 'Gifted'"
   },
   {
@@ -9420,7 +9420,7 @@
     "key": "Tiger's Claw",
     "original": "Tiger's Claw",
     "translation": "虎爪号",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Tiger's Claw\""
   },
   {
@@ -9428,7 +9428,7 @@
     "key": "Icehenge",
     "original": "Icehenge",
     "translation": "冰石林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Icehenge'"
   },
   {
@@ -9436,7 +9436,7 @@
     "key": "Thurah",
     "original": "Thurah",
     "translation": "图拉",
-    "stage": 1,
+    "stage": 5,
     "context": "'Thurah'"
   },
   {
@@ -9444,7 +9444,7 @@
     "key": "Master swift and deadly daggers. Skills build up [color=",
     "original": "Master swift and deadly daggers. Skills build up [color=",
     "translation": "精通匕首，迅捷而致命。匕首技能积累的疲劳值减少 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecDagger = 'Master swift and deadly daggers. Skills build up [color=' + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nStab, Puncture and Deathblow have a reduced Action Point cost to allow for an additional attack each turn.'"
   },
   {
@@ -9452,7 +9452,7 @@
     "key": "Moaning Sands",
     "original": "Moaning Sands",
     "translation": "嚎沙",
-    "stage": 1,
+    "stage": 5,
     "context": "'Moaning Sands'"
   },
   {
@@ -9460,7 +9460,7 @@
     "key": "Kraken's Refuge",
     "original": "Kraken's Refuge",
     "translation": "克拉肯之匿",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Kraken's Refuge\""
   },
   {
@@ -9468,7 +9468,7 @@
     "key": "Zweihander",
     "original": "Zweihander",
     "translation": "双手剑士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Zweihander'"
   },
   {
@@ -9476,7 +9476,7 @@
     "key": "]10 - 25[/color] Damage (50% effective against armor) and [color=",
     "original": "]10 - 25[/color] Damage (50% effective against armor) and [color=",
     "translation": "]10 ~ 25[/color]点伤害（对护甲的伤害效率为50%）并使对手累积[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "ShieldBash = 'The Knock Back skill now also inflicts [color=' + this.Const.UI.Color.DamageValue + ']10 - 25[/color] Damage (50% effective against armor) and [color=' + this.Const.UI.Color.DamageValue + ']10[/color] Fatigue in addition to its normal effect, and costs 10 Fatigue less to use.'"
   },
   {
@@ -9492,7 +9492,7 @@
     "key": "Rugged Flats",
     "original": "Rugged Flats",
     "translation": "崎岖原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rugged Flats'"
   },
   {
@@ -9500,7 +9500,7 @@
     "key": "Sundering Strikes",
     "original": "Sundering Strikes",
     "translation": "崩裂打击",
-    "stage": 1,
+    "stage": 5,
     "context": "SunderingStrikes = 'Sundering Strikes'"
   },
   {
@@ -9508,7 +9508,7 @@
     "key": "Master throwing weapons to wound or kill the enemy before they even get close. Skills build up [color=",
     "original": "Master throwing weapons to wound or kill the enemy before they even get close. Skills build up [color=",
     "translation": "精通投掷，先下手为强。投掷技能积累的疲劳值减少 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "SpecThrowing = 'Master throwing weapons to wound or kill the enemy before they even get close. Skills build up [color=' + this.Const.UI.Color.NegativeValue + ']25%[/color] less Fatigue.\n\nDamage is increased by [color=' + this.Const.UI.Color.PositiveValue + ']30%[/color] when attacking at 2 tiles of distance.\n\nDamage is increased by [color=' + this.Const.UI.Color.PositiveValue + ']20%[/color] when attacking at 3 tiles of distance.'"
   },
   {
@@ -9516,7 +9516,7 @@
     "key": "World's Rim",
     "original": "World's Rim",
     "translation": "天涯海角",
-    "stage": 1,
+    "stage": 5,
     "context": "\"World's Rim\""
   },
   {
@@ -9524,7 +9524,7 @@
     "key": "Valley of the Deer",
     "original": "Valley of the Deer",
     "translation": "鹿谷",
-    "stage": 1,
+    "stage": 5,
     "context": "'Valley of the Deer'"
   },
   {
@@ -9532,7 +9532,7 @@
     "key": "Chestnut Grove",
     "original": "Chestnut Grove",
     "translation": "栗木林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Chestnut Grove'"
   },
   {
@@ -9540,7 +9540,7 @@
     "key": "Underdog",
     "original": "Underdog",
     "translation": "落单狗",
-    "stage": 1,
+    "stage": 5,
     "context": "Underdog = 'Underdog'"
   },
   {
@@ -9548,7 +9548,7 @@
     "key": "Rocky Ridge",
     "original": "Rocky Ridge",
     "translation": "岩脊",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rocky Ridge'"
   },
   {
@@ -9580,7 +9580,7 @@
     "key": "Soft Ripple Sea",
     "original": "Soft Ripple Sea",
     "translation": "柔波海",
-    "stage": 1,
+    "stage": 5,
     "context": "'Soft Ripple Sea'"
   },
   {
@@ -9596,7 +9596,7 @@
     "key": "Fox and Hare Woods",
     "original": "Fox and Hare Woods",
     "translation": "兔狐林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fox and Hare Woods'"
   },
   {
@@ -9604,7 +9604,7 @@
     "key": "nineteen",
     "original": "nineteen",
     "translation": "19",
-    "stage": 1,
+    "stage": 5,
     "context": "'nineteen'"
   },
   {
@@ -9612,7 +9612,7 @@
     "key": "Brazen",
     "original": "Brazen",
     "translation": "斗胆号",
-    "stage": 1,
+    "stage": 5,
     "context": "'Brazen'"
   },
   {
@@ -9620,7 +9620,7 @@
     "key": "The Shadow Mountains",
     "original": "The Shadow Mountains",
     "translation": "落影山",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Shadow Mountains'"
   },
   {
@@ -9628,7 +9628,7 @@
     "key": "The Raging Gulf",
     "original": "The Raging Gulf",
     "translation": "怒涛湾",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Raging Gulf'"
   },
   {
@@ -9652,7 +9652,7 @@
     "key": "Skullslide Hills",
     "original": "Skullslide Hills",
     "translation": "滚颅冈",
-    "stage": 1,
+    "stage": 5,
     "context": "'Skullslide Hills'"
   },
   {
@@ -9676,7 +9676,7 @@
     "key": "Jagged Woods",
     "original": "Jagged Woods",
     "translation": "参差林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Jagged Woods'"
   },
   {
@@ -9684,7 +9684,7 @@
     "key": "Northern Reaches",
     "original": "Northern Reaches",
     "translation": "至北之地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Northern Reaches'"
   },
   {
@@ -9692,7 +9692,7 @@
     "key": "Silversand Hold",
     "original": "Silversand Hold",
     "translation": "银沙积",
-    "stage": 1,
+    "stage": 5,
     "context": "'Silversand Hold'"
   },
   {
@@ -9716,7 +9716,7 @@
     "key": "Wide Watch",
     "original": "Wide Watch",
     "translation": "阔望原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wide Watch'"
   },
   {
@@ -9724,7 +9724,7 @@
     "key": "Gallowsbog",
     "original": "Gallowsbog",
     "translation": "绞窒泽",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gallowsbog'"
   },
   {
@@ -9746,77 +9746,77 @@
     "key": "2d401fc31a19a8fc80aca78ac3ed24adba92beadc7aef348ddd353fe936b69c3",
     "original": "Emerald Basin",
     "translation": "翡翠盆地",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 629317892,
     "key": "11042c2e9365f5a2e7de87a549e7e9ab42d2a1d3642401d5a3b842ec770d479e",
     "original": "Fault Finder",
     "translation": "寻衅侍僧",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 629317893,
     "key": "00652dd43e313b57c9758306da01cbc7325b8fad882dc1cc57867730672d8c2f",
     "original": "Fault Finders",
     "translation": "寻衅侍僧",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 629317894,
     "key": "d50184b2fc7daf364f8a8686349d2655d344d191fe86feb2d112c08c8f097b48",
     "original": "Flesh Cradle",
     "translation": "血肉摇篮",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 629317895,
     "key": "0d3b242713aa458e0994ab6d98f577860a5188994761bddb4cc8712095682a11",
     "original": "Flesh Cradles",
     "translation": "血肉摇篮",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 629317896,
     "key": "c240dbc986b89a21491472fabd5872052595b5c7ebc8bceed422009cbd63ea34",
     "original": "Flesh Golem",
     "translation": "血肉魔像",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 629317897,
     "key": "54fc8c4a207ad5aed2a4d742b2611ad1765b6613b72c7a627a125840dc6ad2ea",
     "original": "Flesh Golems",
     "translation": "血肉魔像",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 629317898,
     "key": "c792b98ce2885032124558cfb1a0d5ebb9a589b52c49e1706aee7ddfb16e3c30",
     "original": "Greater Flesh Golem",
     "translation": "大型血肉魔像",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 629317899,
     "key": "d118f9edcf16358a95ee5e6a452a8d94170f5e4de5f7f1315ec24a69b2fb1608",
     "original": "Greater Flesh Golems",
     "translation": "大型血肉魔像",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 629317900,
     "key": "542f1b926a1aa23a2e3f08abf8b6075e7b01e4d7e064539f6bdcb40937b0c0d6",
     "original": "The Grand Diviner",
     "translation": "大先知",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 629317901,
     "key": "51179067a25fa736caa6d6bde19e42db93d6f679a0b839b4b013d05a1afd85a5",
     "original": "]15%[/color] of your Resolve, as opposed to with no penalty and only if at or above 15 points of damage.",
     "translation": "]你的决心*15%[/color]的士气惩罚，而非仅在造成15点或以上生命值伤害时进行无惩罚的士气检查。",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Make them scatter and flee! Any attack that inflicts at least 1 point of damage to hitpoints triggers a morale check for the opponent with a penalty equal to [color=\" + this.Const.UI.Color.NegativeValue + \"]15%[/color] of your Resolve, as opposed to with no penalty and only if at or above 15 points of damage.\""
   },
   {
@@ -9824,7 +9824,7 @@
     "key": "beadbd1a47e31ca8717011e3124a2d950363e3099039edb857466f226ad80124",
     "original": "Prowlers' Woods",
     "translation": "绰影林",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 993341490,
@@ -9839,28 +9839,28 @@
     "key": "46cae25aa45ed4b7c837217097d114bda9e63b13091898378304f39eee5259fc",
     "original": "Brigand Marauder",
     "translation": "强盗劫掠者",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 993341492,
     "key": "bdc3230383998356a181cd0f14791ae7332c8f195b06f7248fc9f9df8d2cf817",
     "original": "Brigand Marauders",
     "translation": "强盗劫掠者",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 993341493,
     "key": "1e27e13043cb34da0f272f37caca2cdf9288c39b2ffabe2ef703c1979616b996",
     "original": "Man-at-Arms",
     "translation": "重装兵",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 993341494,
     "key": "c0c762afb98d00bb7df68cf775ddc0f9f1dba1e343df5f5bb050daab6fbda821",
     "original": "Men-at-Arms",
     "translation": "重装兵",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 993341495,

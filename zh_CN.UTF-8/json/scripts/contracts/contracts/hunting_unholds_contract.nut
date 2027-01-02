@@ -188,7 +188,7 @@
     "key": "Hunt down the Unholds around ",
     "original": "Hunt down the Unholds around ",
     "translation": "猎杀巨魔，大概在",
-    "stage": 2,
+    "stage": 5,
     "context": "'Hunt down the Unholds around ' + this.Contract.m.Home.getName()"
   },
   {

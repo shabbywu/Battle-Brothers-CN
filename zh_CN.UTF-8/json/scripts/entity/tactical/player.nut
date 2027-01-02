@@ -28,7 +28,7 @@
     "key": " daily",
     "original": " daily",
     "translation": "/日",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Paid [img]gfx/ui/tooltips/money.png[/img]' + this.getDailyCost() + ' daily'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Suffered an injury",
     "original": "Suffered an injury",
     "translation": "身负一处创伤",
-    "stage": 1,
+    "stage": 5,
     "context": "this.worsenMood(this.Const.MoodChange.Injury, 'Suffered an injury')"
   },
   {
@@ -68,7 +68,7 @@
     "key": " Took part in ",
     "original": " Took part in ",
     "translation": "参加过",
-    "stage": 1,
+    "stage": 5,
     "context": "text = text + ' Took part in ' + this.m.LifetimeStats.Battles + ' battles'"
   },
   {
@@ -84,7 +84,7 @@
     "key": " and has ",
     "original": " and has ",
     "translation": "，达成过",
-    "stage": 1,
+    "stage": 5,
     "context": "text = text + ' and has ' + this.m.LifetimeStats.Kills + ' kills.'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Acting right now!",
     "original": "Acting right now!",
     "translation": "正在行动！",
-    "stage": 1,
+    "stage": 5,
     "context": "text = this.Tactical.TurnSequenceBar.getActiveEntity() == this ? 'Acting right now!' : this.m.IsTurnDone || turnsToGo == null ? 'Turn done' : 'Acts in ' + turnsToGo + turnsToGo > 1 ? ' turns' : ' turn'"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Light Wounds (",
     "original": "Light Wounds (",
     "translation": "轻微伤(",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Light Wounds (' + ht + ' days)'"
   },
   {
@@ -140,7 +140,7 @@
     "key": "Has just joined the company.",
     "original": "Has just joined the company.",
     "translation": "刚刚加入战团。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Has just joined the company.'"
   },
   {
@@ -156,7 +156,7 @@
     "key": " has retreated from battle",
     "original": " has retreated from battle",
     "translation": "撤出了战斗",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(this) + ' has retreated from battle')"
   },
   {
@@ -164,7 +164,7 @@
     "key": "Committed Suicide",
     "original": "Committed Suicide",
     "translation": "自杀身亡",
-    "stage": 1,
+    "stage": 5,
     "context": "killedBy = 'Committed Suicide'"
   },
   {
@@ -172,7 +172,7 @@
     "key": "In reserve",
     "original": "In reserve",
     "translation": "在预备队中",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'In reserve'"
   },
   {
@@ -188,7 +188,7 @@
     "key": " turn",
     "original": " turn",
     "translation": "回合后行动",
-    "stage": 1,
+    "stage": 5,
     "context": "text = this.Tactical.TurnSequenceBar.getActiveEntity() == this ? 'Acting right now!' : this.m.IsTurnDone || turnsToGo == null ? 'Turn done' : 'Acts in ' + turnsToGo + turnsToGo > 1 ? ' turns' : ' turn'"
   },
   {
@@ -196,7 +196,7 @@
     "key": "Devoured by a Nachzehrer",
     "original": "Devoured by a Nachzehrer",
     "translation": "被食尸鬼吞噬",
-    "stage": 1,
+    "stage": 5,
     "context": "killedBy = 'Devoured by a Nachzehrer'"
   },
   {
@@ -204,7 +204,7 @@
     "key": "In the fighting line",
     "original": "In the fighting line",
     "translation": "在战斗序列中",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'In the fighting line'"
   },
   {
@@ -220,7 +220,7 @@
     "key": "Acts in ",
     "original": "Acts in ",
     "translation": "将在",
-    "stage": 1,
+    "stage": 5,
     "context": "text = this.Tactical.TurnSequenceBar.getActiveEntity() == this ? 'Acting right now!' : this.m.IsTurnDone || turnsToGo == null ? 'Turn done' : 'Acts in ' + turnsToGo + turnsToGo > 1 ? ' turns' : ' turn'"
   },
   {
@@ -268,7 +268,7 @@
     "key": " The most powerful opponent he vanquished was ",
     "original": " The most powerful opponent he vanquished was ",
     "translation": "他击败过的最强对手是",
-    "stage": 1,
+    "stage": 5,
     "context": "text = text + ' The most powerful opponent he vanquished was ' + this.m.LifetimeStats.MostPowerfulVanquished + '.'"
   },
   {
@@ -276,7 +276,7 @@
     "key": "Joined a mercenary company",
     "original": "Joined a mercenary company",
     "translation": "加入了佣兵团",
-    "stage": 1,
+    "stage": 5,
     "context": "this.improveMood(1.5, 'Joined a mercenary company')"
   },
   {
@@ -300,7 +300,7 @@
     "key": " turns",
     "original": " turns",
     "translation": "回合后行动",
-    "stage": 1,
+    "stage": 5,
     "context": "text = this.Tactical.TurnSequenceBar.getActiveEntity() == this ? 'Acting right now!' : this.m.IsTurnDone || turnsToGo == null ? 'Turn done' : 'Acts in ' + turnsToGo + turnsToGo > 1 ? ' turns' : ' turn'"
   }
 ]

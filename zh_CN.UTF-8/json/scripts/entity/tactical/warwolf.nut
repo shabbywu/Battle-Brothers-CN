@@ -12,7 +12,7 @@
     "key": "Wolf",
     "original": "Wolf",
     "translation": "狼",
-    "stage": 1,
+    "stage": 5,
     "context": "Name = 'Wolf'"
   }
 ]

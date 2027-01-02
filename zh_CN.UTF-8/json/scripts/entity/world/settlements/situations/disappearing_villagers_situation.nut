@@ -28,7 +28,7 @@
     "key": "Villagers have been disappearing from this town, putting everyone on edge. Fewer potential recruits are to be found on the streets, and people deal less favourably with strangers.",
     "original": "Villagers have been disappearing from this town, putting everyone on edge. Fewer potential recruits are to be found on the streets, and people deal less favourably with strangers.",
     "translation": "镇上的居民接连失踪，弄得人人自危。街上能招募的人少了，当地人与陌生人交易时开出的条件也更苛刻。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Villagers have been disappearing from this town, putting everyone on edge. Fewer potential recruits are to be found on the streets, and people deal less favourably with strangers.'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "The forces of evil are strong in this world. They hide in the woods, and in the mountains, and in the shadows, and sometimes folk just disappear without a trace. It's happening again right now over in %settlement%.",
     "original": "The forces of evil are strong in this world. They hide in the woods, and in the mountains, and in the shadows, and sometimes folk just disappear without a trace. It's happening again right now over in %settlement%.",
     "translation": "邪恶势力在这个世界上很强大。他们躲在树林里，山里，阴影里，时不时地带走一些人，却不留下任何痕迹。眼下%settlement%又出了这种事。",
-    "stage": 1,
+    "stage": 5,
     "context": "\"The forces of evil are strong in this world. They hide in the woods, and in the mountains, and in the shadows, and sometimes folk just disappear without a trace. It's happening again right now over in %settlement%.\""
   }
 ]

@@ -12,7 +12,7 @@
     "key": "A flock of scavenging nachzehrers.",
     "original": "A flock of scavenging nachzehrers.",
     "translation": "一群四处搜寻腐肉的食尸鬼。",
-    "stage": 1,
+    "stage": 5,
     "context": "party.setDescription('A flock of scavenging nachzehrers.')"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Kraken",
     "original": "Kraken",
     "translation": "克拉肯",
-    "stage": 1,
+    "stage": 5,
     "context": "_action.getFaction().spawnEntity(tile, 'Kraken', False, this.Const.World.Spawn.Kraken, 1000)"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Schrats",
     "original": "Schrats",
     "translation": "树人",
-    "stage": 1,
+    "stage": 5,
     "context": "_action.getFaction().spawnEntity(tile, 'Schrats', False, this.Const.World.Spawn.Schrats, this.Math.rand(80, 120) * _action.getScaledDifficultyMult() * this.Math.maxf(0.699999988079071, this.Math.minf(1.5, distanceToNextSettlement \\ 14.0)))"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Giant serpents slithering about.",
     "original": "Giant serpents slithering about.",
     "translation": "巨大的蛇在游荡。",
-    "stage": 1,
+    "stage": 5,
     "context": "party.setDescription('Giant serpents slithering about.')"
   },
   {
@@ -60,7 +60,7 @@
     "key": "A pack of esurient hyenas on the hunt for prey.",
     "original": "A pack of esurient hyenas on the hunt for prey.",
     "translation": "一群饥肠辘辘的鬣狗正在觅食。",
-    "stage": 1,
+    "stage": 5,
     "context": "party.setDescription('A pack of esurient hyenas on the hunt for prey.')"
   },
   {
@@ -68,7 +68,7 @@
     "key": "A tentacled horror from another age.",
     "original": "A tentacled horror from another age.",
     "translation": "一头来自远古、浑身长满触手的恐怖生物。",
-    "stage": 1,
+    "stage": 5,
     "context": "party.setDescription('A tentacled horror from another age.')"
   },
   {
@@ -76,7 +76,7 @@
     "key": "A creature of bark and wood, blending between trees and shambling slowly, its roots digging through the soil.",
     "original": "A creature of bark and wood, blending between trees and shambling slowly, its roots digging through the soil.",
     "translation": "这种生物由树皮和木材构成，隐身于树木之间。它缓慢地蹒跚前行，树根深深扎入泥土。",
-    "stage": 1,
+    "stage": 5,
     "context": "party.setDescription('A creature of bark and wood, blending between trees and shambling slowly, its roots digging through the soil.')"
   },
   {
@@ -92,7 +92,7 @@
     "key": "A swarm of webknechts skittering about.",
     "original": "A swarm of webknechts skittering about.",
     "translation": "一群蛛魔在游荡。",
-    "stage": 1,
+    "stage": 5,
     "context": "party.setDescription('A swarm of webknechts skittering about.')"
   },
   {
@@ -100,7 +100,7 @@
     "key": "A malevolent old crone, said to lure and abduct little children to make broth and concoctions out of, strike sinister pacts with villagers, and weave curses.",
     "original": "A malevolent old crone, said to lure and abduct little children to make broth and concoctions out of, strike sinister pacts with villagers, and weave curses.",
     "translation": "一个恶毒的老太婆，据说诱拐孩子，用他们熬汤、配制药剂，与村民签订邪恶的契约，并编织诅咒。",
-    "stage": 1,
+    "stage": 5,
     "context": "party.setDescription('A malevolent old crone, said to lure and abduct little children to make broth and concoctions out of, strike sinister pacts with villagers, and weave curses.')"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Serpents",
     "original": "Serpents",
     "translation": "大蛇",
-    "stage": 1,
+    "stage": 5,
     "context": "_action.getFaction().spawnEntity(tile, 'Serpents', False, this.Const.World.Spawn.Serpents, this.Math.rand(80, 120) * _action.getScaledDifficultyMult() * this.Math.maxf(0.699999988079071, this.Math.minf(1.5, distanceToNextSettlement \\ 14.0)))"
   },
   {
@@ -116,7 +116,7 @@
     "key": "A pack of ferocious direwolves on the hunt for prey.",
     "original": "A pack of ferocious direwolves on the hunt for prey.",
     "translation": "一群寻找猎物的凶猛恐狼。",
-    "stage": 1,
+    "stage": 5,
     "context": "party.setDescription('A pack of ferocious direwolves on the hunt for prey.')"
   },
   {
@@ -124,7 +124,7 @@
     "key": "Creatures of living stone shaped by the blistering heat and fire of the burning sun of the south.",
     "original": "Creatures of living stone shaped by the blistering heat and fire of the burning sun of the south.",
     "translation": "活生生的石头制成的生物，由南方烈日的酷热和烈火塑造而成。",
-    "stage": 1,
+    "stage": 5,
     "context": "party.setDescription('Creatures of living stone shaped by the blistering heat and fire of the burning sun of the south.')"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Direwolves",
     "original": "Direwolves",
     "translation": "恐狼",
-    "stage": 1,
+    "stage": 5,
     "context": "_action.getFaction().spawnEntity(tile, 'Direwolves', False, this.Const.World.Spawn.Direwolves, this.Math.rand(80, 120) * _action.getScaledDifficultyMult() * this.Math.maxf(0.699999988079071, this.Math.minf(1.5, distanceToNextSettlement \\ 14.0)))"
   },
   {
@@ -140,7 +140,7 @@
     "key": "Pale and haggard creatures creeping around.",
     "original": "Pale and haggard creatures creeping around.",
     "translation": "苍白而憔悴的生物在四处爬行。",
-    "stage": 1,
+    "stage": 5,
     "context": "party.setDescription('Pale and haggard creatures creeping around.')"
   },
   {
@@ -148,7 +148,7 @@
     "key": "Ifrits",
     "original": "Ifrits",
     "translation": "伊夫利特",
-    "stage": 1,
+    "stage": 5,
     "context": "_action.getFaction().spawnEntity(tile, 'Ifrits', False, this.Const.World.Spawn.SandGolems, this.Math.rand(80, 120) * _action.getScaledDifficultyMult() * this.Math.maxf(0.699999988079071, this.Math.minf(1.5, distanceToNextSettlement \\ 14.0)))"
   },
   {
@@ -172,7 +172,7 @@
     "key": "One or more lumbering giants.",
     "original": "One or more lumbering giants.",
     "translation": "一个或多个笨拙的巨人。",
-    "stage": 1,
+    "stage": 5,
     "context": "party.setDescription('One or more lumbering giants.')"
   },
   {

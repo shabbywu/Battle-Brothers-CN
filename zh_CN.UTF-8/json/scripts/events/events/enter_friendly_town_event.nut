@@ -12,7 +12,7 @@
     "key": "Always nice to be in %townname%.",
     "original": "Always nice to be in %townname%.",
     "translation": "每次来 %townname% 都很愉快。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Always nice to be in %townname%.'"
   },
   {

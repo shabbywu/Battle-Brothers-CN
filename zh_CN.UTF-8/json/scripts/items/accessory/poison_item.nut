@@ -4,7 +4,7 @@
     "key": "Is destroyed on use",
     "original": "Is destroyed on use",
     "translation": "使用即摧毁",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Is destroyed on use'"
   },
   {

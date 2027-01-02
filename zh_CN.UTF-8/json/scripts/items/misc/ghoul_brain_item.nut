@@ -4,7 +4,7 @@
     "key": "The greasy brain of a slain Nachzehrer. What could you possibly want with this?",
     "original": "The greasy brain of a slain Nachzehrer. What could you possibly want with this?",
     "translation": "死去食尸鬼的滑腻大脑。你要这个做什么？",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'The greasy brain of a slain Nachzehrer. What could you possibly want with this?'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Nachzehrer Brain",
     "original": "Nachzehrer Brain",
     "translation": "食尸鬼大脑",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Nachzehrer Brain'"
   }
 ]

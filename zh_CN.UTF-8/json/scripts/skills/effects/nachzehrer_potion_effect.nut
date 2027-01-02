@@ -4,7 +4,7 @@
     "key": "Reduces the time it takes to heal from any injury by one day, down to a mininum of one day",
     "original": "Reduces the time it takes to heal from any injury by one day, down to a mininum of one day",
     "translation": "所有创伤的恢复时长减少一天，最短一天",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Reduces the time it takes to heal from any injury by one day, down to a mininum of one day'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Further mutations will cause a longer period of sickness",
     "original": "Further mutations will cause a longer period of sickness",
     "translation": "下次喝下突变药剂会导致更长时间的疾病",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Further mutations will cause a longer period of sickness'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Hyperactive Tissue Growth",
     "original": "Hyperactive Tissue Growth",
     "translation": "急速组织生长",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Hyperactive Tissue Growth'"
   }
 ]

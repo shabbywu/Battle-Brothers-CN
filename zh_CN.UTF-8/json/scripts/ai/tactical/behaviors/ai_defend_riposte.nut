@@ -4,7 +4,7 @@
     "key": ": Using Riposte!",
     "original": ": Using Riposte!",
     "translation": "：使用还击！",
-    "stage": 1,
+    "stage": 5,
     "context": "\"* \" + _entity.getName() + \": Using Riposte!\""
   }
 ]

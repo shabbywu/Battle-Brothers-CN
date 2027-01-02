@@ -28,7 +28,7 @@
     "key": "]-50%[/color] Initiative",
     "original": "]-50%[/color] Initiative",
     "translation": "]-50%[/color]主动值",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + ']-50%[/color] Initiative'"
   },
   {
@@ -36,7 +36,7 @@
     "key": " shook off being staggered thanks to his unnatural physiology",
     "original": " shook off being staggered thanks to his unnatural physiology",
     "translation": "靠他的后天生理机能免受趔趄",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(actor) + ' shook off being staggered thanks to his unnatural physiology')"
   },
   {
@@ -60,7 +60,7 @@
     "key": "7798317967754e498dafd47fb05276d5844a617c3cd7072371b5e26f3c2a8041",
     "original": "one turn",
     "translation": "一回合",
-    "stage": 1,
+    "stage": 5,
     "context": "ret = \"one turn\""
   },
   {
@@ -68,7 +68,7 @@
     "key": "e071e31557739035d337f935509889da0852aac70a258d8bd90f57d3219bc455",
     "original": "two turns",
     "translation": "两回合",
-    "stage": 1,
+    "stage": 5,
     "context": "ret = \"two turns\""
   }
 ]

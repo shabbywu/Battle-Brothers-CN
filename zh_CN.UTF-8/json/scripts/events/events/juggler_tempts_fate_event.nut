@@ -4,7 +4,7 @@
     "key": " gains [color=",
     "original": " gains [color=",
     "translation": " 获得了 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Juggler.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+1[/color] Melee Skill'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "[img]gfx/ui/events/event_05.png[/img]%nonjuggler% gets up and heaves an axe into the orbit of %juggler%'s incredible act. The juggler's ring of dangerous weaponry seems to eat the axe in an instant, the weapon simply joining the rest of the knives and dag",
     "original": "[img]gfx/ui/events/event_05.png[/img]%nonjuggler% gets up and heaves an axe into the orbit of %juggler%'s incredible act. The juggler's ring of dangerous weaponry seems to eat the axe in an instant, the weapon simply joining the rest of the knives and daggers in a seamless transition. The men clap and cheer, though a few are seen grinning as though they are waiting for this deck of incredibly sharp cards to come crashing down.\n\n But this isn't the end of the act, apparently. This time not waving anybody on, but simply focusing on the swooshing, swishing weaponry swirling about him, the juggler asks for a flail. Someone stands up.%SPEECH_ON%Did he say a flail?%SPEECH_OFF%The juggler stamps his foot.%SPEECH_ON%Yes, a flail! Throw me a flail!%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_05.png[/img]%nonjuggler% 站起来，向 %juggler% 奇妙表演的轨迹投出一把斧子。 杂耍者的危险武器圈圈似乎在一瞬间把斧头吃掉了，斧子转眼就和其他小刀、匕首一起在空中翻飞，衔接得天衣无缝。 人们鼓掌欢呼，但也有几个人咧着嘴笑着，似乎在等待这副无比锋利的牌轰然倒下。\n\n 但显然这个把戏还没结束。 这次杂耍者没有向任何人招手，只是全神贯注地盯着周身嗖嗖盘旋的兵器，开口要了一把链枷。某人站起来。%SPEECH_ON%他说链枷？%SPEECH_OFF%杂耍者跺跺脚。%SPEECH_ON%是的，链枷，给我扔一个链枷！%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]%nonjuggler% gets up and heaves an axe into the orbit of %juggler%'s incredible act. The juggler's ring of dangerous weaponry seems to eat the axe in an instant, the weapon simply joining the rest of the knives and daggers in a seamless transition. The men clap and cheer, though a few are seen grinning as though they are waiting for this deck of incredibly sharp cards to come crashing down.\n\n But this isn't the end of the act, apparently. This time not waving anybody on, but simply focusing on the swooshing, swishing weaponry swirling about him, the juggler asks for a flail. Someone stands up.%SPEECH_ON%Did he say a flail?%SPEECH_OFF%The juggler stamps his foot.%SPEECH_ON%Yes, a flail! Throw me a flail!%SPEECH_OFF%\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "]+1[/color] Melee Skill",
     "original": "]+1[/color] Melee Skill",
     "translation": "]+1[/color] 近战技能",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Juggler.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+1[/color] Melee Skill'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "]+2[/color] Resolve",
     "original": "]+2[/color] Resolve",
     "translation": "]+2[/color] 决心",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Juggler.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+2[/color] Resolve'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Failed his act and injured himself",
     "original": "Failed his act and injured himself",
     "translation": "表演失手，弄伤了自己",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Juggler.worsenMood(1.0, 'Failed his act and injured himself')"
   },
   {
@@ -44,7 +44,7 @@
     "key": "]+1[/color] Resolve",
     "original": "]+1[/color] Resolve",
     "translation": "]+1[/color] 决心",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Juggler.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+1[/color] Resolve'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "That's enough.",
     "original": "That's enough.",
     "translation": "够了。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"That's enough.\""
   },
   {
@@ -68,7 +68,7 @@
     "key": "]+2[/color] Ranged Defense",
     "original": "]+2[/color] Ranged Defense",
     "translation": "]+2[/color] 远程防御",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Juggler.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+2[/color] Ranged Defense'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "That's not what I'm paying you for.",
     "original": "That's not what I'm paying you for.",
     "translation": "我雇你可不是来干这个的。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"That's not what I'm paying you for.\""
   },
   {
@@ -84,7 +84,7 @@
     "key": "That's it. End this now.",
     "original": "That's it. End this now.",
     "translation": "够了，停下来。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"That's it. End this now.\""
   },
   {
@@ -92,7 +92,7 @@
     "key": "Let's see what you can do!",
     "original": "Let's see what you can do!",
     "translation": "让我们看看你能做什么！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Let's see what you can do!\""
   },
   {
@@ -100,7 +100,7 @@
     "key": "[img]gfx/ui/events/event_05.png[/img]%nonjuggler% picks up the requested flail and, after a moment's hesitation, lofts it toward %juggler%. Mid-flight, the chain of the weapon wraps around the handle. The juggler seems to adjust himself for it, but at the",
     "original": "[img]gfx/ui/events/event_05.png[/img]%nonjuggler% picks up the requested flail and, after a moment's hesitation, lofts it toward %juggler%. Mid-flight, the chain of the weapon wraps around the handle. The juggler seems to adjust himself for it, but at the last moment the chain unfurls, whipping back around with deadly intent. You see the man's eyes flare open as he sees a calamity he can't stop from coming. The flail crashes through his maelstrom of metal and clips him in the face. Knocked out cold, he spins on his feet and collapses to the ground. A falling dagger penetrates his leg and the axe cuts tumbles right into his hip. The men gasp in horror and soon every one of them gets up and rushes to his aid.",
     "translation": "[img]gfx/ui/events/event_05.png[/img]%nonjuggler% 拿起杂耍人想要的链枷，犹豫了一会儿，把它扔向 %juggler%。飞行途中，武器的链子缠绕在了手柄上。 杂耍者似乎在调整身姿想要接住，但在最后一刻，链子展开了，带着致命的意图甩了回来。 你看到那个杂耍者因为他看到了一场他无法阻止的灾难而睁大了眼睛。 链枷穿过旋转的刀阵，打在他的脸上。 他被打得不省人事，原地打了个转，瘫倒在地。 一把掉落的匕首刺穿了他的腿，斧头翻转着砍进他的屁股。 人们吓得抽了一口凉气，很快所有人都站了起来，冲过去帮助他。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]%nonjuggler% picks up the requested flail and, after a moment's hesitation, lofts it toward %juggler%. Mid-flight, the chain of the weapon wraps around the handle. The juggler seems to adjust himself for it, but at the last moment the chain unfurls, whipping back around with deadly intent. You see the man's eyes flare open as he sees a calamity he can't stop from coming. The flail crashes through his maelstrom of metal and clips him in the face. Knocked out cold, he spins on his feet and collapses to the ground. A falling dagger penetrates his leg and the axe cuts tumbles right into his hip. The men gasp in horror and soon every one of them gets up and rushes to his aid.\""
   },
   {
@@ -116,7 +116,7 @@
     "key": "This should be interesting!",
     "original": "This should be interesting!",
     "translation": "这太有趣了！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'This should be interesting!'"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Impossible and yet... I want to see it!",
     "original": "Impossible and yet... I want to see it!",
     "translation": "不可思议，不过…我还想接着看！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Impossible and yet... I want to see it!'"
   },
   {
@@ -140,7 +140,7 @@
     "key": "[img]gfx/ui/events/event_05.png[/img]A flail is retrieved and lobbed toward %juggler%. Everyone grimaces as the flail snakes and twirls and undulates toward the spinning storm of weaponry the juggler calls his 'act.' But, just like the axe, it is quickly ",
     "original": "[img]gfx/ui/events/event_05.png[/img]A flail is retrieved and lobbed toward %juggler%. Everyone grimaces as the flail snakes and twirls and undulates toward the spinning storm of weaponry the juggler calls his 'act.' But, just like the axe, it is quickly absorbed into the maelstrom of metal. Louder than ever, the men get to their feet to cheer and clap. A few sigh in relief, wiping sweat from their brow, while others can only grin and clap, being rather disappointed that nothing spectacularly awful didn't happen, but impressed nonetheless.",
     "translation": "[img]gfx/ui/events/event_05.png[/img]一个链枷被取出并投向 %juggler%。当链枷蜿蜒扭动、翻滚着飞向杂耍者称为他的“表演”的武器风暴时，所有人都紧张得皱起了脸。 但是，就像斧头一样，它很快就被金属漩涡吸收了。 人们起身欢呼鼓掌，声势比先前更大。 一些人松了一口气，擦去额头上的汗水，而其他人只能笑着鼓掌，他们对没有发生什么可怕的事情感到很失望，但还是佩服不已。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]A flail is retrieved and lobbed toward %juggler%. Everyone grimaces as the flail snakes and twirls and undulates toward the spinning storm of weaponry the juggler calls his 'act.' But, just like the axe, it is quickly absorbed into the maelstrom of metal. Louder than ever, the men get to their feet to cheer and clap. A few sigh in relief, wiping sweat from their brow, while others can only grin and clap, being rather disappointed that nothing spectacularly awful didn't happen, but impressed nonetheless.\""
   },
   {
@@ -148,7 +148,7 @@
     "key": "[img]gfx/ui/events/event_05.png[/img]You sit down and let the men throw %juggler% a few knives and daggers. They come in and at all shapes and sizes, and from all angles, but he catches them with ease and starts tossing them up into the air, their revolut",
     "original": "[img]gfx/ui/events/event_05.png[/img]You sit down and let the men throw %juggler% a few knives and daggers. They come in and at all shapes and sizes, and from all angles, but he catches them with ease and starts tossing them up into the air, their revolutions glinting and sparkling in the sunlight. Being that each weapon carries a different weight, you're impressed by how able he is to keep them all going in seamless unison.\n\n Of course, that couldn't just be the end of it. With one hand alternately waving the men on in between juggles, he asks for someone to throw him an axe.",
     "translation": "[img]gfx/ui/events/event_05.png[/img]你坐下来，让队员们给 %juggler% 扔几把小刀或匕首。 各种形状规格的刀子们被以各种角度掷向他，但他轻松接住它们，并把它们抛向空中，它们在阳光下旋转着，闪闪发光。 每一件武器重量都不同，但划圈的无缝衔接着实让你印象深刻，多么出类拔萃的能力啊。\n\n 当然，表演还没完。他趁抛接的间隙腾出一只手向众人招呼，要人扔一把斧头给他。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]You sit down and let the men throw %juggler% a few knives and daggers. They come in and at all shapes and sizes, and from all angles, but he catches them with ease and starts tossing them up into the air, their revolutions glinting and sparkling in the sunlight. Being that each weapon carries a different weight, you're impressed by how able he is to keep them all going in seamless unison.\n\n Of course, that couldn't just be the end of it. With one hand alternately waving the men on in between juggles, he asks for someone to throw him an axe.\""
   },
   {
@@ -156,7 +156,7 @@
     "key": "Is he alright?",
     "original": "Is he alright?",
     "translation": "他还好吗？",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Is he alright?'"
   },
   {
@@ -164,7 +164,7 @@
     "key": "Is he alive?",
     "original": "Is he alive?",
     "translation": "他还活着吗？",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Is he alive?'"
   },
   {
@@ -172,7 +172,7 @@
     "key": "Felt entertained",
     "original": "Felt entertained",
     "translation": "感到愉快",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(1.0, 'Felt entertained')"
   },
   {
@@ -180,7 +180,7 @@
     "key": "Bravo!",
     "original": "Bravo!",
     "translation": "好哇！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Bravo!'"
   },
   {
@@ -188,7 +188,7 @@
     "key": "[img]gfx/ui/events/event_05.png[/img]%juggler% the light-footed, swift-handed juggler is going around asking the brothers to throw him some knives. It appears that he is looking to show off his act.",
     "original": "[img]gfx/ui/events/event_05.png[/img]%juggler% the light-footed, swift-handed juggler is going around asking the brothers to throw him some knives. It appears that he is looking to show off his act.",
     "translation": "[img]gfx/ui/events/event_05.png[/img]%juggler% 这个脚步轻快、双手敏捷的杂耍者正四处找弟兄们，请他们给他扔几把刀子。 看起来他是想要炫耀自己的杂技。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = '[img]gfx/ui/events/event_05.png[/img]%juggler% the light-footed, swift-handed juggler is going around asking the brothers to throw him some knives. It appears that he is looking to show off his act.'"
   },
   {
@@ -204,7 +204,7 @@
     "key": "That's got to hurt!",
     "original": "That's got to hurt!",
     "translation": "那很痛吧！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"That's got to hurt!\""
   }
 ]

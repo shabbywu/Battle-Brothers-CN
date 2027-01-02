@@ -4,7 +4,7 @@
     "key": " is now paid ",
     "original": " is now paid ",
     "translation": "的日薪现在为",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Noble.getName() + ' is now paid ' + _event.m.Noble.getDailyCost() + ' crowns a day'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Got a pay raise",
     "original": "Got a pay raise",
     "translation": "得到加薪",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Noble.improveMood(1.0, 'Got a pay raise')"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Was denied satisfaction over a lowborn",
     "original": "Was denied satisfaction over a lowborn",
     "translation": "针对一名平民提出的要求遭到拒绝",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Noble.worsenMood(2.0, 'Was denied satisfaction over a lowborn')"
   },
   {
@@ -52,7 +52,7 @@
     "key": "We pay by veterancy and skill, not bloodline.",
     "original": "We pay by veterancy and skill, not bloodline.",
     "translation": "我们按经验和本事发薪，不看血统。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'We pay by veterancy and skill, not bloodline.'"
   },
   {
@@ -60,7 +60,7 @@
     "key": " gets greedy",
     "original": " gets greedy",
     "translation": "变得贪婪",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Noble.getName() + ' gets greedy'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "[img]gfx/ui/events/event_64.png[/img]You stand up out of your chair and yell at the man to look at you. He does as told and so you explain what is going to happen.%SPEECH_ON%%lowborn% made it through this world by dragging himself out of the mud. You were",
     "original": "[img]gfx/ui/events/event_64.png[/img]You stand up out of your chair and yell at the man to look at you. He does as told and so you explain what is going to happen.%SPEECH_ON%%lowborn% made it through this world by dragging himself out of the mud. You were born with a silver spoon, but this isn't where you were born now is it? So from today consider your pay effectively lowered. You want the right to a higher salary? Earn it.%SPEECH_OFF%The noble's stance falters. He opens his mouth, but you quickly raise your hand.%SPEECH_ON%No more words. Get out of my sight.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_64.png[/img]你从椅子上站起来，大喝一声，叫那人看着你。他照做了，于是你告诉他接下来会发生什么。%SPEECH_ON%%lowborn% 是靠自己从泥潭里爬出来，才在这世道活到了今天。你是含着金汤匙出生的没错，但这里可不是你出生的地方，不是吗？所以从今天起，你的薪水就降了。你想要加薪？凭本事去挣。%SPEECH_OFF%贵族的站姿一下子垮了。他张嘴想说些什么，但你很快举起手来制止了他。%SPEECH_ON%别再说了。离开我的视线。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_64.png[/img]You stand up out of your chair and yell at the man to look at you. He does as told and so you explain what is going to happen.%SPEECH_ON%%lowborn% made it through this world by dragging himself out of the mud. You were born with a silver spoon, but this isn't where you were born now is it? So from today consider your pay effectively lowered. You want the right to a higher salary? Earn it.%SPEECH_OFF%The noble's stance falters. He opens his mouth, but you quickly raise your hand.%SPEECH_ON%No more words. Get out of my sight.%SPEECH_OFF%\""
   },
   {
@@ -76,7 +76,7 @@
     "key": "How about we lower your pay instead?",
     "original": "How about we lower your pay instead?",
     "translation": "我们降低你的工资怎么样？",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'How about we lower your pay instead?'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "[img]gfx/ui/events/event_64.png[/img] %noble% suddenly enters your tent. He's attired in armor and his weapon is at his side. It almost seems as if he dressed up for this occasion, and he does indeed stand upright and proper. You ask what it is he wants, ",
     "original": "[img]gfx/ui/events/event_64.png[/img] %noble% suddenly enters your tent. He's attired in armor and his weapon is at his side. It almost seems as if he dressed up for this occasion, and he does indeed stand upright and proper. You ask what it is he wants, and he speaks with his head held high and his eyes looking straight ahead.%SPEECH_ON%It has come to my attention that %lowborn% is paid more than I. While I've no issue with the man personally, I do want to point out that he is a man with no birthright to anything but his own two feet. You can't possibly have a lowborn being paid more than a man of the purple. We noblemen deserve more.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_64.png[/img] %noble% 突然进入你的帐篷。 他穿着盔甲佩戴着武器。 他似乎特地为这次会面打扮了一番，站姿也的确端正。 你问他想要什么，他昂着头眼睛直视前方。%SPEECH_ON%我注意到 %lowborn% 得到的报酬比我多。 尽管我对他个人没有什么意见，但是我想要指出他生来能继承的也就只有自己那双脚。 你怎么能让一个出身卑贱的人比一个贵族挣得还多？ 我们贵族应该得到更多。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_64.png[/img] %noble% suddenly enters your tent. He's attired in armor and his weapon is at his side. It almost seems as if he dressed up for this occasion, and he does indeed stand upright and proper. You ask what it is he wants, and he speaks with his head held high and his eyes looking straight ahead.%SPEECH_ON%It has come to my attention that %lowborn% is paid more than I. While I've no issue with the man personally, I do want to point out that he is a man with no birthright to anything but his own two feet. You can't possibly have a lowborn being paid more than a man of the purple. We noblemen deserve more.%SPEECH_OFF%\""
   },
   {
@@ -92,7 +92,7 @@
     "key": "Was humiliated by the captain",
     "original": "Was humiliated by the captain",
     "translation": "被队长羞辱了",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Noble.worsenMood(2.0, 'Was humiliated by the captain')"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Got a pay cut",
     "original": "Got a pay cut",
     "translation": "减薪了",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Noble.worsenMood(2.0, 'Got a pay cut')"
   },
   {
@@ -116,7 +116,7 @@
     "key": "Get out!",
     "original": "Get out!",
     "translation": "出去！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Get out!'"
   },
   {
@@ -124,7 +124,7 @@
     "key": "If you want to see more crowns, earn them.",
     "original": "If you want to see more crowns, earn them.",
     "translation": "如果你想获取更多报酬，那就证明你自己有那份实力。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'If you want to see more crowns, earn them.'"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Equal pay will keep the peace.",
     "original": "Equal pay will keep the peace.",
     "translation": "同工同酬会维持和平。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Equal pay will keep the peace.'"
   },
   {
@@ -140,7 +140,7 @@
     "key": " crowns a day",
     "original": " crowns a day",
     "translation": "克朗",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Noble.getName() + ' is now paid ' + _event.m.Noble.getDailyCost() + ' crowns a day'"
   }
 ]

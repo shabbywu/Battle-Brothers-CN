@@ -12,7 +12,7 @@
     "key": "[img]gfx/ui/events/event_64.png[/img]%nobleman% grins as he knocks %lowborn%'s fork out of the way. The nobleman takes the food for himself as the lowborn gets up and storms toward you. As he nears, some men look ready to draw swords, but you hold a hand ",
     "original": "[img]gfx/ui/events/event_64.png[/img]%nobleman% grins as he knocks %lowborn%'s fork out of the way. The nobleman takes the food for himself as the lowborn gets up and storms toward you. As he nears, some men look ready to draw swords, but you hold a hand out, calming them.%SPEECH_ON%I thought you were one of us, but I guess not. I suppose you think someday you'll be one of them, huh? Keep dreaming. As that man would say to me, 'Know your place'.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_64.png[/img]%nobleman% 咧着嘴笑着把 %lowborn%的叉子敲开了。 这个贵族开始自己享受起了这个美味而那名出身卑微的人起身向你冲了过来。 当他走近时，有些人看起来准备拔出剑来，但是你伸出手，安抚住了他们。%SPEECH_ON%我以为你跟我们是一伙的，但是我发现我错了。 我猜你以为总有一天自己也能跻身贵族之列，嗯？接着做梦吧。就像那个人跟我说的“有点自知之明”。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_64.png[/img]%nobleman% grins as he knocks %lowborn%'s fork out of the way. The nobleman takes the food for himself as the lowborn gets up and storms toward you. As he nears, some men look ready to draw swords, but you hold a hand out, calming them.%SPEECH_ON%I thought you were one of us, but I guess not. I suppose you think someday you'll be one of them, huh? Keep dreaming. As that man would say to me, 'Know your place'.%SPEECH_OFF%\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "Get out of my sight.",
     "original": "Get out of my sight.",
     "translation": "离开我的视线。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Get out of my sight.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Was humiliated in front of the company",
     "original": "Was humiliated in front of the company",
     "translation": "在战团面前丢脸",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Lowborn.worsenMood(2.0, 'Was humiliated in front of the company')"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Sort it out yourselves.",
     "original": "Sort it out yourselves.",
     "translation": "你们自己解决。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Sort it out yourselves.'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "In the company of sellswords, no man is low or highborn.",
     "original": "In the company of sellswords, no man is low or highborn.",
     "translation": "在战团，没有人是卑微或高贵的。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'In the company of sellswords, no man is low or highborn.'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "[img]gfx/ui/events/event_64.png[/img]%nobleman% looks aghast. He slowly lifts his fork from the spit and %lowborn% immediately shovels the last bit of meat into his mouth. The nobleman gets up and heads your way. He straightens before you, bumping his che",
     "original": "[img]gfx/ui/events/event_64.png[/img]%nobleman% looks aghast. He slowly lifts his fork from the spit and %lowborn% immediately shovels the last bit of meat into his mouth. The nobleman gets up and heads your way. He straightens before you, bumping his chest into yours as you lock eyes. A few of the men put their hands on their pommels.%SPEECH_ON%{Siding with the lowborn, huh? I fancied you would, being lowborn yourself. Don't ever expect to become one of us. You're a sellsword for life. Remember that. | You expect to get a piece of land when all this is said and done, yeah? I hope you do, because then I'll come and knock and show you how nobles really treat one another.}%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_64.png[/img]%nobleman% 看起来目瞪口呆。他慢慢地把叉子从烤肉架上拿开，随后 %lowborn% 立刻把最后一块肉铲进嘴里。 这个贵族起身并且向你走来。 他在你面前挺直身子，挺起胸膛撞上你的胸口，与你怒目对视。 有几个人把他们的手放在了剑柄上面。%SPEECH_ON%{站在平民那一边，嗯？ 我就应该猜到，毕竟你自己也是个贱民。 永远不要期望成为我们中的一员。 你这辈子只配做一个佣兵。记住这一点。 | 你至今为止所作的一切不就是希望得到一块土地，难道不是吗？ 我希望你能成功做到，因为在那之后我就会亲自拜访你并且让你见识见识贵族之间究竟是怎么相互对待的。}%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_64.png[/img]%nobleman% looks aghast. He slowly lifts his fork from the spit and %lowborn% immediately shovels the last bit of meat into his mouth. The nobleman gets up and heads your way. He straightens before you, bumping his chest into yours as you lock eyes. A few of the men put their hands on their pommels.%SPEECH_ON%{Siding with the lowborn, huh? I fancied you would, being lowborn yourself. Don't ever expect to become one of us. You're a sellsword for life. Remember that. | You expect to get a piece of land when all this is said and done, yeah? I hope you do, because then I'll come and knock and show you how nobles really treat one another.}%SPEECH_OFF%\""
   },
   {
@@ -68,7 +68,7 @@
     "key": "You know the rules of the land, give the noble what he wants.",
     "original": "You know the rules of the land, give the noble what he wants.",
     "translation": "你知道这块土地的规矩，给这个贵族他想要的。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'You know the rules of the land, give the noble what he wants.'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "[img]gfx/ui/events/event_64.png[/img] You find the nobleman %nobleman_short% and the rather ragged-looking %lowborn% quarreling over the last piece of food on a spit. Apparently the lowborn got his fork to it first, but the nobleman claimed that his high ",
     "original": "[img]gfx/ui/events/event_64.png[/img] You find the nobleman %nobleman_short% and the rather ragged-looking %lowborn% quarreling over the last piece of food on a spit. Apparently the lowborn got his fork to it first, but the nobleman claimed that his high stature granted him the right to the meat.",
     "translation": "[img]gfx/ui/events/event_64.png[/img] 你发现贵族 %nobleman_short% 和另外一个衣衫褴褛的 %lowborn% 为最后一块食物在争吵。 很明显，这个出身卑微的人先用叉子拿到了这最后一块美味，但是这个贵族声称他良好的出身赋予了他享用这块烤肉的权利。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = '[img]gfx/ui/events/event_64.png[/img] You find the nobleman %nobleman_short% and the rather ragged-looking %lowborn% quarreling over the last piece of food on a spit. Apparently the lowborn got his fork to it first, but the nobleman claimed that his high stature granted him the right to the meat.'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "They'll become brothers in battle soon enough.",
     "original": "They'll become brothers in battle soon enough.",
     "translation": "他们很快就会在接下来的战斗中成为兄弟。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"They'll become brothers in battle soon enough.\""
   }
 ]

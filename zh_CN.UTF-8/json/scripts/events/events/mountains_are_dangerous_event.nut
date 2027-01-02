@@ -4,7 +4,7 @@
     "key": "In the mountains...",
     "original": "In the mountains...",
     "translation": "在山上…",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Title = 'In the mountains...'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Damn this place!",
     "original": "Damn this place!",
     "translation": "该死的地方！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Damn this place!'"
   },
   {

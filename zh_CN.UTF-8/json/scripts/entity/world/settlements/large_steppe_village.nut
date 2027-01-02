@@ -4,7 +4,7 @@
     "key": "Lichtmark",
     "original": "Lichtmark",
     "translation": "明光庭",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wunderstadt','Wohlstadt','Brunnstadt','Erlstadt','Himmelstadt','Sandstadt','Dornen','Rothstadt','Gelbstadt','Krautmark','Suderstadt','Sonstadt','Strohmark','Sandmark','Sonnmark','Grafenschein','Hellstadt','Lichtmark','Dornland','Rothenmark','Brunnenland'])"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Erlstadt",
     "original": "Erlstadt",
     "translation": "伯爵城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wunderstadt','Wohlstadt','Brunnstadt','Erlstadt','Himmelstadt','Sandstadt','Dornen','Rothstadt','Gelbstadt','Krautmark','Suderstadt','Sonstadt','Strohmark','Sandmark','Sonnmark','Grafenschein','Hellstadt','Lichtmark','Dornland','Rothenmark','Brunnenland'])"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Grafenschein",
     "original": "Grafenschein",
     "translation": "晋爵地",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wunderstadt','Wohlstadt','Brunnstadt','Erlstadt','Himmelstadt','Sandstadt','Dornen','Rothstadt','Gelbstadt','Krautmark','Suderstadt','Sonstadt','Strohmark','Sandmark','Sonnmark','Grafenschein','Hellstadt','Lichtmark','Dornland','Rothenmark','Brunnenland'])"
   },
   {
@@ -28,7 +28,7 @@
     "key": "A large city thriving in the southern steppe by trading and producing valuable goods and fine arts.",
     "original": "A large city thriving in the southern steppe by trading and producing valuable goods and fine arts.",
     "translation": "一个在南方草原上通过贸易和生产有价值的商品和艺术品而繁荣的大城市。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A large city thriving in the southern steppe by trading and producing valuable goods and fine arts.'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "A large city thriving on trade and fine arts",
     "original": "A large city thriving on trade and fine arts",
     "translation": "一个以贸易和艺术品而繁荣的大城市",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.UIDescription = 'A large city thriving on trade and fine arts'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Rothenmark",
     "original": "Rothenmark",
     "translation": "红染庭",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wunderstadt','Wohlstadt','Brunnstadt','Erlstadt','Himmelstadt','Sandstadt','Dornen','Rothstadt','Gelbstadt','Krautmark','Suderstadt','Sonstadt','Strohmark','Sandmark','Sonnmark','Grafenschein','Hellstadt','Lichtmark','Dornland','Rothenmark','Brunnenland'])"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Brunnstadt",
     "original": "Brunnstadt",
     "translation": "井之城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wunderstadt','Wohlstadt','Brunnstadt','Erlstadt','Himmelstadt','Sandstadt','Dornen','Rothstadt','Gelbstadt','Krautmark','Suderstadt','Sonstadt','Strohmark','Sandmark','Sonnmark','Grafenschein','Hellstadt','Lichtmark','Dornland','Rothenmark','Brunnenland'])"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Sonnmark",
     "original": "Sonnmark",
     "translation": "照日庭",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wunderstadt','Wohlstadt','Brunnstadt','Erlstadt','Himmelstadt','Sandstadt','Dornen','Rothstadt','Gelbstadt','Krautmark','Suderstadt','Sonstadt','Strohmark','Sandmark','Sonnmark','Grafenschein','Hellstadt','Lichtmark','Dornland','Rothenmark','Brunnenland'])"
   },
   {
@@ -76,7 +76,7 @@
     "key": "Wohlstadt",
     "original": "Wohlstadt",
     "translation": "安乐城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wunderstadt','Wohlstadt','Brunnstadt','Erlstadt','Himmelstadt','Sandstadt','Dornen','Rothstadt','Gelbstadt','Krautmark','Suderstadt','Sonstadt','Strohmark','Sandmark','Sonnmark','Grafenschein','Hellstadt','Lichtmark','Dornland','Rothenmark','Brunnenland'])"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Dornen",
     "original": "Dornen",
     "translation": "棘城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wunderstadt','Wohlstadt','Brunnstadt','Erlstadt','Himmelstadt','Sandstadt','Dornen','Rothstadt','Gelbstadt','Krautmark','Suderstadt','Sonstadt','Strohmark','Sandmark','Sonnmark','Grafenschein','Hellstadt','Lichtmark','Dornland','Rothenmark','Brunnenland'])"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Sonstadt",
     "original": "Sonstadt",
     "translation": "此如城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wunderstadt','Wohlstadt','Brunnstadt','Erlstadt','Himmelstadt','Sandstadt','Dornen','Rothstadt','Gelbstadt','Krautmark','Suderstadt','Sonstadt','Strohmark','Sandmark','Sonnmark','Grafenschein','Hellstadt','Lichtmark','Dornland','Rothenmark','Brunnenland'])"
   },
   {
@@ -100,7 +100,7 @@
     "key": "Brunnenland",
     "original": "Brunnenland",
     "translation": "打井坪",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wunderstadt','Wohlstadt','Brunnstadt','Erlstadt','Himmelstadt','Sandstadt','Dornen','Rothstadt','Gelbstadt','Krautmark','Suderstadt','Sonstadt','Strohmark','Sandmark','Sonnmark','Grafenschein','Hellstadt','Lichtmark','Dornland','Rothenmark','Brunnenland'])"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Rothstadt",
     "original": "Rothstadt",
     "translation": "红城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wunderstadt','Wohlstadt','Brunnstadt','Erlstadt','Himmelstadt','Sandstadt','Dornen','Rothstadt','Gelbstadt','Krautmark','Suderstadt','Sonstadt','Strohmark','Sandmark','Sonnmark','Grafenschein','Hellstadt','Lichtmark','Dornland','Rothenmark','Brunnenland'])"
   },
   {
@@ -116,7 +116,7 @@
     "key": "Wunderstadt",
     "original": "Wunderstadt",
     "translation": "惊艳城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wunderstadt','Wohlstadt','Brunnstadt','Erlstadt','Himmelstadt','Sandstadt','Dornen','Rothstadt','Gelbstadt','Krautmark','Suderstadt','Sonstadt','Strohmark','Sandmark','Sonnmark','Grafenschein','Hellstadt','Lichtmark','Dornland','Rothenmark','Brunnenland'])"
   },
   {
@@ -124,7 +124,7 @@
     "key": "Hellstadt",
     "original": "Hellstadt",
     "translation": "光亮城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wunderstadt','Wohlstadt','Brunnstadt','Erlstadt','Himmelstadt','Sandstadt','Dornen','Rothstadt','Gelbstadt','Krautmark','Suderstadt','Sonstadt','Strohmark','Sandmark','Sonnmark','Grafenschein','Hellstadt','Lichtmark','Dornland','Rothenmark','Brunnenland'])"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Krautmark",
     "original": "Krautmark",
     "translation": "甘蓝庭",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wunderstadt','Wohlstadt','Brunnstadt','Erlstadt','Himmelstadt','Sandstadt','Dornen','Rothstadt','Gelbstadt','Krautmark','Suderstadt','Sonstadt','Strohmark','Sandmark','Sonnmark','Grafenschein','Hellstadt','Lichtmark','Dornland','Rothenmark','Brunnenland'])"
   },
   {
@@ -140,7 +140,7 @@
     "key": "Gelbstadt",
     "original": "Gelbstadt",
     "translation": "黄城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wunderstadt','Wohlstadt','Brunnstadt','Erlstadt','Himmelstadt','Sandstadt','Dornen','Rothstadt','Gelbstadt','Krautmark','Suderstadt','Sonstadt','Strohmark','Sandmark','Sonnmark','Grafenschein','Hellstadt','Lichtmark','Dornland','Rothenmark','Brunnenland'])"
   },
   {
@@ -148,7 +148,7 @@
     "key": "Sandstadt",
     "original": "Sandstadt",
     "translation": "沙之城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wunderstadt','Wohlstadt','Brunnstadt','Erlstadt','Himmelstadt','Sandstadt','Dornen','Rothstadt','Gelbstadt','Krautmark','Suderstadt','Sonstadt','Strohmark','Sandmark','Sonnmark','Grafenschein','Hellstadt','Lichtmark','Dornland','Rothenmark','Brunnenland'])"
   },
   {
@@ -156,7 +156,7 @@
     "key": "Dornland",
     "original": "Dornland",
     "translation": "荆棘坪",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wunderstadt','Wohlstadt','Brunnstadt','Erlstadt','Himmelstadt','Sandstadt','Dornen','Rothstadt','Gelbstadt','Krautmark','Suderstadt','Sonstadt','Strohmark','Sandmark','Sonnmark','Grafenschein','Hellstadt','Lichtmark','Dornland','Rothenmark','Brunnenland'])"
   },
   {
@@ -164,7 +164,7 @@
     "key": "Strohmark",
     "original": "Strohmark",
     "translation": "秸秆庭",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wunderstadt','Wohlstadt','Brunnstadt','Erlstadt','Himmelstadt','Sandstadt','Dornen','Rothstadt','Gelbstadt','Krautmark','Suderstadt','Sonstadt','Strohmark','Sandmark','Sonnmark','Grafenschein','Hellstadt','Lichtmark','Dornland','Rothenmark','Brunnenland'])"
   },
   {
@@ -172,7 +172,7 @@
     "key": "Sandmark",
     "original": "Sandmark",
     "translation": "沙之庭",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wunderstadt','Wohlstadt','Brunnstadt','Erlstadt','Himmelstadt','Sandstadt','Dornen','Rothstadt','Gelbstadt','Krautmark','Suderstadt','Sonstadt','Strohmark','Sandmark','Sonnmark','Grafenschein','Hellstadt','Lichtmark','Dornland','Rothenmark','Brunnenland'])"
   },
   {
@@ -180,7 +180,7 @@
     "key": "Suderstadt",
     "original": "Suderstadt",
     "translation": "丰裕城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wunderstadt','Wohlstadt','Brunnstadt','Erlstadt','Himmelstadt','Sandstadt','Dornen','Rothstadt','Gelbstadt','Krautmark','Suderstadt','Sonstadt','Strohmark','Sandmark','Sonnmark','Grafenschein','Hellstadt','Lichtmark','Dornland','Rothenmark','Brunnenland'])"
   }
 ]

@@ -4,7 +4,7 @@
     "key": "Undead",
     "original": "Undead",
     "translation": "亡灵",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getFaction().spawnEntity(spawnpoints[i], 'Undead', False, this.m.Settlement.getRoamerSpawnList(), this.m.Settlement.getResources() * 0.6600000262260437)"
   },
   {

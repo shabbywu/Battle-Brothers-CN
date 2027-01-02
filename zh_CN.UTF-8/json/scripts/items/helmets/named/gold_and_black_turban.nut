@@ -4,7 +4,7 @@
     "key": "Gilder's Visage",
     "original": "Gilder's Visage",
     "translation": "镀金者之容",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Gilder's Visage\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "Scorpion's Helm",
     "original": "Scorpion's Helm",
     "translation": "蝎之盔",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Scorpion's Helm\""
   },
   {
@@ -28,7 +28,7 @@
     "key": "Helm of the Sand King",
     "original": "Helm of the Sand King",
     "translation": "沙王之盔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Helm of the Sand King'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Golden Crest",
     "original": "Golden Crest",
     "translation": "金羽冠",
-    "stage": 1,
+    "stage": 5,
     "context": "'Golden Crest'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Crown of the South",
     "original": "Crown of the South",
     "translation": "南方之冠",
-    "stage": 1,
+    "stage": 5,
     "context": "'Crown of the South'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Turban of the Sun",
     "original": "Turban of the Sun",
     "translation": "赤日缠头",
-    "stage": 1,
+    "stage": 5,
     "context": "'Turban of the Sun'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Desert Crest",
     "original": "Desert Crest",
     "translation": "沙漠羽冠",
-    "stage": 1,
+    "stage": 5,
     "context": "'Desert Crest'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Vizier's Pride",
     "original": "Vizier's Pride",
     "translation": "维齐尔之傲",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Vizier's Pride\""
   },
   {
@@ -76,7 +76,7 @@
     "key": "Gilder's Pride",
     "original": "Gilder's Pride",
     "translation": "镀金者之傲",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Gilder's Pride\""
   },
   {
@@ -84,7 +84,7 @@
     "key": "Sun Veil",
     "original": "Sun Veil",
     "translation": "庇日者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sun Veil'"
   }
 ]

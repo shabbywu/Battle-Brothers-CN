@@ -12,7 +12,7 @@
     "key": "%name% the once-miller stayed with the %companyname% for a time, collecting enough crowns to start his own bakery. Last you heard, his sword-shaped desserts have been a hit with the nobility and he makes more money selling to them than he ever did with th",
     "original": "%name% the once-miller stayed with the %companyname% for a time, collecting enough crowns to start his own bakery. Last you heard, his sword-shaped desserts have been a hit with the nobility and he makes more money selling to them than he ever did with the company.",
     "translation": "%name%这个曾经的碾磨工在%companyname%待了一段时间，攒够了克朗开了自己的面包店。你最后听到的消息是他的剑形甜点在贵族中很受欢迎，他卖甜点赚的钱比他在战团赚的钱还多。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.GoodEnding = '%name% the once-miller stayed with the %companyname% for a time, collecting enough crowns to start his own bakery. Last you heard, his sword-shaped desserts have been a hit with the nobility and he makes more money selling to them than he ever did with the company.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "As the %companyname% fell on hard times, %name% the miller saw fit to go ahead and leave while he could still walk. He helped a nobleman test out a new way of grinding grains with mules and waterwheels working in tandem. Unfortunately, by 'helping' he man",
     "original": "As the %companyname% fell on hard times, %name% the miller saw fit to go ahead and leave while he could still walk. He helped a nobleman test out a new way of grinding grains with mules and waterwheels working in tandem. Unfortunately, by 'helping' he managed to fall into the contraption and was brutally crushed to death.",
     "translation": "随着%companyname%陷入困境，碾磨工%name%觉得还是趁自己两条腿能走路时赶紧离开为妙。他帮助一位贵族测试了一种利用骡子和水车联动磨粮的新方法。不幸的是，“帮忙”的结果是他掉进了装置里，被残酷地压死了。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.BadEnding = \"As the %companyname% fell on hard times, %name% the miller saw fit to go ahead and leave while he could still walk. He helped a nobleman test out a new way of grinding grains with mules and waterwheels working in tandem. Unfortunately, by 'helping' he managed to fall into the contraption and was brutally crushed to death.\""
   },
   {
@@ -28,7 +28,7 @@
     "key": "A miller is used to physical labor.",
     "original": "A miller is used to physical labor.",
     "translation": "碾磨工习惯于体力劳动。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.BackgroundDescription = 'A miller is used to physical labor.'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "the Miller",
     "original": "the Miller",
     "translation": "碾磨工",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Miller'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Miller",
     "original": "Miller",
     "translation": "碾磨工",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Miller'"
   }
 ]

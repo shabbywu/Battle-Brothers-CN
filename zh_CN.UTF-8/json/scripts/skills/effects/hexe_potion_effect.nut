@@ -4,7 +4,7 @@
     "key": "Further mutations will cause a longer period of sickness",
     "original": "Further mutations will cause a longer period of sickness",
     "translation": "下次喝下突变药剂会导致更长时间的疾病",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Further mutations will cause a longer period of sickness'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "]100%[/color] of hitpoint damage received back at the attacker",
     "original": "]100%[/color] of hitpoint damage received back at the attacker",
     "translation": "]100%[/color]反弹给攻击者",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Reflect [color=' + this.Const.UI.Color.PositiveValue + ']100%[/color] of hitpoint damage received back at the attacker'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Reflect [color=",
     "original": "Reflect [color=",
     "translation": "将所受生命值伤害的[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Reflect [color=' + this.Const.UI.Color.PositiveValue + ']100%[/color] of hitpoint damage received back at the attacker'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Sympathetic Call",
     "original": "Sympathetic Call",
     "translation": "痛苦锁链",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Sympathetic Call'"
   },
   {

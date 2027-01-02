@@ -4,7 +4,7 @@
     "key": "A neckguard of cured leather has been attached to this armor for additional protection.",
     "original": "A neckguard of cured leather has been attached to this armor for additional protection.",
     "translation": "这件盔甲加装了一件鞣制皮革护颈，防护性能略有提高。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.ArmorDescription = 'A neckguard of cured leather has been attached to this armor for additional protection.'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "This neckguard of cured leather can be attached to any armor for some additional protection.",
     "original": "This neckguard of cured leather can be attached to any armor for some additional protection.",
     "translation": "这件鞣制皮革护颈可以加装到任何盔甲上，提供一些额外防护。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'This neckguard of cured leather can be attached to any armor for some additional protection.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Leather Neckguard",
     "original": "Leather Neckguard",
     "translation": "皮革护颈",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Leather Neckguard'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "]+10[/color] Durability",
     "original": "]+10[/color] Durability",
     "translation": "]+10[/color] 耐久度",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.PositiveValue + ']+10[/color] Durability'"
   }
 ]

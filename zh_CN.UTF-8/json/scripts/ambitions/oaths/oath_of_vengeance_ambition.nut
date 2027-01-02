@@ -12,7 +12,7 @@
     "key": "]+5[/color] Melee and Ranged Defense when fighting orcs or goblins.",
     "original": "]+5[/color] Melee and Ranged Defense when fighting orcs or goblins.",
     "translation": "]+5[/color] 近战和远程防御（与兽人或地精战斗时）。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.OathBoonText = 'Your men have [color=' + this.Const.UI.Color.PositiveValue + ']+15[/color] Resolve, [color=' + this.Const.UI.Color.PositiveValue + ']+10[/color] Melee and Ranged Skill, and [color=' + this.Const.UI.Color.PositiveValue + ']+5[/color] Melee and Ranged Defense when fighting orcs or goblins.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "{For Young Anselm! | As Oathtakers! | And death to the Oathbringers!}",
     "original": "{For Young Anselm! | As Oathtakers! | And death to the Oathbringers!}",
     "translation": "{为了小安瑟姆！ | 执誓者万岁！ | 给渡誓者以死亡！}",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.SuccessButtonText = '{For Young Anselm! | As Oathtakers! | And death to the Oathbringers!}'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "For too long have greenskins plagued our lands.\nLet us take an Oath of Vengeance and strike back at this menace!",
     "original": "For too long have greenskins plagued our lands.\nLet us take an Oath of Vengeance and strike back at this menace!",
     "translation": "绿皮已经毒害我们的土地太久了。\n让我们立下复仇誓言，反击这种威胁！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.ButtonText = 'For too long have greenskins plagued our lands.\nLet us take an Oath of Vengeance and strike back at this menace!'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Your men have [color=",
     "original": "Your men have [color=",
     "translation": "你的所有战团成员获得[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.OathBoonText = 'Your men have [color=' + this.Const.UI.Color.PositiveValue + ']+15[/color] Resolve, [color=' + this.Const.UI.Color.PositiveValue + ']+10[/color] Melee and Ranged Skill, and [color=' + this.Const.UI.Color.PositiveValue + ']+5[/color] Melee and Ranged Defense when fighting orcs or goblins.'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Young Anselm's family was killed by orcs during the Battle of Many Names. When he himself faced greenskins, it is said he seemed an unstoppable warrior and his followers seek to emulate this vengeful surge of martial prowess.",
     "original": "Young Anselm's family was killed by orcs during the Battle of Many Names. When he himself faced greenskins, it is said he seemed an unstoppable warrior and his followers seek to emulate this vengeful surge of martial prowess.",
     "translation": "小安瑟姆的家人在“万名之战”中惨遭兽人屠戮。因此，每当他直面这些绿皮敌人，便会化身为一名势不可挡的战士。他的追随者们也纷纷效仿，试图掌握他那宣泄怒火的高超战技。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.TooltipText = \"Young Anselm's family was killed by orcs during the Battle of Many Names. When he himself faced greenskins, it is said he seemed an unstoppable warrior and his followers seek to emulate this vengeful surge of martial prowess.\""
   },
   {
@@ -92,7 +92,7 @@
     "key": "[img]gfx/ui/events/event_180.png[/img]Greenskins have long plagued the land of man. Despite their everlasting threat, very few would ever take up an oath to destroy the creatures. They are a plague precisely because they are so dangerous, and because they",
     "original": "[img]gfx/ui/events/event_180.png[/img]Greenskins have long plagued the land of man. Despite their everlasting threat, very few would ever take up an oath to destroy the creatures. They are a plague precisely because they are so dangerous, and because they are so dangerous most would rather look the other way than dare confront the beasts. However, the men of the %companyname% decided to take an oath against the orcs and goblins alike, and venture far to find them and hunt them down. Having followed through, a sense of accomplishment washes over the company.\n\nThe men are already chomping at the bit: which Oath should be undertaken next?",
     "translation": "[img]gfx/ui/events/event_180.png[/img]绿皮长期以来一直肆虐于人类的土地。尽管它们的威胁长存，很少有人会发誓要摧毁这些生物。它们是一种瘟疫，正因为它们如此危险，大多数人宁愿掉过头去，也不敢去面对这些野兽。然而，%companyname%的人决定发誓一定要追捕到兽人和地精，为此不惜远行，四处搜杀。如今誓言已践行，整个战团都沉浸在成就感中。\n\n兄弟们已迫不及待：接下来该立下哪道誓言？",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.SuccessText = '[img]gfx/ui/events/event_180.png[/img]Greenskins have long plagued the land of man. Despite their everlasting threat, very few would ever take up an oath to destroy the creatures. They are a plague precisely because they are so dangerous, and because they are so dangerous most would rather look the other way than dare confront the beasts. However, the men of the %companyname% decided to take an oath against the orcs and goblins alike, and venture far to find them and hunt them down. Having followed through, a sense of accomplishment washes over the company.\n\nThe men are already chomping at the bit: which Oath should be undertaken next?'"
   },
   {
@@ -100,7 +100,7 @@
     "key": "Oath of Vengeance",
     "original": "Oath of Vengeance",
     "translation": "复仇誓言",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.OathName = 'Oath of Vengeance'"
   }
 ]

@@ -4,7 +4,7 @@
     "key": "Falling Apart",
     "original": "Falling Apart",
     "translation": "散架",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Falling Apart'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "This armor is close to falling apart. Negligence and long use have left it in a sad state long beyond repairability.",
     "original": "This armor is close to falling apart. Negligence and long use have left it in a sad state long beyond repairability.",
     "translation": "这件盔甲快散架了。长期使用又疏于维护，早已破烂得没法修了。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.ArmorDescription = 'This armor is close to falling apart. Negligence and long use have left it in a sad state long beyond repairability.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "No armor attachment slot",
     "original": "No armor attachment slot",
     "translation": "无盔甲附件槽位",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'No armor attachment slot'"
   }
 ]

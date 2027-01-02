@@ -20,7 +20,7 @@
     "key": "Swordlance",
     "original": "Swordlance",
     "translation": "长柄刀",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Swordlance'"
   }
 ]

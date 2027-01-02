@@ -12,7 +12,7 @@
     "key": "Flexile Ligaments",
     "original": "Flexile Ligaments",
     "translation": "灵活韧带",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Flexile Ligaments'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Further mutations will cause a longer period of sickness",
     "original": "Further mutations will cause a longer period of sickness",
     "translation": "下次喝下突变药剂会导致更长时间的疾病",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Further mutations will cause a longer period of sickness'"
   },
   {

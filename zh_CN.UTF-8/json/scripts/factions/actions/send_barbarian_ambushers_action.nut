@@ -12,7 +12,7 @@
     "key": "Barbarians",
     "original": "Barbarians",
     "translation": "野蛮人",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getFaction().spawnEntity(settlement.getTile(), 'Barbarians', False, this.Const.World.Spawn.Barbarians, this.Math.rand(75, 120) * this.getReputationToDifficultyLightMult() * mult)"
   }
 ]

@@ -4,7 +4,7 @@
     "key": "I hope we did the right thing giving him that book...",
     "original": "I hope we did the right thing giving him that book...",
     "translation": "我希望我们把书给他是正确的…",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'I hope we did the right thing giving him that book...'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "We trade the book for the golden shield.",
     "original": "We trade the book for the golden shield.",
     "translation": "我们用这本书换金盾。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'We trade the book for the golden shield.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "We trade the book for 50,000 crowns.",
     "original": "We trade the book for 50,000 crowns.",
     "translation": "我们用这本书换50000克朗。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'We trade the book for 50,000 crowns.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "You gain [color=",
     "original": "You gain [color=",
     "translation": "你获得了[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain [color=' + this.Const.UI.Color.PositiveEventValue + ']50,000[/color] Crowns'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "[img]gfx/ui/events/event_174.png[/img]{Yuchi nods.%SPEECH_ON%Give me the book and bring me your warchest.%SPEECH_OFF%You throw him the text and then have the company's treasury brought before the man. He holds out both arms of his cloaks and slowly tips t",
     "original": "[img]gfx/ui/events/event_174.png[/img]{Yuchi nods.%SPEECH_ON%Give me the book and bring me your warchest.%SPEECH_OFF%You throw him the text and then have the company's treasury brought before the man. He holds out both arms of his cloaks and slowly tips them forward. Crowns stream out of the sleeves seemingly without end and then on an instant the man tips both arms up.%SPEECH_ON%Your %reward% crowns should be there.%SPEECH_OFF%You have the coin counted and it is the exact amount. You look up to say he's quite lucky, but the man is already picking up his things and preparing to leave.%SPEECH_ON%Take care, stranger.%SPEECH_OFF%Before he goes, you ask what he plans to do with the text. He smiles.%SPEECH_ON%Who knows. Maybe I will simply return it, hm? Or maybe not.%SPEECH_OFF%}",
     "translation": "[img]gfx/ui/events/event_174.png[/img]{尉迟点头。%SPEECH_ON%把书给我，再把你们的钱箱抬来。%SPEECH_OFF%你把书丢给他然后把战团的钱箱抬到这个人面前。 他从斗篷中伸出双臂，缓缓向前倾斜。 克朗像溪流一样从袖子中流出，无穷无尽，随后他突然抬起双臂。%SPEECH_ON%你的 %reward% 克朗应该到齐了。%SPEECH_OFF%你让手下数了数硬币，数目分毫不差。 你抬头正想说他运气真好，但他已经在收拾东西准备离开。%SPEECH_ON%保重，陌生人。%SPEECH_OFF%他走前，你问他准备拿这些文献做什么。他笑道。%SPEECH_ON%谁知道呢。或许我只是要把它还回去，哼？又或许不会。%SPEECH_OFF%}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_174.png[/img]{Yuchi nods.%SPEECH_ON%Give me the book and bring me your warchest.%SPEECH_OFF%You throw him the text and then have the company's treasury brought before the man. He holds out both arms of his cloaks and slowly tips them forward. Crowns stream out of the sleeves seemingly without end and then on an instant the man tips both arms up.%SPEECH_ON%Your %reward% crowns should be there.%SPEECH_OFF%You have the coin counted and it is the exact amount. You look up to say he's quite lucky, but the man is already picking up his things and preparing to leave.%SPEECH_ON%Take care, stranger.%SPEECH_OFF%Before he goes, you ask what he plans to do with the text. He smiles.%SPEECH_ON%Who knows. Maybe I will simply return it, hm? Or maybe not.%SPEECH_OFF%}\""
   },
   {
@@ -60,7 +60,7 @@
     "key": "What was the second thing you came for?",
     "original": "What was the second thing you came for?",
     "translation": "你追寻的第二个东西是什么？",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'What was the second thing you came for?'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "We trade the book for the two jugs.",
     "original": "We trade the book for the two jugs.",
     "translation": "我们用这本书换两个罐子。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'We trade the book for the two jugs.'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "You gain a ",
     "original": "You gain a ",
     "translation": "你获得了一个 ",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain a ' + item.getName()"
   },
   {
@@ -108,7 +108,7 @@
     "key": "[img]gfx/ui/events/event_174.png[/img]{Yuchi bows for the briefest moment and when he stands he is holding a shield. At first glance, it appears to be nothing more than steel with ornate gildings around the edges, but suddenly an orb of yellow light cycle",
     "original": "[img]gfx/ui/events/event_174.png[/img]{Yuchi bows for the briefest moment and when he stands he is holding a shield. At first glance, it appears to be nothing more than steel with ornate gildings around the edges, but suddenly an orb of yellow light cycles around the outer rim, dancing around and around.%SPEECH_ON%They call it the Gilder's Embrace for the God's very divinity is said to be partitioned within its framing. See, if you were to turn this against your enemies, the light would grow to such blinding rays that your foes shall not see. And as you can tell, the light now is dull, for we are not enemies, stranger.%SPEECH_OFF%The man holds out his hand. You give him the book, and he gives you the shield. He does not even stare at the book, simply stows it away and gathers up his spear. You ask him what he intends to do with the text. He smiles.%SPEECH_ON%Who knows. Maybe I will simply return it, hm? Or maybe not.%SPEECH_OFF%}",
     "translation": "[img]gfx/ui/events/event_174.png[/img]{尉迟略一躬身，当他起身的时候他拿着一面盾牌。 第一眼，它看起来只是面边缘饰有华丽镀金纹样的钢盾，但是突然一个黄色光球开始环绕外缘，一圈一圈地跳动着。%SPEECH_ON%人们称它为“镀金者之拥”，因为据说盾框里封存着镀金者的一部分神性。 看，如果你把这个转向你的敌人，光会变得如此耀眼以至于让你的敌人失去视野。 你看得出来，现在光还很昏暗，因为我们不是敌人，陌生人。%SPEECH_OFF%那人伸出他的手。 你给了他书，而他给了你盾。 他甚至没有看向书，只把书收好，拿起长矛。 你问他要拿这些文献做什么。他笑道。%SPEECH_ON%谁知道呢。或许我只是要把它还回去，哼？又或许不会。%SPEECH_OFF%}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_174.png[/img]{Yuchi bows for the briefest moment and when he stands he is holding a shield. At first glance, it appears to be nothing more than steel with ornate gildings around the edges, but suddenly an orb of yellow light cycles around the outer rim, dancing around and around.%SPEECH_ON%They call it the Gilder's Embrace for the God's very divinity is said to be partitioned within its framing. See, if you were to turn this against your enemies, the light would grow to such blinding rays that your foes shall not see. And as you can tell, the light now is dull, for we are not enemies, stranger.%SPEECH_OFF%The man holds out his hand. You give him the book, and he gives you the shield. He does not even stare at the book, simply stows it away and gathers up his spear. You ask him what he intends to do with the text. He smiles.%SPEECH_ON%Who knows. Maybe I will simply return it, hm? Or maybe not.%SPEECH_OFF%}\""
   },
   {
@@ -116,7 +116,7 @@
     "key": "]50,000[/color] Crowns",
     "original": "]50,000[/color] Crowns",
     "translation": "]50,000[/color]克朗",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain [color=' + this.Const.UI.Color.PositiveEventValue + ']50,000[/color] Crowns'"
   },
   {
@@ -124,7 +124,7 @@
     "key": "You gain the ",
     "original": "You gain the ",
     "translation": "你获得了",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain the ' + item.getName()"
   },
   {

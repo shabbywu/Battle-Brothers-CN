@@ -20,7 +20,7 @@
     "key": "Small axes to be thrown in an overhand motion towards a target. Heavy enough to inflict serious damage to armor and shields from range.",
     "original": "Small axes to be thrown in an overhand motion towards a target. Heavy enough to inflict serious damage to armor and shields from range.",
     "translation": "需要用过肩姿势投掷的小斧。重量足以从远距离对盔甲和盾牌造成严重伤害。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Small axes to be thrown in an overhand motion towards a target. Heavy enough to inflict serious damage to armor and shields from range.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Throwing Weapon, One-Handed",
     "original": "Throwing Weapon, One-Handed",
     "translation": "投掷武器，单手持",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Categories = 'Throwing Weapon, One-Handed'"
   }
 ]

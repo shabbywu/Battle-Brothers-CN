@@ -20,7 +20,7 @@
     "key": "%[/color] of any damage to armor from attacks",
     "original": "%[/color] of any damage to armor from attacks",
     "translation": "%[/color] 的护甲伤害(对且仅对所有攻击生效)",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Only receive [color=' + this.Const.UI.Color.PositiveValue + ']' + fm + '%[/color] of any damage to armor from attacks'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "]This character's armor isn't protective enough to grant any benefit from having the Battleforged perk[/color]",
     "original": "]This character's armor isn't protective enough to grant any benefit from having the Battleforged perk[/color]",
     "translation": "]这名角色的盔甲没有足够的保护，无法从战斗锻造特技中获得任何好处[/color]",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + \"]This character's armor isn't protective enough to grant any benefit from having the Battleforged perk[/color]\""
   }
 ]

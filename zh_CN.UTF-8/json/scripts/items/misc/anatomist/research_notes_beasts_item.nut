@@ -12,7 +12,7 @@
     "key": "Potion of Blade Dancing",
     "original": "Potion of Blade Dancing",
     "translation": "刀锋舞者药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = 'Potion of Blade Dancing'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Potion of Malevolence",
     "original": "Potion of Malevolence",
     "translation": "怨毒药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = 'Potion of Malevolence'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Bloodgate Brew",
     "original": "Bloodgate Brew",
     "translation": "血门关药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = 'Bloodgate Brew'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Potion of Stoneskin",
     "original": "Potion of Stoneskin",
     "translation": "石肤药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = 'Potion of Stoneskin'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Quickfang Potion",
     "original": "Quickfang Potion",
     "translation": "迅牙药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = 'Quickfang Potion'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Webknecht",
     "original": "Webknecht",
     "translation": "蛛魔",
-    "stage": 1,
+    "stage": 5,
     "context": "creatureName = 'Webknecht'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Ifrit",
     "original": "Ifrit",
     "translation": "伊夫利特",
-    "stage": 1,
+    "stage": 5,
     "context": "creatureName = 'Ifrit'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Tincture of Emberblood",
     "original": "Tincture of Emberblood",
     "translation": "灰烬之血药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = 'Tincture of Emberblood'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "Draught of Godtree Roots",
     "original": "Draught of Godtree Roots",
     "translation": "神树根须药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = 'Draught of Godtree Roots'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Hyena",
     "original": "Hyena",
     "translation": "鬣狗",
-    "stage": 1,
+    "stage": 5,
     "context": "creatureName = 'Hyena'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Tracks your research on the beasts of the world",
     "original": "Tracks your research on the beasts of the world",
     "translation": "记录着战团对各种奇禽异兽的研究成果",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Tracks your research on the beasts of the world'"
   },
   {
@@ -100,7 +100,7 @@
     "key": "Hexe",
     "original": "Hexe",
     "translation": "女巫",
-    "stage": 1,
+    "stage": 5,
     "context": "creatureName = 'Hexe'"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Tome of Beasts",
     "original": "Tome of Beasts",
     "translation": "怪兽解剖指南",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Tome of Beasts'"
   },
   {
@@ -116,7 +116,7 @@
     "key": "Schrat",
     "original": "Schrat",
     "translation": "树人",
-    "stage": 1,
+    "stage": 5,
     "context": "creatureName = 'Schrat'"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Nightking's Draft",
     "original": "Nightking's Draft",
     "translation": "午夜君王药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = \"Nightking's Draft\""
   },
   {
@@ -140,7 +140,7 @@
     "key": "Fool's Treasure Potion",
     "original": "Fool's Treasure Potion",
     "translation": "愚者宝藏药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = \"Fool's Treasure Potion\""
   },
   {
@@ -156,7 +156,7 @@
     "key": "Serpent",
     "original": "Serpent",
     "translation": "大蛇",
-    "stage": 1,
+    "stage": 5,
     "context": "creatureName = 'Serpent'"
   },
   {
@@ -164,7 +164,7 @@
     "key": "Nachzehrer",
     "original": "Nachzehrer",
     "translation": "食尸鬼",
-    "stage": 1,
+    "stage": 5,
     "context": "creatureName = 'Nachzehrer'"
   },
   {
@@ -172,7 +172,7 @@
     "key": "Potion of Flesh Knitting",
     "original": "Potion of Flesh Knitting",
     "translation": "血肉编织药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = 'Potion of Flesh Knitting'"
   },
   {
@@ -180,7 +180,7 @@
     "key": "A treatise on the beasts of the world. Coded notes fill the margins in sections on the most interesting - and real - creatures.",
     "original": "A treatise on the beasts of the world. Coded notes fill the margins in sections on the most interesting - and real - creatures.",
     "translation": "一部论述世间各种怪兽的专著。写到那些最有意思、又确实存在的生物时，页边密密麻麻地写满了暗语笔记。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A treatise on the beasts of the world. Coded notes fill the margins in sections on the most interesting - and real - creatures.'"
   },
   {

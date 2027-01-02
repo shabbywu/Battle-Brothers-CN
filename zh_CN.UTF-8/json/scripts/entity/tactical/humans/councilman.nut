@@ -12,7 +12,7 @@
     "key": "the Younger",
     "original": "the Younger",
     "translation": "后起之秀",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Younger'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "the Trade Master",
     "original": "the Trade Master",
     "translation": "商贸主管",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Trade Master'"
   },
   {

@@ -12,7 +12,7 @@
     "key": "Has [color=",
     "original": "Has [color=",
     "translation": "武器施展不便，对近身敌人有 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Has [color=' + this.Const.UI.Color.NegativeValue + ']-15%[/color] chance to hit targets directly adjacent because the weapon is too unwieldy'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "]-15%[/color] chance to hit targets directly adjacent because the weapon is too unwieldy",
     "original": "]-15%[/color] chance to hit targets directly adjacent because the weapon is too unwieldy",
     "translation": "]-15%[/color] 命中惩罚",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Has [color=' + this.Const.UI.Color.NegativeValue + ']-15%[/color] chance to hit targets directly adjacent because the weapon is too unwieldy'"
   },
   {

@@ -4,7 +4,7 @@
     "key": "[img]gfx/ui/events/event_163.png[/img]{You welcome the man aboard. He gets to his feet.%SPEECH_ON%I'd like to fight with my own gear, but I'm not partial to it. After all, I was just trying to sell it, right? Give me what you think is best and point me in",
     "original": "[img]gfx/ui/events/event_163.png[/img]{You welcome the man aboard. He gets to his feet.%SPEECH_ON%I'd like to fight with my own gear, but I'm not partial to it. After all, I was just trying to sell it, right? Give me what you think is best and point me in the right direction. I'll show them what the Wolf of Arena Alley has to show!%SPEECH_OFF%}",
     "translation": "[img]gfx/ui/events/event_163.png[/img]{你欢迎他加入。 他站起身。%SPEECH_ON%我倒想用自己的装备作战，不过换别的也无所谓。 毕竟，我刚刚还试着卖掉它，对吗？ 把你觉得最好的装备给我，再给我指个方向。 我会给他们看看竞技街之狼的本事！%SPEECH_OFF%}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_163.png[/img]{You welcome the man aboard. He gets to his feet.%SPEECH_ON%I'd like to fight with my own gear, but I'm not partial to it. After all, I was just trying to sell it, right? Give me what you think is best and point me in the right direction. I'll show them what the Wolf of Arena Alley has to show!%SPEECH_OFF%}\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "Welcome aboard.",
     "original": "Welcome aboard.",
     "translation": "欢迎加入。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Welcome aboard.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "the Wolf",
     "original": "the Wolf",
     "translation": "狼",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Dude.setTitle('the Wolf')"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Well, good luck to you.",
     "original": "Well, good luck to you.",
     "translation": "好吧，祝你好运。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Well, good luck to you.'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Had a good laugh at a retired gladiator",
     "original": "Had a good laugh at a retired gladiator",
     "translation": "拿退役角斗士好好乐了一回",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(0.5, 'Had a good laugh at a retired gladiator')"
   },
   {
@@ -44,7 +44,7 @@
     "key": "[img]gfx/ui/events/event_163.png[/img]{The gladiator sits back down.%SPEECH_ON%Well, what the fuck was all that big bravado speech for?%SPEECH_OFF%%gladiator% apologizes, throwing you a glare between words whlie the rest of the company laughs.}",
     "original": "[img]gfx/ui/events/event_163.png[/img]{The gladiator sits back down.%SPEECH_ON%Well, what the fuck was all that big bravado speech for?%SPEECH_OFF%%gladiator% apologizes, throwing you a glare between words whlie the rest of the company laughs.}",
     "translation": "[img]gfx/ui/events/event_163.png[/img]{角斗士坐了下来。%SPEECH_ON%好吧，他妈的那些虚张声势的演讲是为了什么？%SPEECH_OFF%%gladiator% 向他道歉，说话间瞪了你一眼，战团里其他人则哈哈大笑。}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = '[img]gfx/ui/events/event_163.png[/img]{The gladiator sits back down.%SPEECH_ON%Well, what the fuck was all that big bravado speech for?%SPEECH_OFF%%gladiator% apologizes, throwing you a glare between words whlie the rest of the company laughs.}'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "No, thanks.",
     "original": "No, thanks.",
     "translation": "不了，谢谢。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'No, thanks.'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "We'd have use of you.",
     "original": "We'd have use of you.",
     "translation": "我们可以用上你。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"We'd have use of you.\""
   },
   {
@@ -76,7 +76,7 @@
     "key": "]1,000[/color] Crowns",
     "original": "]1,000[/color] Crowns",
     "translation": "]1,000[/color]克朗",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You lose [color=' + this.Const.UI.Color.NegativeEventValue + ']1,000[/color] Crowns'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Perhaps %gladiator% can convince you to join us.",
     "original": "Perhaps %gladiator% can convince you to join us.",
     "translation": "或许 %gladiator% 能说服你加入我们。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Perhaps %gladiator% can convince you to join us.'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Wolf of Arena Alley? Ah, alright.",
     "original": "Wolf of Arena Alley? Ah, alright.",
     "translation": "竞技街之狼？啊，好的。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Wolf of Arena Alley? Ah, alright.'"
   },
   {
@@ -100,7 +100,7 @@
     "key": "You lose [color=",
     "original": "You lose [color=",
     "translation": "你失去了[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You lose [color=' + this.Const.UI.Color.NegativeEventValue + ']1,000[/color] Crowns'"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Safe travels.",
     "original": "Safe travels.",
     "translation": "旅途平安。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Safe travels.'"
   },
   {
@@ -116,7 +116,7 @@
     "key": "You gain a ",
     "original": "You gain a ",
     "translation": "你获得了一个 ",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain a ' + a.getName()"
   },
   {
@@ -132,7 +132,7 @@
     "key": "We'll take the armor for 1,000 crowns.",
     "original": "We'll take the armor for 1,000 crowns.",
     "translation": "我们要这个盔甲，这是1000克朗。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"We'll take the armor for 1,000 crowns.\""
   },
   {
@@ -148,7 +148,7 @@
     "key": "No, thanks, we're good.",
     "original": "No, thanks, we're good.",
     "translation": "不了，谢谢，我们没事。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"No, thanks, we're good.\""
   },
   {
@@ -156,7 +156,7 @@
     "key": "%name%, also known as Wolf of Arena Alley, is a retired gladiator, but an active sellsword. He's been earning crowns by killing for a long time, and it shows both in his experience and his age.",
     "original": "%name%, also known as Wolf of Arena Alley, is a retired gladiator, but an active sellsword. He's been earning crowns by killing for a long time, and it shows both in his experience and his age.",
     "translation": "%name%，人称竞技街之狼，退出了角斗士生涯，作为佣兵继续活跃着。 他靠杀人赚克朗很久了，这在他的经验和年龄上都有所体现。",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Dude.getBackground().m.RawDescription = \"%name%, also known as Wolf of Arena Alley, is a retired gladiator, but an active sellsword. He's been earning crowns by killing for a long time, and it shows both in his experience and his age.\""
   },
   {
@@ -164,7 +164,7 @@
     "key": "[img]gfx/ui/events/event_163.png[/img]{You come across an old man in the street. He wouldn't be particularly remarkable, except for the fact that he is owner of a particularly nice set of equipment. A bit worn and torn, but nice. And, of course, the fact ",
     "original": "[img]gfx/ui/events/event_163.png[/img]{You come across an old man in the street. He wouldn't be particularly remarkable, except for the fact that he is owner of a particularly nice set of equipment. A bit worn and torn, but nice. And, of course, the fact he's an elder and hasn't had these items stolen from him is evidence of something else going on here.%SPEECH_ON%The Crownling stares, the Crownling wonders.%SPEECH_OFF%The man says as he bites in a loaf of bread. He looks up at you.%SPEECH_ON%My name is %retired%. I once fought in the arenas, but retired five years ago. Not by choice, mind. I was tasked with throwing a match, but instead I cut the opponent's head off. Said opponent was the son of a Vizier. This particular detail was not shared with me at the time. Those five years I spoke of? Spent them in a dungeon.%SPEECH_OFF%}",
     "translation": "[img]gfx/ui/events/event_163.png[/img]{你在街上碰到一位老人。 他并不突出，除开他拥有一副非常不错的装备。 有点破旧了，但还不错。 再说，一个老人能保住这些装备没被人偷走，本身就很说明问题。%SPEECH_ON%逐币者盯着，逐币者寻思着。%SPEECH_OFF%他一边说一边啃了一口面包。他抬头看着你。%SPEECH_ON%我的名字是 %retired%。我曾经在竞技场战斗，但是五年前退休了。 注意，可不是我自愿的。有人要我故意输掉一场比赛，我却砍下了对手的脑袋。 这个对手是维齐尔的一个儿子。 这事当时可没人告诉我。 我刚才说的这五年？ 花在了地牢里。%SPEECH_OFF%}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_163.png[/img]{You come across an old man in the street. He wouldn't be particularly remarkable, except for the fact that he is owner of a particularly nice set of equipment. A bit worn and torn, but nice. And, of course, the fact he's an elder and hasn't had these items stolen from him is evidence of something else going on here.%SPEECH_ON%The Crownling stares, the Crownling wonders.%SPEECH_OFF%The man says as he bites in a loaf of bread. He looks up at you.%SPEECH_ON%My name is %retired%. I once fought in the arenas, but retired five years ago. Not by choice, mind. I was tasked with throwing a match, but instead I cut the opponent's head off. Said opponent was the son of a Vizier. This particular detail was not shared with me at the time. Those five years I spoke of? Spent them in a dungeon.%SPEECH_OFF%}\""
   },
   {
@@ -180,7 +180,7 @@
     "key": "sha256:9f7d79d9b6a23846d45c57a0e6f66e3bc2721ff5656d9a00f8c1ba8e9dc1b114",
     "original": "Sorry.",
     "translation": "对不起。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Sorry.\""
   }
 ]

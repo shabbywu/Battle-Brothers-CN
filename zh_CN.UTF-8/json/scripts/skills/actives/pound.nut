@@ -60,7 +60,7 @@
     "key": "%[/color] chance to stun on a hit",
     "original": "%[/color] chance to stun on a hit",
     "translation": "%[/color] 几率造成昏迷",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Has a [color=' + this.Const.UI.Color.PositiveValue + ']' + this.m.StunChance + '%[/color] chance to stun on a hit'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Pound",
     "original": "Pound",
     "translation": "重磅打击",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Pound'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Pound the target into the ground with the chain and striking head. Somewhat unpredictable, but able to strike over or around shield cover with a bit of luck. A target hit with enough force may be stunned for one turn.",
     "original": "Pound the target into the ground with the chain and striking head. Somewhat unpredictable, but able to strike over or around shield cover with a bit of luck. A target hit with enough force may be stunned for one turn.",
     "translation": "用链条和锤头把目标砸倒在地。其伤害不定，但只要一点点运气，就可以从上方或侧方绕过盾牌的防御。这样大的力道或许足以击晕目标一回合。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Pound the target into the ground with the chain and striking head. Somewhat unpredictable, but able to strike over or around shield cover with a bit of luck. A target hit with enough force may be stunned for one turn.'"
   },
   {
@@ -116,7 +116,7 @@
     "key": "Has a [color=",
     "original": "Has a [color=",
     "translation": "命中时有 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Has a [color=' + this.Const.UI.Color.PositiveValue + ']' + this.m.StunChance + '%[/color] chance to stun on a hit'"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Ignores the bonus to Melee Defense granted by shields",
     "original": "Ignores the bonus to Melee Defense granted by shields",
     "translation": "无视盾牌提供的近战防御加成",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Ignores the bonus to Melee Defense granted by shields'"
   }
 ]

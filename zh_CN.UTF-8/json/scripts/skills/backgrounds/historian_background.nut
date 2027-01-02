@@ -4,7 +4,7 @@
     "key": "The %companyname% continued its decline and many non-fighters such as %name% the historian saw this as a good time to leave. You tried to keep up with these men, but the historian was particularly easy to find: he left a paper trail. You sought the man ou",
     "original": "The %companyname% continued its decline and many non-fighters such as %name% the historian saw this as a good time to leave. You tried to keep up with these men, but the historian was particularly easy to find: he left a paper trail. You sought the man out, asking scribes if they had heard of him. They said he was a mere little man writing a tome about how dark, violent, and pointless the life of a sellsword is.",
     "translation": "随着%companyname%持续走下坡路，许多非战斗人员觉得是时候离开了，其中也包括历史学家%name%。你试着了解这些人的近况，而历史学家特别好找：他留下了书面记录。你通过抄写员们打听到了他的消息。他们说他只是一个小人物，正在写一本揭露佣兵生活是多么黑暗、暴力和毫无意义的书。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.BadEnding = 'The %companyname% continued its decline and many non-fighters such as %name% the historian saw this as a good time to leave. You tried to keep up with these men, but the historian was particularly easy to find: he left a paper trail. You sought the man out, asking scribes if they had heard of him. They said he was a mere little man writing a tome about how dark, violent, and pointless the life of a sellsword is.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Historians are studious individuals with vast amounts of knowledge, none of it any use on the battlefield.",
     "original": "Historians are studious individuals with vast amounts of knowledge, none of it any use on the battlefield.",
     "translation": "历史学家勤奋好学，学识渊博，可这些知识在战场上毫无用处。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.BackgroundDescription = 'Historians are studious individuals with vast amounts of knowledge, none of it any use on the battlefield.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "You did not expect the historian, %name%, to stay in the company forever. He eventually left and it is said he took with him a large trove of scrolls. As it turns out, he was compiling a list of the %companyname%'s achievements. He created a codex of all ",
     "original": "You did not expect the historian, %name%, to stay in the company forever. He eventually left and it is said he took with him a large trove of scrolls. As it turns out, he was compiling a list of the %companyname%'s achievements. He created a codex of all its accomplishments, enshrining the name of all the mercenaries into the history books for future generations to see. You hope they learn something from your doings.",
     "translation": "你没指望历史学家%name%会永远留在战团里。他终于还是离开了，据说走的时候还带着一大批卷轴。原来他一直在整理%companyname%的战绩。他将战团的全部功绩编纂成册，把每一名佣兵的名字都载入史册，供后人查阅。你希望他们能从你们的所作所为中学到些什么。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.GoodEnding = \"You did not expect the historian, %name%, to stay in the company forever. He eventually left and it is said he took with him a large trove of scrolls. As it turns out, he was compiling a list of the %companyname%'s achievements. He created a codex of all its accomplishments, enshrining the name of all the mercenaries into the history books for future generations to see. You hope they learn something from your doings.\""
   },
   {
@@ -36,7 +36,7 @@
     "key": "the Studious",
     "original": "the Studious",
     "translation": "好学者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Studious'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "the Owl",
     "original": "the Owl",
     "translation": "猫头鹰",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Owl'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "the Historian",
     "original": "the Historian",
     "translation": "历史学家",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Historian'"
   },
   {

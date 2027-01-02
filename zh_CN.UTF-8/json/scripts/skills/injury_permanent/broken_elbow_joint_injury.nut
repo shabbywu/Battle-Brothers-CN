@@ -20,7 +20,7 @@
     "key": "A broken elbow that never fully healed hinders all movement of the arm and severely reduces combat effectiveness.",
     "original": "A broken elbow that never fully healed hinders all movement of the arm and severely reduces combat effectiveness.",
     "translation": "肘关节骨折后一直没能完全愈合，整条手臂动起来都不方便，战斗力也大打折扣。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A broken elbow that never fully healed hinders all movement of the arm and severely reduces combat effectiveness.'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Broken Elbow Joint",
     "original": "Broken Elbow Joint",
     "translation": "肘关节骨折",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Broken Elbow Joint'"
   },
   {

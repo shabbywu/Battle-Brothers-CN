@@ -4,7 +4,7 @@
     "key": "Brazier",
     "original": "Brazier",
     "translation": "火盆",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'Brazier';"
   },
   {
@@ -12,7 +12,7 @@
     "key": "A brazier filled with burnt wood.",
     "original": "A brazier filled with burnt wood.",
     "translation": "盛满烧过的木柴的火盆。",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'A brazier filled with burnt wood.';"
   }
 ]

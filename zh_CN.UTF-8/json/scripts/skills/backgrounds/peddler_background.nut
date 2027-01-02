@@ -28,7 +28,7 @@
     "key": "A man of the sale, %name% the peddler couldn't stay fighting for long. He eventually left the %companyname% to go out and start his own business. Recently, you got word that he was selling trinkets with the company's sigil on them. You specifically told h",
     "original": "A man of the sale, %name% the peddler couldn't stay fighting for long. He eventually left the %companyname% to go out and start his own business. Recently, you got word that he was selling trinkets with the company's sigil on them. You specifically told him he can do whatever he wants except just this one thing, but apparently your warning merely fostered the idea in him. When you went to tell him to stop, he slammed a crown-bulging satchel on his rather ornate table, saying it was your 'cut.' He sells those trinkets to this day.",
     "translation": "作为一个买卖人，小贩%name%没办法长时间参加战斗。他最终离开了%companyname%，开始自己的生意。最近，你听说他在卖印有战团标志的小饰品。你明确告诉过他，他干什么都行，唯独这样不行，但显然你的警告只是助长了他心中的这种想法。当你去叫他停下来的时候，他猛然将装了许多克朗的挎包扔在他那相当华丽的桌子上，并表示这是你的“分成”。他至今仍在出售那些小饰品。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.GoodEnding = \"A man of the sale, %name% the peddler couldn't stay fighting for long. He eventually left the %companyname% to go out and start his own business. Recently, you got word that he was selling trinkets with the company's sigil on them. You specifically told him he can do whatever he wants except just this one thing, but apparently your warning merely fostered the idea in him. When you went to tell him to stop, he slammed a crown-bulging satchel on his rather ornate table, saying it was your 'cut.' He sells those trinkets to this day.\""
   },
   {
@@ -36,7 +36,7 @@
     "key": "With hard times hitting the %companyname%, many brothers saw fit to return to their old lives. %name% the peddler was no different. Last you heard he got the tar beaten out of him trying to sell stolen wares that 'fell off the wagon' to the very merchant ",
     "original": "With hard times hitting the %companyname%, many brothers saw fit to return to their old lives. %name% the peddler was no different. Last you heard he got the tar beaten out of him trying to sell stolen wares that 'fell off the wagon' to the very merchant which they originally belonged.",
     "translation": "由于%companyname%遭遇困境，许多兄弟们打算回归他们以前的生活。小贩%name%也不例外。你最后听说，他想把一批“从车上掉下来”的赃物卖给一个商人，偏巧人家就是失主，他挨了顿痛打。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.BadEnding = \"With hard times hitting the %companyname%, many brothers saw fit to return to their old lives. %name% the peddler was no different. Last you heard he got the tar beaten out of him trying to sell stolen wares that 'fell off the wagon' to the very merchant which they originally belonged.\""
   }
 ]

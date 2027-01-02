@@ -12,7 +12,7 @@
     "key": "Has lost too many friends",
     "original": "Has lost too many friends",
     "translation": "失去了太多的朋友",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Oldguard.worsenMood(1.0, 'Has lost too many friends')"
   },
   {
@@ -20,7 +20,7 @@
     "key": "To absent friends...",
     "original": "To absent friends...",
     "translation": "为那些缺席的朋友…",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'To absent friends...'"
   },
   {
@@ -28,7 +28,7 @@
     "key": " has become a drunkard",
     "original": " has become a drunkard",
     "translation": "变成了一个酒鬼",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Oldguard.getName() + ' has become a drunkard'"
   },
   {

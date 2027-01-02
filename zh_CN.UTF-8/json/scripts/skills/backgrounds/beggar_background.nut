@@ -4,7 +4,7 @@
     "key": "Beggars aren't the most determined persons, and living on the street tends to be detrimental to their health.",
     "original": "Beggars aren't the most determined persons, and living on the street tends to be detrimental to their health.",
     "translation": "乞丐可说不上有什么决心，流落街头也损害了他们的健康。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.BackgroundDescription = \"Beggars aren't the most determined persons, and living on the street tends to be detrimental to their health.\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "the Liar",
     "original": "the Liar",
     "translation": "骗子",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Liar'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "the Homeless",
     "original": "the Homeless",
     "translation": "流民",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Homeless'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "the Ragged",
     "original": "the Ragged",
     "translation": "破衣烂衫",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Ragged'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "The fighting life is a rough one, and %name% the once-beggar saw fit to retire from it before it became a deadly one. Unfortunately, he went back to beggaring. Word has it that a nobleman cleaned a city of riff-raff and sent them marching north despite it",
     "original": "The fighting life is a rough one, and %name% the once-beggar saw fit to retire from it before it became a deadly one. Unfortunately, he went back to beggaring. Word has it that a nobleman cleaned a city of riff-raff and sent them marching north despite it being winter. Cold and hungry, %name% died on the side of a road, a tin cup frozen to his finger.",
     "translation": "战斗生活充满艰辛，曾经的乞丐%name%趁它还没变得要命，选择了退役。可怜他只能靠乞讨过活。据说有位贵族要清理城里的闲杂人等，竟不顾正值冬天，硬把他们往北赶。饥寒交迫的%name%死在路边，手指上还冻着他的小钱罐儿。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.BadEnding = 'The fighting life is a rough one, and %name% the once-beggar saw fit to retire from it before it became a deadly one. Unfortunately, he went back to beggaring. Word has it that a nobleman cleaned a city of riff-raff and sent them marching north despite it being winter. Cold and hungry, %name% died on the side of a road, a tin cup frozen to his finger.'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "the Sloth",
     "original": "the Sloth",
     "translation": "懒汉",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Sloth'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "the Beggar",
     "original": "the Beggar",
     "translation": "要饭的",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Beggar'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "the Skunk",
     "original": "the Skunk",
     "translation": "臭鼬",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Skunk'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "the Sluggard",
     "original": "the Sluggard",
     "translation": "懒蛋",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Sluggard'"
   },
   {
@@ -100,7 +100,7 @@
     "key": "the Dirty",
     "original": "the Dirty",
     "translation": "脏兮兮",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Dirty'"
   },
   {
@@ -108,7 +108,7 @@
     "key": "the Poor",
     "original": "the Poor",
     "translation": "穷光蛋",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Poor'"
   },
   {
@@ -116,7 +116,7 @@
     "key": "the Idle",
     "original": "the Idle",
     "translation": "无业游民",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Idle'"
   },
   {
@@ -124,7 +124,7 @@
     "key": "the Useless",
     "original": "the Useless",
     "translation": "白吃饱",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Useless'"
   },
   {
@@ -132,7 +132,7 @@
     "key": "the Sick",
     "original": "the Sick",
     "translation": "病秧子",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Sick'"
   },
   {
@@ -140,7 +140,7 @@
     "key": "Beggar",
     "original": "Beggar",
     "translation": "乞丐",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Beggar'"
   }
 ]

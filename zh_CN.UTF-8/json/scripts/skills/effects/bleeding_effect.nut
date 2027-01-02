@@ -12,7 +12,7 @@
     "key": " had his bleeding wound quickly close thanks to his unnatural physiology",
     "original": " had his bleeding wound quickly close thanks to his unnatural physiology",
     "translation": "靠他的后天生理机能迅速止血",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(this.getContainer().getActor()) + ' had his bleeding wound quickly close thanks to his unnatural physiology')"
   },
   {

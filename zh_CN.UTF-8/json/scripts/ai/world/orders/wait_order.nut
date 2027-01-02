@@ -4,6 +4,6 @@
     "key": "Waiting",
     "original": "Waiting",
     "translation": "等待",
-    "stage": 1
+    "stage": 5
   }
 ]

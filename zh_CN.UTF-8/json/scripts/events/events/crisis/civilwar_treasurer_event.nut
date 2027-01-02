@@ -4,7 +4,7 @@
     "key": "We gotta look out for ourselves first.",
     "original": "We gotta look out for ourselves first.",
     "translation": "我们得先照顾好自己。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'We gotta look out for ourselves first.'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Oh well.",
     "original": "Oh well.",
     "translation": "噢，好吧。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Oh well.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "We did some good this day.",
     "original": "We did some good this day.",
     "translation": "今天我们做了一件大好事。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'We did some good this day.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "[img]gfx/ui/events/event_72.png[/img]While marching the lands, you come to find a farmer being accosted by a well-to-do looking man. Seeing you, the farmer quickly calls out.%SPEECH_ON%Sir, help me! This treasurer wants to take my crops!%SPEECH_OFF%The tr",
     "original": "[img]gfx/ui/events/event_72.png[/img]While marching the lands, you come to find a farmer being accosted by a well-to-do looking man. Seeing you, the farmer quickly calls out.%SPEECH_ON%Sir, help me! This treasurer wants to take my crops!%SPEECH_OFF%The treasurer nods, seemingly as though there's no crime being committed here.%SPEECH_ON%That is correct. I've been sent from %noblehouse% and I am here to collect food stores for the army. This is our land, and thus our crops.%SPEECH_OFF%The grind of war gets steadily worse... %randombrother% asks what you want to do.",
     "translation": "[img]gfx/ui/events/event_72.png[/img]当你在行军时，你发现一个农夫正被一个看上去很富裕的人纠缠。 看到你，农夫很快叫了起来。%SPEECH_ON%先生，帮帮我！这位司库要拿走我的庄稼！%SPEECH_OFF%司库理所当然地点了点头。%SPEECH_ON%没错。我是 %noblehouse% 派来为军队收集粮食的。 这是我们的土地，也是我们的庄稼。%SPEECH_OFF%战争带来的苦难日益深重…… %randombrother% 问你想做什么。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_72.png[/img]While marching the lands, you come to find a farmer being accosted by a well-to-do looking man. Seeing you, the farmer quickly calls out.%SPEECH_ON%Sir, help me! This treasurer wants to take my crops!%SPEECH_OFF%The treasurer nods, seemingly as though there's no crime being committed here.%SPEECH_ON%That is correct. I've been sent from %noblehouse% and I am here to collect food stores for the army. This is our land, and thus our crops.%SPEECH_OFF%The grind of war gets steadily worse... %randombrother% asks what you want to do.\""
   },
   {
@@ -36,7 +36,7 @@
     "key": "You gain ",
     "original": "You gain ",
     "translation": "你获得了",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain ' + food.getName()"
   },
   {
@@ -44,7 +44,7 @@
     "key": "You threatened one of their treasurers",
     "original": "You threatened one of their treasurers",
     "translation": "你威胁了他们的一个司库",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.NobleHouse.addPlayerRelation(this.Const.World.Assets.RelationNobleContractFail, 'You threatened one of their treasurers')"
   },
   {
@@ -60,7 +60,7 @@
     "key": "[img]gfx/ui/events/event_72.png[/img]While you feel bad for the farmer, feelings aren't exactly worth much when there's a great war going on between the noble houses. You choose not to involve yourself. As the treasurer's daytalers carry sacks of grain on",
     "original": "[img]gfx/ui/events/event_72.png[/img]While you feel bad for the farmer, feelings aren't exactly worth much when there's a great war going on between the noble houses. You choose not to involve yourself. As the treasurer's daytalers carry sacks of grain onto a wagon, he comes over to talk.%SPEECH_ON%I'll tell the nobility of your, well, noble decision here. You could have caused a stir, but you did not. Thank you, mercenary. The men of our army needed this food more than you can know.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_72.png[/img]你虽同情农夫，可贵族家族之间正打着大战，同情心也值不了几个钱。 你选择置身事外。 当司库的临时工把一袋袋的谷物搬上载重货车时，他走过来说。%SPEECH_ON%我要向贵族们禀报你这个，嗯，高贵的决定。 你本可以阻止我们，但你没有。 谢谢你，雇佣兵。我们军队的人比你想象的更需要这些食物。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_72.png[/img]While you feel bad for the farmer, feelings aren't exactly worth much when there's a great war going on between the noble houses. You choose not to involve yourself. As the treasurer's daytalers carry sacks of grain onto a wagon, he comes over to talk.%SPEECH_ON%I'll tell the nobility of your, well, noble decision here. You could have caused a stir, but you did not. Thank you, mercenary. The men of our army needed this food more than you can know.%SPEECH_OFF%\""
   },
   {
@@ -68,7 +68,7 @@
     "key": "[img]gfx/ui/events/event_72.png[/img]Initially, it seemed as though there were two options here, but as a sellsword free from the bonds of nobility, responsibility, and well, any sort of social shackle, you choose a third angle: taking the food for you an",
     "original": "[img]gfx/ui/events/event_72.png[/img]Initially, it seemed as though there were two options here, but as a sellsword free from the bonds of nobility, responsibility, and well, any sort of social shackle, you choose a third angle: taking the food for you and your men. Both treasurer and farmer protest, but your men draw their blades, which is a quick way to silence any sort of debate.\n\n In total, there's really not that much to take and you get the ire of the common man as well as the nobility for the trouble.",
     "translation": "[img]gfx/ui/events/event_72.png[/img]起初，这里似乎有两个选择，但是作为一个没有贵族责任和任何社会束缚的佣兵，你有了第三个选择：给你和你的人拿食物。 司库和农夫都表示抗议，但是你的手下拔出了刀，这一招能让任何争论立刻平息。\n\n 总的来说，没什么好拿的，而且你会为此惹恼平民和贵族。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_72.png[/img]Initially, it seemed as though there were two options here, but as a sellsword free from the bonds of nobility, responsibility, and well, any sort of social shackle, you choose a third angle: taking the food for you and your men. Both treasurer and farmer protest, but your men draw their blades, which is a quick way to silence any sort of debate.\n\n In total, there's really not that much to take and you get the ire of the common man as well as the nobility for the trouble.\""
   },
   {
@@ -84,7 +84,7 @@
     "key": "You respected the authority of one of their treasurers",
     "original": "You respected the authority of one of their treasurers",
     "translation": "你尊重他们中的一个司库的权威",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.NobleHouse.addPlayerRelation(this.Const.World.Assets.RelationNobleContractSuccess, 'You respected the authority of one of their treasurers')"
   },
   {
@@ -100,7 +100,7 @@
     "key": "Leave that farmer alone!",
     "original": "Leave that farmer alone!",
     "translation": "离那个农夫远点！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Leave that farmer alone!'"
   },
   {
@@ -108,7 +108,7 @@
     "key": "This is none of our business.",
     "original": "This is none of our business.",
     "translation": "这不关我们的事。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'This is none of our business.'"
   },
   {
@@ -116,7 +116,7 @@
     "key": "You helped a farmer in peril",
     "original": "You helped a farmer in peril",
     "translation": "你帮助了一个处境危险的农夫",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(0.25, 'You helped a farmer in peril')"
   }
 ]

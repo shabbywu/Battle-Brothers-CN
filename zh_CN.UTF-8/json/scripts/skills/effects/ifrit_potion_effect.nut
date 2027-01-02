@@ -4,7 +4,7 @@
     "key": "Further mutations will cause a longer period of sickness",
     "original": "Further mutations will cause a longer period of sickness",
     "translation": "下次喝下突变药剂会导致更长时间的疾病",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Further mutations will cause a longer period of sickness'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "This character's skin is hard and stone-like, granting [color=",
     "original": "This character's skin is hard and stone-like, granting [color=",
     "translation": "这个角色的皮肤坚硬如石头，增加 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = \"This character's skin is hard and stone-like, granting [color=\" + this.Const.UI.Color.PositiveValue + ']25[/color] points of natural armor'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "]25[/color] points of natural armor",
     "original": "]25[/color] points of natural armor",
     "translation": "]25[/color] 天然护甲点数",
-    "stage": 1,
+    "stage": 5,
     "context": "text = \"This character's skin is hard and stone-like, granting [color=\" + this.Const.UI.Color.PositiveValue + ']25[/color] points of natural armor'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Stone Skin",
     "original": "Stone Skin",
     "translation": "护体石肤",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Stone Skin'"
   }
 ]

@@ -20,7 +20,7 @@
     "key": "I should be more careful what I say.",
     "original": "I should be more careful what I say.",
     "translation": "我说话得再小心点。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'I should be more careful what I say.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Pleased you slew an Oathbringer heretic",
     "original": "Pleased you slew an Oathbringer heretic",
     "translation": "很高兴你杀死了一名渡誓者异端",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(0.75, 'Pleased you slew an Oathbringer heretic')"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Kill him.",
     "original": "Kill him.",
     "translation": "杀了他。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Kill him.'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Is horrified that you ordered a captive tortured",
     "original": "Is horrified that you ordered a captive tortured",
     "translation": "对您下令拷问俘虏感到震惊。",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.worsenMood(0.75, 'Is horrified that you ordered a captive tortured')"
   },
   {
@@ -92,7 +92,7 @@
     "key": "We'll find the jawbone yet.",
     "original": "We'll find the jawbone yet.",
     "translation": "我们还会找到下颌骨的。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"We'll find the jawbone yet.\""
   },
   {
@@ -100,7 +100,7 @@
     "key": "Justice has been done.",
     "original": "Justice has been done.",
     "translation": "伸张了正义。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Justice has been done.'"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Disliked that you slew a captive in cold blood",
     "original": "Disliked that you slew a captive in cold blood",
     "translation": "不喜欢你冷血杀死了一个俘虏",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.worsenMood(0.5, 'Disliked that you slew a captive in cold blood')"
   },
   {
@@ -124,7 +124,7 @@
     "key": "Damn Oathbringer scum.",
     "original": "Damn Oathbringer scum.",
     "translation": "该死的渡誓者杂种。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Damn Oathbringer scum.'"
   },
   {
@@ -132,7 +132,7 @@
     "key": " suffers heavy wounds",
     "original": " suffers heavy wounds",
     "translation": "遭受重伤",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Torturer.getName() + ' suffers heavy wounds'"
   },
   {
@@ -140,7 +140,7 @@
     "key": "You almost let a captive Oathbringer roam free",
     "original": "You almost let a captive Oathbringer roam free",
     "translation": "你差点放走了一名被俘的渡誓者",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.worsenMood(0.75, 'You almost let a captive Oathbringer roam free')"
   },
   {
@@ -148,7 +148,7 @@
     "key": "Let him go.",
     "original": "Let him go.",
     "translation": "放他走。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Let him go.'"
   },
   {
@@ -156,7 +156,7 @@
     "key": "You gain ",
     "original": "You gain ",
     "translation": "你获得了",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain ' + item.getName()"
   },
   {
@@ -172,7 +172,7 @@
     "key": "Tortured an Oathbringer heretic",
     "original": "Tortured an Oathbringer heretic",
     "translation": "拷问了一名渡誓者异端",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(1.25, 'Tortured an Oathbringer heretic')"
   }
 ]

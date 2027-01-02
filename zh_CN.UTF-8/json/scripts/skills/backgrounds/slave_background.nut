@@ -4,7 +4,7 @@
     "key": "the Prisoner",
     "original": "the Prisoner",
     "translation": "囚犯",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Prisoner'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "the Kidnapped",
     "original": "the Kidnapped",
     "translation": "被劫持者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Kidnapped'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "No morale check triggered for non-indebted allies upon dying",
     "original": "No morale check triggered for non-indebted allies upon dying",
     "translation": "该负债者死亡时，不会触发非负债者队友的士气检查",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'No morale check triggered for non-indebted allies upon dying'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "the Unfree",
     "original": "the Unfree",
     "translation": "不自由者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Unfree'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "the Pale",
     "original": "the Pale",
     "translation": "苍白者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Pale'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "{You can tell %name% is a northerner simply by appearance. And his servitude in the south has come by way of being indebted to the Gilder whom he has transgressed with his faith in the heretical old gods. | %name% bears the features of a northerner, easil",
     "original": "{You can tell %name% is a northerner simply by appearance. And his servitude in the south has come by way of being indebted to the Gilder whom he has transgressed with his faith in the heretical old gods. | %name% bears the features of a northerner, easily capturing the eye of passing men or women. It also happened to catch the attention of a priest who claimed the northerner was indebted to the Gilder and promptly sold the interloper into servitude. | A northerner, %name% was once a soldier sent south on patrol. Lost in the desert, his troop slowly dwindled until he was the last survivor. Manhunters caught him and brought him back from the brink, and of course sold him into servitude once his healed body was worth something. | Despite being a northerner and thus easily spotted, %name% unwisely sought the criminal life and was caught thieving pomegranates from a Vizier's garden. He's lucky to have his head, but now serves as a commodity of labor on the Manhunting markets.}",
     "translation": "{你从外表就可以看出%name%是个北方人。他信奉被视为异端的旧神，因而触犯了镀金者，欠下了债，这才在南方沦为奴隶。 | %name%有着北方人的面容，很容易吸引男男女女的目光。这也引起了一位祭司的注意，后者声称这位北方人欠下了对镀金者的债务，于是把这位闯入者卖成了奴隶。 | 作为一个北方人，%name%曾是一名被派往南方巡逻的士兵。他们一队人在沙漠中失去了方向，逐渐减员，直到他成为了唯一的幸存者。猎奴者抓住了他，将他从死亡边缘拉了回来，当然，等他养好了身子，能卖上价钱了，就把他卖作了奴隶。 | 尽管%name%是个显眼的北方人，他还是不明智地走上了犯罪道路，他在从一个维齐尔的花园里偷石榴时被抓住了。他幸运地保住了性命，但现在成了猎奴者市场上的一种劳力商品。}",
-    "stage": 1,
+    "stage": 5,
     "context": "return \"{You can tell %name% is a northerner simply by appearance. And his servitude in the south has come by way of being indebted to the Gilder whom he has transgressed with his faith in the heretical old gods. | %name% bears the features of a northerner, easily capturing the eye of passing men or women. It also happened to catch the attention of a priest who claimed the northerner was indebted to the Gilder and promptly sold the interloper into servitude. | A northerner, %name% was once a soldier sent south on patrol. Lost in the desert, his troop slowly dwindled until he was the last survivor. Manhunters caught him and brought him back from the brink, and of course sold him into servitude once his healed body was worth something. | Despite being a northerner and thus easily spotted, %name% unwisely sought the criminal life and was caught thieving pomegranates from a Vizier's garden. He's lucky to have his head, but now serves as a commodity of labor on the Manhunting markets.}\";"
   },
   {
@@ -68,7 +68,7 @@
     "key": "the Captive",
     "original": "the Captive",
     "translation": "俘虏",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Captive'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "the Northerner",
     "original": "the Northerner",
     "translation": "北方人",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Northerner'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "%name% the indebted has had a rough life and you've both contributed to that and helped alleviate it in some way. You found him as a slave in the south, far from family and home. You 'hired' him essentially for free and worked him as an enslaved sellsword",
     "original": "%name% the indebted has had a rough life and you've both contributed to that and helped alleviate it in some way. You found him as a slave in the south, far from family and home. You 'hired' him essentially for free and worked him as an enslaved sellsword. After you left the %companyname%, his name was removed from the ledger of indebted and he was for all intents and purposes a free man. He stayed with the company and has been rising through its ranks ever since. You stand at an odd relation to the man. He's never thanked you, nor has he expressed ill.",
     "translation": "负债者%name%一生受尽苦难，其中有你的一份功劳。说起来，你倒也多少帮他减轻了些苦难。你在南方找到他时，他还是个奴隶，远离家人和家园。你基本上是免费“雇佣”了他，并将他作为奴隶佣兵驱使。在你离开%companyname%之后，他的名字已经从债务簿上删除了，实际上已经成为了自由人。他留在了战团里，且从那以后他的职位一直在上升。你和这个人之间的关系很奇怪，他从来没有感谢过你，也没有表现过任何不满。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.GoodEnding = \"%name% the indebted has had a rough life and you've both contributed to that and helped alleviate it in some way. You found him as a slave in the south, far from family and home. You 'hired' him essentially for free and worked him as an enslaved sellsword. After you left the %companyname%, his name was removed from the ledger of indebted and he was for all intents and purposes a free man. He stayed with the company and has been rising through its ranks ever since. You stand at an odd relation to the man. He's never thanked you, nor has he expressed ill.\""
   },
   {
@@ -100,7 +100,7 @@
     "key": "the Indebted",
     "original": "the Indebted",
     "translation": "负债者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Indebted'"
   },
   {
@@ -116,7 +116,7 @@
     "key": "the Restrained",
     "original": "the Restrained",
     "translation": "受监者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Restrained'"
   },
   {
@@ -124,7 +124,7 @@
     "key": "the Unlucky",
     "original": "the Unlucky",
     "translation": "倒霉蛋",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Unlucky'"
   },
   {
@@ -132,7 +132,7 @@
     "key": "the Shackled",
     "original": "the Shackled",
     "translation": "受铐者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Shackled'"
   },
   {
@@ -140,7 +140,7 @@
     "key": "the Enslaved",
     "original": "the Enslaved",
     "translation": "受奴役者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Enslaved'"
   },
   {
@@ -148,7 +148,7 @@
     "key": "the Bound",
     "original": "the Bound",
     "translation": "被缚者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Bound'"
   }
 ]

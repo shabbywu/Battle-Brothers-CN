@@ -4,7 +4,7 @@
     "key": "Puny",
     "original": "Puny",
     "translation": "弱小的",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'Puny';"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Impossible",
     "original": "Impossible",
     "translation": "不可能",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'Impossible';"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Weaker",
     "original": "Weaker",
     "translation": "较弱",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'Weaker';"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Slightly Weaker",
     "original": "Slightly Weaker",
     "translation": "稍弱",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'Slightly Weaker';"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Challenging",
     "original": "Challenging",
     "translation": "具有挑战性的",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'Challenging';"
   },
   {
@@ -76,7 +76,7 @@
     "key": "Deadly",
     "original": "Deadly",
     "translation": "致命",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'Deadly';"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Unknown",
     "original": "Unknown",
     "translation": "未知的",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'Unknown';"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Even",
     "original": "Even",
     "translation": "势均力敌",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'Even';"
   },
   {

@@ -4,7 +4,7 @@
     "key": "]-35%[/color] Initiative",
     "original": "]-35%[/color] Initiative",
     "translation": "]-35%[/color]主动值",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + ']-35%[/color] Initiative'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Thick vines of unnatural growth hold this character in place and hamper their ability to defend themself. To break free, the vines will have to be cut down.",
     "original": "Thick vines of unnatural growth hold this character in place and hamper their ability to defend themself. To break free, the vines will have to be cut down.",
     "translation": "非自然长出的茂密藤蔓将这个角色固定在了原地，限制了他自我保护的能力。只有砍掉藤蔓才能挣脱。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Thick vines of unnatural growth hold this character in place and hamper their ability to defend themself. To break free, the vines will have to be cut down.'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Trapped in Vines",
     "original": "Trapped in Vines",
     "translation": "藤蔓缠身",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Trapped in Vines'"
   }
 ]

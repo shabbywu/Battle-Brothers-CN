@@ -4,7 +4,7 @@
     "key": "We'll destroy this thing!",
     "original": "We'll destroy this thing!",
     "translation": "我们要毁掉这东西！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"We'll destroy this thing!\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "We need to get out of here! Fast!",
     "original": "We need to get out of here! Fast!",
     "translation": "我们得离开这里！快！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'We need to get out of here! Fast!'"
   },
   {

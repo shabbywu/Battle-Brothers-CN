@@ -12,7 +12,7 @@
     "key": "Have 2 men with the hammer mastery perk.",
     "original": "Have 2 men with the hammer mastery perk.",
     "translation": "拥有2名掌握锤精通特技的队员。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.TooltipText = 'Have 2 men with the hammer mastery perk.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Have men with the hammer mastery perk",
     "original": "Have men with the hammer mastery perk",
     "translation": "拥有掌握锤精通特技的队员",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.UIText = 'Have men with the hammer mastery perk'"
   },
   {

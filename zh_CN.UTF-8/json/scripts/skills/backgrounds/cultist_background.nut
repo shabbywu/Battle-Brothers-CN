@@ -4,7 +4,7 @@
     "key": "the Odd",
     "original": "the Odd",
     "translation": "怪人",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Odd'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "the Lost",
     "original": "the Lost",
     "translation": "迷失者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Lost'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "the Misguided",
     "original": "the Misguided",
     "translation": "歧途者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Misguided'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "the Fanatic",
     "original": "the Fanatic",
     "translation": "狂热者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Fanatic'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Cultists have a resolve to spread further their cult that is second to few.",
     "original": "Cultists have a resolve to spread further their cult that is second to few.",
     "translation": "论起传教的决心，邪教徒可谓鲜有对手。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.BackgroundDescription = 'Cultists have a resolve to spread further their cult that is second to few.'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "the Believer",
     "original": "the Believer",
     "translation": "信徒",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Believer'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "the Occultist",
     "original": "the Occultist",
     "translation": "神秘学者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Occultist'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "The cultist, %name%, left the company with a band of cloaked converts. You know not what became of him, but every so often you have dreams in which he appears. He's often standing by himself in a great void and there is always someone, or something, linge",
     "original": "The cultist, %name%, left the company with a band of cloaked converts. You know not what became of him, but every so often you have dreams in which he appears. He's often standing by himself in a great void and there is always someone, or something, lingering in the black beyond. Every night, this image gets a little more clear, and each night you find yourself staying up later and later just to avoid dreaming at all.",
     "translation": "邪教徒%name%离开了战团，还带走了一群披着斗篷的皈依者。你不知道他后来如何，但你偶尔会梦见他，梦里他往往独自站在无垠的虚空中，更远处的黑暗里总有个人，又或者是什么东西，徘徊不去。一夜又一夜，这个画面变得越来越清晰，为了避免做梦，你不自觉熬得越来越晚。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.GoodEnding = \"The cultist, %name%, left the company with a band of cloaked converts. You know not what became of him, but every so often you have dreams in which he appears. He's often standing by himself in a great void and there is always someone, or something, lingering in the black beyond. Every night, this image gets a little more clear, and each night you find yourself staying up later and later just to avoid dreaming at all.\""
   },
   {
@@ -84,7 +84,7 @@
     "key": "the Insane",
     "original": "the Insane",
     "translation": "疯狂者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Insane'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "the Cultist",
     "original": "the Cultist",
     "translation": "邪教徒",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Cultist'"
   },
   {
@@ -100,7 +100,7 @@
     "key": "the Zealot",
     "original": "the Zealot",
     "translation": "狂信者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Zealot'"
   },
   {
@@ -108,7 +108,7 @@
     "key": "the Mad",
     "original": "the Mad",
     "translation": "疯子",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Mad'"
   },
   {
@@ -116,7 +116,7 @@
     "key": "You heard that %name%, the cultist, left the company at some juncture and went out to spread his faith. There's no telling what became of him, but there was a recent inquisition against unholy faiths and hundreds of 'men in dark cloaks with even darker in",
     "original": "You heard that %name%, the cultist, left the company at some juncture and went out to spread his faith. There's no telling what became of him, but there was a recent inquisition against unholy faiths and hundreds of 'men in dark cloaks with even darker intentions' were burned at the stake across the realm.",
     "translation": "你听说，邪教徒%name%在某个时刻离开了战团，出去传播他的信仰。没人知道他近况如何，不过，前不久的一场异端审判中，全国各地有数百个“斗篷漆黑、用心更黑的家伙”被绑上火刑柱活活烧死。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.BadEnding = \"You heard that %name%, the cultist, left the company at some juncture and went out to spread his faith. There's no telling what became of him, but there was a recent inquisition against unholy faiths and hundreds of 'men in dark cloaks with even darker intentions' were burned at the stake across the realm.\""
   },
   {

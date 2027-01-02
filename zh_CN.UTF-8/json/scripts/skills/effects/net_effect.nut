@@ -4,7 +4,7 @@
     "key": "]-45%[/color] Initiative",
     "original": "]-45%[/color] Initiative",
     "translation": "]-45%[/color]主动值",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + ']-45%[/color] Initiative'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "A large net holds this character in place and hampers their ability to defend themself. To break free, the net will have to be cut.",
     "original": "A large net holds this character in place and hampers their ability to defend themself. To break free, the net will have to be cut.",
     "translation": "一张大网将这个角色固定在了原地，限制了他自我保护的能力。只有割开网才能挣脱。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A large net holds this character in place and hampers their ability to defend themself. To break free, the net will have to be cut.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Trapped in Net",
     "original": "Trapped in Net",
     "translation": "被困网中",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Trapped in Net'"
   },
   {

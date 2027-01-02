@@ -4,7 +4,7 @@
     "key": "A fireplace for cooking.",
     "original": "A fireplace for cooking.",
     "translation": "用来做饭的火堆。",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'A fireplace for cooking.';"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Fireplace",
     "original": "Fireplace",
     "translation": "火堆",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'Fireplace';"
   }
 ]

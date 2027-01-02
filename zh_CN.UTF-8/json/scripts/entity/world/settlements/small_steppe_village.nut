@@ -4,7 +4,7 @@
     "key": "Sudheim",
     "original": "Sudheim",
     "translation": "南风乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlen','Krauchthal','Brunnenthal','Erlach','Treiten','Tentlingen','Himmelsdorf','Thurn','Subingen','Thunstetten','Rothenbach','Sandheim','Sonstedt','Siegau','Strohdorf','Sonnheim','Sandfels','Sonnfels','Attendorn','Strauchdorf','Kargau','Sudheim','Krauchdorf','Dornen','Dornthal','Dornheim'])"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Sandfels",
     "original": "Sandfels",
     "translation": "沙岩乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlen','Krauchthal','Brunnenthal','Erlach','Treiten','Tentlingen','Himmelsdorf','Thurn','Subingen','Thunstetten','Rothenbach','Sandheim','Sonstedt','Siegau','Strohdorf','Sonnheim','Sandfels','Sonnfels','Attendorn','Strauchdorf','Kargau','Sudheim','Krauchdorf','Dornen','Dornthal','Dornheim'])"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Thurn",
     "original": "Thurn",
     "translation": "穿行乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlen','Krauchthal','Brunnenthal','Erlach','Treiten','Tentlingen','Himmelsdorf','Thurn','Subingen','Thunstetten','Rothenbach','Sandheim','Sonstedt','Siegau','Strohdorf','Sonnheim','Sandfels','Sonnfels','Attendorn','Strauchdorf','Kargau','Sudheim','Krauchdorf','Dornen','Dornthal','Dornheim'])"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Tentlingen",
     "original": "Tentlingen",
     "translation": "亭立乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlen','Krauchthal','Brunnenthal','Erlach','Treiten','Tentlingen','Himmelsdorf','Thurn','Subingen','Thunstetten','Rothenbach','Sandheim','Sonstedt','Siegau','Strohdorf','Sonnheim','Sandfels','Sonnfels','Attendorn','Strauchdorf','Kargau','Sudheim','Krauchdorf','Dornen','Dornthal','Dornheim'])"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Attendorn",
     "original": "Attendorn",
     "translation": "暗棘乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlen','Krauchthal','Brunnenthal','Erlach','Treiten','Tentlingen','Himmelsdorf','Thurn','Subingen','Thunstetten','Rothenbach','Sandheim','Sonstedt','Siegau','Strohdorf','Sonnheim','Sandfels','Sonnfels','Attendorn','Strauchdorf','Kargau','Sudheim','Krauchdorf','Dornen','Dornthal','Dornheim'])"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Sonnheim",
     "original": "Sonnheim",
     "translation": "照日乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlen','Krauchthal','Brunnenthal','Erlach','Treiten','Tentlingen','Himmelsdorf','Thurn','Subingen','Thunstetten','Rothenbach','Sandheim','Sonstedt','Siegau','Strohdorf','Sonnheim','Sandfels','Sonnfels','Attendorn','Strauchdorf','Kargau','Sudheim','Krauchdorf','Dornen','Dornthal','Dornheim'])"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Wohlen",
     "original": "Wohlen",
     "translation": "安乐乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlen','Krauchthal','Brunnenthal','Erlach','Treiten','Tentlingen','Himmelsdorf','Thurn','Subingen','Thunstetten','Rothenbach','Sandheim','Sonstedt','Siegau','Strohdorf','Sonnheim','Sandfels','Sonnfels','Attendorn','Strauchdorf','Kargau','Sudheim','Krauchdorf','Dornen','Dornthal','Dornheim'])"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Dornheim",
     "original": "Dornheim",
     "translation": "荆棘乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlen','Krauchthal','Brunnenthal','Erlach','Treiten','Tentlingen','Himmelsdorf','Thurn','Subingen','Thunstetten','Rothenbach','Sandheim','Sonstedt','Siegau','Strohdorf','Sonnheim','Sandfels','Sonnfels','Attendorn','Strauchdorf','Kargau','Sudheim','Krauchdorf','Dornen','Dornthal','Dornheim'])"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Thunstetten",
     "original": "Thunstetten",
     "translation": "善行乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlen','Krauchthal','Brunnenthal','Erlach','Treiten','Tentlingen','Himmelsdorf','Thurn','Subingen','Thunstetten','Rothenbach','Sandheim','Sonstedt','Siegau','Strohdorf','Sonnheim','Sandfels','Sonnfels','Attendorn','Strauchdorf','Kargau','Sudheim','Krauchdorf','Dornen','Dornthal','Dornheim'])"
   },
   {
@@ -76,7 +76,7 @@
     "key": "Treiten",
     "original": "Treiten",
     "translation": "猎场镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlen','Krauchthal','Brunnenthal','Erlach','Treiten','Tentlingen','Himmelsdorf','Thurn','Subingen','Thunstetten','Rothenbach','Sandheim','Sonstedt','Siegau','Strohdorf','Sonnheim','Sandfels','Sonnfels','Attendorn','Strauchdorf','Kargau','Sudheim','Krauchdorf','Dornen','Dornthal','Dornheim'])"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Kargau",
     "original": "Kargau",
     "translation": "瘠贫滩",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlen','Krauchthal','Brunnenthal','Erlach','Treiten','Tentlingen','Himmelsdorf','Thurn','Subingen','Thunstetten','Rothenbach','Sandheim','Sonstedt','Siegau','Strohdorf','Sonnheim','Sandfels','Sonnfels','Attendorn','Strauchdorf','Kargau','Sudheim','Krauchdorf','Dornen','Dornthal','Dornheim'])"
   },
   {
@@ -92,7 +92,7 @@
     "key": "A small village in the steppe living mainly off of modest trading.",
     "original": "A small village in the steppe living mainly off of modest trading.",
     "translation": "草原上的一座小村庄，村民主要靠做些小买卖为生。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A small village in the steppe living mainly off of modest trading.'"
   },
   {
@@ -100,7 +100,7 @@
     "key": "Himmelsdorf",
     "original": "Himmelsdorf",
     "translation": "天空乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlen','Krauchthal','Brunnenthal','Erlach','Treiten','Tentlingen','Himmelsdorf','Thurn','Subingen','Thunstetten','Rothenbach','Sandheim','Sonstedt','Siegau','Strohdorf','Sonnheim','Sandfels','Sonnfels','Attendorn','Strauchdorf','Kargau','Sudheim','Krauchdorf','Dornen','Dornthal','Dornheim'])"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Dornthal",
     "original": "Dornthal",
     "translation": "荆棘原",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlen','Krauchthal','Brunnenthal','Erlach','Treiten','Tentlingen','Himmelsdorf','Thurn','Subingen','Thunstetten','Rothenbach','Sandheim','Sonstedt','Siegau','Strohdorf','Sonnheim','Sandfels','Sonnfels','Attendorn','Strauchdorf','Kargau','Sudheim','Krauchdorf','Dornen','Dornthal','Dornheim'])"
   },
   {
@@ -116,7 +116,7 @@
     "key": "Rothenbach",
     "original": "Rothenbach",
     "translation": "红溪乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlen','Krauchthal','Brunnenthal','Erlach','Treiten','Tentlingen','Himmelsdorf','Thurn','Subingen','Thunstetten','Rothenbach','Sandheim','Sonstedt','Siegau','Strohdorf','Sonnheim','Sandfels','Sonnfels','Attendorn','Strauchdorf','Kargau','Sudheim','Krauchdorf','Dornen','Dornthal','Dornheim'])"
   },
   {
@@ -124,7 +124,7 @@
     "key": "Dornen",
     "original": "Dornen",
     "translation": "荆棘地",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlen','Krauchthal','Brunnenthal','Erlach','Treiten','Tentlingen','Himmelsdorf','Thurn','Subingen','Thunstetten','Rothenbach','Sandheim','Sonstedt','Siegau','Strohdorf','Sonnheim','Sandfels','Sonnfels','Attendorn','Strauchdorf','Kargau','Sudheim','Krauchdorf','Dornen','Dornthal','Dornheim'])"
   },
   {
@@ -132,7 +132,7 @@
     "key": "A small village in the steppe living mainly off of modest trading",
     "original": "A small village in the steppe living mainly off of modest trading",
     "translation": "草原上的一座小村庄，村民主要靠做些小买卖为生",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.UIDescription = 'A small village in the steppe living mainly off of modest trading'"
   },
   {
@@ -140,7 +140,7 @@
     "key": "Siegau",
     "original": "Siegau",
     "translation": "胜利滩",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlen','Krauchthal','Brunnenthal','Erlach','Treiten','Tentlingen','Himmelsdorf','Thurn','Subingen','Thunstetten','Rothenbach','Sandheim','Sonstedt','Siegau','Strohdorf','Sonnheim','Sandfels','Sonnfels','Attendorn','Strauchdorf','Kargau','Sudheim','Krauchdorf','Dornen','Dornthal','Dornheim'])"
   },
   {
@@ -148,7 +148,7 @@
     "key": "Brunnenthal",
     "original": "Brunnenthal",
     "translation": "打井原",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlen','Krauchthal','Brunnenthal','Erlach','Treiten','Tentlingen','Himmelsdorf','Thurn','Subingen','Thunstetten','Rothenbach','Sandheim','Sonstedt','Siegau','Strohdorf','Sonnheim','Sandfels','Sonnfels','Attendorn','Strauchdorf','Kargau','Sudheim','Krauchdorf','Dornen','Dornthal','Dornheim'])"
   },
   {
@@ -156,7 +156,7 @@
     "key": "Erlach",
     "original": "Erlach",
     "translation": "傲鹰乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlen','Krauchthal','Brunnenthal','Erlach','Treiten','Tentlingen','Himmelsdorf','Thurn','Subingen','Thunstetten','Rothenbach','Sandheim','Sonstedt','Siegau','Strohdorf','Sonnheim','Sandfels','Sonnfels','Attendorn','Strauchdorf','Kargau','Sudheim','Krauchdorf','Dornen','Dornthal','Dornheim'])"
   },
   {
@@ -164,7 +164,7 @@
     "key": "Krauchdorf",
     "original": "Krauchdorf",
     "translation": "蜿蜒乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlen','Krauchthal','Brunnenthal','Erlach','Treiten','Tentlingen','Himmelsdorf','Thurn','Subingen','Thunstetten','Rothenbach','Sandheim','Sonstedt','Siegau','Strohdorf','Sonnheim','Sandfels','Sonnfels','Attendorn','Strauchdorf','Kargau','Sudheim','Krauchdorf','Dornen','Dornthal','Dornheim'])"
   },
   {
@@ -172,7 +172,7 @@
     "key": "Subingen",
     "original": "Subingen",
     "translation": "南望乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlen','Krauchthal','Brunnenthal','Erlach','Treiten','Tentlingen','Himmelsdorf','Thurn','Subingen','Thunstetten','Rothenbach','Sandheim','Sonstedt','Siegau','Strohdorf','Sonnheim','Sandfels','Sonnfels','Attendorn','Strauchdorf','Kargau','Sudheim','Krauchdorf','Dornen','Dornthal','Dornheim'])"
   },
   {
@@ -180,7 +180,7 @@
     "key": "Krauchthal",
     "original": "Krauchthal",
     "translation": "蜿蜒原",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlen','Krauchthal','Brunnenthal','Erlach','Treiten','Tentlingen','Himmelsdorf','Thurn','Subingen','Thunstetten','Rothenbach','Sandheim','Sonstedt','Siegau','Strohdorf','Sonnheim','Sandfels','Sonnfels','Attendorn','Strauchdorf','Kargau','Sudheim','Krauchdorf','Dornen','Dornthal','Dornheim'])"
   },
   {
@@ -188,7 +188,7 @@
     "key": "Strauchdorf",
     "original": "Strauchdorf",
     "translation": "灌木乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlen','Krauchthal','Brunnenthal','Erlach','Treiten','Tentlingen','Himmelsdorf','Thurn','Subingen','Thunstetten','Rothenbach','Sandheim','Sonstedt','Siegau','Strohdorf','Sonnheim','Sandfels','Sonnfels','Attendorn','Strauchdorf','Kargau','Sudheim','Krauchdorf','Dornen','Dornthal','Dornheim'])"
   },
   {
@@ -196,7 +196,7 @@
     "key": "Sonstedt",
     "original": "Sonstedt",
     "translation": "此如乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlen','Krauchthal','Brunnenthal','Erlach','Treiten','Tentlingen','Himmelsdorf','Thurn','Subingen','Thunstetten','Rothenbach','Sandheim','Sonstedt','Siegau','Strohdorf','Sonnheim','Sandfels','Sonnfels','Attendorn','Strauchdorf','Kargau','Sudheim','Krauchdorf','Dornen','Dornthal','Dornheim'])"
   },
   {
@@ -204,7 +204,7 @@
     "key": "Sonnfels",
     "original": "Sonnfels",
     "translation": "照日岩",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlen','Krauchthal','Brunnenthal','Erlach','Treiten','Tentlingen','Himmelsdorf','Thurn','Subingen','Thunstetten','Rothenbach','Sandheim','Sonstedt','Siegau','Strohdorf','Sonnheim','Sandfels','Sonnfels','Attendorn','Strauchdorf','Kargau','Sudheim','Krauchdorf','Dornen','Dornthal','Dornheim'])"
   },
   {
@@ -212,7 +212,7 @@
     "key": "Sandheim",
     "original": "Sandheim",
     "translation": "沙土乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlen','Krauchthal','Brunnenthal','Erlach','Treiten','Tentlingen','Himmelsdorf','Thurn','Subingen','Thunstetten','Rothenbach','Sandheim','Sonstedt','Siegau','Strohdorf','Sonnheim','Sandfels','Sonnfels','Attendorn','Strauchdorf','Kargau','Sudheim','Krauchdorf','Dornen','Dornthal','Dornheim'])"
   },
   {
@@ -220,7 +220,7 @@
     "key": "Strohdorf",
     "original": "Strohdorf",
     "translation": "秸秆乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlen','Krauchthal','Brunnenthal','Erlach','Treiten','Tentlingen','Himmelsdorf','Thurn','Subingen','Thunstetten','Rothenbach','Sandheim','Sonstedt','Siegau','Strohdorf','Sonnheim','Sandfels','Sonnfels','Attendorn','Strauchdorf','Kargau','Sudheim','Krauchdorf','Dornen','Dornthal','Dornheim'])"
   }
 ]

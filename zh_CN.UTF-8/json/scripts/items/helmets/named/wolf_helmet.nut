@@ -4,7 +4,7 @@
     "key": "Helmet of the Wolf",
     "original": "Helmet of the Wolf",
     "translation": "狼盔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Helmet of the Wolf'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Beast Cap",
     "original": "Beast Cap",
     "translation": "兽帽",
-    "stage": 1,
+    "stage": 5,
     "context": "'Beast Cap'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Predator Crown",
     "original": "Predator Crown",
     "translation": "捕食者之冠",
-    "stage": 1,
+    "stage": 5,
     "context": "'Predator Crown'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Berserker Coif",
     "original": "Berserker Coif",
     "translation": "狂战士头肩巾",
-    "stage": 1,
+    "stage": 5,
     "context": "'Berserker Coif'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Wolf Crown",
     "original": "Wolf Crown",
     "translation": "狼冠",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wolf Crown'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "A sturdy metal helmet with attached mail, covered with an impressive wolf head.",
     "original": "A sturdy metal helmet with attached mail, covered with an impressive wolf head.",
     "translation": "一顶配有链甲，上盖惹眼狼头的结实金属头盔。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A sturdy metal helmet with attached mail, covered with an impressive wolf head.'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Beast Coif",
     "original": "Beast Coif",
     "translation": "猛兽头肩巾",
-    "stage": 1,
+    "stage": 5,
     "context": "'Beast Coif'"
   }
 ]

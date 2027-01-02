@@ -4,7 +4,7 @@
     "key": "Full Mail",
     "original": "Full Mail",
     "translation": "全身链甲",
-    "stage": 1,
+    "stage": 5,
     "context": "'Full Mail'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Pageantry",
     "original": "Pageantry",
     "translation": "盛典礼服",
-    "stage": 1,
+    "stage": 5,
     "context": "'Pageantry'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Chainmail",
     "original": "Chainmail",
     "translation": "锁甲",
-    "stage": 1,
+    "stage": 5,
     "context": "'Chainmail'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Noble Mail",
     "original": "Noble Mail",
     "translation": "贵族链甲",
-    "stage": 1,
+    "stage": 5,
     "context": "'Noble Mail'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Truly fit for a knight, this mail hauberk is made from the highest quality materials and boasts precious decorations and ornaments.",
     "original": "Truly fit for a knight, this mail hauberk is made from the highest quality materials and boasts precious decorations and ornaments.",
     "translation": "用最好的材料制成，最华贵的饰品装点，这件长身链甲配得上一位正牌骑士。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Truly fit for a knight, this mail hauberk is made from the highest quality materials and boasts precious decorations and ornaments.'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Swank",
     "original": "Swank",
     "translation": "优雅",
-    "stage": 1,
+    "stage": 5,
     "context": "'Swank'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Mail Hauberk",
     "original": "Mail Hauberk",
     "translation": "全身链铠",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mail Hauberk'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Heraldic Mail",
     "original": "Heraldic Mail",
     "translation": "纹章链甲",
-    "stage": 1,
+    "stage": 5,
     "context": "'Heraldic Mail'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "Honor",
     "original": "Honor",
     "translation": "荣耀",
-    "stage": 1,
+    "stage": 5,
     "context": "'Honor'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Grandiosity",
     "original": "Grandiosity",
     "translation": "华丽",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grandiosity'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Splendor",
     "original": "Splendor",
     "translation": "辉煌",
-    "stage": 1,
+    "stage": 5,
     "context": "'Splendor'"
   }
 ]

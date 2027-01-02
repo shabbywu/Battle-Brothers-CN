@@ -4,7 +4,7 @@
     "key": "Ancient Mail",
     "original": "Ancient Mail",
     "translation": "古代链甲",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Ancient Mail'"
   },
   {

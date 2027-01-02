@@ -4,7 +4,7 @@
     "key": "Got friendly with some ladies in ",
     "original": "Got friendly with some ladies in ",
     "translation": "和几位女士打得火热——",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Eunuch.improveMood(1.5, 'Got friendly with some ladies in ' + _event.m.Town.getName())"
   },
   {
@@ -28,7 +28,7 @@
     "key": "A hidden talent.",
     "original": "A hidden talent.",
     "translation": "真是深藏不露的本事。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'A hidden talent.'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "One of your men got a reputation with the ladies",
     "original": "One of your men got a reputation with the ladies",
     "translation": "你的一个手下在女士们中享有盛名",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Town.getOwner().addPlayerRelation(this.Const.World.Assets.RelationCivilianContractSuccess, 'One of your men got a reputation with the ladies')"
   }
 ]

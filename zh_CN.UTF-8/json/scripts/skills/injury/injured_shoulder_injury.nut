@@ -4,7 +4,7 @@
     "key": "Injured Shoulder",
     "original": "Injured Shoulder",
     "translation": "肩部受伤",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Injured Shoulder'"
   },
   {

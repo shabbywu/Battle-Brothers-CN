@@ -4,7 +4,7 @@
     "key": ": Breaking Free!",
     "original": ": Breaking Free!",
     "translation": ": 脱困！",
-    "stage": 1,
+    "stage": 5,
     "context": "\"* \" + _entity.getName() + \": Breaking Free!\""
   }
 ]

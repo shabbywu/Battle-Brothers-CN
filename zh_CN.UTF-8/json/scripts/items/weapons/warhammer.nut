@@ -20,7 +20,7 @@
     "key": "A short iron warhammer that easily batters through armor plates.",
     "original": "A short iron warhammer that easily batters through armor plates.",
     "translation": "一把短柄铁战锤，能轻易地击穿盔甲。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A short iron warhammer that easily batters through armor plates.'"
   }
 ]

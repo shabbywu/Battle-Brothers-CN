@@ -4,7 +4,7 @@
     "key": "Cat Potion",
     "original": "Cat Potion",
     "translation": "灵猫药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Cat Potion'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "]+20[/color] Initiative",
     "original": "]+20[/color] Initiative",
     "translation": "]+20[/color]主动值",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.PositiveValue + ']+20[/color] Initiative'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Right-click or drag onto the currently selected character in order to drink. This item will be consumed in the process.",
     "original": "Right-click or drag onto the currently selected character in order to drink. This item will be consumed in the process.",
     "translation": "右键单击或拖动到当前选定的角色上进行饮用。此物品会在使用过程中消耗掉。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Right-click or drag onto the currently selected character in order to drink. This item will be consumed in the process.'"
   }
 ]

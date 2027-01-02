@@ -4,7 +4,7 @@
     "key": "Cultist Procession",
     "original": "Cultist Procession",
     "translation": "邪教徒游行",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Cultist Procession'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "There's a procession of cultists going through the city; a steady stream of people seemingly manifested themselves out of thin air and now slowly makes their way along the main roads. Clad in muted colors they ring bells and chant monotonously the name of",
     "original": "There's a procession of cultists going through the city; a steady stream of people seemingly manifested themselves out of thin air and now slowly makes their way along the main roads. Clad in muted colors they ring bells and chant monotonously the name of Davkul.",
     "translation": "一支邪教徒的游行队伍正在穿城而过。人群仿佛凭空冒出来一般，沿着大路缓缓前行，络绎不绝。他们身穿暗淡的衣袍，一边摇铃，一边用单调的声调反复吟唱达库尔的名号。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = \"There's a procession of cultists going through the city; a steady stream of people seemingly manifested themselves out of thin air and now slowly makes their way along the main roads. Clad in muted colors they ring bells and chant monotonously the name of Davkul.\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "It has awakened! The sleeping beast is about to rise from its century long slumber! Go to %settlement% and my brothers in faith will tell you the same! Davkul will come!",
     "original": "It has awakened! The sleeping beast is about to rise from its century long slumber! Go to %settlement% and my brothers in faith will tell you the same! Davkul will come!",
     "translation": "它醒了！沉睡百年的巨兽就要起身了！去 %settlement%，我虔诚的兄弟们也会这么说的！达库尔就要来了！",
-    "stage": 1,
+    "stage": 5,
     "context": "'It has awakened! The sleeping beast is about to rise from its century long slumber! Go to %settlement% and my brothers in faith will tell you the same! Davkul will come!'"
   },
   {
@@ -28,7 +28,7 @@
     "key": " now has a ",
     "original": " now has a ",
     "translation": "现在有",
-    "stage": 1,
+    "stage": 5,
     "context": "return _s + ' now has a ' + this.m.Name;"
   },
   {
@@ -36,7 +36,7 @@
     "key": "%settlement% is swarming with strange cultists, they are surely up to no good! Somebody should send the witch hunters their way, I'd say!",
     "original": "%settlement% is swarming with strange cultists, they are surely up to no good! Somebody should send the witch hunters their way, I'd say!",
     "translation": "奇怪的邪教徒蜂拥到 %settlement% 去了，肯定不是为了干什么好事！要我说，应该有人把女巫猎人派过去！",
-    "stage": 1,
+    "stage": 5,
     "context": "\"%settlement% is swarming with strange cultists, they are surely up to no good! Somebody should send the witch hunters their way, I'd say!\""
   },
   {
@@ -44,7 +44,7 @@
     "key": " no longer has a ",
     "original": " no longer has a ",
     "translation": "不再有",
-    "stage": 1,
+    "stage": 5,
     "context": "return _s + ' no longer has a ' + this.m.Name;"
   },
   {
@@ -52,7 +52,7 @@
     "key": "I just saw the most bone chilling procession coming through %settlement%! Masked figures, whipping themselves on the backs until they were all bloodied up...",
     "original": "I just saw the most bone chilling procession coming through %settlement%! Masked figures, whipping themselves on the backs until they were all bloodied up...",
     "translation": "我刚看到最令人毛骨悚然的游行队伍经过 %settlement%！蒙面的人影，鞭打着自己的后背，直到他们都血淋淋的…",
-    "stage": 1,
+    "stage": 5,
     "context": "'I just saw the most bone chilling procession coming through %settlement%! Masked figures, whipping themselves on the backs until they were all bloodied up...'"
   }
 ]

@@ -4,7 +4,7 @@
     "key": "We wait for the goblins to attack first, then we charge!",
     "original": "We wait for the goblins to attack first, then we charge!",
     "translation": "我们等着地精先进攻，然后再冲锋！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'We wait for the goblins to attack first, then we charge!'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "We attack now!",
     "original": "We attack now!",
     "translation": "我们现在进攻！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'We attack now!'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "It was nothing, honest.",
     "original": "It was nothing, honest.",
     "translation": "我只是做了一点微小的贡献。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'It was nothing, honest.'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "You gain ",
     "original": "You gain ",
     "translation": "你获得了",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain ' + food.getName()"
   },
   {
@@ -52,7 +52,7 @@
     "key": "[img]gfx/ui/events/event_60.png[/img]{You order the men to wait for the right moment.\n\n When the peasants march further down the road, the goblins waylaid them with a volley of poison arrows. The arguing men go down, arrows stuck in their chests, muscles ",
     "original": "[img]gfx/ui/events/event_60.png[/img]{You order the men to wait for the right moment.\n\n When the peasants march further down the road, the goblins waylaid them with a volley of poison arrows. The arguing men go down, arrows stuck in their chests, muscles stiffening, faces drawn taut as the poison courses through. A few other men grab the reins from their wives and steer the wagons around. Some stand guard, a bunch of pitchfork-carrying farmers for a  rearguard, but they don't last long in the face of the dishonorable gobbos. Seeing that the goblins are scattered in their attack, you order the %companyname% to begin its own ambush.}",
     "translation": "[img]gfx/ui/events/event_60.png[/img]{你命令士兵们等待合适的时机。\n\n 当农民们沿着大路继续前进时，一群地精用一排毒箭拦截了他们。 争吵的人们倒下了，箭刺进他们的胸膛，他们肌肉僵硬、面部绷紧、身中剧毒。 其他几个男人从他们的妻子手中夺过缰绳，驾着载重货车打算逃跑。 一些拿着草叉的农夫站出来殿后，但是他们在地精们的突袭面前坚持不了多久。 看见地精们已经开始分散进攻，你命令 %companyname% 发起伏击。}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_60.png[/img]{You order the men to wait for the right moment.\n\n When the peasants march further down the road, the goblins waylaid them with a volley of poison arrows. The arguing men go down, arrows stuck in their chests, muscles stiffening, faces drawn taut as the poison courses through. A few other men grab the reins from their wives and steer the wagons around. Some stand guard, a bunch of pitchfork-carrying farmers for a  rearguard, but they don't last long in the face of the dishonorable gobbos. Seeing that the goblins are scattered in their attack, you order the %companyname% to begin its own ambush.}\""
   },
   {
@@ -68,7 +68,7 @@
     "key": "[img]gfx/ui/events/event_59.png[/img]{Cresting a small hill, you see a caravan of people along the road. They're trundling down the path with pots and pans clinking along the wagon sides, children swinging their legs off the edges, women at the front bidd",
     "original": "[img]gfx/ui/events/event_59.png[/img]{Cresting a small hill, you see a caravan of people along the road. They're trundling down the path with pots and pans clinking along the wagon sides, children swinging their legs off the edges, women at the front bidding the draught animals forward with sharp whippings. Men march together, looking at a map and arguing over it, gesticulating in different directions to show a difference in geographic opinion. And then, further up the road, beyond the travelers' eyes, are a few goblins laying in the grass. %randombrother% sees them, too, and comments.%SPEECH_ON%We'd best get down there now, sir, before there's a slaughter.%SPEECH_OFF%%randombrother2% shrugs.%SPEECH_ON%Or... we let the goblins make their move, then we swoop in and clean up the mess. Easier to fight them when they're tangled up, no?%SPEECH_OFF%}",
     "translation": "[img]gfx/ui/events/event_59.png[/img]{在爬一座小山的时候，你看到一队人马正沿着路行进。 他们正沿着小路走着，载重货车边的锅碗瓢盆叮当作响，孩子们把腿从边缘上甩下来，前面的女人用鞭子命令牲口前进。 男人们一起走着，看着地图，争论着，朝不同的方向做着手势，表示不同的地理观点。 然后，在路上更远的地方，在这队人马的视线之外，有几个地精躺在草地上。%randombrother% 也看到他们了，建议。%SPEECH_ON%先生，我们最好现在就下去帮忙，免得发生屠杀。%SPEECH_OFF%%randombrother2% 耸了耸肩。%SPEECH_ON%或者…我们先让地精行动，然后我们再冲进去收拾残局。 在一团糟的情况下，我们的战术优势是很大的，不是吗？%SPEECH_OFF%}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_59.png[/img]{Cresting a small hill, you see a caravan of people along the road. They're trundling down the path with pots and pans clinking along the wagon sides, children swinging their legs off the edges, women at the front bidding the draught animals forward with sharp whippings. Men march together, looking at a map and arguing over it, gesticulating in different directions to show a difference in geographic opinion. And then, further up the road, beyond the travelers' eyes, are a few goblins laying in the grass. %randombrother% sees them, too, and comments.%SPEECH_ON%We'd best get down there now, sir, before there's a slaughter.%SPEECH_OFF%%randombrother2% shrugs.%SPEECH_ON%Or... we let the goblins make their move, then we swoop in and clean up the mess. Easier to fight them when they're tangled up, no?%SPEECH_OFF%}\""
   },
   {
@@ -100,7 +100,7 @@
     "key": "We don't need to get involved in this. March on!",
     "original": "We don't need to get involved in this. March on!",
     "translation": "我们不需要卷入这件事。继续行军！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"We don't need to get involved in this. March on!\""
   },
   {
@@ -116,7 +116,7 @@
     "key": "Piss off, peasants.",
     "original": "Piss off, peasants.",
     "translation": "滚开，乡巴佬们。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Piss off, peasants.'"
   },
   {
@@ -124,7 +124,7 @@
     "key": "[img]gfx/ui/events/event_83.png[/img]{With the goblins taken care of, the peasants slowly bring their wagons back around. They look at the scene with plenty of awe. One shakes your hand.%SPEECH_ON%By all the old gods, everyone we meet shall hear the name ",
     "original": "[img]gfx/ui/events/event_83.png[/img]{With the goblins taken care of, the peasants slowly bring their wagons back around. They look at the scene with plenty of awe. One shakes your hand.%SPEECH_ON%By all the old gods, everyone we meet shall hear the name of the %companyname%!%SPEECH_OFF%A few others give you food, kisses, and plenty of thanks.}",
     "translation": "[img]gfx/ui/events/event_83.png[/img]{地精们被解决干净后，农民们慢慢地把他们的载重货车拉回来。 他们敬畏地看着这个场景。 一个人与你握手。%SPEECH_ON%旧神在上，我们会让遇见的每个人都听到 %companyname% 的大名！%SPEECH_OFF%剩下的人则给了食物、亲吻还有很多感谢。}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = '[img]gfx/ui/events/event_83.png[/img]{With the goblins taken care of, the peasants slowly bring their wagons back around. They look at the scene with plenty of awe. One shakes your hand.%SPEECH_ON%By all the old gods, everyone we meet shall hear the name of the %companyname%!%SPEECH_OFF%A few others give you food, kisses, and plenty of thanks.}'"
   },
   {
@@ -140,7 +140,7 @@
     "key": "[img]gfx/ui/events/event_83.png[/img]{The scattered remains of the traveling peasants slowly emerge out of the strewn battlefield. An old man shakes your hand.%SPEECH_ON%Thank ye, sir, had you not happened upon us we would have all been green-meat!%SPEECH",
     "original": "[img]gfx/ui/events/event_83.png[/img]{The scattered remains of the traveling peasants slowly emerge out of the strewn battlefield. An old man shakes your hand.%SPEECH_ON%Thank ye, sir, had you not happened upon us we would have all been green-meat!%SPEECH_OFF%But before he can let your hand go, another, younger man springs over, pointing with a finger.%SPEECH_ON%To hell with that, old man, I saw that bastard up on the hill just watching the whole time! He left us out as bait!%SPEECH_OFF%The old man yanks his hand back.%SPEECH_ON%Well I'll be. May you experience all the hells, sellsword!%SPEECH_OFF%Like you give a shite. You tell the old man that anything you find is yours. If they want to protest, they can stick their mouth on the end of a blade for all you care.}",
     "translation": "[img]gfx/ui/events/event_83.png[/img]{战斗结束了。零零散散的农民们从战场的四面八方聚集过来。 一位老人和你握手。%SPEECH_ON%谢谢你，先生，要是您没碰巧遇上我们，我们就被这些绿皮混球杀光了！%SPEECH_OFF%但他还没来得及放开你的手，另一个年轻人就冲了过来，用手指指着你。%SPEECH_ON%胡说八道，老头，我看见山上那个混蛋一直在看！ 他把我们当诱饵！%SPEECH_OFF%老人把手向后一拉。%SPEECH_ON%好哇！愿你尝遍地狱里的苦头，佣兵！%SPEECH_OFF%你才懒得理他。 你告诉老头子，你找到的任何东西都是你的。 如果他们想要抗议，你手上的家伙会劝说他们。}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_83.png[/img]{The scattered remains of the traveling peasants slowly emerge out of the strewn battlefield. An old man shakes your hand.%SPEECH_ON%Thank ye, sir, had you not happened upon us we would have all been green-meat!%SPEECH_OFF%But before he can let your hand go, another, younger man springs over, pointing with a finger.%SPEECH_ON%To hell with that, old man, I saw that bastard up on the hill just watching the whole time! He left us out as bait!%SPEECH_OFF%The old man yanks his hand back.%SPEECH_ON%Well I'll be. May you experience all the hells, sellsword!%SPEECH_OFF%Like you give a shite. You tell the old man that anything you find is yours. If they want to protest, they can stick their mouth on the end of a blade for all you care.}\""
   }
 ]

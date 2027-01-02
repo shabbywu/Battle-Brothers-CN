@@ -4,7 +4,7 @@
     "key": "[/color] Melee Skill",
     "original": "[/color] Melee Skill",
     "translation": "[/color] 近战技能",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Farmer.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+' + meleeSkill + '[/color] Melee Skill'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Just don't try and throw them over your shoulder.",
     "original": "Just don't try and throw them over your shoulder.",
     "translation": "可别想把人从肩头往身后甩。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Just don't try and throw them over your shoulder.\""
   },
   {
@@ -28,7 +28,7 @@
     "key": "Realized he has some fighting knowledge",
     "original": "Realized he has some fighting knowledge",
     "translation": "意识到他有一些战斗知识",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Farmer.improveMood(1.0, 'Realized he has some fighting knowledge')"
   },
   {
@@ -44,7 +44,7 @@
     "key": " gains [color=",
     "original": " gains [color=",
     "translation": " 获得了 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Farmer.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+' + meleeSkill + '[/color] Melee Skill'"
   }
 ]

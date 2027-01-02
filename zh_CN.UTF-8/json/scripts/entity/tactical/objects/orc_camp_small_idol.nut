@@ -4,7 +4,7 @@
     "key": "An idol erected by greenskins.",
     "original": "An idol erected by greenskins.",
     "translation": "绿皮立起来的造像。",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'An idol erected by greenskins.';"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Idol",
     "original": "Idol",
     "translation": "神像",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'Idol';"
   }
 ]

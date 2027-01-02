@@ -4,7 +4,7 @@
     "key": "Ah, he'll fit in with the rest of the misfits.",
     "original": "Ah, he'll fit in with the rest of the misfits.",
     "translation": "啊，他在我们这帮怪胎中会很合群的。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Ah, he'll fit in with the rest of the misfits.\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "Saw the light and accepted the sublimity of the Gilder",
     "original": "Saw the light and accepted the sublimity of the Gilder",
     "translation": "看到了光明，接受了镀金者的庄严",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Dude.improveMood(3.0, 'Saw the light and accepted the sublimity of the Gilder')"
   },
   {
@@ -20,7 +20,7 @@
     "key": "The other crusaders did this to you?",
     "original": "The other crusaders did this to you?",
     "translation": "其他十字军对你做的？",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'The other crusaders did this to you?'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Serves him well.",
     "original": "Serves him well.",
     "translation": "他罪有应得。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Serves him well.'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "You found %name%, a former crusader from the north, crucified in the middle of the desert after turning his back to the old gods. After cutting him down, he pledged his services to you. Despite his attempts to conceal it, he doesn't seem to be in the most",
     "original": "You found %name%, a former crusader from the north, crucified in the middle of the desert after turning his back to the old gods. After cutting him down, he pledged his services to you. Despite his attempts to conceal it, he doesn't seem to be in the most stable mental condition.",
     "translation": "你在沙漠深处发现了被钉在十字架上的%name%。他曾是北方的十字军战士，因背弃旧神而受刑。放他下来之后，他保证会为你效劳。 尽管他试图隐瞒，你还是看得出，他的精神状态不太稳定。",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Dude.getBackground().m.RawDescription = \"You found %name%, a former crusader from the north, crucified in the middle of the desert after turning his back to the old gods. After cutting him down, he pledged his services to you. Despite his attempts to conceal it, he doesn't seem to be in the most stable mental condition.\""
   },
   {
@@ -52,7 +52,7 @@
     "key": "Disliked that you prevented rightful punishment for betraying the old gods",
     "original": "Disliked that you prevented rightful punishment for betraying the old gods",
     "translation": "不喜欢你阻止了应该因为背叛旧神而受到的惩罚",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.worsenMood(1.0, 'Disliked that you prevented rightful punishment for betraying the old gods')"
   },
   {
@@ -68,7 +68,7 @@
     "key": "You're welcome with us.",
     "original": "You're welcome with us.",
     "translation": "欢迎你加入我们。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"You're welcome with us.\""
   },
   {
@@ -76,7 +76,7 @@
     "key": "Was crucified",
     "original": "Was crucified",
     "translation": "被钉在十字架上",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Dude.worsenMood(3.0, 'Was crucified')"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Gained confidence in your leadership",
     "original": "Gained confidence in your leadership",
     "translation": "越发相信你的领导能力",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(0.25, 'Gained confidence in your leadership')"
   },
   {
@@ -116,7 +116,7 @@
     "key": "Only thing you've in your heart are these buzzards.",
     "original": "Only thing you've in your heart are these buzzards.",
     "translation": "你心中只有秃鹫。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Only thing you've in your heart are these buzzards.\""
   }
 ]

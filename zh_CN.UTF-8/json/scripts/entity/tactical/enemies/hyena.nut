@@ -4,7 +4,7 @@
     "key": "A Hyena",
     "original": "A Hyena",
     "translation": "一条鬣狗",
-    "stage": 1,
+    "stage": 5,
     "context": "corpse.CorpseName = 'A Hyena'"
   }
 ]

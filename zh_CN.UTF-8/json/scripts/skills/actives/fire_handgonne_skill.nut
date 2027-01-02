@@ -76,7 +76,7 @@
     "key": "]Can not be used because this character is engaged in melee[/color]",
     "original": "]Can not be used because this character is engaged in melee[/color]",
     "translation": "]角色陷入近战，无法使用[/color]",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + ']Can not be used because this character is engaged in melee[/color]'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "]Must be reloaded before firing again[/color]",
     "original": "]Must be reloaded before firing again[/color]",
     "translation": "]射击前须装填[/color]",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + ']Must be reloaded before firing again[/color]'"
   },
   {

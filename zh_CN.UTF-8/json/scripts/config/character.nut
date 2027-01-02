@@ -4,7 +4,7 @@
     "key": " is content",
     "original": " is content",
     "translation": "现在安于现状",
-    "stage": 1,
+    "stage": 5,
     "context": "' is content'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Gravely Wounded",
     "original": "Gravely Wounded",
     "translation": "遍体鳞伤",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gravely Wounded'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Fatigued",
     "original": "Fatigued",
     "translation": "汗流浃背",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fatigued'"
   },
   {
@@ -36,7 +36,7 @@
     "key": " gets angry",
     "original": " gets angry",
     "translation": "现在怒不可遏",
-    "stage": 1,
+    "stage": 5,
     "context": "' gets angry'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Catching Breath",
     "original": "Catching Breath",
     "translation": "气喘吁吁",
-    "stage": 1,
+    "stage": 5,
     "context": "'Catching Breath'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Dissatisfied",
     "original": "Dissatisfied",
     "translation": "闷闷不乐",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dissatisfied'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Wounded",
     "original": "Wounded",
     "translation": "皮开肉绽",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wounded'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Disgruntled",
     "original": "Disgruntled",
     "translation": "忿忿不平",
-    "stage": 1,
+    "stage": 5,
     "context": "'Disgruntled'"
   },
   {
@@ -76,7 +76,7 @@
     "key": " gets disgruntled",
     "original": " gets disgruntled",
     "translation": "现在忿忿不平",
-    "stage": 1,
+    "stage": 5,
     "context": "' gets disgruntled'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Scratched",
     "original": "Scratched",
     "translation": "刮痕寥寥",
-    "stage": 1,
+    "stage": 5,
     "context": "'Scratched'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Euphoric",
     "original": "Euphoric",
     "translation": "意气风发",
-    "stage": 1,
+    "stage": 5,
     "context": "'Euphoric'"
   },
   {
@@ -116,7 +116,7 @@
     "key": "Angry",
     "original": "Angry",
     "translation": "怒不可遏",
-    "stage": 1,
+    "stage": 5,
     "context": "'Angry'"
   },
   {
@@ -132,7 +132,7 @@
     "key": " is in good spirit",
     "original": " is in good spirit",
     "translation": "现在心情愉快",
-    "stage": 1,
+    "stage": 5,
     "context": "' is in good spirit'"
   },
   {
@@ -140,7 +140,7 @@
     "key": " is breaking",
     "original": " is breaking",
     "translation": "现在处于崩溃士气",
-    "stage": 1,
+    "stage": 5,
     "context": "' is breaking'"
   },
   {
@@ -156,7 +156,7 @@
     "key": "'s morale is now steady",
     "original": "'s morale is now steady",
     "translation": "的士气归于稳定",
-    "stage": 1,
+    "stage": 5,
     "context": "\"'s morale is now steady\""
   },
   {
@@ -180,7 +180,7 @@
     "key": "Bruised",
     "original": "Bruised",
     "translation": "不痛不痒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bruised'"
   },
   {
@@ -188,7 +188,7 @@
     "key": " gets eager",
     "original": " gets eager",
     "translation": "现在跃跃欲试",
-    "stage": 1,
+    "stage": 5,
     "context": "' gets eager'"
   },
   {
@@ -196,7 +196,7 @@
     "key": "Unharmed",
     "original": "Unharmed",
     "translation": "毫发无伤",
-    "stage": 1,
+    "stage": 5,
     "context": "'Unharmed'"
   },
   {
@@ -204,7 +204,7 @@
     "key": "Fleeing",
     "original": "Fleeing",
     "translation": "溃逃",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fleeing'"
   },
   {
@@ -212,7 +212,7 @@
     "key": "Dented",
     "original": "Dented",
     "translation": "坑坑洼洼",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dented'"
   },
   {
@@ -220,7 +220,7 @@
     "key": "Eager",
     "original": "Eager",
     "translation": "跃跃欲试",
-    "stage": 1,
+    "stage": 5,
     "context": "'Eager'"
   },
   {
@@ -228,7 +228,7 @@
     "key": "Warmed Up",
     "original": "Warmed Up",
     "translation": "热身完毕",
-    "stage": 1,
+    "stage": 5,
     "context": "'Warmed Up'"
   },
   {
@@ -236,7 +236,7 @@
     "key": "Content",
     "original": "Content",
     "translation": "安于现状",
-    "stage": 1,
+    "stage": 5,
     "context": "'Content'"
   },
   {
@@ -244,7 +244,7 @@
     "key": "Near Death",
     "original": "Near Death",
     "translation": "奄奄一息",
-    "stage": 1,
+    "stage": 5,
     "context": "'Near Death'"
   },
   {
@@ -252,7 +252,7 @@
     "key": " is wavering",
     "original": " is wavering",
     "translation": "现在处于动摇士气",
-    "stage": 1,
+    "stage": 5,
     "context": "' is wavering'"
   },
   {
@@ -268,7 +268,7 @@
     "key": "Falling Apart",
     "original": "Falling Apart",
     "translation": "支离破碎",
-    "stage": 1,
+    "stage": 5,
     "context": "'Falling Apart'"
   },
   {
@@ -276,7 +276,7 @@
     "key": "Breaking",
     "original": "Breaking",
     "translation": "崩溃",
-    "stage": 1,
+    "stage": 5,
     "context": "'Breaking'"
   },
   {
@@ -284,7 +284,7 @@
     "key": " gets dissatisfied",
     "original": " gets dissatisfied",
     "translation": "现在闷闷不乐",
-    "stage": 1,
+    "stage": 5,
     "context": "' gets dissatisfied'"
   },
   {
@@ -292,7 +292,7 @@
     "key": " gets euphoric",
     "original": " gets euphoric",
     "translation": "现在意气风发",
-    "stage": 1,
+    "stage": 5,
     "context": "' gets euphoric'"
   },
   {
@@ -300,7 +300,7 @@
     "key": " is fleeing",
     "original": " is fleeing",
     "translation": "落荒而逃",
-    "stage": 1,
+    "stage": 5,
     "context": "' is fleeing'"
   },
   {

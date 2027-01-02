@@ -4,7 +4,7 @@
     "key": " is sick",
     "original": " is sick",
     "translation": "生病了",
-    "stage": 1,
+    "stage": 5,
     "context": "text = lowestBro.getName() + ' is sick'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "You lose [color=",
     "original": "You lose [color=",
     "translation": "你失去了[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You lose [color=' + this.Const.UI.Color.NegativeEventValue + ']-' + food + '[/color] Provisions'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "My throat's so scratchy I can barely squeak out a word!",
     "original": "My throat's so scratchy I can barely squeak out a word!",
     "translation": "我喉咙好痒，一句话都说不出来！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"My throat's so scratchy I can barely squeak out a word!\""
   },
   {
@@ -44,7 +44,7 @@
     "key": "[/color] Provisions",
     "original": "[/color] Provisions",
     "translation": "[/color]点食物",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You lose [color=' + this.Const.UI.Color.NegativeEventValue + ']-' + food + '[/color] Provisions'"
   }
 ]

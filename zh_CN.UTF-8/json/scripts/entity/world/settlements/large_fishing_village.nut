@@ -4,7 +4,7 @@
     "key": "Konigswasser",
     "original": "Konigswasser",
     "translation": "君王瀛",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seestadt','Wikstadt','Konigshaven','Grafenhaven','Holnisland','Nieweland','Kampstadt','Krakenland','Blankenstadt','Harkenstadt','Tiefenstadt','Weissenstadt','Kobmanhaven','Grotenhaven','Konigswasser','Konigsmunde','Kronenkoog','Steinkai','Deichstadt'])"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Krakenland",
     "original": "Krakenland",
     "translation": "海妖坪",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seestadt','Wikstadt','Konigshaven','Grafenhaven','Holnisland','Nieweland','Kampstadt','Krakenland','Blankenstadt','Harkenstadt','Tiefenstadt','Weissenstadt','Kobmanhaven','Grotenhaven','Konigswasser','Konigsmunde','Kronenkoog','Steinkai','Deichstadt'])"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Deichstadt",
     "original": "Deichstadt",
     "translation": "堤坝城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seestadt','Wikstadt','Konigshaven','Grafenhaven','Holnisland','Nieweland','Kampstadt','Krakenland','Blankenstadt','Harkenstadt','Tiefenstadt','Weissenstadt','Kobmanhaven','Grotenhaven','Konigswasser','Konigsmunde','Kronenkoog','Steinkai','Deichstadt'])"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Nieweland",
     "original": "Nieweland",
     "translation": "新地坪",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seestadt','Wikstadt','Konigshaven','Grafenhaven','Holnisland','Nieweland','Kampstadt','Krakenland','Blankenstadt','Harkenstadt','Tiefenstadt','Weissenstadt','Kobmanhaven','Grotenhaven','Konigswasser','Konigsmunde','Kronenkoog','Steinkai','Deichstadt'])"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Konigshaven",
     "original": "Konigshaven",
     "translation": "君王港",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seestadt','Wikstadt','Konigshaven','Grafenhaven','Holnisland','Nieweland','Kampstadt','Krakenland','Blankenstadt','Harkenstadt','Tiefenstadt','Weissenstadt','Kobmanhaven','Grotenhaven','Konigswasser','Konigsmunde','Kronenkoog','Steinkai','Deichstadt'])"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Blankenstadt",
     "original": "Blankenstadt",
     "translation": "沧海城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seestadt','Wikstadt','Konigshaven','Grafenhaven','Holnisland','Nieweland','Kampstadt','Krakenland','Blankenstadt','Harkenstadt','Tiefenstadt','Weissenstadt','Kobmanhaven','Grotenhaven','Konigswasser','Konigsmunde','Kronenkoog','Steinkai','Deichstadt'])"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Steinkai",
     "original": "Steinkai",
     "translation": "石头港",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seestadt','Wikstadt','Konigshaven','Grafenhaven','Holnisland','Nieweland','Kampstadt','Krakenland','Blankenstadt','Harkenstadt','Tiefenstadt','Weissenstadt','Kobmanhaven','Grotenhaven','Konigswasser','Konigsmunde','Kronenkoog','Steinkai','Deichstadt'])"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Konigsmunde",
     "original": "Konigsmunde",
     "translation": "君王口",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seestadt','Wikstadt','Konigshaven','Grafenhaven','Holnisland','Nieweland','Kampstadt','Krakenland','Blankenstadt','Harkenstadt','Tiefenstadt','Weissenstadt','Kobmanhaven','Grotenhaven','Konigswasser','Konigsmunde','Kronenkoog','Steinkai','Deichstadt'])"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Wikstadt",
     "original": "Wikstadt",
     "translation": "维京城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seestadt','Wikstadt','Konigshaven','Grafenhaven','Holnisland','Nieweland','Kampstadt','Krakenland','Blankenstadt','Harkenstadt','Tiefenstadt','Weissenstadt','Kobmanhaven','Grotenhaven','Konigswasser','Konigsmunde','Kronenkoog','Steinkai','Deichstadt'])"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Weissenstadt",
     "original": "Weissenstadt",
     "translation": "白城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seestadt','Wikstadt','Konigshaven','Grafenhaven','Holnisland','Nieweland','Kampstadt','Krakenland','Blankenstadt','Harkenstadt','Tiefenstadt','Weissenstadt','Kobmanhaven','Grotenhaven','Konigswasser','Konigsmunde','Kronenkoog','Steinkai','Deichstadt'])"
   },
   {
@@ -100,7 +100,7 @@
     "key": "Kronenkoog",
     "original": "Kronenkoog",
     "translation": "乌鸦圩",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seestadt','Wikstadt','Konigshaven','Grafenhaven','Holnisland','Nieweland','Kampstadt','Krakenland','Blankenstadt','Harkenstadt','Tiefenstadt','Weissenstadt','Kobmanhaven','Grotenhaven','Konigswasser','Konigsmunde','Kronenkoog','Steinkai','Deichstadt'])"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Harkenstadt",
     "original": "Harkenstadt",
     "translation": "耙犁城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seestadt','Wikstadt','Konigshaven','Grafenhaven','Holnisland','Nieweland','Kampstadt','Krakenland','Blankenstadt','Harkenstadt','Tiefenstadt','Weissenstadt','Kobmanhaven','Grotenhaven','Konigswasser','Konigsmunde','Kronenkoog','Steinkai','Deichstadt'])"
   },
   {
@@ -116,7 +116,7 @@
     "key": "Seestadt",
     "original": "Seestadt",
     "translation": "海城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seestadt','Wikstadt','Konigshaven','Grafenhaven','Holnisland','Nieweland','Kampstadt','Krakenland','Blankenstadt','Harkenstadt','Tiefenstadt','Weissenstadt','Kobmanhaven','Grotenhaven','Konigswasser','Konigsmunde','Kronenkoog','Steinkai','Deichstadt'])"
   },
   {
@@ -124,7 +124,7 @@
     "key": "Grotenhaven",
     "original": "Grotenhaven",
     "translation": "大港",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seestadt','Wikstadt','Konigshaven','Grafenhaven','Holnisland','Nieweland','Kampstadt','Krakenland','Blankenstadt','Harkenstadt','Tiefenstadt','Weissenstadt','Kobmanhaven','Grotenhaven','Konigswasser','Konigsmunde','Kronenkoog','Steinkai','Deichstadt'])"
   },
   {
@@ -132,7 +132,7 @@
     "key": "fish",
     "original": "fish",
     "translation": "鱼",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.ProduceString = 'fish'"
   },
   {
@@ -140,7 +140,7 @@
     "key": "Tiefenstadt",
     "original": "Tiefenstadt",
     "translation": "洼地城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seestadt','Wikstadt','Konigshaven','Grafenhaven','Holnisland','Nieweland','Kampstadt','Krakenland','Blankenstadt','Harkenstadt','Tiefenstadt','Weissenstadt','Kobmanhaven','Grotenhaven','Konigswasser','Konigsmunde','Kronenkoog','Steinkai','Deichstadt'])"
   },
   {
@@ -148,7 +148,7 @@
     "key": "Grafenhaven",
     "original": "Grafenhaven",
     "translation": "晋爵港",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seestadt','Wikstadt','Konigshaven','Grafenhaven','Holnisland','Nieweland','Kampstadt','Krakenland','Blankenstadt','Harkenstadt','Tiefenstadt','Weissenstadt','Kobmanhaven','Grotenhaven','Konigswasser','Konigsmunde','Kronenkoog','Steinkai','Deichstadt'])"
   },
   {
@@ -156,7 +156,7 @@
     "key": "Kampstadt",
     "original": "Kampstadt",
     "translation": "营垒城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seestadt','Wikstadt','Konigshaven','Grafenhaven','Holnisland','Nieweland','Kampstadt','Krakenland','Blankenstadt','Harkenstadt','Tiefenstadt','Weissenstadt','Kobmanhaven','Grotenhaven','Konigswasser','Konigsmunde','Kronenkoog','Steinkai','Deichstadt'])"
   },
   {
@@ -164,7 +164,7 @@
     "key": "Holnisland",
     "original": "Holnisland",
     "translation": "冻鱼坪",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seestadt','Wikstadt','Konigshaven','Grafenhaven','Holnisland','Nieweland','Kampstadt','Krakenland','Blankenstadt','Harkenstadt','Tiefenstadt','Weissenstadt','Kobmanhaven','Grotenhaven','Konigswasser','Konigsmunde','Kronenkoog','Steinkai','Deichstadt'])"
   },
   {

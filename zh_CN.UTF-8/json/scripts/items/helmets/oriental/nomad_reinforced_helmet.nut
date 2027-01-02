@@ -4,7 +4,7 @@
     "key": "Nomad Reinforced Helmet",
     "original": "Nomad Reinforced Helmet",
     "translation": "强化游牧盔",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Nomad Reinforced Helmet'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "A nomad helmet reinforced with mail.",
     "original": "A nomad helmet reinforced with mail.",
     "translation": "一顶用链甲加固的游牧头盔。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A nomad helmet reinforced with mail.'"
   }
 ]

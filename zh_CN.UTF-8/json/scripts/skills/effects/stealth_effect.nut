@@ -4,7 +4,7 @@
     "key": "Stealthed",
     "original": "Stealthed",
     "translation": "潜行",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Stealthed'"
   }
 ]

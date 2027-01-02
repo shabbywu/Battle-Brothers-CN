@@ -12,7 +12,7 @@
     "key": "This character just received a hurtful reminder of what they need to do for their masters. It will last for another ",
     "original": "This character just received a hurtful reminder of what they need to do for their masters. It will last for another ",
     "translation": "该角色刚刚遭受的皮肉之苦，提醒了他该为主人做些什么。还会持续",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'This character just received a hurtful reminder of what they need to do for their masters. It will last for another ' + this.m.TurnsLeft + ' round(s).';"
   },
   {
@@ -28,7 +28,7 @@
     "key": "[/color] Initiative",
     "original": "[/color] Initiative",
     "translation": "[/color]主动值",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.PositiveValue + ']+' + 9 + this.m.Level + '[/color] Initiative'"
   },
   {

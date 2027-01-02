@@ -20,7 +20,7 @@
     "key": "Inhaled Flames",
     "original": "Inhaled Flames",
     "translation": "吸入火焰",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Inhaled Flames'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "A second opening for air proves of little use, except for sounding like a bagpipe.",
     "original": "A second opening for air proves of little use, except for sounding like a bagpipe.",
     "translation": "看来再开个通气孔没什么用，只会让你听起来像个风笛。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A second opening for air proves of little use, except for sounding like a bagpipe.'"
   }
 ]

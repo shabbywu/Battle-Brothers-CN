@@ -12,7 +12,7 @@
     "key": "A bag of black powder, used for arming exotic firearms. Is automatically refilled after each battle if you have enough ammunition.",
     "original": "A bag of black powder, used for arming exotic firearms. Is automatically refilled after each battle if you have enough ammunition.",
     "translation": "一大包黑火药，用来装填异国火器。弹药充足时，会在战斗后自动补充。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A bag of black powder, used for arming exotic firearms. Is automatically refilled after each battle if you have enough ammunition.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Contains powder for [color=",
     "original": "Contains powder for [color=",
     "translation": "药量够用[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Contains powder for [color=' + this.Const.UI.Color.PositiveValue + ']' + this.m.Ammo + '[/color] uses'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "[/color] uses",
     "original": "[/color] uses",
     "translation": "[/color]次",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Contains powder for [color=' + this.Const.UI.Color.PositiveValue + ']' + this.m.Ammo + '[/color] uses'"
   }
 ]

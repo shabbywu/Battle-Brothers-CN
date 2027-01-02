@@ -4,7 +4,7 @@
     "key": "Wurmwacht",
     "original": "Wurmwacht",
     "translation": "蠕龙岗",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlenwacht','Krauchwall','Erlachwall','Treitenwacht','Thurnwall','Rothenwall','Sandwacht','Sonnwehr','Siegwacht','Schanzthal','Sudschanze','Strauchwacht','Kargwall','Dornwall','Dornturm','Gelbwall','Suderwacht','Dorngard','Dornwacht','Weissenwacht','Goldwall','Wurmwacht','Brunnwall','Unterwall','Brackenwacht','Steppwall'])"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Goldwall",
     "original": "Goldwall",
     "translation": "金石垒",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlenwacht','Krauchwall','Erlachwall','Treitenwacht','Thurnwall','Rothenwall','Sandwacht','Sonnwehr','Siegwacht','Schanzthal','Sudschanze','Strauchwacht','Kargwall','Dornwall','Dornturm','Gelbwall','Suderwacht','Dorngard','Dornwacht','Weissenwacht','Goldwall','Wurmwacht','Brunnwall','Unterwall','Brackenwacht','Steppwall'])"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Siegwacht",
     "original": "Siegwacht",
     "translation": "胜利岗",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlenwacht','Krauchwall','Erlachwall','Treitenwacht','Thurnwall','Rothenwall','Sandwacht','Sonnwehr','Siegwacht','Schanzthal','Sudschanze','Strauchwacht','Kargwall','Dornwall','Dornturm','Gelbwall','Suderwacht','Dorngard','Dornwacht','Weissenwacht','Goldwall','Wurmwacht','Brunnwall','Unterwall','Brackenwacht','Steppwall'])"
   },
   {
@@ -28,7 +28,7 @@
     "key": "A small wooden keep in the dry steppe",
     "original": "A small wooden keep in the dry steppe",
     "translation": "一座干旱草原上的小型木制堡垒",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.UIDescription = 'A small wooden keep in the dry steppe'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Dornwall",
     "original": "Dornwall",
     "translation": "荆棘垒",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlenwacht','Krauchwall','Erlachwall','Treitenwacht','Thurnwall','Rothenwall','Sandwacht','Sonnwehr','Siegwacht','Schanzthal','Sudschanze','Strauchwacht','Kargwall','Dornwall','Dornturm','Gelbwall','Suderwacht','Dorngard','Dornwacht','Weissenwacht','Goldwall','Wurmwacht','Brunnwall','Unterwall','Brackenwacht','Steppwall'])"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Dornwacht",
     "original": "Dornwacht",
     "translation": "荆棘岗",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlenwacht','Krauchwall','Erlachwall','Treitenwacht','Thurnwall','Rothenwall','Sandwacht','Sonnwehr','Siegwacht','Schanzthal','Sudschanze','Strauchwacht','Kargwall','Dornwall','Dornturm','Gelbwall','Suderwacht','Dorngard','Dornwacht','Weissenwacht','Goldwall','Wurmwacht','Brunnwall','Unterwall','Brackenwacht','Steppwall'])"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Strauchwacht",
     "original": "Strauchwacht",
     "translation": "灌木岗",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlenwacht','Krauchwall','Erlachwall','Treitenwacht','Thurnwall','Rothenwall','Sandwacht','Sonnwehr','Siegwacht','Schanzthal','Sudschanze','Strauchwacht','Kargwall','Dornwall','Dornturm','Gelbwall','Suderwacht','Dorngard','Dornwacht','Weissenwacht','Goldwall','Wurmwacht','Brunnwall','Unterwall','Brackenwacht','Steppwall'])"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Unterwall",
     "original": "Unterwall",
     "translation": "低地垒",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlenwacht','Krauchwall','Erlachwall','Treitenwacht','Thurnwall','Rothenwall','Sandwacht','Sonnwehr','Siegwacht','Schanzthal','Sudschanze','Strauchwacht','Kargwall','Dornwall','Dornturm','Gelbwall','Suderwacht','Dorngard','Dornwacht','Weissenwacht','Goldwall','Wurmwacht','Brunnwall','Unterwall','Brackenwacht','Steppwall'])"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Thurnwall",
     "original": "Thurnwall",
     "translation": "穿行垒",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlenwacht','Krauchwall','Erlachwall','Treitenwacht','Thurnwall','Rothenwall','Sandwacht','Sonnwehr','Siegwacht','Schanzthal','Sudschanze','Strauchwacht','Kargwall','Dornwall','Dornturm','Gelbwall','Suderwacht','Dorngard','Dornwacht','Weissenwacht','Goldwall','Wurmwacht','Brunnwall','Unterwall','Brackenwacht','Steppwall'])"
   },
   {
@@ -76,7 +76,7 @@
     "key": "Treitenwacht",
     "original": "Treitenwacht",
     "translation": "猎场岗",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlenwacht','Krauchwall','Erlachwall','Treitenwacht','Thurnwall','Rothenwall','Sandwacht','Sonnwehr','Siegwacht','Schanzthal','Sudschanze','Strauchwacht','Kargwall','Dornwall','Dornturm','Gelbwall','Suderwacht','Dorngard','Dornwacht','Weissenwacht','Goldwall','Wurmwacht','Brunnwall','Unterwall','Brackenwacht','Steppwall'])"
   },
   {
@@ -84,7 +84,7 @@
     "key": "This small wooden keep looks wide over the dry steppe and offers shade for weary soldiers.",
     "original": "This small wooden keep looks wide over the dry steppe and offers shade for weary soldiers.",
     "translation": "这座小木堡视野开阔，俯瞰着干涸的草原，为疲惫的士兵提供荫凉。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'This small wooden keep looks wide over the dry steppe and offers shade for weary soldiers.'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Brunnwall",
     "original": "Brunnwall",
     "translation": "井垒",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlenwacht','Krauchwall','Erlachwall','Treitenwacht','Thurnwall','Rothenwall','Sandwacht','Sonnwehr','Siegwacht','Schanzthal','Sudschanze','Strauchwacht','Kargwall','Dornwall','Dornturm','Gelbwall','Suderwacht','Dorngard','Dornwacht','Weissenwacht','Goldwall','Wurmwacht','Brunnwall','Unterwall','Brackenwacht','Steppwall'])"
   },
   {
@@ -100,7 +100,7 @@
     "key": "Rothenwall",
     "original": "Rothenwall",
     "translation": "红染垒",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlenwacht','Krauchwall','Erlachwall','Treitenwacht','Thurnwall','Rothenwall','Sandwacht','Sonnwehr','Siegwacht','Schanzthal','Sudschanze','Strauchwacht','Kargwall','Dornwall','Dornturm','Gelbwall','Suderwacht','Dorngard','Dornwacht','Weissenwacht','Goldwall','Wurmwacht','Brunnwall','Unterwall','Brackenwacht','Steppwall'])"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Sudschanze",
     "original": "Sudschanze",
     "translation": "南风砦",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlenwacht','Krauchwall','Erlachwall','Treitenwacht','Thurnwall','Rothenwall','Sandwacht','Sonnwehr','Siegwacht','Schanzthal','Sudschanze','Strauchwacht','Kargwall','Dornwall','Dornturm','Gelbwall','Suderwacht','Dorngard','Dornwacht','Weissenwacht','Goldwall','Wurmwacht','Brunnwall','Unterwall','Brackenwacht','Steppwall'])"
   },
   {
@@ -116,7 +116,7 @@
     "key": "Dorngard",
     "original": "Dorngard",
     "translation": "荆棘卫",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlenwacht','Krauchwall','Erlachwall','Treitenwacht','Thurnwall','Rothenwall','Sandwacht','Sonnwehr','Siegwacht','Schanzthal','Sudschanze','Strauchwacht','Kargwall','Dornwall','Dornturm','Gelbwall','Suderwacht','Dorngard','Dornwacht','Weissenwacht','Goldwall','Wurmwacht','Brunnwall','Unterwall','Brackenwacht','Steppwall'])"
   },
   {
@@ -124,7 +124,7 @@
     "key": "Schanzthal",
     "original": "Schanzthal",
     "translation": "裂口原",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlenwacht','Krauchwall','Erlachwall','Treitenwacht','Thurnwall','Rothenwall','Sandwacht','Sonnwehr','Siegwacht','Schanzthal','Sudschanze','Strauchwacht','Kargwall','Dornwall','Dornturm','Gelbwall','Suderwacht','Dorngard','Dornwacht','Weissenwacht','Goldwall','Wurmwacht','Brunnwall','Unterwall','Brackenwacht','Steppwall'])"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Kargwall",
     "original": "Kargwall",
     "translation": "瘠贫垒",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlenwacht','Krauchwall','Erlachwall','Treitenwacht','Thurnwall','Rothenwall','Sandwacht','Sonnwehr','Siegwacht','Schanzthal','Sudschanze','Strauchwacht','Kargwall','Dornwall','Dornturm','Gelbwall','Suderwacht','Dorngard','Dornwacht','Weissenwacht','Goldwall','Wurmwacht','Brunnwall','Unterwall','Brackenwacht','Steppwall'])"
   },
   {
@@ -140,7 +140,7 @@
     "key": "Krauchwall",
     "original": "Krauchwall",
     "translation": "蜿蜒垒",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlenwacht','Krauchwall','Erlachwall','Treitenwacht','Thurnwall','Rothenwall','Sandwacht','Sonnwehr','Siegwacht','Schanzthal','Sudschanze','Strauchwacht','Kargwall','Dornwall','Dornturm','Gelbwall','Suderwacht','Dorngard','Dornwacht','Weissenwacht','Goldwall','Wurmwacht','Brunnwall','Unterwall','Brackenwacht','Steppwall'])"
   },
   {
@@ -148,7 +148,7 @@
     "key": "Sandwacht",
     "original": "Sandwacht",
     "translation": "沙地岗",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlenwacht','Krauchwall','Erlachwall','Treitenwacht','Thurnwall','Rothenwall','Sandwacht','Sonnwehr','Siegwacht','Schanzthal','Sudschanze','Strauchwacht','Kargwall','Dornwall','Dornturm','Gelbwall','Suderwacht','Dorngard','Dornwacht','Weissenwacht','Goldwall','Wurmwacht','Brunnwall','Unterwall','Brackenwacht','Steppwall'])"
   },
   {
@@ -156,7 +156,7 @@
     "key": "Gelbwall",
     "original": "Gelbwall",
     "translation": "黄垒",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlenwacht','Krauchwall','Erlachwall','Treitenwacht','Thurnwall','Rothenwall','Sandwacht','Sonnwehr','Siegwacht','Schanzthal','Sudschanze','Strauchwacht','Kargwall','Dornwall','Dornturm','Gelbwall','Suderwacht','Dorngard','Dornwacht','Weissenwacht','Goldwall','Wurmwacht','Brunnwall','Unterwall','Brackenwacht','Steppwall'])"
   },
   {
@@ -164,7 +164,7 @@
     "key": "Suderwacht",
     "original": "Suderwacht",
     "translation": "丰裕岗",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlenwacht','Krauchwall','Erlachwall','Treitenwacht','Thurnwall','Rothenwall','Sandwacht','Sonnwehr','Siegwacht','Schanzthal','Sudschanze','Strauchwacht','Kargwall','Dornwall','Dornturm','Gelbwall','Suderwacht','Dorngard','Dornwacht','Weissenwacht','Goldwall','Wurmwacht','Brunnwall','Unterwall','Brackenwacht','Steppwall'])"
   },
   {
@@ -172,7 +172,7 @@
     "key": "Wohlenwacht",
     "original": "Wohlenwacht",
     "translation": "安乐岗",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlenwacht','Krauchwall','Erlachwall','Treitenwacht','Thurnwall','Rothenwall','Sandwacht','Sonnwehr','Siegwacht','Schanzthal','Sudschanze','Strauchwacht','Kargwall','Dornwall','Dornturm','Gelbwall','Suderwacht','Dorngard','Dornwacht','Weissenwacht','Goldwall','Wurmwacht','Brunnwall','Unterwall','Brackenwacht','Steppwall'])"
   },
   {
@@ -180,7 +180,7 @@
     "key": "Weissenwacht",
     "original": "Weissenwacht",
     "translation": "白溪岗",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlenwacht','Krauchwall','Erlachwall','Treitenwacht','Thurnwall','Rothenwall','Sandwacht','Sonnwehr','Siegwacht','Schanzthal','Sudschanze','Strauchwacht','Kargwall','Dornwall','Dornturm','Gelbwall','Suderwacht','Dorngard','Dornwacht','Weissenwacht','Goldwall','Wurmwacht','Brunnwall','Unterwall','Brackenwacht','Steppwall'])"
   },
   {
@@ -188,7 +188,7 @@
     "key": "Sonnwehr",
     "original": "Sonnwehr",
     "translation": "照日卫",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlenwacht','Krauchwall','Erlachwall','Treitenwacht','Thurnwall','Rothenwall','Sandwacht','Sonnwehr','Siegwacht','Schanzthal','Sudschanze','Strauchwacht','Kargwall','Dornwall','Dornturm','Gelbwall','Suderwacht','Dorngard','Dornwacht','Weissenwacht','Goldwall','Wurmwacht','Brunnwall','Unterwall','Brackenwacht','Steppwall'])"
   },
   {
@@ -196,7 +196,7 @@
     "key": "Steppwall",
     "original": "Steppwall",
     "translation": "草野垒",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlenwacht','Krauchwall','Erlachwall','Treitenwacht','Thurnwall','Rothenwall','Sandwacht','Sonnwehr','Siegwacht','Schanzthal','Sudschanze','Strauchwacht','Kargwall','Dornwall','Dornturm','Gelbwall','Suderwacht','Dorngard','Dornwacht','Weissenwacht','Goldwall','Wurmwacht','Brunnwall','Unterwall','Brackenwacht','Steppwall'])"
   },
   {
@@ -204,7 +204,7 @@
     "key": "Dornturm",
     "original": "Dornturm",
     "translation": "荆棘塔",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlenwacht','Krauchwall','Erlachwall','Treitenwacht','Thurnwall','Rothenwall','Sandwacht','Sonnwehr','Siegwacht','Schanzthal','Sudschanze','Strauchwacht','Kargwall','Dornwall','Dornturm','Gelbwall','Suderwacht','Dorngard','Dornwacht','Weissenwacht','Goldwall','Wurmwacht','Brunnwall','Unterwall','Brackenwacht','Steppwall'])"
   },
   {
@@ -212,7 +212,7 @@
     "key": "Erlachwall",
     "original": "Erlachwall",
     "translation": "傲鹰垒",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlenwacht','Krauchwall','Erlachwall','Treitenwacht','Thurnwall','Rothenwall','Sandwacht','Sonnwehr','Siegwacht','Schanzthal','Sudschanze','Strauchwacht','Kargwall','Dornwall','Dornturm','Gelbwall','Suderwacht','Dorngard','Dornwacht','Weissenwacht','Goldwall','Wurmwacht','Brunnwall','Unterwall','Brackenwacht','Steppwall'])"
   },
   {
@@ -220,7 +220,7 @@
     "key": "Brackenwacht",
     "original": "Brackenwacht",
     "translation": "犬吠岗",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Wohlenwacht','Krauchwall','Erlachwall','Treitenwacht','Thurnwall','Rothenwall','Sandwacht','Sonnwehr','Siegwacht','Schanzthal','Sudschanze','Strauchwacht','Kargwall','Dornwall','Dornturm','Gelbwall','Suderwacht','Dorngard','Dornwacht','Weissenwacht','Goldwall','Wurmwacht','Brunnwall','Unterwall','Brackenwacht','Steppwall'])"
   }
 ]

@@ -20,7 +20,7 @@
     "key": "Burnt Face",
     "original": "Burnt Face",
     "translation": "面部烧伤",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Burnt Face'"
   },
   {

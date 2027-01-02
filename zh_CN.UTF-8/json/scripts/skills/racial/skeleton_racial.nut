@@ -4,7 +4,7 @@
     "key": "Resistant to Ranged Attacks",
     "original": "Resistant to Ranged Attacks",
     "translation": "远程抵抗",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Resistant to Ranged Attacks'"
   }
 ]

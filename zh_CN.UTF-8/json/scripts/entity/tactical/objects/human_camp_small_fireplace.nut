@@ -4,7 +4,7 @@
     "key": "A fireplace with a cauldron.",
     "original": "A fireplace with a cauldron.",
     "translation": "支着大锅的火堆。",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'A fireplace with a cauldron.';"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Fireplace",
     "original": "Fireplace",
     "translation": "火堆",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'Fireplace';"
   }
 ]

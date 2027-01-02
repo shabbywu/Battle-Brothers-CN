@@ -28,7 +28,7 @@
     "key": "]-50%[/color] Initiative",
     "original": "]-50%[/color] Initiative",
     "translation": "]-50%[/color]主动值",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + ']-50%[/color] Initiative'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "This character's skull has sustained multiple fractures, and the brain has sustained blunt trauma leading to swelling and a build-up of pressure inside the skull.",
     "original": "This character's skull has sustained multiple fractures, and the brain has sustained blunt trauma leading to swelling and a build-up of pressure inside the skull.",
     "translation": "这个角色的头骨遭受了多处骨折，大脑遭受了钝力冲击，导致水肿和颅压升高。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = \"This character's skull has sustained multiple fractures, and the brain has sustained blunt trauma leading to swelling and a build-up of pressure inside the skull.\""
   },
   {

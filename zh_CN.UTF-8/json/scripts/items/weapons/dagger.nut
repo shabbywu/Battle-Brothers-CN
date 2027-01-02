@@ -20,7 +20,7 @@
     "key": "A pointy dagger made for close quarter combat.",
     "original": "A pointy dagger made for close quarter combat.",
     "translation": "一把为近身搏杀设计的尖匕首。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A pointy dagger made for close quarter combat.'"
   }
 ]

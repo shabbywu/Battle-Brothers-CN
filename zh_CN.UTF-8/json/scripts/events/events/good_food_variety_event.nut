@@ -4,7 +4,7 @@
     "key": "Appreciated the food variety",
     "original": "Appreciated the food variety",
     "translation": "对丰富多样的伙食感到满意",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(1.0, 'Appreciated the food variety')"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Very much appreciated the food variety",
     "original": "Very much appreciated the food variety",
     "translation": "对丰富多样的伙食感到非常满意",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(2.0, 'Very much appreciated the food variety')"
   },
   {
@@ -36,7 +36,7 @@
     "key": "sha256:af3bee800d9fac1d6cf36964ccb627a7104ecc6adc9dc99e7b31ec7179315b7b",
     "original": "Enjoy.",
     "translation": "享用吧。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Enjoy.\""
   }
 ]

@@ -4,7 +4,7 @@
     "key": ": Using Line Breaker!",
     "original": ": Using Line Breaker!",
     "translation": "：使用 破阵者！",
-    "stage": 1,
+    "stage": 5,
     "context": "\"* \" + _entity.getName() + \": Using Line Breaker!\""
   }
 ]

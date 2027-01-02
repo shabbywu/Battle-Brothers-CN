@@ -12,7 +12,7 @@
     "key": "Pierced Arm Muscles",
     "original": "Pierced Arm Muscles",
     "translation": "手臂肌肉穿孔",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Pierced Arm Muscles'"
   },
   {

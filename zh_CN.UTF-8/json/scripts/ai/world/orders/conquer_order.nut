@@ -11,7 +11,7 @@
     "key": "Conquering",
     "original": "Conquering",
     "translation": "征服中",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 629143888,

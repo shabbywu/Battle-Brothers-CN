@@ -4,7 +4,7 @@
     "key": ": Using Potion!",
     "original": ": Using Potion!",
     "translation": ": 使用药剂!",
-    "stage": 1,
+    "stage": 5,
     "context": "\"* \" + _entity.getName() + \": Using Potion!\""
   }
 ]

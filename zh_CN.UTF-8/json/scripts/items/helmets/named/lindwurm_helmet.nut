@@ -4,7 +4,7 @@
     "key": "Lindwurm's Head",
     "original": "Lindwurm's Head",
     "translation": "林德蠕龙之头",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Lindwurm's Head\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "Lizard Headpiece",
     "original": "Lizard Headpiece",
     "translation": "蜥蜴头冠",
-    "stage": 1,
+    "stage": 5,
     "context": "'Lizard Headpiece'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "This helmet must have once belonged to a daring and skilled hunter for it is covered in the scales of a dreaded Lindwurm. Not only do the scales deflect blows and hits, but they also remain unscathed by the acidic Lindwurm blood.",
     "original": "This helmet must have once belonged to a daring and skilled hunter for it is covered in the scales of a dreaded Lindwurm. Not only do the scales deflect blows and hits, but they also remain unscathed by the acidic Lindwurm blood.",
     "translation": "这顶头盔覆满了令人畏惧的林德蠕龙的鳞片，它的原主人想必是个胆识和身手都过人的猎人。鳞片不仅能抵御攻击，还能免受林德蠕龙酸性血液的腐蚀。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'This helmet must have once belonged to a daring and skilled hunter for it is covered in the scales of a dreaded Lindwurm. Not only do the scales deflect blows and hits, but they also remain unscathed by the acidic Lindwurm blood.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Lindwurm Ward",
     "original": "Lindwurm Ward",
     "translation": "林德蠕龙之守护",
-    "stage": 1,
+    "stage": 5,
     "context": "'Lindwurm Ward'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Wurmscale Helmet",
     "original": "Wurmscale Helmet",
     "translation": "蠕龙鳞盔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wurmscale Helmet'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Lindwurm Mask",
     "original": "Lindwurm Mask",
     "translation": "林德蠕龙面罩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Lindwurm Mask'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Dragon's Dome",
     "original": "Dragon's Dome",
     "translation": "龙之顶",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Dragon's Dome\""
   }
 ]

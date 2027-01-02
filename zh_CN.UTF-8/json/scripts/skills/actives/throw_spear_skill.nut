@@ -36,7 +36,7 @@
     "key": "[/b] damage",
     "original": "[/b] damage",
     "translation": "[/b]点伤害",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(_tag.TargetTile.getEntity()) + \"'s shield is hit for [b]\" + conditionBefore - _tag.Shield.getCondition() + '[/b] damage')"
   },
   {
@@ -68,7 +68,7 @@
     "key": "'s shield is hit for [b]",
     "original": "'s shield is hit for [b]",
     "translation": "的盾牌被击中，受到[b]",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(_tag.TargetTile.getEntity()) + \"'s shield is hit for [b]\" + conditionBefore - _tag.Shield.getCondition() + '[/b] damage')"
   },
   {
@@ -108,7 +108,7 @@
     "key": "]Can not be used because this character is engaged in melee[/color]",
     "original": "]Can not be used because this character is engaged in melee[/color]",
     "translation": "]角色陷入近战，无法使用[/color]",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + ']Can not be used because this character is engaged in melee[/color]'"
   },
   {

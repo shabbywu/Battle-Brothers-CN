@@ -12,7 +12,7 @@
     "key": "A nomad style head wrap suited to protect against sun and heat.",
     "original": "A nomad style head wrap suited to protect against sun and heat.",
     "translation": "一条适于抵御暑热的游牧风格头巾。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A nomad style head wrap suited to protect against sun and heat.'"
   }
 ]

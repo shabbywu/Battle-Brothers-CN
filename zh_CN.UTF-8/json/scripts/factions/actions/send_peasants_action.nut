@@ -12,7 +12,7 @@
     "key": "Farmers, craftsmen, pilgrims or other peasants on their way between settlements.",
     "original": "Farmers, craftsmen, pilgrims or other peasants on their way between settlements.",
     "translation": "农夫、工匠、朝圣者等在定居点间奔波的乡下人。",
-    "stage": 1,
+    "stage": 5,
     "context": "party.setDescription('Farmers, craftsmen, pilgrims or other peasants on their way between settlements.')"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Farmers, craftsmen, pilgrims or other citizens of the great city states on their way between settlements.",
     "original": "Farmers, craftsmen, pilgrims or other citizens of the great city states on their way between settlements.",
     "translation": "农夫、工匠、朝圣者等在定居点间奔波的城邦市民。",
-    "stage": 1,
+    "stage": 5,
     "context": "party.setDescription('Farmers, craftsmen, pilgrims or other citizens of the great city states on their way between settlements.')"
   }
 ]

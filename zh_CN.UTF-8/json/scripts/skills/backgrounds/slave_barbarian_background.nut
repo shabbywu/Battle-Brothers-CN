@@ -4,7 +4,7 @@
     "key": "the Prisoner",
     "original": "the Prisoner",
     "translation": "囚犯",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Prisoner'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "the Unfree",
     "original": "the Unfree",
     "translation": "不自由者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Unfree'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "the Unruly",
     "original": "the Unruly",
     "translation": "桀骜不驯者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Unruly'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "the Northman",
     "original": "the Northman",
     "translation": "北人",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Northman'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "the Restrained",
     "original": "the Restrained",
     "translation": "受监者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Restrained'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "the Raider",
     "original": "the Raider",
     "translation": "掠袭者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Raider'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "the Pale",
     "original": "the Pale",
     "translation": "苍白者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Pale'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "the Unlucky",
     "original": "the Unlucky",
     "translation": "倒霉蛋",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Unlucky'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "the Shackled",
     "original": "the Shackled",
     "translation": "受铐者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Shackled'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "the Captive",
     "original": "the Captive",
     "translation": "俘虏",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Captive'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "the Barbarian",
     "original": "the Barbarian",
     "translation": "野蛮人",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Barbarian'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "the Enslaved",
     "original": "the Enslaved",
     "translation": "受奴役者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Enslaved'"
   },
   {
@@ -100,7 +100,7 @@
     "key": "the Bound",
     "original": "the Bound",
     "translation": "被缚者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Bound'"
   }
 ]

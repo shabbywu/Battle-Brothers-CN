@@ -4,7 +4,7 @@
     "key": "[img]gfx/ui/events/event_05.png[/img] Ah, the campfire is brimming with talk and chatter. The men are enjoying some beer and food when rather suddenly the shouts of two men in particular get everyone else to quiet down, not because they yell louder than t",
     "original": "[img]gfx/ui/events/event_05.png[/img] Ah, the campfire is brimming with talk and chatter. The men are enjoying some beer and food when rather suddenly the shouts of two men in particular get everyone else to quiet down, not because they yell louder than the rest, but because it's rather out of character for the both of them: the monks %monk1% and %monk2% are screaming-deep in a theological debate.\n\nYou've not the education to understand the intricacies nor complexities of what they are arguing, but you do understand that getting into another man's face and pointing furiously at him, or at a holy book, is probably asking for trouble one way or another.",
     "translation": "[img]gfx/ui/events/event_05.png[/img] 啊，营火旁人声鼎沸。弟兄们正喝酒吃饭，突然两个人的叫嚷声让众人都安静下来。倒不是他俩嗓门特别大，实在是这副模样太反常了：僧侣 %monk1% 和 %monk2% 正在激烈地进行一场神学辩论。\n\n你所受的教育并不能让你理解他们争论的错综复杂之处，但你知道凑到别人面前，怒气冲冲地指着对方或是一本圣书，很可能是在找麻烦。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img] Ah, the campfire is brimming with talk and chatter. The men are enjoying some beer and food when rather suddenly the shouts of two men in particular get everyone else to quiet down, not because they yell louder than the rest, but because it's rather out of character for the both of them: the monks %monk1% and %monk2% are screaming-deep in a theological debate.\n\nYou've not the education to understand the intricacies nor complexities of what they are arguing, but you do understand that getting into another man's face and pointing furiously at him, or at a holy book, is probably asking for trouble one way or another.\""
   },
   {
@@ -12,7 +12,7 @@
     "key": " suffers light wounds",
     "original": " suffers light wounds",
     "translation": "受到了轻微伤",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Monk2.getName() + ' suffers light wounds'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "]+1[/color] Resolve",
     "original": "]+1[/color] Resolve",
     "translation": "]+1[/color] 决心",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Monk1.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+1[/color] Resolve'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "I suppose this is what they call a crisis of faith.",
     "original": "I suppose this is what they call a crisis of faith.",
     "translation": "我想这就是他们所说的信仰危机。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'I suppose this is what they call a crisis of faith.'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Had a stimulating discourse on religious matters",
     "original": "Had a stimulating discourse on religious matters",
     "translation": "进行了一场发人深省的宗教辩论",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Monk2.improveMood(1, 'Had a stimulating discourse on religious matters')"
   },
   {
@@ -44,7 +44,7 @@
     "key": " gains [color=",
     "original": " gains [color=",
     "translation": " 获得了 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Monk2.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+1[/color] Resolve'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "The holy men avert another crisis.",
     "original": "The holy men avert another crisis.",
     "translation": "两位神职人员又化解了一场危机。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'The holy men avert another crisis.'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Lost his composure and resorted to violence",
     "original": "Lost his composure and resorted to violence",
     "translation": "失去镇静，诉诸暴力",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Monk1.worsenMood(1.0, 'Lost his composure and resorted to violence')"
   },
   {
@@ -84,7 +84,7 @@
     "key": "[img]gfx/ui/events/event_06.png[/img]Now, this isn't the first time you've seen two monks squabbling. The last time it happened the debaters hashed it out right quick. So naturally you think these two will do the same. Alas, it isn't to be. Their voices g",
     "original": "[img]gfx/ui/events/event_06.png[/img]Now, this isn't the first time you've seen two monks squabbling. The last time it happened the debaters hashed it out right quick. So naturally you think these two will do the same. Alas, it isn't to be. Their voices grow louder and louder. You never knew monks could be so sharp-tongued. Fierceness and lewdness don't even begin to describe the insults being thrown back and forth. It isn't but a few seconds later that they are on the ground, wrestling and punching until you order %otherguy% to put an end to it.\n\nThe company of sellswords and their bloody daywork, it seems, have left a mark on the once peaceful demeanor of the two.",
     "translation": "[img]gfx/ui/events/event_06.png[/img]你不是头一次见两个僧侣拌嘴了。上一次争论的两人很快就把问题解决了。 所以你认为这一回也会和上一次一样快速结束。 唉，这次不是。 他们的声音越来越大。 你从没想到僧侣会说出这么尖酸刻薄的话。 狠毒和下流都远不足以形容他俩互抛的恶言。 没过几秒，两人便在地上扭打起来，互相拳打脚踢，直到你下令让 %otherguy% 结束这一切。\n\n看来，和佣兵们朝夕相处，过着刀头舔血的日子，已经改变了这两人原本平和的性情。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_06.png[/img]Now, this isn't the first time you've seen two monks squabbling. The last time it happened the debaters hashed it out right quick. So naturally you think these two will do the same. Alas, it isn't to be. Their voices grow louder and louder. You never knew monks could be so sharp-tongued. Fierceness and lewdness don't even begin to describe the insults being thrown back and forth. It isn't but a few seconds later that they are on the ground, wrestling and punching until you order %otherguy% to put an end to it.\n\nThe company of sellswords and their bloody daywork, it seems, have left a mark on the once peaceful demeanor of the two.\""
   },
   {
@@ -100,7 +100,7 @@
     "key": "This doesn't concern me.",
     "original": "This doesn't concern me.",
     "translation": "这不关我的事。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"This doesn't concern me.\""
   },
   {
@@ -108,7 +108,7 @@
     "key": "A mercenary company is no place to talk religion!",
     "original": "A mercenary company is no place to talk religion!",
     "translation": "一个雇佣兵战团可不适合谈信仰！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'A mercenary company is no place to talk religion!'"
   }
 ]

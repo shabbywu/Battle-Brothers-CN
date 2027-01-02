@@ -20,7 +20,7 @@
     "key": "A long shaft with a sharp metal tip at the top.",
     "original": "A long shaft with a sharp metal tip at the top.",
     "translation": "一条装有尖利金属矛尖的长杆子。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A long shaft with a sharp metal tip at the top.'"
   }
 ]

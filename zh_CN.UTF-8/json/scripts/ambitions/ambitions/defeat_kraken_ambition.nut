@@ -4,7 +4,7 @@
     "key": "Defeat a Kraken",
     "original": "Defeat a Kraken",
     "translation": "击败克拉肯",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.UIText = 'Defeat a Kraken'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "What other hunter can claim a feat such as this?",
     "original": "What other hunter can claim a feat such as this?",
     "translation": "还有哪位猎人能做出这样的壮举？",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.SuccessButtonText = 'What other hunter can claim a feat such as this?'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Defeat a Kraken in battle. You'll find it somewhere out there, in the wild.",
     "original": "Defeat a Kraken in battle. You'll find it somewhere out there, in the wild.",
     "translation": "在战斗中击败克拉肯。你能在野外的某个地方找到它。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.TooltipText = \"Defeat a Kraken in battle. You'll find it somewhere out there, in the wild.\""
   },
   {
@@ -36,7 +36,7 @@
     "key": "There are rumors about a colossal beast that lurks in the swamps.\nIf we find and slay it, eternal fame will be our reward!",
     "original": "There are rumors about a colossal beast that lurks in the swamps.\nIf we find and slay it, eternal fame will be our reward!",
     "translation": "有传言说，沼泽地里潜伏着一只巨大的野兽。\n如果我们能找到它，杀死它，那我们就能名垂青史！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.ButtonText = 'There are rumors about a colossal beast that lurks in the swamps.\nIf we find and slay it, eternal fame will be our reward!'"
   }
 ]

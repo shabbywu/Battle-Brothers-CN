@@ -4,7 +4,7 @@
     "key": "]-35%[/color] Initiative",
     "original": "]-35%[/color] Initiative",
     "translation": "]-35%[/color]主动值",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + ']-35%[/color] Initiative'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "[/color] more turn(s), they are slower to react and have a harder time landing clean strikes.",
     "original": "[/color] more turn(s), they are slower to react and have a harder time landing clean strikes.",
     "translation": "[/color] 回合，他的反应会变慢，打击会失准。",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'This character was on the receiving end of a dirty trick. Distracted for [color=' + this.Const.UI.Color.NegativeValue + ']' + this.m.TurnsLeft + '[/color] more turn(s), they are slower to react and have a harder time landing clean strikes.';"
   },
   {
@@ -36,7 +36,7 @@
     "key": " regained his focus thanks to his unnatural physiology",
     "original": " regained his focus thanks to his unnatural physiology",
     "translation": "靠他的后天生理机能重新集中了注意力",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(actor) + ' regained his focus thanks to his unnatural physiology')"
   },
   {

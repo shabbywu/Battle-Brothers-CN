@@ -4,7 +4,7 @@
     "key": ": Using Knock Back!",
     "original": ": Using Knock Back!",
     "translation": "：使用 击退！",
-    "stage": 1,
+    "stage": 5,
     "context": "\"* \" + _entity.getName() + \": Using Knock Back!\""
   }
 ]

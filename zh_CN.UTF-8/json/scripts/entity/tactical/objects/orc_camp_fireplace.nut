@@ -4,7 +4,7 @@
     "key": "A fireplace. You don't want to know what they're cooking here.",
     "original": "A fireplace. You don't want to know what they're cooking here.",
     "translation": "一个火堆。你可不想知道他们在煮什么。",
-    "stage": 1,
+    "stage": 5,
     "context": "return \"A fireplace. You don't want to know what they're cooking here.\";"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Fireplace",
     "original": "Fireplace",
     "translation": "火堆",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'Fireplace';"
   }
 ]

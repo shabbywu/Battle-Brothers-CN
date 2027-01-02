@@ -12,7 +12,7 @@
     "key": "The sensitive knee cap has been injured, resulting in pain with every movement and severely limiting the mobility of this character.",
     "original": "The sensitive knee cap has been injured, resulting in pain with every movement and severely limiting the mobility of this character.",
     "translation": "膝盖骨十分敏感，受伤后每动一下都疼，大大限制了该角色的行动能力。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'The sensitive knee cap has been injured, resulting in pain with every movement and severely limiting the mobility of this character.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "]-40%[/color] Initiative",
     "original": "]-40%[/color] Initiative",
     "translation": "]-40%[/color]主动值",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + ']-40%[/color] Initiative'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "]2[/color] Additional Action Point per tile moved",
     "original": "]2[/color] Additional Action Point per tile moved",
     "translation": "]+2[/color] 每移动一格的行动点消耗",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + ']2[/color] Additional Action Point per tile moved'"
   }
 ]

@@ -4,7 +4,7 @@
     "key": "]90[/color] points of durability each turn.",
     "original": "]90[/color] points of durability each turn.",
     "translation": "]90[/color]点耐久。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Regenerates itself by [color=' + this.Const.UI.Color.PositiveValue + ']90[/color] points of durability each turn.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Regenerates itself by [color=",
     "original": "Regenerates itself by [color=",
     "translation": "每回合回复自身[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Regenerates itself by [color=' + this.Const.UI.Color.PositiveValue + ']90[/color] points of durability each turn.'"
   },
   {

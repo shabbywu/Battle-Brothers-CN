@@ -4,7 +4,7 @@
     "key": "Enhanced Stamina",
     "original": "Enhanced Stamina",
     "translation": "强化体力",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Enhanced Stamina'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Will be gone after 1 more battle",
     "original": "Will be gone after 1 more battle",
     "translation": "会在 1 场战斗之后消退",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Will be gone after 1 more battle'"
   }
 ]

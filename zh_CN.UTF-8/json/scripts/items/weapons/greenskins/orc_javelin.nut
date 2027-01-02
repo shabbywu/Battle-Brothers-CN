@@ -4,7 +4,7 @@
     "key": "Bundle of Crude Javelins",
     "original": "Bundle of Crude Javelins",
     "translation": "一捆粗制标枪",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Bundle of Crude Javelins'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Bundle of Crude Javelins (Empty)",
     "original": "Bundle of Crude Javelins (Empty)",
     "translation": "一捆粗制标枪（空）",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Bundle of Crude Javelins (Empty)'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "d9dfdc5a5559ea589f742cb1f8ca21e5aef245e5a8cf461922a3562883562c98",
     "original": "A bunch of crudely made javelins intended for throwing at targets. Have limited range and are exhausting to throw, but may inflict devastating injuries.",
     "translation": "一捆用来投向目标的粗制标枪。射程有限，耗费体力，却能造成毁灭性的伤害。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = \"A bunch of crudely made javelins intended for throwing at targets. Have limited range and are exhausting to throw, but may inflict devastating injuries.\""
   }
 ]

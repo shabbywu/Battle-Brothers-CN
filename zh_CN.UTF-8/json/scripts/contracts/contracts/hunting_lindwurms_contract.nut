@@ -4,7 +4,7 @@
     "key": "Hunt down the Lindwurms around ",
     "original": "Hunt down the Lindwurms around ",
     "translation": "猎杀林德蠕龙，大概在 ",
-    "stage": 2,
+    "stage": 5,
     "context": "'Hunt down the Lindwurms around ' + this.Contract.m.Home.getName()"
   },
   {

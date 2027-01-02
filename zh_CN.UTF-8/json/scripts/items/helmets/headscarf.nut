@@ -4,7 +4,7 @@
     "key": "A thick piece of cloth wrapped around the head.",
     "original": "A thick piece of cloth wrapped around the head.",
     "translation": "一块裹在头上的厚布。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A thick piece of cloth wrapped around the head.'"
   },
   {

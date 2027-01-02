@@ -4,7 +4,7 @@
     "key": "A net used to throw over a target in order to hamper their ability to move and defend themself effectively. Reinforced with gossamer taken from a webknecht, it is even harder to break free from.",
     "original": "A net used to throw over a target in order to hamper their ability to move and defend themself effectively. Reinforced with gossamer taken from a webknecht, it is even harder to break free from.",
     "translation": "一张投向目标的网，能限制目标移动，使其难以有效防御。用蛛魔的丝加固后，更难挣脱。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A net used to throw over a target in order to hamper their ability to move and defend themself effectively. Reinforced with gossamer taken from a webknecht, it is even harder to break free from.'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Is destroyed on use",
     "original": "Is destroyed on use",
     "translation": "使用即摧毁",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Is destroyed on use'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Will root a target in place and reduce their defenses",
     "original": "Will root a target in place and reduce their defenses",
     "translation": "会使目标定身并降低其防御",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Will root a target in place and reduce their defenses'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Worn in Offhand",
     "original": "Worn in Offhand",
     "translation": "副手持用",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Worn in Offhand'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Range of [color=",
     "original": "Range of [color=",
     "translation": "能投出 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Range of [color=' + this.Const.UI.Color.PositiveValue + ']' + this.m.RangeMax + '[/color] tiles'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Maximum Fatigue [color=",
     "original": "Maximum Fatigue [color=",
     "translation": "疲劳值上限 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Maximum Fatigue [color=' + this.Const.UI.Color.NegativeValue + ']' + this.m.StaminaModifier + '[/color]'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Reinforced Throwing Net",
     "original": "Reinforced Throwing Net",
     "translation": "强化投网",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Reinforced Throwing Net'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "[/color] tiles",
     "original": "[/color] tiles",
     "translation": "[/color] 格远",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Range of [color=' + this.Const.UI.Color.PositiveValue + ']' + this.m.RangeMax + '[/color] tiles'"
   }
 ]

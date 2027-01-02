@@ -12,7 +12,7 @@
     "key": "Mace, Two-Handed",
     "original": "Mace, Two-Handed",
     "translation": "骨朵, 双手持",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Categories = 'Mace, Two-Handed'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Two-Handed Flanged Mace",
     "original": "Two-Handed Flanged Mace",
     "translation": "双手凸缘杖",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Two-Handed Flanged Mace'"
   }
 ]

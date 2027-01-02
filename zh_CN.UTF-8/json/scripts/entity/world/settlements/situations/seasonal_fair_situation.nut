@@ -4,7 +4,7 @@
     "key": "Traders from far and wide gather here for the seasonal fair. Lots of people flock here from the surrounding countryside, and it's a great time to sell goods or rummage through plentiful offers.",
     "original": "Traders from far and wide gather here for the seasonal fair. Lots of people flock here from the surrounding countryside, and it's a great time to sell goods or rummage through plentiful offers.",
     "translation": "时令大集吸引了来自天南海北的商人。周围乡村的人们大量涌向这里，出售商品或寻珍探宝也正是时候。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = \"Traders from far and wide gather here for the seasonal fair. Lots of people flock here from the surrounding countryside, and it's a great time to sell goods or rummage through plentiful offers.\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "What's going on around here you're asking? Well, there's a fair over in %settlement%. Merchants from far and wide gather to offer their wares.",
     "original": "What's going on around here you're asking? Well, there's a fair over in %settlement%. Merchants from far and wide gather to offer their wares.",
     "translation": "你在问这附近发生了什么事？嗯，%settlement% 有个集市。来自四面八方的商人聚集在一起兜售各自的货物。",
-    "stage": 1,
+    "stage": 5,
     "context": "\"What's going on around here you're asking? Well, there's a fair over in %settlement%. Merchants from far and wide gather to offer their wares.\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "Seasonal Fair",
     "original": "Seasonal Fair",
     "translation": "时令大集",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Seasonal Fair'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Me, I am more of the solitary type. Big fairs like the one over in %settlement% just don't appeal to me at all....",
     "original": "Me, I am more of the solitary type. Big fairs like the one over in %settlement% just don't appeal to me at all....",
     "translation": "我嘛，就喜欢一个人待着。像%settlement%那样的大集，我一点兴趣也没有……",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Me, I am more of the solitary type. Big fairs like the one over in %settlement% just don't appeal to me at all....\""
   }
 ]

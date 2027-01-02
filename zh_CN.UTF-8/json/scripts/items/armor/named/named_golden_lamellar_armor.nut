@@ -4,7 +4,7 @@
     "key": "Ward",
     "original": "Ward",
     "translation": "守护",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ward'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Harness",
     "original": "Harness",
     "translation": "甲胄",
-    "stage": 1,
+    "stage": 5,
     "context": "'Harness'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Defense",
     "original": "Defense",
     "translation": "防卫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Defense'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "An extraordinarily well-crafted piece of lamellar armor. It is covered with beaten gold, which makes it truly stand out.",
     "original": "An extraordinarily well-crafted piece of lamellar armor. It is covered with beaten gold, which makes it truly stand out.",
     "translation": "一件制作尤为精良的札甲。上面覆盖的金箔让它真正地脱颖而出。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'An extraordinarily well-crafted piece of lamellar armor. It is covered with beaten gold, which makes it truly stand out.'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Splendor",
     "original": "Splendor",
     "translation": "辉煌",
-    "stage": 1,
+    "stage": 5,
     "context": "'Splendor'"
   }
 ]

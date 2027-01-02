@@ -4,7 +4,7 @@
     "key": "Spear and Sword",
     "original": "Spear and Sword",
     "translation": "矛与剑",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = \"Spear and Sword\""
   }
 ]

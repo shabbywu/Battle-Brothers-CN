@@ -4,7 +4,7 @@
     "key": "Orc Berserker",
     "original": "Orc Berserker",
     "translation": "兽人狂战士",
-    "stage": 1,
+    "stage": 5,
     "context": "creatureName = 'Orc Berserker'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Deadeye's Draught",
     "original": "Deadeye's Draught",
     "translation": "死神之眼药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = \"Deadeye's Draught\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "Rose Philter",
     "original": "Rose Philter",
     "translation": "血腥玫瑰药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = 'Rose Philter'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Orc Warrior",
     "original": "Orc Warrior",
     "translation": "兽人战士",
-    "stage": 1,
+    "stage": 5,
     "context": "creatureName = 'Orc Warrior'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Tracks your study of orc and goblin anatomy",
     "original": "Tracks your study of orc and goblin anatomy",
     "translation": "记录着战团对兽人和地精身体构造的研究成果",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Tracks your study of orc and goblin anatomy'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Orc Warlord",
     "original": "Orc Warlord",
     "translation": "兽人军阀",
-    "stage": 1,
+    "stage": 5,
     "context": "creatureName = 'Orc Warlord'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Greasejar Potion",
     "original": "Greasejar Potion",
     "translation": "十指抹油药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = 'Greasejar Potion'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Font of Strength",
     "original": "Font of Strength",
     "translation": "力量真言药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = 'Font of Strength'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Ironhead Potion",
     "original": "Ironhead Potion",
     "translation": "铁头药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = 'Ironhead Potion'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "Greenskin Research Notes",
     "original": "Greenskin Research Notes",
     "translation": "绿皮研究笔记",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Greenskin Research Notes'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Orc Young",
     "original": "Orc Young",
     "translation": "兽人青年",
-    "stage": 1,
+    "stage": 5,
     "context": "creatureName = 'Orc Young'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Goblin Shaman",
     "original": "Goblin Shaman",
     "translation": "地精萨满",
-    "stage": 1,
+    "stage": 5,
     "context": "creatureName = 'Goblin Shaman'"
   },
   {
@@ -100,7 +100,7 @@
     "key": "A tidy collection of eyewitness reports, experiment logs, and research diaries detailing the anatomy of various greenskin specimens.",
     "original": "A tidy collection of eyewitness reports, experiment logs, and research diaries detailing the anatomy of various greenskin specimens.",
     "translation": "一套整理得井井有条的目击报告、实验日志和研究日记，详尽记录了各类绿皮标本的身体构造。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A tidy collection of eyewitness reports, experiment logs, and research diaries detailing the anatomy of various greenskin specimens.'"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Goblin Overseer",
     "original": "Goblin Overseer",
     "translation": "地精督军",
-    "stage": 1,
+    "stage": 5,
     "context": "creatureName = 'Goblin Overseer'"
   },
   {
@@ -116,7 +116,7 @@
     "key": "Potion of Fleetfoot",
     "original": "Potion of Fleetfoot",
     "translation": "健步药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = 'Potion of Fleetfoot'"
   },
   {
@@ -124,7 +124,7 @@
     "key": "Goblin",
     "original": "Goblin",
     "translation": "地精",
-    "stage": 1,
+    "stage": 5,
     "context": "creatureName = 'Goblin'"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Kineticist's Draft",
     "original": "Kineticist's Draft",
     "translation": "动力学家药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = \"Kineticist's Draft\""
   }
 ]

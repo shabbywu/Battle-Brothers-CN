@@ -12,7 +12,7 @@
     "key": " Company",
     "original": " Company",
     "translation": "战团",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getFaction().spawnEntity(spawnpoints[i], origin.getName() + ' Company', True, this.Const.World.Spawn.Noble, this.Math.rand(90, 120) * this.getScaledDifficultyMult())"
   }
 ]

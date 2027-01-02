@@ -20,7 +20,7 @@
     "key": " get reparations for his time",
     "original": " get reparations for his time",
     "translation": "根据服役天数拿到了一笔安家费而高兴",
-    "stage": 1,
+    "stage": 5,
     "context": "other.improveMood(this.Const.MoodChange.SlaveCompensated, 'Glad to see ' + bro.getName() + ' get reparations for his time')"
   },
   {

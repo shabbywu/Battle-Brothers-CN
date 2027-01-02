@@ -12,7 +12,7 @@
     "key": "Wonky Bow",
     "original": "Wonky Bow",
     "translation": "乱抖的弓",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Wonky Bow'"
   },
   {

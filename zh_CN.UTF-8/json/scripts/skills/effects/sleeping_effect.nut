@@ -12,7 +12,7 @@
     "key": " wakes up thanks to his unnatural physiology",
     "original": " wakes up thanks to his unnatural physiology",
     "translation": "靠他的后天生理机能醒来",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(this.getContainer().getActor()) + ' wakes up thanks to his unnatural physiology')"
   },
   {
@@ -28,7 +28,7 @@
     "key": "]-100[/color] Initiative",
     "original": "]-100[/color] Initiative",
     "translation": "]-100[/color]主动值",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + ']-100[/color] Initiative'"
   },
   {

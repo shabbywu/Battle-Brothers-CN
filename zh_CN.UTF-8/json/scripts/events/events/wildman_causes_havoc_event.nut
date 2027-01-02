@@ -4,7 +4,7 @@
     "key": "[img]gfx/ui/events/event_01.png[/img]You go and see the shop. The wildman truly did a number on the place. And it reeks of his... scent. It would be a bad look for the company to not handle this issue with great care. You agree to pay for the damages, som",
     "original": "[img]gfx/ui/events/event_01.png[/img]You go and see the shop. The wildman truly did a number on the place. And it reeks of his... scent. It would be a bad look for the company to not handle this issue with great care. You agree to pay for the damages, something most mercenary bands would not have done. This act of kindness does not slip the townspeople by.",
     "translation": "[img]gfx/ui/events/event_01.png[/img]你去看了看商店。 野人真把这儿砸了个稀烂，满屋子还弥漫着他的……气味。这事要是处理得不够妥当，战团的名声就要受损了。 你同意赔偿损失，这是大多数雇佣兵团不会做的。 镇民们把这份善意都看在眼里。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = '[img]gfx/ui/events/event_01.png[/img]You go and see the shop. The wildman truly did a number on the place. And it reeks of his... scent. It would be a bad look for the company to not handle this issue with great care. You agree to pay for the damages, something most mercenary bands would not have done. This act of kindness does not slip the townspeople by.'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "A shame it had to come to this.",
     "original": "A shame it had to come to this.",
     "translation": "很遗憾，事情竟成了这样。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'A shame it had to come to this.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Got a pay cut",
     "original": "Got a pay cut",
     "translation": "减薪了",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Wildman.worsenMood(2.0, 'Got a pay cut')"
   },
   {
@@ -28,7 +28,7 @@
     "key": "[/color] Crowns",
     "original": "[/color] Crowns",
     "translation": "[/color] 克朗",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You spend [color=' + this.Const.UI.Color.NegativeEventValue + ']' + _event.m.Compensation + '[/color] Crowns'"
   },
   {
@@ -36,7 +36,7 @@
     "key": " is now paid [color=",
     "original": " is now paid [color=",
     "translation": "现在的日薪为[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Wildman.getName() + ' is now paid [color=' + this.Const.UI.Color.NegativeEventValue + ']' + _event.m.Wildman.getDailyCost() + '[/color] crowns a day'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "One of your men caused havoc in town",
     "original": "One of your men caused havoc in town",
     "translation": "你的一个手下在城里造成了祸患",
-    "stage": 1,
+    "stage": 5,
     "context": "this.World.FactionManager.getFaction(_event.m.Town.getFactions()[0]).addPlayerRelation(this.Const.World.Assets.RelationCivilianContractFail, 'One of your men caused havoc in town')"
   },
   {
@@ -52,7 +52,7 @@
     "key": "%townImage%You push the shop owner away, telling him that you owe nothing. When he jumps forward again, your hand deftly moves to the pommel of your sword, stopping the man in one swift motion. He raises his hands up, nodding as he backs off. A few townsp",
     "original": "%townImage%You push the shop owner away, telling him that you owe nothing. When he jumps forward again, your hand deftly moves to the pommel of your sword, stopping the man in one swift motion. He raises his hands up, nodding as he backs off. A few townspeople see this and skirt by, trying to avoid your gaze. The militiamen notice, but they seem uncertain on whether to take action or not.",
     "translation": "%townImage%你一把推开店主，并告诉他，你什么都不欠他的。 当他再次向前跳的时候，你利落地把手往剑柄上一按，店主立刻停住脚步。 他举起双手，一边后退一边点头。 有几个镇上的人看到了这个情况，纷纷绕道而行，生怕与你对视。 民兵注意到了这边的情况，但他们似乎不确定是否对此采取行动。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = '%townImage%You push the shop owner away, telling him that you owe nothing. When he jumps forward again, your hand deftly moves to the pommel of your sword, stopping the man in one swift motion. He raises his hands up, nodding as he backs off. A few townspeople see this and skirt by, trying to avoid your gaze. The militiamen notice, but they seem uncertain on whether to take action or not.'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "The company backed down from a fight",
     "original": "The company backed down from a fight",
     "translation": "战团在开打前退让了",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.worsenMood(1.0, 'The company backed down from a fight')"
   },
   {
@@ -68,7 +68,7 @@
     "key": "[img]gfx/ui/events/event_141.png[/img]The men before you are weak and frail, a force cobbled together out of the meek and downtrodden. Nowhere in their ranks is the actual businessman you had trouble with. While you admire their tenacity, you can't quite ",
     "original": "[img]gfx/ui/events/event_141.png[/img]The men before you are weak and frail, a force cobbled together out of the meek and downtrodden. Nowhere in their ranks is the actual businessman you had trouble with. While you admire their tenacity, you can't quite bring yourself to slaughter half a town over a rather small affair. You reach to your side, drawing a few gasps from the poorly armed crowd of men, only to return your hand with a purse in its palm. A deal is struck and the compensation is paid. The townspeople are relieved, though a few of the men are not so happy about backing down from a fight.",
     "translation": "[img]gfx/ui/events/event_141.png[/img]你面前这帮人瘦弱不堪，是一支由老实巴交、饱受欺压的人拼凑起来的队伍。跟你起争执的商人本人倒不见踪影。 虽然你钦佩他们的坚韧，但你不能因为一件小事而去杀戮半个城镇。 你伸手摸向腰间，那群装备简陋的人里有几个倒抽一口冷气，结果你掏出来的只是个钱袋。双方谈妥，你付了赔偿。镇民们松了一口气，你手下却有几个人对临阵退让颇为不满。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_141.png[/img]The men before you are weak and frail, a force cobbled together out of the meek and downtrodden. Nowhere in their ranks is the actual businessman you had trouble with. While you admire their tenacity, you can't quite bring yourself to slaughter half a town over a rather small affair. You reach to your side, drawing a few gasps from the poorly armed crowd of men, only to return your hand with a purse in its palm. A deal is struck and the compensation is paid. The townspeople are relieved, though a few of the men are not so happy about backing down from a fight.\""
   },
   {
@@ -76,7 +76,7 @@
     "key": "Fine, the company will cover the damages.",
     "original": "Fine, the company will cover the damages.",
     "translation": "好吧，战团会赔偿的。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Fine, the company will cover the damages.'"
   },
   {
@@ -108,7 +108,7 @@
     "key": "This ain't our problem.",
     "original": "This ain't our problem.",
     "translation": "这不是我们自己的问题。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"This ain't our problem.\""
   },
   {
@@ -116,7 +116,7 @@
     "key": "[img]gfx/ui/events/event_141.png[/img]While leaving town, you hear a bark over your shoulder. But it is from no dog: you turn 'round to find a number of militiamen converging on the road, fanning out from homes and shops. They say you did that businessman",
     "original": "[img]gfx/ui/events/event_141.png[/img]While leaving town, you hear a bark over your shoulder. But it is from no dog: you turn 'round to find a number of militiamen converging on the road, fanning out from homes and shops. They say you did that businessman wrong and they won't be having your kind in a place like this no more. You can either pay up right now, or they'll take it from you by force.",
     "translation": "[img]gfx/ui/events/event_141.png[/img]当你离开小镇的时候，你听见背后一声吼。可出声的并不是狗：你转过身去，发现有一群民兵聚集在路上，他们从家里和商店里陆续出来。 他们说商人那件事你做错了，他们再也不容你这种人在这地方撒野了。 你要么现在就把钱付清，要么他们就会用武力把钱拿走。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_141.png[/img]While leaving town, you hear a bark over your shoulder. But it is from no dog: you turn 'round to find a number of militiamen converging on the road, fanning out from homes and shops. They say you did that businessman wrong and they won't be having your kind in a place like this no more. You can either pay up right now, or they'll take it from you by force.\""
   },
   {
@@ -124,7 +124,7 @@
     "key": "Charity through destruction?",
     "original": "Charity through destruction?",
     "translation": "难道要通过破坏表达善意？",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Charity through destruction?'"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Fine, the company will cover the damages - but %wildman% will work it off.",
     "original": "Fine, the company will cover the damages - but %wildman% will work it off.",
     "translation": "好吧，战团先赔，%wildman% 得干活把这笔钱抵回来。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Fine, the company will cover the damages - but %wildman% will work it off.'"
   },
   {
@@ -140,7 +140,7 @@
     "key": "Don't look at me like that, you know what you did.",
     "original": "Don't look at me like that, you know what you did.",
     "translation": "别那样看着我，你知道你做了什么。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Don't look at me like that, you know what you did.\""
   },
   {
@@ -156,7 +156,7 @@
     "key": "Fine. I did not wake up this morning looking to slaughter innocents.",
     "original": "Fine. I did not wake up this morning looking to slaughter innocents.",
     "translation": "好吧。我今早醒来不是为了屠杀无辜的人。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Fine. I did not wake up this morning looking to slaughter innocents.'"
   },
   {
@@ -172,7 +172,7 @@
     "key": "To hell with your shop.",
     "original": "To hell with your shop.",
     "translation": "让你的破店见鬼去吧。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'To hell with your shop.'"
   },
   {
@@ -180,7 +180,7 @@
     "key": "It's better this way.",
     "original": "It's better this way.",
     "translation": "这样更好一点。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"It's better this way.\""
   },
   {
@@ -188,7 +188,7 @@
     "key": "You killed some of the militia",
     "original": "You killed some of the militia",
     "translation": "你杀了一些民兵",
-    "stage": 1,
+    "stage": 5,
     "context": "this.World.FactionManager.getFaction(_event.m.Town.getFactions()[0]).addPlayerRelation(this.Const.World.Assets.RelationBetrayal, 'You killed some of the militia')"
   },
   {
@@ -196,7 +196,7 @@
     "key": "You spend [color=",
     "original": "You spend [color=",
     "translation": "你花了[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You spend [color=' + this.Const.UI.Color.NegativeEventValue + ']' + _event.m.Compensation + '[/color] Crowns'"
   }
 ]

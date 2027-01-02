@@ -100,7 +100,7 @@
     "key": " near ",
     "original": " near ",
     "translation": "，位置靠近",
-    "stage": 2,
+    "stage": 5,
     "context": "'Raze ' + this.Flags.get('DestinationName') + ' near ' + this.Flags.get('SettlementName')"
   },
   {
@@ -116,7 +116,7 @@
     "key": "Raze ",
     "original": "Raze ",
     "translation": "夷平",
-    "stage": 2,
+    "stage": 5,
     "context": "'Raze ' + this.Flags.get('DestinationName') + ' near ' + this.Flags.get('SettlementName')"
   },
   {

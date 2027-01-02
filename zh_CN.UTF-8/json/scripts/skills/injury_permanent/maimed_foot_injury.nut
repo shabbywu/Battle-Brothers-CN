@@ -12,7 +12,7 @@
     "key": "An injury to the foot has never fully healed, making it hard to win any dancing competitions or otherwise move around quickly.",
     "original": "An injury to the foot has never fully healed, making it hard to win any dancing competitions or otherwise move around quickly.",
     "translation": "脚伤一直没好利索。想赢下舞蹈比赛可就难了，平时要走快点也不容易。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'An injury to the foot has never fully healed, making it hard to win any dancing competitions or otherwise move around quickly.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Maimed Foot",
     "original": "Maimed Foot",
     "translation": "足部伤残",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Maimed Foot'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "]1[/color] Additional Action Point per tile moved",
     "original": "]1[/color] Additional Action Point per tile moved",
     "translation": "]+1[/color] 每移动一格的行动点消耗",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + ']1[/color] Additional Action Point per tile moved'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "]-20%[/color] Initiative",
     "original": "]-20%[/color] Initiative",
     "translation": "]-20%[/color]主动值",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + ']-20%[/color] Initiative'"
   }
 ]

@@ -12,7 +12,7 @@
     "key": "We'll see battle soon - you have my word!",
     "original": "We'll see battle soon - you have my word!",
     "translation": "很快就有仗可打了，我保证！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"We'll see battle soon - you have my word!\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "Good to have the men burn for battle like this.",
     "original": "Good to have the men burn for battle like this.",
     "translation": "弟兄们这样渴望战斗，是件好事。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Good to have the men burn for battle like this.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "[img]gfx/ui/events/event_64.png[/img]You try and explain to the men that, regardless of whether or not they're fighting, they are going to be getting paid. But money is not their primary concern. They truly wish to fight and you words have little effect o",
     "original": "[img]gfx/ui/events/event_64.png[/img]You try and explain to the men that, regardless of whether or not they're fighting, they are going to be getting paid. But money is not their primary concern. They truly wish to fight and you words have little effect on their rather earnest attitudes.",
     "translation": "[img]gfx/ui/events/event_64.png[/img]你尝试向他们解释，无论他们是否有在战斗，他们都会得到报酬。 但是他们似乎不在意钱。 他们是真的希望战斗，然而你的话根本没有动摇他们坚定的态度。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_64.png[/img]You try and explain to the men that, regardless of whether or not they're fighting, they are going to be getting paid. But money is not their primary concern. They truly wish to fight and you words have little effect on their rather earnest attitudes.\""
   },
   {
@@ -36,7 +36,7 @@
     "key": "Lost confidence in your leadership",
     "original": "Lost confidence in your leadership",
     "translation": "怀疑你的领导能力",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.worsenMood(1.0, 'Lost confidence in your leadership')"
   },
   {
@@ -44,7 +44,7 @@
     "key": "You're getting paid either way - and now you even get to live and spend the crowns.",
     "original": "You're getting paid either way - and now you even get to live and spend the crowns.",
     "translation": "反正你们照样领钱，现在还保住了命，能花花那些克朗了。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"You're getting paid either way - and now you even get to live and spend the crowns.\""
   },
   {
@@ -52,7 +52,7 @@
     "key": "Was promised a battle soon",
     "original": "Was promised a battle soon",
     "translation": "得到很快就有仗打的承诺",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(1.0, 'Was promised a battle soon')"
   },
   {
@@ -76,7 +76,7 @@
     "key": "[img]gfx/ui/events/event_64.png[/img]You're sitting in your tent enjoying the peace and quiet which, like some increasable quantity, seemingly has accrued in such a way that each day is more enjoyable than the last. Suddenly, %combatbro1% and %combatbro2%",
     "original": "[img]gfx/ui/events/event_64.png[/img]You're sitting in your tent enjoying the peace and quiet which, like some increasable quantity, seemingly has accrued in such a way that each day is more enjoyable than the last. Suddenly, %combatbro1% and %combatbro2% enter. They demand you have a talk. You oblige, fanning your hands across your table and inviting them to sit. They do and quickly state that it has been a long while since they last saw combat. Taken aback, you quite literally lean back in your chair.%SPEECH_ON%Isn't that a good thing?%SPEECH_OFF%%combatbro1% shakes his head and cuts a determined hand through the air.%SPEECH_ON%No. We were hired to fight, and fighting is what we want. We want battles, we want carnage, and we want the glory that comes with both.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_64.png[/img]你坐在帐篷里面享受着片刻的宁静，这宁静仿佛能一天天积攒起来，让今天比昨天更令人愉快。 突然，%combatbro1% 和 %combatbro2% 进来。 他们要求和你谈一谈。 你同意了，你拍了拍桌子邀请他们坐下来。 他们这样做了并很快表示他们已经有很长时间没有战斗了。 你愣了一下，不由得往椅背上一靠。%SPEECH_ON%这不是件好事吗？%SPEECH_OFF%%combatbro1% 摇了摇头，坚定地在空中一挥手。%SPEECH_ON%不，我们是被雇来战斗的，并且我们也想要战斗。 我们想要战斗，我们想要杀戮，还想要两者带来的荣耀。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_64.png[/img]You're sitting in your tent enjoying the peace and quiet which, like some increasable quantity, seemingly has accrued in such a way that each day is more enjoyable than the last. Suddenly, %combatbro1% and %combatbro2% enter. They demand you have a talk. You oblige, fanning your hands across your table and inviting them to sit. They do and quickly state that it has been a long while since they last saw combat. Taken aback, you quite literally lean back in your chair.%SPEECH_ON%Isn't that a good thing?%SPEECH_OFF%%combatbro1% shakes his head and cuts a determined hand through the air.%SPEECH_ON%No. We were hired to fight, and fighting is what we want. We want battles, we want carnage, and we want the glory that comes with both.%SPEECH_OFF%\""
   },
   {

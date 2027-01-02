@@ -4,7 +4,7 @@
     "key": "You handle him, %dude%.",
     "original": "You handle him, %dude%.",
     "translation": "你收拾他，%dude%。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'You handle him, %dude%.'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "It's time to retire from mercenary life. (End Campaign)",
     "original": "It's time to retire from mercenary life. (End Campaign)",
     "translation": "是时候从雇佣兵生活中退休了。 （结束战役）",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"It's time to retire from mercenary life. (End Campaign)\""
   },
   {
@@ -28,7 +28,7 @@
     "key": "[img]gfx/ui/events/event_05.png[/img]%dude% reaches for his weapon, but you shake your head. The lieutenant nods toward the mercenary.%SPEECH_ON%Best keep that dog on its leash, aye?%SPEECH_OFF%You fan your arm out, inviting the soldiers a 'passage' they ",
     "original": "[img]gfx/ui/events/event_05.png[/img]%dude% reaches for his weapon, but you shake your head. The lieutenant nods toward the mercenary.%SPEECH_ON%Best keep that dog on its leash, aye?%SPEECH_OFF%You fan your arm out, inviting the soldiers a 'passage' they knew they already had. The soldiers gear up and the lieutenant smirks.%SPEECH_ON%I knew you'd make the right choice. We're just 'aving a bit of fun, yeah? You ladies stay tight.%SPEECH_OFF%The man blows a kiss as he walks by. %dude% stands up looking like someone just socked his mother. You tell him to sit back down and he begrudgingly does so. It's all bullshit, these theatrics, but you're not one to lose your temper and get people killed over it.\n\nThe incident does make you wonder if maybe it's time to turn it all in. The greenskins are beaten back and you've made enough money to leave the life for good, but then again you'd hate to live out the rest of your days wondering 'what if'...\n\n%OOC%You've won! Battle Brothers is designed for replayability and for campaigns to be played until you've beaten one or two late game crises. Starting a new campaign will allow you to try out different things in a different world.\n\nYou can also choose to continue your campaign for as long as you want. Just be aware that campaigns are not intended to last forever and you're likely to run out of challenges eventually.%OOC_OFF%",
     "translation": "[img]gfx/ui/events/event_05.png[/img]%dude% 伸手去拿武器，你却摇摇头。 军官朝那个雇佣兵点了点头。%SPEECH_ON%最好拴着那条狗，明白吗？%SPEECH_OFF%你一挥手，示意士兵们“可以通行”，尽管他们心知肚明，本就没人拦路。 士兵们整装待发，军官得意地笑了。%SPEECH_ON%我知道你会做出正确的选择。 我们只是想找点乐子，是吗？ 你们这些小妞站好。%SPEECH_OFF%那个男人在经过时飞吻了一下。%dude% 站起来，就像有人打了他的母亲。 你让他坐回去，他很不情愿地坐了下来。 这些表演全是狗屁，但你不是那种会发脾气，让人送命的人。\n\n这件事确实让你怀疑是不是该把一切都结束了。 绿皮被打败了，你赚了足够的钱，足以彻底告别佣兵生涯，但是你也不愿意余生都活在对“如果…”的疑惑中。\n\n%OOC%你已经胜利了！《战场兄弟》鼓励多次游玩。一场战役通常以化解一到两次游戏后期的危机为目标。 开始一个新的战役会让你在不同的世界尝试不同的东西。\n\n你也可以选择继续当前战役，想玩多久都行。不过战役在设计时并未考虑无限期游玩，最终可能会无事可做、无险可冒。%OOC_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]%dude% reaches for his weapon, but you shake your head. The lieutenant nods toward the mercenary.%SPEECH_ON%Best keep that dog on its leash, aye?%SPEECH_OFF%You fan your arm out, inviting the soldiers a 'passage' they knew they already had. The soldiers gear up and the lieutenant smirks.%SPEECH_ON%I knew you'd make the right choice. We're just 'aving a bit of fun, yeah? You ladies stay tight.%SPEECH_OFF%The man blows a kiss as he walks by. %dude% stands up looking like someone just socked his mother. You tell him to sit back down and he begrudgingly does so. It's all bullshit, these theatrics, but you're not one to lose your temper and get people killed over it.\n\nThe incident does make you wonder if maybe it's time to turn it all in. The greenskins are beaten back and you've made enough money to leave the life for good, but then again you'd hate to live out the rest of your days wondering 'what if'...\n\n%OOC%You've won! Battle Brothers is designed for replayability and for campaigns to be played until you've beaten one or two late game crises. Starting a new campaign will allow you to try out different things in a different world.\n\nYou can also choose to continue your campaign for as long as you want. Just be aware that campaigns are not intended to last forever and you're likely to run out of challenges eventually.%OOC_OFF%\""
   },
   {
@@ -44,7 +44,7 @@
     "key": "Let's move to let these heroes of the realm pass.",
     "original": "Let's move to let these heroes of the realm pass.",
     "translation": "我们让路，让这些王国的英雄过去。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Let's move to let these heroes of the realm pass.\""
   },
   {
@@ -60,7 +60,7 @@
     "key": "The %companyname% needs their commander!",
     "original": "The %companyname% needs their commander!",
     "translation": "%companyname% 需要他们的指挥官！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'The %companyname% needs their commander!'"
   }
 ]

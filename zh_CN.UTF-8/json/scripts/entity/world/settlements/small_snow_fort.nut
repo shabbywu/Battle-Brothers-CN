@@ -4,7 +4,7 @@
     "key": "Torvastorn",
     "original": "Torvastorn",
     "translation": "泥潭塔",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Donnerswold",
     "original": "Donnerswold",
     "translation": "雷鸣坞",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Lyderswold",
     "original": "Lyderswold",
     "translation": "庇雪坞",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -28,7 +28,7 @@
     "key": "This motte with bailey looks wide over the endless snow",
     "original": "This motte with bailey looks wide over the endless snow",
     "translation": "这座带外郭的城寨俯瞰着一望无际的雪原",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.UIDescription = 'This motte with bailey looks wide over the endless snow'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Gerwold",
     "original": "Gerwold",
     "translation": "霜降坞",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Birketorn",
     "original": "Birketorn",
     "translation": "桦木塔",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Brammingwold",
     "original": "Brammingwold",
     "translation": "踏雪坞",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Hagenswold",
     "original": "Hagenswold",
     "translation": "弯钩坞",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Lindweir",
     "original": "Lindweir",
     "translation": "蛇盘卫",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -76,7 +76,7 @@
     "key": "Kalkweir",
     "original": "Kalkweir",
     "translation": "石灰卫",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Norrewold",
     "original": "Norrewold",
     "translation": "硬地坞",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Hammarwold",
     "original": "Hammarwold",
     "translation": "锤头坞",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -100,7 +100,7 @@
     "key": "Gunnspira",
     "original": "Gunnspira",
     "translation": "战士塔",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Grimtorn",
     "original": "Grimtorn",
     "translation": "草芜塔",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -116,7 +116,7 @@
     "key": "Lokewold",
     "original": "Lokewold",
     "translation": "绳套坞",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -124,7 +124,7 @@
     "key": "Helviktorn",
     "original": "Helviktorn",
     "translation": "湾没塔",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Hornwold",
     "original": "Hornwold",
     "translation": "兽角坞",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -140,7 +140,7 @@
     "key": "Hindaswolt",
     "original": "Hindaswolt",
     "translation": "雌鹿坞",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -148,7 +148,7 @@
     "key": "Kungswold",
     "original": "Kungswold",
     "translation": "君王坞",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -156,7 +156,7 @@
     "key": "Sommerspira",
     "original": "Sommerspira",
     "translation": "如夏塔",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -164,7 +164,7 @@
     "key": "Asentorn",
     "original": "Asentorn",
     "translation": "诸神塔",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -172,7 +172,7 @@
     "key": "Tangweir",
     "original": "Tangweir",
     "translation": "雪藻卫",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -180,7 +180,7 @@
     "key": "Gunnweir",
     "original": "Gunnweir",
     "translation": "战士卫",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -188,7 +188,7 @@
     "key": "Helleweir",
     "original": "Helleweir",
     "translation": "平岩卫",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -196,7 +196,7 @@
     "key": "Holmgard",
     "original": "Holmgard",
     "translation": "积原卫",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -204,7 +204,7 @@
     "key": "Eidsviktorn",
     "original": "Eidsviktorn",
     "translation": "峡湾塔",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -212,7 +212,7 @@
     "key": "Asatorn",
     "original": "Asatorn",
     "translation": "诸神塔",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -220,7 +220,7 @@
     "key": "Glommenwold",
     "original": "Glommenwold",
     "translation": "雪光坞",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -228,7 +228,7 @@
     "key": "Hornspira",
     "original": "Hornspira",
     "translation": "兽角塔",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -236,7 +236,7 @@
     "key": "Ringwold",
     "original": "Ringwold",
     "translation": "绕环坞",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -244,7 +244,7 @@
     "key": "Falkenholm",
     "original": "Falkenholm",
     "translation": "栖鹰漫",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -252,7 +252,7 @@
     "key": "Tonderwold",
     "original": "Tonderwold",
     "translation": "火种坞",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -260,7 +260,7 @@
     "key": "Vallgard",
     "original": "Vallgard",
     "translation": "雪原卫",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -268,7 +268,7 @@
     "key": "Skjoldwold",
     "original": "Skjoldwold",
     "translation": "盾橹坞",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -276,7 +276,7 @@
     "key": "Hakonswold",
     "original": "Hakonswold",
     "translation": "种马坞",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -284,7 +284,7 @@
     "key": "Halspira",
     "original": "Halspira",
     "translation": "战獒塔",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   },
   {
@@ -292,7 +292,7 @@
     "key": "This motte with bailey looks wide over the endless snow, and offers shelter from the cold and warm food to the garrison stationed here.",
     "original": "This motte with bailey looks wide over the endless snow, and offers shelter from the cold and warm food to the garrison stationed here.",
     "translation": "这座带外郭的城寨俯瞰着一望无际的雪原，为驻军提供了避寒之所和热腾腾的饭食。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'This motte with bailey looks wide over the endless snow, and offers shelter from the cold and warm food to the garrison stationed here.'"
   },
   {
@@ -300,7 +300,7 @@
     "key": "Vardegard",
     "original": "Vardegard",
     "translation": "岩山卫",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderwold','Hornwold','Grimtorn','Helleweir','Kalkweir','Lyderswold','Hornspira','Sommerspira','Brammingwold','Vardegard','Norrewold','Birketorn','Donnerswold','Tangweir','Helviktorn','Torvastorn','Skjoldwold','Eidsviktorn','Halspira','Gerwold','Gunnspira','Asentorn','Hammarwold','Holmgard','Vallgard','Falkenholm','Glommenwold','Gunnweir','Asatorn','Kungswold','Hagenswold','Lindweir','Hindaswolt','Lokewold','Ringwold','Hakonswold'])"
   }
 ]

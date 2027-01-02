@@ -12,7 +12,7 @@
     "key": "Conscripted soldiers loyal to their city state.",
     "original": "Conscripted soldiers loyal to their city state.",
     "translation": "忠于城邦的应征士兵。",
-    "stage": 1,
+    "stage": 5,
     "context": "party.setDescription('Conscripted soldiers loyal to their city state.')"
   }
 ]

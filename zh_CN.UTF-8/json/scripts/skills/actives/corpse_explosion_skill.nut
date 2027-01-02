@@ -4,7 +4,7 @@
     "key": " causes a corpse to explode!",
     "original": " causes a corpse to explode!",
     "translation": "导致尸体爆炸！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Const.UI.getColorizedEntityName(_data.User) + \" causes a corpse to explode!\""
   },
   {
@@ -12,7 +12,7 @@
     "key": " causes a flesh cradle to explode!",
     "original": " causes a flesh cradle to explode!",
     "translation": "导致血肉摇篮爆炸！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Const.UI.getColorizedEntityName(_data.User) + \" causes a flesh cradle to explode!\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "Corpse Explosion",
     "original": "Corpse Explosion",
     "translation": "尸爆",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = \"Corpse Explosion\""
   },
   {
@@ -28,7 +28,7 @@
     "key": "Miasma lingers here, harmful to any living being",
     "original": "Miasma lingers here, harmful to any living being",
     "translation": "瘴气弥漫此处，毒害所有活物",
-    "stage": 1,
+    "stage": 5,
     "context": "Tooltip = \"Miasma lingers here, harmful to any living being\""
   }
 ]

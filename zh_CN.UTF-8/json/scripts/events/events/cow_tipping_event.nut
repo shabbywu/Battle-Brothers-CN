@@ -4,7 +4,7 @@
     "key": "Witnessed ",
     "original": "Witnessed ",
     "translation": "目睹了",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(0.5, 'Witnessed ' + _event.m.Strong.getName() + \"'s incredible feat\")"
   },
   {
@@ -28,7 +28,7 @@
     "key": " gains [color=",
     "original": " gains [color=",
     "translation": " 获得了 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Strong.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+1[/color] Max Fatigue'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Pick whoever you think is best.",
     "original": "Pick whoever you think is best.",
     "translation": "挑选你们认为最好的那个人。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Pick whoever you think is best.'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "[img]gfx/ui/events/event_72.png[/img]You tell the men to sort it out themselves. They quickly choose %cowtipper%. The sellsword carefully steps across the field, trying his best to avoid the cow patties. The cow itself nonchalantly looks over and moos onc",
     "original": "[img]gfx/ui/events/event_72.png[/img]You tell the men to sort it out themselves. They quickly choose %cowtipper%. The sellsword carefully steps across the field, trying his best to avoid the cow patties. The cow itself nonchalantly looks over and moos once before returning its attention to the grass. Snickering, the men shoo %cowtipper% onward, mouthing 'do it!' and 'hurry now!'. Finally, standing a few feet from the cow, %cowtipper% charges forward.%SPEECH_ON%Yaaahh!%SPEECH_OFF%The scream spooks the cow. She dips her withers and kicks, catching %cowtipper% with a bit of hooved heel. He violently spins on his feet and twists right into the grass. The men laugh for a moment, then realize it's serious. As the cow moos and trots away, the sellsword is 'rescued.' Though badly hurt, he'll survive this near-bovine homicide.",
     "translation": "[img]gfx/ui/events/event_72.png[/img]你告诉他们自己选一个人。 他们很快选择了 %cowtipper%。 佣兵小心地走过田野，尽量避开牛粪。 奶牛自己则若无其事地看了看四周，然后哞了一声，然后又把注意力转移到草上。 队员们窃笑着，催 %cowtipper% 上前，用口型说“上啊！”和“快点！”。 最后，站在离牛几英尺的地方，%cowtipper% 向前冲去。%SPEECH_ON%哇呀呀！%SPEECH_OFF%他的尖叫吓到了牛。 奶牛前身一低，后蹄一蹬，正擦中 %cowtipper%。他猛地原地打了个转，一头栽进草丛。 队员们笑了一会儿，然后意识到问题很严重。 当牛哞哞叫着跑开时，佣兵获救了。虽然伤得很重，好歹没成了牛蹄下的冤魂。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_72.png[/img]You tell the men to sort it out themselves. They quickly choose %cowtipper%. The sellsword carefully steps across the field, trying his best to avoid the cow patties. The cow itself nonchalantly looks over and moos once before returning its attention to the grass. Snickering, the men shoo %cowtipper% onward, mouthing 'do it!' and 'hurry now!'. Finally, standing a few feet from the cow, %cowtipper% charges forward.%SPEECH_ON%Yaaahh!%SPEECH_OFF%The scream spooks the cow. She dips her withers and kicks, catching %cowtipper% with a bit of hooved heel. He violently spins on his feet and twists right into the grass. The men laugh for a moment, then realize it's serious. As the cow moos and trots away, the sellsword is 'rescued.' Though badly hurt, he'll survive this near-bovine homicide.\""
   },
   {
@@ -68,7 +68,7 @@
     "key": "Fun's over.",
     "original": "Fun's over.",
     "translation": "没得玩了。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Fun's over.\""
   },
   {
@@ -84,7 +84,7 @@
     "key": "What a show!",
     "original": "What a show!",
     "translation": "好一场表演！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'What a show!'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Has shown off of his physical prowess",
     "original": "Has shown off of his physical prowess",
     "translation": "展示了过人的体力",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Strong.improveMood(0.5, 'Has shown off of his physical prowess')"
   },
   {
@@ -100,7 +100,7 @@
     "key": "That cocky bastard %cocky% looks itching to have a go.",
     "original": "That cocky bastard %cocky% looks itching to have a go.",
     "translation": "那个嚣张的家伙 %cocky% 看起来跃跃欲试。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'That cocky bastard %cocky% looks itching to have a go.'"
   },
   {
@@ -108,7 +108,7 @@
     "key": "'s attempt to tip over a cow",
     "original": "'s attempt to tip over a cow",
     "translation": "试图推倒一头奶牛的举动逗乐了",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(0.5, 'Entertained by ' + _event.m.Other.getName() + \"'s attempt to tip over a cow\")"
   },
   {
@@ -116,7 +116,7 @@
     "key": "[img]gfx/ui/events/event_72.png[/img]You tell the men to sort it out themselves. They quickly choose %cowtipper% who, after some badgering, agrees to give it a go.\n\n The sellsword carefully steps across the field, trying his best to avoid the cow patties.",
     "original": "[img]gfx/ui/events/event_72.png[/img]You tell the men to sort it out themselves. They quickly choose %cowtipper% who, after some badgering, agrees to give it a go.\n\n The sellsword carefully steps across the field, trying his best to avoid the cow patties. The cow itself nonchalantly looks over. It moos once before returning its short bovine attention to the grass. Snickering, the men shoo %cowtipper% onward, mouthing 'do it!' and 'what are you waiting for?' Finally, standing a few feet from the cow, %cowtipper% charges.%SPEECH_ON%Yaaahh!%SPEECH_OFF%He storms into the cow's side and he might as well have run into a house: his feet slip out from beneath him and he goes skidding beneath the animal, a glide well-oiled by fresh shit. The company bursts out laughing.%SPEECH_ON%You can't tip a cow ya fool! They're too goddam heavy!%SPEECH_OFF% %cowtipper% no doubt has a new beef with these jokers, but his 'sacrifice' was worth the easy entertainment.",
     "translation": "[img]gfx/ui/events/event_72.png[/img]你告诉他们自己选一个人。 他们很快就选择了 %cowtipper% 这位在一番纠缠之后同意试一试的人。\n\n 佣兵小心地走过田野，尽量避开牛粪。 奶牛满不在乎地看着他。 它先哞哞叫一次，然后短暂地把注意力放回草地上。 队员们窃笑着，催 %cowtipper% 上前，用口型说“上啊！”或“你还在等什么？”最后，站在离奶牛几英尺远的地方，%cowtipper% 冲锋了。%SPEECH_ON%哇呀呀！%SPEECH_OFF%他一头撞上奶牛的侧腹，跟撞上一堵墙没什么两样。脚下一滑，借着新鲜牛粪的润滑，他一路滑到了牛肚子底下。 大家哄堂大笑。%SPEECH_ON%傻瓜，牛哪是你能推倒的！ 它们太重了！%SPEECH_OFF% %cowtipper% 这下肯定记恨上了这帮爱开玩笑的家伙，不过他的“牺牲”还是值得的。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_72.png[/img]You tell the men to sort it out themselves. They quickly choose %cowtipper% who, after some badgering, agrees to give it a go.\n\n The sellsword carefully steps across the field, trying his best to avoid the cow patties. The cow itself nonchalantly looks over. It moos once before returning its short bovine attention to the grass. Snickering, the men shoo %cowtipper% onward, mouthing 'do it!' and 'what are you waiting for?' Finally, standing a few feet from the cow, %cowtipper% charges.%SPEECH_ON%Yaaahh!%SPEECH_OFF%He storms into the cow's side and he might as well have run into a house: his feet slip out from beneath him and he goes skidding beneath the animal, a glide well-oiled by fresh shit. The company bursts out laughing.%SPEECH_ON%You can't tip a cow ya fool! They're too goddam heavy!%SPEECH_OFF% %cowtipper% no doubt has a new beef with these jokers, but his 'sacrifice' was worth the easy entertainment.\""
   },
   {
@@ -124,7 +124,7 @@
     "key": "Humiliated himself in front of the company",
     "original": "Humiliated himself in front of the company",
     "translation": "当着整个战团出了洋相",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Other.worsenMood(0.5, 'Humiliated himself in front of the company')"
   },
   {
@@ -132,7 +132,7 @@
     "key": "]+1[/color] Resolve",
     "original": "]+1[/color] Resolve",
     "translation": "]+1[/color] 决心",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Cocky.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+1[/color] Resolve'"
   },
   {
@@ -140,7 +140,7 @@
     "key": "Well done!",
     "original": "Well done!",
     "translation": "很出色！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Well done!'"
   },
   {
@@ -148,7 +148,7 @@
     "key": "[img]gfx/ui/events/event_72.png[/img]You figure the strong and burly %strong% could give the cow a good tipping. Your awkward wording alone has the men laughing, but %strong% respectfully bows.%SPEECH_ON%I am honored, sir.%SPEECH_OFF%He rolls up his sleev",
     "original": "[img]gfx/ui/events/event_72.png[/img]You figure the strong and burly %strong% could give the cow a good tipping. Your awkward wording alone has the men laughing, but %strong% respectfully bows.%SPEECH_ON%I am honored, sir.%SPEECH_OFF%He rolls up his sleeves and strolls across the field, striding over cow patties like a merchant stepping over the homeless. The cow looks over, raising a curious eyebrow. %strong% nods.%SPEECH_ON%That's right, I'm coming.%SPEECH_OFF%More phrasing issues abound. Despite the laughter of the company, %strong% charges the cow. At first, he simply presses against its side, muscled and heaving with breath. The men laugh as his efforts get him nowhere, but they quickly quiet down when the cow slides across the mud and grass. With a mighty roar, %strong% surges forward and the cow goes falling sideways with a confused moo.\n\n %otherbrother% stands there, slackjawed.%SPEECH_ON%It was a joke... I didn't think it was actually possible...%SPEECH_OFF%The company erupts in cheers for the strong man's incredible feat!",
     "translation": "[img]gfx/ui/events/event_72.png[/img]你认为强壮而魁梧的 %strong% 应该能好好把那头奶牛放倒。 你笨拙的措辞引得队员们哈哈大笑，但是 %strong% 却毕恭毕敬地鞠了一躬。%SPEECH_ON%我很荣幸，先生。%SPEECH_OFF%他卷起袖子，在田野里踱来踱去，跨过牛粪，就像一个商人跨过无家可归的人。 奶牛看了看，好奇地扬了扬眉毛。%strong% 点头。%SPEECH_ON%就是这样，我来了。%SPEECH_OFF%这话听着又有些不对劲。 不理会嘲笑他的队员们，%strong% 冲向了奶牛。 起初，他只是简单地按压它的侧面，青筋暴起，呼吸急促。 队员们嘲笑他的努力是徒劳的，但是当奶牛被推得在泥地和草上滑动时，他们很快就安静下来了。 伴随着一声震天的怒吼，%strong% 向前猛冲，而那头牛则一头栽到一边，发出一阵疑惑的哞哞声。\n\n %otherbrother% 站在那里，目瞪口呆。%SPEECH_ON%这只是个玩笑…我没想到真能办到…%SPEECH_OFF%队伍里爆发出一阵欢呼声，为这个强壮男子的惊人壮举而喝彩！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_72.png[/img]You figure the strong and burly %strong% could give the cow a good tipping. Your awkward wording alone has the men laughing, but %strong% respectfully bows.%SPEECH_ON%I am honored, sir.%SPEECH_OFF%He rolls up his sleeves and strolls across the field, striding over cow patties like a merchant stepping over the homeless. The cow looks over, raising a curious eyebrow. %strong% nods.%SPEECH_ON%That's right, I'm coming.%SPEECH_OFF%More phrasing issues abound. Despite the laughter of the company, %strong% charges the cow. At first, he simply presses against its side, muscled and heaving with breath. The men laugh as his efforts get him nowhere, but they quickly quiet down when the cow slides across the mud and grass. With a mighty roar, %strong% surges forward and the cow goes falling sideways with a confused moo.\n\n %otherbrother% stands there, slackjawed.%SPEECH_ON%It was a joke... I didn't think it was actually possible...%SPEECH_OFF%The company erupts in cheers for the strong man's incredible feat!\""
   },
   {
@@ -156,7 +156,7 @@
     "key": "You did well enough.",
     "original": "You did well enough.",
     "translation": "你做得够好了。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'You did well enough.'"
   },
   {
@@ -164,7 +164,7 @@
     "key": "'s incredible feat",
     "original": "'s incredible feat",
     "translation": "的惊人壮举",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(0.5, 'Witnessed ' + _event.m.Strong.getName() + \"'s incredible feat\")"
   },
   {
@@ -172,7 +172,7 @@
     "key": "I bet %strong% is strong enough to do it.",
     "original": "I bet %strong% is strong enough to do it.",
     "translation": "我打赌 %strong% 足够强壮来搞定它。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'I bet %strong% is strong enough to do it.'"
   },
   {
@@ -180,7 +180,7 @@
     "key": "[img]gfx/ui/events/event_72.png[/img]While on the march, you come across a lone cow standing in a field. Not much to it: it's just a cow.\n\n But then %randombrother% sidles up next to you. He's gnawing on some broomstraw and twists it around as he talks.%S",
     "original": "[img]gfx/ui/events/event_72.png[/img]While on the march, you come across a lone cow standing in a field. Not much to it: it's just a cow.\n\n But then %randombrother% sidles up next to you. He's gnawing on some broomstraw and twists it around as he talks.%SPEECH_ON%So who do you think can do it?%SPEECH_OFF%You ask 'do what.' He smiles.%SPEECH_ON%Aw, sorry cap'. Didn't realize you hadn't heard. We're gonna see if someone can knock that cow over! Say, seeing as how we can only knock it over once, how about you choose which of us has a go?%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_72.png[/img]行军途中，你遇到一头孤独的奶牛站在田野里。 没啥大不了的：它就是一头牛。\n\n 但这时 %randombrother% 悄悄靠近你。 他嘴里嚼着根草茎，边说边转着它。%SPEECH_ON%你认为谁能做到？%SPEECH_OFF%你问做什么。他笑了。%SPEECH_ON%啊，抱歉。我不知道你没有听说。 我们要看看是否有人能把那头牛撞倒！ 你看，既然我们只能把它撞倒一次，你来选择我们中的某一个试试怎么样？%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_72.png[/img]While on the march, you come across a lone cow standing in a field. Not much to it: it's just a cow.\n\n But then %randombrother% sidles up next to you. He's gnawing on some broomstraw and twists it around as he talks.%SPEECH_ON%So who do you think can do it?%SPEECH_OFF%You ask 'do what.' He smiles.%SPEECH_ON%Aw, sorry cap'. Didn't realize you hadn't heard. We're gonna see if someone can knock that cow over! Say, seeing as how we can only knock it over once, how about you choose which of us has a go?%SPEECH_OFF%\""
   },
   {
@@ -188,7 +188,7 @@
     "key": "Entertained by ",
     "original": "Entertained by ",
     "translation": "被",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(0.5, 'Entertained by ' + _event.m.Other.getName() + \"'s attempt to tip over a cow\")"
   },
   {
@@ -196,7 +196,7 @@
     "key": "'s entertaining failure",
     "original": "'s entertaining failure",
     "translation": "滑稽的失败",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(0.5, 'Witnessed ' + _event.m.Cocky.getName() + \"'s entertaining failure\")"
   }
 ]

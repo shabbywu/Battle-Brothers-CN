@@ -20,7 +20,7 @@
     "key": "To the end!",
     "original": "To the end!",
     "translation": "战至最后一刻！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'To the end!'"
   },
   {

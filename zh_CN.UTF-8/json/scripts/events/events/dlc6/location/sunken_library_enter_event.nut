@@ -4,7 +4,7 @@
     "key": "Let's not disturb what rests here.",
     "original": "Let's not disturb what rests here.",
     "translation": "我们不要打扰这里面沉睡的东西。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Let's not disturb what rests here.\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "What was that noise?",
     "original": "What was that noise?",
     "translation": "那是什么声音？",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'What was that noise?'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "[img]gfx/ui/events/event_89.png[/img]{%SPEECH_START%Interlopers in the Library.%SPEECH_OFF%The voice scratches along the marbled floor and rises up to meet your ears and continues on, the word 'Libraryyy' slithering into the dark behind you. Suddenly, a n",
     "original": "[img]gfx/ui/events/event_89.png[/img]{%SPEECH_START%Interlopers in the Library.%SPEECH_OFF%The voice scratches along the marbled floor and rises up to meet your ears and continues on, the word 'Libraryyy' slithering into the dark behind you. Suddenly, a number of the glass cases begin to glow, the phylacteries holding some sort of ethereal energy, and as the light widens it unveils the torso of a black skeleton, its body captured in air. The ribcage holds a book, hooked into place by the sickly folds of its own ribs as a spider would clutch a meal. The skull of the creature stares at you with peerless sockets.%SPEECH_ON%Your kind has already stolen from me, now you dare profane these halls again?%SPEECH_OFF%The phylacteries grow brighter and in turn the skeleton's torso grows flesh, weeds of vein and the pulp of skin blossoming outward to cover bone. But it is only the torso which is ensconced. You stare at the phylacteries and they are brimming with energy now, and in staring you can see the ghostly faces smearing along the glass like streaks of rain. You hear a loud clap and turn back to see the Loremaster in full, its eyes aflame with white fire, its limbs skinny yet with smoky muscles winding around its frame, and its lower half is pluming with black ash as it glides forward. The brighter the glass bulbs get, the stronger and faster it becomes!}",
     "translation": "[img]gfx/ui/events/event_89.png[/img]{%SPEECH_START%图书馆中有闯入者。%SPEECH_OFF%那声音擦着大理石地板传来，升至你耳边，又拖长了“图书馆”的尾音，滑入你背后的黑暗。 突然，几个玻璃容器开始发光，这些护命匣里蕴藏着某种超自然的能量，并且随着光的扩散映照出了一副黑色骷髅的身躯，它悬在半空中。 胸骨中有一本书，扭曲的肋骨包裹着它如同一只蜘蛛抓住它的食物一般。 这个生物用空洞的眼眶注视着你。%SPEECH_ON%你的同类已经偷过我的东西，现在你还敢再次亵渎这些长廊？%SPEECH_OFF%护命匣发出的光越发闪亮，同时骷髅的身躯开始长出血肉，血管与皮肤绽放出来包裹住骨头。 可被血肉包裹的只有躯干。 你看向那些护命匣，它们现在充满了能量，你可以看到鬼魅般的面孔如同雨水般抹过封存他们的玻璃。 一声巨响，你回头一看，博学者的身形已经完整显现，它的眼中冒出白色的火焰，它四肢干瘦，烟雾般的肌肉缠绕着骨架，在它的下半身黑色的灰烬随着它滑翔向前而喷出。 随着玻璃护命匣越来越亮，它正变得越来越强，越来越快！}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_89.png[/img]{%SPEECH_START%Interlopers in the Library.%SPEECH_OFF%The voice scratches along the marbled floor and rises up to meet your ears and continues on, the word 'Libraryyy' slithering into the dark behind you. Suddenly, a number of the glass cases begin to glow, the phylacteries holding some sort of ethereal energy, and as the light widens it unveils the torso of a black skeleton, its body captured in air. The ribcage holds a book, hooked into place by the sickly folds of its own ribs as a spider would clutch a meal. The skull of the creature stares at you with peerless sockets.%SPEECH_ON%Your kind has already stolen from me, now you dare profane these halls again?%SPEECH_OFF%The phylacteries grow brighter and in turn the skeleton's torso grows flesh, weeds of vein and the pulp of skin blossoming outward to cover bone. But it is only the torso which is ensconced. You stare at the phylacteries and they are brimming with energy now, and in staring you can see the ghostly faces smearing along the glass like streaks of rain. You hear a loud clap and turn back to see the Loremaster in full, its eyes aflame with white fire, its limbs skinny yet with smoky muscles winding around its frame, and its lower half is pluming with black ash as it glides forward. The brighter the glass bulbs get, the stronger and faster it becomes!}\""
   },
   {
@@ -36,7 +36,7 @@
     "key": "[img]gfx/ui/events/event_173.png[/img]The men run and hastily climb up again.%SPEECH_ON%Perhaps another time?%SPEECH_OFF%One sellsword says. %randombrother% nods.%SPEECH_ON%Another time, aye. Maybe a time far away from now, when I'm out retired and farkin",
     "original": "[img]gfx/ui/events/event_173.png[/img]The men run and hastily climb up again.%SPEECH_ON%Perhaps another time?%SPEECH_OFF%One sellsword says. %randombrother% nods.%SPEECH_ON%Another time, aye. Maybe a time far away from now, when I'm out retired and farkin' whoors, then y'all can dip down into the darkness and go gallivanting with dead wizards. Does that time work for y'all?%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_173.png[/img]伙计们拔腿就跑，匆忙往上爬去。%SPEECH_ON%或许下一次？%SPEECH_OFF%一个佣兵说着。%randombrother% 点头。%SPEECH_ON%是的，下次吧。或许很久以后，等老子退休了，正忙着嫖妓的时候，到时候你们可以再下到里面去跟那帮死巫师寻欢作乐。 这个时间对你们都合适吗？%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_173.png[/img]The men run and hastily climb up again.%SPEECH_ON%Perhaps another time?%SPEECH_OFF%One sellsword says. %randombrother% nods.%SPEECH_ON%Another time, aye. Maybe a time far away from now, when I'm out retired and farkin' whoors, then y'all can dip down into the darkness and go gallivanting with dead wizards. Does that time work for y'all?%SPEECH_OFF%\""
   },
   {
@@ -52,7 +52,7 @@
     "key": "Perhaps one day...",
     "original": "Perhaps one day...",
     "translation": "或许总有一天…",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Perhaps one day...'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "You gain ",
     "original": "You gain ",
     "translation": "你获得了",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain ' + item.getName()"
   },
   {
@@ -76,7 +76,7 @@
     "key": "[img]gfx/ui/events/event_89.png[/img]{The climb down is a perilous one, the dark so thick you can't even see your own boots. But eventually you hit a marbled floor and quickly light up some torches. You find yourself in a massive hall around which spiral ",
     "original": "[img]gfx/ui/events/event_89.png[/img]{The climb down is a perilous one, the dark so thick you can't even see your own boots. But eventually you hit a marbled floor and quickly light up some torches. You find yourself in a massive hall around which spiral rows and rows of bookcases. Every shelf is adorned with piles of scrolls, many dwelling within glass enclosures. The shelves are stacked upon each other and seem to ascend to the very ceiling from which you descended. Rolling ladders rest at each level, but even further up runs a floating mezzanine with metal chutes stationed here and there. It seems as though once upon a time one was meant to pass these scrolls up and down, though now everything is rusted, and the mezzanine has collapsed in parts.\n\n %randombrother% calls your attention. He points to an enormous scroll flattened behind a sheet of glass. Drawings sprawl over the paper, and upon closer inspection it appears they are blueprints for seemingly everything: the human body, the bodies of many animals, castles, towers, windmills, ships, weapons and armor, boots and gloves, alignments of the stars, and a great number of drawings of things which you have never seen before, things which don't make sense.%SPEECH_ON%Captain, this place is not meant for us. The languages, the halls, we should go.%SPEECH_OFF%One of the sellswords expresses the mood in the air. You have absolutely trespassed to a place few have gone before. And if they have gone before, where are they? A place like this surely can't stay hidden, right?}",
     "translation": "[img]gfx/ui/events/event_89.png[/img]{向下的路程非常的危险，黑暗如此厚重你甚至看不到你自己的靴子。 但是最终你踩到了大理石地板并快速地点亮了一些火炬。 你发现自己在一个充满了一排又一排螺旋状书柜的巨大大厅内。 每一个书柜都有成堆的卷轴，许多被封存在玻璃罐中。 书柜彼此堆叠在一起看起来好像高耸到你降下来的天花板一般。 每层都备有带轮子的梯子，更高处还有一层悬空的夹层，上面各处设有金属滑道。 看起来好像过去可以通过这些把卷轴传上传下，尽管现在一切都锈了，夹层也有部分塌了。\n\n %randombrother% 招呼你过去。 他指向一个被压平在一层玻璃后的巨大卷轴。 纸上到处都是绘画，凑近一看，这些图纸几乎囊括万物：人体，许多动物的身体，城堡，塔，风车磨坊，船只，武器与盔甲，靴子与手套，星辰的排列，还有很多你从没见过的东西的绘画，毫不合理的东西。%SPEECH_ON%队长，这个地方不是我们该来的。 这语言，这长廊，我们应该离开这里。%SPEECH_OFF%一个佣兵表达了空气中弥漫的情绪。 你显然擅自进入了一个很少人来过的地方。 如果有人曾经来过，他们现在在哪？ 这样一个地方显然不可能就这么藏起来，对吗？}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_89.png[/img]{The climb down is a perilous one, the dark so thick you can't even see your own boots. But eventually you hit a marbled floor and quickly light up some torches. You find yourself in a massive hall around which spiral rows and rows of bookcases. Every shelf is adorned with piles of scrolls, many dwelling within glass enclosures. The shelves are stacked upon each other and seem to ascend to the very ceiling from which you descended. Rolling ladders rest at each level, but even further up runs a floating mezzanine with metal chutes stationed here and there. It seems as though once upon a time one was meant to pass these scrolls up and down, though now everything is rusted, and the mezzanine has collapsed in parts.\n\n %randombrother% calls your attention. He points to an enormous scroll flattened behind a sheet of glass. Drawings sprawl over the paper, and upon closer inspection it appears they are blueprints for seemingly everything: the human body, the bodies of many animals, castles, towers, windmills, ships, weapons and armor, boots and gloves, alignments of the stars, and a great number of drawings of things which you have never seen before, things which don't make sense.%SPEECH_ON%Captain, this place is not meant for us. The languages, the halls, we should go.%SPEECH_OFF%One of the sellswords expresses the mood in the air. You have absolutely trespassed to a place few have gone before. And if they have gone before, where are they? A place like this surely can't stay hidden, right?}\""
   },
   {
@@ -84,7 +84,7 @@
     "key": "Fight for your lives! Fight like you've never fought before!",
     "original": "Fight for your lives! Fight like you've never fought before!",
     "translation": "想活命就战斗！拼尽你们的全力！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Fight for your lives! Fight like you've never fought before!\""
   },
   {
@@ -92,7 +92,7 @@
     "key": "Rappel down into the dark!",
     "original": "Rappel down into the dark!",
     "translation": "索降到黑暗中去！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Rappel down into the dark!'"
   },
   {
@@ -100,7 +100,7 @@
     "key": "What did I just take?",
     "original": "What did I just take?",
     "translation": "我刚刚拿的究竟是什么？",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'What did I just take?'"
   },
   {

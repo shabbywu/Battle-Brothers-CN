@@ -12,7 +12,7 @@
     "key": "Hail",
     "original": "Hail",
     "translation": "劈头盖脸",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Hail'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Has a [color=",
     "original": "Has a [color=",
     "translation": "有 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Has a [color=' + this.Const.UI.Color.PositiveValue + ']100%[/color] chance to hit the head'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Ignores the bonus to Melee Defense granted by shields",
     "original": "Ignores the bonus to Melee Defense granted by shields",
     "translation": "无视盾牌提供的近战防御加成",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Ignores the bonus to Melee Defense granted by shields'"
   }
 ]

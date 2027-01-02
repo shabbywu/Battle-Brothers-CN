@@ -12,7 +12,7 @@
     "key": "Boar Spear",
     "original": "Boar Spear",
     "translation": "野猪矛",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Boar Spear'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "A short and heavy spear with two wings behind the bladed tip.",
     "original": "A short and heavy spear with two wings behind the bladed tip.",
     "translation": "一杆在其刃状矛尖后附有一对凸耳的重型短矛。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A short and heavy spear with two wings behind the bladed tip.'"
   }
 ]

@@ -4,7 +4,7 @@
     "key": "Provisions. Meat of indefinable origin. Eating this may seem risky, but is preferable to starving.",
     "original": "Provisions. Meat of indefinable origin. Eating this may seem risky, but is preferable to starving.",
     "translation": "食物。来源成谜的肉。吃了或许有风险，但总比饿着肚子强。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Provisions. Meat of indefinable origin. Eating this may seem risky, but is preferable to starving.'"
   },
   {

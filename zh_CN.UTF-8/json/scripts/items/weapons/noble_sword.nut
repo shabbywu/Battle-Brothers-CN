@@ -4,7 +4,7 @@
     "key": "A well-balanced long sword with a double-edged blade.",
     "original": "A well-balanced long sword with a double-edged blade.",
     "translation": "一把平衡良好的双刃长剑。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A well-balanced long sword with a double-edged blade.'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Sword, One-Handed",
     "original": "Sword, One-Handed",
     "translation": "剑，单手持",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Categories = 'Sword, One-Handed'"
   },
   {

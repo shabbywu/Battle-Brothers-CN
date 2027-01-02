@@ -12,7 +12,7 @@
     "key": "A musical instrument that, if in the right hands, is capable of producing pleasant sounds with its vibrating strings.",
     "original": "A musical instrument that, if in the right hands, is capable of producing pleasant sounds with its vibrating strings.",
     "translation": "一件弦乐器，落在行家手里，轻拨琴弦就能奏出悦耳的乐音。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A musical instrument that, if in the right hands, is capable of producing pleasant sounds with its vibrating strings.'"
   },
   {

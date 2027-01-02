@@ -4,7 +4,7 @@
     "key": "Broken Arm",
     "original": "Broken Arm",
     "translation": "手臂骨折",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Broken Arm'"
   },
   {

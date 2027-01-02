@@ -4,7 +4,7 @@
     "key": "Young Anselm's Skull and Jawbone",
     "original": "Young Anselm's Skull and Jawbone",
     "translation": "小安瑟姆的颅骨和下颌骨",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = \"Young Anselm's Skull and Jawbone\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "The skull of Young Anselm, the first Oathtaker, worn alongside a reliquary containing his fractured jawbone. To enter battle adorned with such a powerful relic is to have complete assurance in victory, for who could be defeated with Young Anselm at their ",
     "original": "The skull of Young Anselm, the first Oathtaker, worn alongside a reliquary containing his fractured jawbone. To enter battle adorned with such a powerful relic is to have complete assurance in victory, for who could be defeated with Young Anselm at their side?",
     "translation": "第一位执誓者小安瑟姆的颅骨，配有一只盛放他碎裂下颌骨的圣骨匣。这件强大遗物的佩戴者必将无往不利，有小安瑟姆的护佑在身，谁又能被打败？",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'The skull of Young Anselm, the first Oathtaker, worn alongside a reliquary containing his fractured jawbone. To enter battle adorned with such a powerful relic is to have complete assurance in victory, for who could be defeated with Young Anselm at their side?'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Will start combat at confident morale if permitted by mood",
     "original": "Will start combat at confident morale if permitted by mood",
     "translation": "如果心情允许，将以自信士气开始战斗",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Will start combat at confident morale if permitted by mood'"
   }
 ]

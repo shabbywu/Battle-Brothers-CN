@@ -4,7 +4,7 @@
     "key": "Golden wheat can be seen glistening in the sun from afar. Many people from the nearby settlement work here, farmhands and daytalers mostly.",
     "original": "Golden wheat can be seen glistening in the sun from afar. Many people from the nearby settlement work here, farmhands and daytalers mostly.",
     "translation": "阳光照耀下的麦田远远地发着闪闪金光，许多来自附近定居点的雇农和短工在这里劳作。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Golden wheat can be seen glistening in the sun from afar. Many people from the nearby settlement work here, farmhands and daytalers mostly.'"
   },
   {

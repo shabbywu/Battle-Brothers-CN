@@ -12,7 +12,7 @@
     "key": "Brigands",
     "original": "Brigands",
     "translation": "强盗",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getFaction().spawnEntity(spawnpoints[i], 'Brigands', False, this.Const.World.Spawn.BanditDefenders, this.m.Settlement.getResources() * 0.6600000262260437)"
   }
 ]

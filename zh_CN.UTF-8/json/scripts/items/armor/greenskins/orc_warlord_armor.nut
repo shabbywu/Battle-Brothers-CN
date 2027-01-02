@@ -4,7 +4,7 @@
     "key": "Heavy Armor",
     "original": "Heavy Armor",
     "translation": "重甲",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Heavy Armor'"
   }
 ]

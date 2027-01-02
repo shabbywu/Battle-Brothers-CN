@@ -4,7 +4,7 @@
     "key": "Spirits lifted by ",
     "original": "Spirits lifted by ",
     "translation": "让他振作起来的是",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Injured.improveMood(1.0, 'Spirits lifted by ' + _event.m.Cripple.getName())"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Quite the spirit on that man.",
     "original": "Quite the spirit on that man.",
     "translation": "这家伙可真有骨气。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Quite the spirit on that man.'"
   }
 ]

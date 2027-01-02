@@ -12,7 +12,7 @@
     "key": "Enhanced Learning",
     "original": "Enhanced Learning",
     "translation": "强化学习",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Enhanced Learning'"
   },
   {
@@ -20,7 +20,7 @@
     "key": " more battles",
     "original": " more battles",
     "translation": "场战斗之后消退",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Will be gone after ' + 3 - this.m.Battles + ' more battles'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "]+100%[/color] Experience Gain",
     "original": "]+100%[/color] Experience Gain",
     "translation": "]+100%[/color] 经验获取",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.PositiveValue + ']+100%[/color] Experience Gain'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Will be gone after ",
     "original": "Will be gone after ",
     "translation": "会在",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Will be gone after ' + 3 - this.m.Battles + ' more battles'"
   }
 ]

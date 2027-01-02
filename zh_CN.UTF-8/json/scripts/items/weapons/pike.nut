@@ -12,7 +12,7 @@
     "key": "A long pike used for thrusting over some distance and keeping the enemy at bay.",
     "original": "A long pike used for thrusting over some distance and keeping the enemy at bay.",
     "translation": "一杆长枪，可以远远地戳击敌人，使之无法近身。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A long pike used for thrusting over some distance and keeping the enemy at bay.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Pike",
     "original": "Pike",
     "translation": "长枪",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Pike'"
   }
 ]

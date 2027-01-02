@@ -4,7 +4,7 @@
     "key": "Clout",
     "original": "Clout",
     "translation": "扑击",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = \"Clout\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "Clouted",
     "original": "Clouted",
     "translation": "被扑死",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.KilledString = \"Clouted\""
   }
 ]

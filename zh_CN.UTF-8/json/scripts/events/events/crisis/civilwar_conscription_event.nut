@@ -4,7 +4,7 @@
     "key": "[img]gfx/ui/events/event_60.png[/img]{This isn't your war, but you've little doubt that gaining good favor with the nobles will help you down the road. You order your men to start separating the crowd, plucking the strongest from the weak. But the peasant",
     "original": "[img]gfx/ui/events/event_60.png[/img]{This isn't your war, but you've little doubt that gaining good favor with the nobles will help you down the road. You order your men to start separating the crowd, plucking the strongest from the weak. But the peasants don't cooperate - a stone goes spiraling past your face. %randombrother% charges into the crowd and stabs the assailant through the chest. A few laymen retaliate, bringing out pitchforks and torches. The rest of the %companyname% draws weapons and, after a few quick slayings, the crowd settles. You look around for the lieutenant, but he and his men are nowhere to be seen. | Drawing out your sword, you order the village to start lining up, strongest to weakest. Instead, an old man rallies them with poorly timed anti-war sentiments. %randombrother% walks over to the fool and uncorks a punch to silence him right into the mud. Sadly, this only pisses the crowd off more and a great melee breaks out. Your mercenaries are merciless, cutting down anyone who dares stand against the company. After it's all said and done there are dead and dying in the mud, all tended to by women with confused and saddened faces, and the lieutenant and his soldiers are nowhere to be seen.}",
     "translation": "[img]gfx/ui/events/event_60.png[/img]{这场战斗与你无关，但你毫不怀疑获得贵族的好感在未来会对你有帮助。 你命令你的手下把人群分开，从弱者中挑出强者。 但是农民们拒绝合作，一块石头从你脸上擦过。%randombrother% 冲向人群并刺穿了行凶者的胸部。 几个村民决定反击，拿出了干草叉和火把。 %companyname% 剩下的人则抽出武器，在几次短暂的杀戮之后，人群安静下来。 你四处寻找军官，但是他和他的手下却不见踪影。 | 你拔出剑命令村民开始排队，从最强壮到最瘦弱。 但这时，一个老人用不合时宜的反战情绪召集村民。%randombrother% 见状，上去对着老人就是一拳，砰的一声，老人无声地倒在泥地上。 但不幸的是，这种行为只会激怒群众，引发一场大混战。 你的雇佣兵冷酷无情，任何敢反抗的人都被砍翻在地。 混战过后，泥地里躺满了死者和垂死的人，妇女们一脸困惑和悲伤地照料着他们，而军官和他的士兵却不见了踪影。}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_60.png[/img]{This isn't your war, but you've little doubt that gaining good favor with the nobles will help you down the road. You order your men to start separating the crowd, plucking the strongest from the weak. But the peasants don't cooperate - a stone goes spiraling past your face. %randombrother% charges into the crowd and stabs the assailant through the chest. A few laymen retaliate, bringing out pitchforks and torches. The rest of the %companyname% draws weapons and, after a few quick slayings, the crowd settles. You look around for the lieutenant, but he and his men are nowhere to be seen. | Drawing out your sword, you order the village to start lining up, strongest to weakest. Instead, an old man rallies them with poorly timed anti-war sentiments. %randombrother% walks over to the fool and uncorks a punch to silence him right into the mud. Sadly, this only pisses the crowd off more and a great melee breaks out. Your mercenaries are merciless, cutting down anyone who dares stand against the company. After it's all said and done there are dead and dying in the mud, all tended to by women with confused and saddened faces, and the lieutenant and his soldiers are nowhere to be seen.}\""
   },
   {
@@ -36,7 +36,7 @@
     "key": "Prevented their men from conscripting peasants",
     "original": "Prevented their men from conscripting peasants",
     "translation": "阻止他们的人征召农民",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.NobleHouse.addPlayerRelation(this.Const.World.Assets.RelationMinorOffense, 'Prevented their men from conscripting peasants')"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Very well. You need to pull your weight, peasants!",
     "original": "Very well. You need to pull your weight, peasants!",
     "translation": "好吧。农民们，该你们出力了！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Very well. You need to pull your weight, peasants!'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Helped conscript their populace",
     "original": "Helped conscript their populace",
     "translation": "帮助征募他们的人民",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Town.getFactionOfType(this.Const.FactionType.Settlement).addPlayerRelation(this.Const.World.Assets.RelationMinorOffense, 'Helped conscript their populace')"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Well. Let's move out.",
     "original": "Well. Let's move out.",
     "translation": "好。我们走吧。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Well. Let's move out.\""
   },
   {
@@ -76,7 +76,7 @@
     "key": "We help the peasants!",
     "original": "We help the peasants!",
     "translation": "我们帮农民这边！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'We help the peasants!'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "We stay out of this.",
     "original": "We stay out of this.",
     "translation": "我们别插手。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'We stay out of this.'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Saved their populace from being conscripted",
     "original": "Saved their populace from being conscripted",
     "translation": "使他们的人民免遭征兵",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Town.getFactionOfType(this.Const.FactionType.Settlement).addPlayerRelation(this.Const.World.Assets.RelationFavor, 'Saved their populace from being conscripted')"
   },
   {
@@ -100,7 +100,7 @@
     "key": "[img]gfx/ui/events/event_87.png[/img]Ah, powerless commoners standing up against the boot of the amoral nobility. You stand with the poorer of the two assholes. As soon as the soldiers clash with the peasants, you order the %companyname% to swoop in behin",
     "original": "[img]gfx/ui/events/event_87.png[/img]Ah, powerless commoners standing up against the boot of the amoral nobility. You stand with the poorer of the two assholes. As soon as the soldiers clash with the peasants, you order the %companyname% to swoop in behind the bannermen and clean up. Each soldier is swiftly stabbed in the back. You take care of the lieutenant yourself, slicing a dagger across his neck. He turns around, clutching his mortal wound in an attempt to mend the unmendable. Seeing you, his eyes go wide and confused, as though he'd never expected a sellsword to betray him. He coughs out a surge of crimson and then falls to his knees and backward into the mud.\n\n An elderly man slowly approaches as you clean your blade. He thanks you for saving the village, small it may be, and promises to spread word of your - apparently - 'saintly' reputation.",
     "translation": "[img]gfx/ui/events/event_87.png[/img]唉，无力的平民站起来反抗混蛋贵族。 你决定帮这两帮混蛋里更穷的那一帮。 一旦士兵与农民发生冲突，你就命令 %companyname% 的人从士兵背后杀入，转眼间每个士兵背上都挨了一刀。 你亲自偷袭军官，用匕首划过他的脖子。 他转过身来，紧紧抓住自己致命的伤口，试图弥补这无法弥补的伤口。 看到你，他的眼睛睁得大大的，不知所措，好像他从没有想到会有一个佣兵出卖他。 他猛地咳出一大口鲜血，双膝一软，向后倒进泥里。\n\n 当你清洁刀刃时，一位老人慢慢走近。 他感谢你拯救了这个小村庄，并承诺传播你的“圣洁”声誉。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_87.png[/img]Ah, powerless commoners standing up against the boot of the amoral nobility. You stand with the poorer of the two assholes. As soon as the soldiers clash with the peasants, you order the %companyname% to swoop in behind the bannermen and clean up. Each soldier is swiftly stabbed in the back. You take care of the lieutenant yourself, slicing a dagger across his neck. He turns around, clutching his mortal wound in an attempt to mend the unmendable. Seeing you, his eyes go wide and confused, as though he'd never expected a sellsword to betray him. He coughs out a surge of crimson and then falls to his knees and backward into the mud.\n\n An elderly man slowly approaches as you clean your blade. He thanks you for saving the village, small it may be, and promises to spread word of your - apparently - 'saintly' reputation.\""
   },
   {
@@ -108,7 +108,7 @@
     "key": "Helped conscript some peasants",
     "original": "Helped conscript some peasants",
     "translation": "帮助征募了一些农民",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.NobleHouse.addPlayerRelation(this.Const.World.Assets.RelationNobleContractSuccess, 'Helped conscript some peasants')"
   },
   {
@@ -116,7 +116,7 @@
     "key": "Go fark yourself.",
     "original": "Go fark yourself.",
     "translation": "滚你妈的。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Go fark yourself.'"
   },
   {
@@ -124,7 +124,7 @@
     "key": "Glad to be of service.",
     "original": "Glad to be of service.",
     "translation": "很高兴能为你服务。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Glad to be of service.'"
   },
   {
@@ -132,7 +132,7 @@
     "key": " suffers light wounds",
     "original": " suffers light wounds",
     "translation": "受到了轻微伤",
-    "stage": 1,
+    "stage": 5,
     "context": "text = bro.getName() + ' suffers light wounds'"
   },
   {
@@ -140,7 +140,7 @@
     "key": "We help the bannermen!",
     "original": "We help the bannermen!",
     "translation": "我们帮贵族这边！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'We help the bannermen!'"
   },
   {
@@ -148,7 +148,7 @@
     "key": "Killed some of their men",
     "original": "Killed some of their men",
     "translation": "杀了一些他们的人",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.NobleHouse.addPlayerRelation(this.Const.World.Assets.RelationAttacked, 'Killed some of their men')"
   },
   {
@@ -156,7 +156,7 @@
     "key": "[img]gfx/ui/events/event_02.png[/img]The nobles' war wasn't your fight. Wrangling up peasants wasn't your fight. And stopping soldiers from slaughtering laymen isn't your fight either. You tell the brothers to stand aside.\n\n Predictably, the soldiers char",
     "original": "[img]gfx/ui/events/event_02.png[/img]The nobles' war wasn't your fight. Wrangling up peasants wasn't your fight. And stopping soldiers from slaughtering laymen isn't your fight either. You tell the brothers to stand aside.\n\n Predictably, the soldiers charge into the crowd, swords swinging, maces clubbing. A few good laymen go down, having nothing to stop the onslaught, but the sheer number of peasants quickly overwhelms the lieutenant and his men. A couple of children push a hovel's chimney over and the rain of stones crushes a soldier into the mud. As the rest of the soldiers pause, a farmer runs up and impales one with a pitchfork and lifts him skyward as though he were a bale of hay. The lieutenant breaks and flees, but he's tripped up by a pair of women who descend upon him with shearing knives.\n\n After it's all said and done, many villagers and every single soldier is dead. Victorious, the townspeople drag the bannermen into the trees and hang their bodies for further mutilation. The mercenaries thank you for not needlessly getting involved.",
     "translation": "[img]gfx/ui/events/event_02.png[/img]贵族的战争不是你的战斗。 强征农民入伍不是你的战斗。 阻止士兵屠杀平民也不是你的职责。 你叫兄弟们站到一边去，别管这件事情。\n\n 不出所料，士兵们挥舞着剑或者狼牙棒冲向人群。 一些站在前面的农民倒下了，没有什么可以阻止进攻，但是农民的数量很快就压倒了军官和他的手下。 两个孩子推倒了一间破屋的烟囱，石块雨点般砸下，把一个士兵压进了泥里。趁其他士兵愣神时，一个农夫跑了过来，用干草叉刺穿一个士兵，把他像一捆干草一样高高举到空中。 军官溃逃，却被两个女人绊倒。她们举着剪羊毛的刀扑了上去。\n\n 一段时间后，战斗结束了，所有士兵都死了，但是村民也死了不少。 随后，镇民们把贵族的手下拖到树上，把他们的尸体挂起来，以便进一步肢解。 你的雇佣兵们感谢你没有多管闲事。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_02.png[/img]The nobles' war wasn't your fight. Wrangling up peasants wasn't your fight. And stopping soldiers from slaughtering laymen isn't your fight either. You tell the brothers to stand aside.\n\n Predictably, the soldiers charge into the crowd, swords swinging, maces clubbing. A few good laymen go down, having nothing to stop the onslaught, but the sheer number of peasants quickly overwhelms the lieutenant and his men. A couple of children push a hovel's chimney over and the rain of stones crushes a soldier into the mud. As the rest of the soldiers pause, a farmer runs up and impales one with a pitchfork and lifts him skyward as though he were a bale of hay. The lieutenant breaks and flees, but he's tripped up by a pair of women who descend upon him with shearing knives.\n\n After it's all said and done, many villagers and every single soldier is dead. Victorious, the townspeople drag the bannermen into the trees and hang their bodies for further mutilation. The mercenaries thank you for not needlessly getting involved.\""
   },
   {
@@ -172,7 +172,7 @@
     "key": "Did we do good here?",
     "original": "Did we do good here?",
     "translation": "我们在这里做得好吗？",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Did we do good here?'"
   },
   {
@@ -180,7 +180,7 @@
     "key": "Helped their men conscript some peasants",
     "original": "Helped their men conscript some peasants",
     "translation": "帮助他们的人征募了一些农民",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.NobleHouse.addPlayerRelation(this.Const.World.Assets.RelationNobleContractSuccess, 'Helped their men conscript some peasants')"
   },
   {
@@ -188,7 +188,7 @@
     "key": "That went south quick.",
     "original": "That went south quick.",
     "translation": "事情给搞砸了。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'That went south quick.'"
   },
   {
@@ -196,7 +196,7 @@
     "key": "This isn't our fight at all.",
     "original": "This isn't our fight at all.",
     "translation": "这根本不是我们的战斗。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"This isn't our fight at all.\""
   },
   {
@@ -212,7 +212,7 @@
     "key": "[img]gfx/ui/events/event_94.png[/img]There's a choice to be made here - stand with the powerless commoners, or go with the violent ambassadors of those who wield power like the goblet of a drunk wench. Of the two, you figure the latter might serve a great",
     "original": "[img]gfx/ui/events/event_94.png[/img]There's a choice to be made here - stand with the powerless commoners, or go with the violent ambassadors of those who wield power like the goblet of a drunk wench. Of the two, you figure the latter might serve a greater purpose in the future. You order the %companyname% to stand with the soldiers. It's a quick battle, one which ends with the peasants fleeing across the fields and women begging for the wounded to not be executed. Their pleas are not heard.\n\n Cleaning his blade, the lieutenant thanks you for saving him and his men.%SPEECH_ON%That wasn't the smartest decision I could have made, but for some reason I knew you'd step in to help out. Been awhile since I had a good day of killin'. Thanks, sellsword. The nobles will hear of your deeds here.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_94.png[/img]在这里，我们必须做出一个选择－要么站在无能为力的平民一边，要么站在那些随意滥用权力的暴力使节一边。 在这两者中，你认为帮助后者在未来可能会对你更有帮助。 你命令 %companyname% 与士兵站在一起。 这是一场速战速决的战斗，结局是农民逃到田野里，妇女乞求不要处死伤员。 他们的请求被无视了。\n\n 军官擦着他的刀，感谢你救了他和他的手下。%SPEECH_ON%那不是我能做出的最明智的决定，但出于某种原因，我知道你会来帮忙的。 我已经有一段时间没有好好享受杀戮了。 谢谢了，佣兵。贵族们将会听到你在这里的事迹。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_94.png[/img]There's a choice to be made here - stand with the powerless commoners, or go with the violent ambassadors of those who wield power like the goblet of a drunk wench. Of the two, you figure the latter might serve a greater purpose in the future. You order the %companyname% to stand with the soldiers. It's a quick battle, one which ends with the peasants fleeing across the fields and women begging for the wounded to not be executed. Their pleas are not heard.\n\n Cleaning his blade, the lieutenant thanks you for saving him and his men.%SPEECH_ON%That wasn't the smartest decision I could have made, but for some reason I knew you'd step in to help out. Been awhile since I had a good day of killin'. Thanks, sellsword. The nobles will hear of your deeds here.%SPEECH_OFF%\""
   },
   {
@@ -220,7 +220,7 @@
     "key": "Cut down their populace",
     "original": "Cut down their populace",
     "translation": "砍倒民众",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Town.getFactionOfType(this.Const.FactionType.Settlement).addPlayerRelation(this.Const.World.Assets.RelationAttacked, 'Cut down their populace')"
   },
   {
@@ -228,7 +228,7 @@
     "key": "This isn't their fight, lieutenant.",
     "original": "This isn't their fight, lieutenant.",
     "translation": "这不是他们的战斗，军官。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"This isn't their fight, lieutenant.\""
   }
 ]

@@ -4,6 +4,6 @@
     "key": "Attacking Zone",
     "original": "Attacking Zone",
     "translation": "攻击区域",
-    "stage": 1
+    "stage": 5
   }
 ]

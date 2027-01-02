@@ -4,7 +4,7 @@
     "key": "An Unhold",
     "original": "An Unhold",
     "translation": "一头巨魔",
-    "stage": 1,
+    "stage": 5,
     "context": "corpse.CorpseName = 'An Unhold'"
   }
 ]

@@ -4,7 +4,7 @@
     "key": "Grapple",
     "original": "Grapple",
     "translation": "擒拿",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = \"Grapple\""
   }
 ]

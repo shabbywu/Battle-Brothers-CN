@@ -12,7 +12,7 @@
     "key": "Provisions. Light bread made from wheat makes for a filling meal.",
     "original": "Provisions. Light bread made from wheat makes for a filling meal.",
     "translation": "食物。小麦制成的白面包十分顶饿。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Provisions. Light bread made from wheat makes for a filling meal.'"
   }
 ]

@@ -12,7 +12,7 @@
     "key": "Huzzah!",
     "original": "Huzzah!",
     "translation": "万岁！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Huzzah!'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "The ",
     "original": "The ",
     "translation": "战团",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Title = 'The ' + this.World.Assets.getName()"
   }
 ]

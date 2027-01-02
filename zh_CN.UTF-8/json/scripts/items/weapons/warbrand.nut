@@ -12,7 +12,7 @@
     "key": "Sword, Two-Handed",
     "original": "Sword, Two-Handed",
     "translation": "剑，双手持",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Categories = 'Sword, Two-Handed'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Warbrand",
     "original": "Warbrand",
     "translation": "大战剑",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Warbrand'"
   }
 ]

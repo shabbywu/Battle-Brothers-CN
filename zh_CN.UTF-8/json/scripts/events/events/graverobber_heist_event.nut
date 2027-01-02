@@ -4,7 +4,7 @@
     "key": "And see that you don't fling anymore mud around on your way out.",
     "original": "And see that you don't fling anymore mud around on your way out.",
     "translation": "还有，出去的时候别弄脏了我的帐篷。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"And see that you don't fling anymore mud around on your way out.\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "[img]gfx/ui/events/event_05.png[/img]%townname% is not the pillar upon which you wish to sacrifice your good standing in the world - or at least, what good standing a mercenary can have. You tell %graverobber% that not only will you not be accompanying hi",
     "original": "[img]gfx/ui/events/event_05.png[/img]%townname% is not the pillar upon which you wish to sacrifice your good standing in the world - or at least, what good standing a mercenary can have. You tell %graverobber% that not only will you not be accompanying him, but that you refuse to let him go off and do this alone. He pouts like a young hunter whose bow has been taken away by an angry father.%SPEECH_ON%Well... alright then... I suppose it was only riches...%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_05.png[/img]%townname% 可不是你愿意赔上好名声的地方－虽然雇佣兵原本就没啥好名声。 你告诉 %graverobber% 你不会陪他去，而且他自己也不许去。 他失落极了，看着就像一个年轻的猎人被愤怒的父亲抢走了猎弓。%SPEECH_ON%那…那好吧… 只是几个钱而已…%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = '[img]gfx/ui/events/event_05.png[/img]%townname% is not the pillar upon which you wish to sacrifice your good standing in the world - or at least, what good standing a mercenary can have. You tell %graverobber% that not only will you not be accompanying him, but that you refuse to let him go off and do this alone. He pouts like a young hunter whose bow has been taken away by an angry father.%SPEECH_ON%Well... alright then... I suppose it was only riches...%SPEECH_OFF%'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "We'll dig up the motley grave.",
     "original": "We'll dig up the motley grave.",
     "translation": "咱们挖那座墓碑斑驳的坟。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"We'll dig up the motley grave.\""
   },
   {
@@ -28,7 +28,7 @@
     "key": "Had no success robbing a grave with you",
     "original": "Had no success robbing a grave with you",
     "translation": "跟你一起盗墓没成功",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Graverobber.worsenMood(0.5, 'Had no success robbing a grave with you')"
   },
   {
@@ -36,7 +36,7 @@
     "key": "You and your men attempted to rob a local grave",
     "original": "You and your men attempted to rob a local grave",
     "translation": "你和你的人企图盗窃当地的坟墓",
-    "stage": 1,
+    "stage": 5,
     "context": "this.World.FactionManager.getFaction(_event.m.Town.getFactions()[0]).addPlayerRelation(this.Const.World.Assets.RelationOffense, 'You and your men attempted to rob a local grave')"
   },
   {
@@ -44,7 +44,7 @@
     "key": "All for naught.",
     "original": "All for naught.",
     "translation": "全白忙活了。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'All for naught.'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "[img]gfx/ui/events/event_33.png[/img]With a swift crack of your spade, the gothic gate is broken open. The twang of metal on metal is sent grumbling between the gravestones and swaying tree branches seem to snicker at your rather loud trespass. When you s",
     "original": "[img]gfx/ui/events/event_33.png[/img]With a swift crack of your spade, the gothic gate is broken open. The twang of metal on metal is sent grumbling between the gravestones and swaying tree branches seem to snicker at your rather loud trespass. When you swing the gate open, the hinges squall as if they themselves were awakened spirits. You enter the little square plot and lean against the spires of the fence. A short order gets %graverobber% to work while you keep a look out like a man unimpressed by the nature of his own crimes. Some minutes of scrupulous shoveling later and the robber of graves is finished. What ends up being found is a very large coffin that has no hopes of being dragged out of the ground, not with just two men anyway.\n\n Using the same manner with which you dealt the gate a blow, you break the latches off the casket and throw it open. A freshly-dead man stares back up at you, two stones painted with eyes rolling away from his sockets. The sight startles you, but you quickly start rifling through the dead man's baggage. As it turns out, %graverobber% was right: the man was buried with great satchels of gold and goblets and golden goblets. You take it all, close the casket, and sneak back out of the graveyard.",
     "translation": "[img]gfx/ui/events/event_33.png[/img]你拿起铲子猛地一敲，栅栏门应声而破。 金属撞击的声音顿时回荡在墓碑之间，就连树枝都颤动着，好像在叫你小声点。 你猛地打开栅栏门，铰链吱吱作响，好像两只被惊醒的幽灵。 你钻进围栏中间，扶着铁栏杆向外瞧。 叫 %graverobber% 赶紧干活，你帮他把风。 经过几分钟小心翼翼的挖掘，你们完成了这次盗墓。 土里埋着的是一个硕大的棺材，一眼就看出凭你们两人的力气完全不可能把它抬出来。\n\n 就像砸开铁门一样，你弄坏了棺材盖上的栓，把盖子掀开。 一个刚死不久的人盯着你，两块画着眼睛的石头从他的眼窝边滚落。 你吓了一跳，但很快就反应过来，伸手在他的行李里摸索。 看来，%graverobber% 说的没错，这人身边有好几大袋陪葬的金子、杯子和金子做的杯子。 你把它们全拿走了，关上棺材板，溜出墓园。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_33.png[/img]With a swift crack of your spade, the gothic gate is broken open. The twang of metal on metal is sent grumbling between the gravestones and swaying tree branches seem to snicker at your rather loud trespass. When you swing the gate open, the hinges squall as if they themselves were awakened spirits. You enter the little square plot and lean against the spires of the fence. A short order gets %graverobber% to work while you keep a look out like a man unimpressed by the nature of his own crimes. Some minutes of scrupulous shoveling later and the robber of graves is finished. What ends up being found is a very large coffin that has no hopes of being dragged out of the ground, not with just two men anyway.\n\n Using the same manner with which you dealt the gate a blow, you break the latches off the casket and throw it open. A freshly-dead man stares back up at you, two stones painted with eyes rolling away from his sockets. The sight startles you, but you quickly start rifling through the dead man's baggage. As it turns out, %graverobber% was right: the man was buried with great satchels of gold and goblets and golden goblets. You take it all, close the casket, and sneak back out of the graveyard.\""
   },
   {
@@ -60,7 +60,7 @@
     "key": "[img]gfx/ui/events/event_33.png[/img]Having excused yourself from the excavating expedition, you get back to work. Time flies, millmoths arcing in rote loops about a candle that droops lower and lower, its glassy flame so easily flicked to the wingbeats o",
     "original": "[img]gfx/ui/events/event_33.png[/img]Having excused yourself from the excavating expedition, you get back to work. Time flies, millmoths arcing in rote loops about a candle that droops lower and lower, its glassy flame so easily flicked to the wingbeats of the creatures about it. Finally, %graverobber% returns, the first sign of him the edge of your tent flap moving just so. You set your quillpen down and ask the man to enter. He does so, rather tentatively, as a man about to cross a threshold he'd rather not. Even in the dim candlelight you can see the colors darkness is so ordinarily good at hiding: purples and blues and dark reds. He grins sheepishly.%SPEECH_ON%They, uh, caught me sir.%SPEECH_OFF%You nod.%SPEECH_ON%Yes, I can see that.%SPEECH_OFF%The man quickly raises a finger, a slop of mud flying waywardly into nowhere but a wet sound.%SPEECH_ON%But next time!%SPEECH_OFF%You stop the man with a raised hand.%SPEECH_ON%How about you go get patched up and then we'll talk about this 'next time', yeah?%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_33.png[/img]你说服自己不要参加这场挖掘计划，接着做手上的活计。 时间悄悄走过，飞蛾绕着烛火飞舞，蜡烛越烧越短，透亮的火苗随着飞蛾振翅轻轻摇曳。 终于，%graverobber% 回来了，你先是看见帐门一角微微动了一下。 你放下羽毛笔，叫他进来。 他小心翼翼地挪进去，看得出来他完全不想进来。 就着昏暗的烛光，你看见这个家伙的身上就像开了间染坊：青一块紫一块，有的地方还见了红。他不好意思地笑笑。%SPEECH_ON%先生，他们，呃，他们抓住我了。%SPEECH_OFF%你点头。%SPEECH_ON%是的，我看得见。%SPEECH_OFF%那人猛地举起一只手，不知从哪甩出一块污泥，飞进黑暗里发出一声闷响。%SPEECH_ON%不过下次！%SPEECH_OFF%你赶紧伸手叫他闭嘴。%SPEECH_ON%要不这样，你先去包扎一下，然后咱们再来聊聊你这个下次，嗯？%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_33.png[/img]Having excused yourself from the excavating expedition, you get back to work. Time flies, millmoths arcing in rote loops about a candle that droops lower and lower, its glassy flame so easily flicked to the wingbeats of the creatures about it. Finally, %graverobber% returns, the first sign of him the edge of your tent flap moving just so. You set your quillpen down and ask the man to enter. He does so, rather tentatively, as a man about to cross a threshold he'd rather not. Even in the dim candlelight you can see the colors darkness is so ordinarily good at hiding: purples and blues and dark reds. He grins sheepishly.%SPEECH_ON%They, uh, caught me sir.%SPEECH_OFF%You nod.%SPEECH_ON%Yes, I can see that.%SPEECH_OFF%The man quickly raises a finger, a slop of mud flying waywardly into nowhere but a wet sound.%SPEECH_ON%But next time!%SPEECH_OFF%You stop the man with a raised hand.%SPEECH_ON%How about you go get patched up and then we'll talk about this 'next time', yeah?%SPEECH_OFF%\""
   },
   {
@@ -76,7 +76,7 @@
     "key": "Treasures!",
     "original": "Treasures!",
     "translation": "宝藏！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Treasures!'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "We'll break past the gothic fence.",
     "original": "We'll break past the gothic fence.",
     "translation": "咱们破开那道哥特式围栏。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"We'll break past the gothic fence.\""
   },
   {
@@ -92,7 +92,7 @@
     "key": "Uh, maybe some other time.",
     "original": "Uh, maybe some other time.",
     "translation": "呃，过几天再说吧。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Uh, maybe some other time.'"
   },
   {
@@ -100,7 +100,7 @@
     "key": "You gain [color=",
     "original": "You gain [color=",
     "translation": "你获得了[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain [color=' + this.Const.UI.Color.PositiveEventValue + ']' + money + '[/color] Crowns'"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Was caught trying to rob a grave",
     "original": "Was caught trying to rob a grave",
     "translation": "在盗窃坟墓时被抓",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Graverobber.worsenMood(0.5, 'Was caught trying to rob a grave')"
   },
   {
@@ -116,7 +116,7 @@
     "key": "I'm not going to, and neither are you.",
     "original": "I'm not going to, and neither are you.",
     "translation": "不行，你也不准去。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"I'm not going to, and neither are you.\""
   },
   {
@@ -124,7 +124,7 @@
     "key": "[/color] Crowns",
     "original": "[/color] Crowns",
     "translation": "[/color]克朗",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain [color=' + this.Const.UI.Color.PositiveEventValue + ']' + money + '[/color] Crowns'"
   },
   {
@@ -140,7 +140,7 @@
     "key": "Found treasure while robbing a grave",
     "original": "Found treasure while robbing a grave",
     "translation": "盗墓时发现宝藏",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Graverobber.improveMood(1.0, 'Found treasure while robbing a grave')"
   },
   {
@@ -148,7 +148,7 @@
     "key": "You gain ",
     "original": "You gain ",
     "translation": "你获得了",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain ' + this.Const.Strings.getArticle(item.getName()) + item.getName()"
   },
   {
@@ -156,7 +156,7 @@
     "key": "I'll go get my shovel!",
     "original": "I'll go get my shovel!",
     "translation": "我这就去拿铲子！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"I'll go get my shovel!\""
   },
   {
@@ -172,7 +172,7 @@
     "key": "Got beaten up in ",
     "original": "Got beaten up in ",
     "translation": "挨了一顿揍——",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Graverobber.worsenMood(0.5, 'Got beaten up in ' + _event.m.Town.getName())"
   },
   {
@@ -196,7 +196,7 @@
     "key": "[img]gfx/ui/events/event_05.png[/img]%graverobber% the grimy graverobber enters your tent with his hands behind his back. You don't wish to delay what madness has been brought before you much longer, so you go ahead and ask what the man wants.%SPEECH_ON%S",
     "original": "[img]gfx/ui/events/event_05.png[/img]%graverobber% the grimy graverobber enters your tent with his hands behind his back. You don't wish to delay what madness has been brought before you much longer, so you go ahead and ask what the man wants.%SPEECH_ON%Sir... I've... I've gotten word that a local baron - a wealthy man, indeed! - has been recently put to rest in a graveyard not far from here.%SPEECH_OFF%Leaning back in your chair, you give the man a shrug. He continues.%SPEECH_ON%I... I don't wish to ask the other men to help, for they look at me like some sort of horrid thing. But you... you're different. You hired me after all.%SPEECH_OFF%You lean forward, drawing your armor taught and the chair beneath you to a groaning wooden whine.%SPEECH_ON%Let me guess: you want me to help you dig up this baron's grave.%SPEECH_OFF%The man grins, a pathetic sight, one that reminds you of the time you scolded a dog for stealing a biscuit.",
     "translation": "[img]gfx/ui/events/event_05.png[/img]%graverobber% 那个脏兮兮的盗墓贼，背着双手走进你的帐篷。 你不想看他再故弄玄虚，于是直接问他想干啥。%SPEECH_ON%先生…我听说… 我听说本地一位男爵－一个有钱的男爵！－最近下葬了，就埋在离这儿不远的地方。%SPEECH_OFF%你换了个舒服的坐姿，耸耸肩。他接着说。%SPEECH_ON%我……我不想找别人帮忙，他们看我就像看什么怪物似的。可你……你不一样。 无论如何是你把我雇来的。%SPEECH_OFF%你向前凑了凑，身上的铠甲压得屁股下面的椅子发出一声扭曲的短促哀嚎。%SPEECH_ON%让我想想：你想叫我跟你去挖了那个男爵的坟。%SPEECH_OFF%那人咧嘴一笑，一副可怜的样子，让你想起那次你骂狗偷饼干。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]%graverobber% the grimy graverobber enters your tent with his hands behind his back. You don't wish to delay what madness has been brought before you much longer, so you go ahead and ask what the man wants.%SPEECH_ON%Sir... I've... I've gotten word that a local baron - a wealthy man, indeed! - has been recently put to rest in a graveyard not far from here.%SPEECH_OFF%Leaning back in your chair, you give the man a shrug. He continues.%SPEECH_ON%I... I don't wish to ask the other men to help, for they look at me like some sort of horrid thing. But you... you're different. You hired me after all.%SPEECH_OFF%You lean forward, drawing your armor taught and the chair beneath you to a groaning wooden whine.%SPEECH_ON%Let me guess: you want me to help you dig up this baron's grave.%SPEECH_OFF%The man grins, a pathetic sight, one that reminds you of the time you scolded a dog for stealing a biscuit.\""
   },
   {
@@ -204,7 +204,7 @@
     "key": "Get back to work.",
     "original": "Get back to work.",
     "translation": "回去干活。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Get back to work.'"
   },
   {
@@ -212,7 +212,7 @@
     "key": "We'll break into the mausoleum.",
     "original": "We'll break into the mausoleum.",
     "translation": "去地下陵墓。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"We'll break into the mausoleum.\""
   },
   {
@@ -228,7 +228,7 @@
     "key": "That's right.",
     "original": "That's right.",
     "translation": "你说得对。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"That's right.\""
   },
   {
@@ -236,7 +236,7 @@
     "key": " suffers light wounds",
     "original": " suffers light wounds",
     "translation": "受到了轻微伤",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Graverobber.getName() + ' suffers light wounds'"
   },
   {
@@ -244,7 +244,7 @@
     "key": "sha256:61bdd6875bcacdcf4c07d80d51561adf2d6a308d88552ea24ce825aa825f556c",
     "original": "[img]gfx/ui/events/event_33.png[/img]Having excused yourself from the excavating expedition, you get back to work. Time flies, millmoths arcing in rote loops about a candle that droops lower and lower, its glassy flame so easily flicked to the wingbeats of the creatures about it. Finally, %graverobber% returns, heaving a bit of a chest into the tent. He looks more mud than man.%SPEECH_ON%I got it, sir!%SPEECH_OFF%The graverobber quickly looks behind himself, then says again, his voice a bit quieter this time.%SPEECH_ON%I got it... I got all of it. Look, I'll split it with you. I mean, you didn't help me avoid the watchman, or shovel up the earth, or drag the body out, or drag the chest out, or put the coffin back in its place, or put the dirt back on the coffin, or avoid the watchman a second time, or drag the chest all the way into camp... but you did let me do it!%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_33.png[/img]你说服自己不要参加这场挖掘计划，接着做手上的活计。 时间悄悄走过，飞蛾绕着烛火飞舞，蜡烛越烧越短，透亮的火苗随着飞蛾振翅轻轻摇曳。 终于，%graverobber% 回来了，怀里抱着一个箱子走进帐篷。 他满身都是泥。%SPEECH_ON%我弄到了，先生！%SPEECH_OFF%盗墓贼神经兮兮地回头看了一眼，又开口了，这次他的声音低了一点。%SPEECH_ON%我弄到了…我把东西全弄来了。 这样，我会分你一点。 我是说，虽然你没有帮我躲过巡逻队，没有帮我挖土，至于把尸体拽出来、抬出箱子、把棺材放回去、填土、再躲一次巡逻队、把箱子一路拖回营地，你也一样都没帮…不过你好歹让我去了！%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_33.png[/img]Having excused yourself from the excavating expedition, you get back to work. Time flies, millmoths arcing in rote loops about a candle that droops lower and lower, its glassy flame so easily flicked to the wingbeats of the creatures about it. Finally, %graverobber% returns, heaving a bit of a chest into the tent. He looks more mud than man.%SPEECH_ON%I got it, sir!%SPEECH_OFF%The graverobber quickly looks behind himself, then says again, his voice a bit quieter this time.%SPEECH_ON%I got it... I got all of it. Look, I'll split it with you. I mean, you didn't help me avoid the watchman, or shovel up the earth, or drag the body out, or drag the chest out, or put the coffin back in its place, or put the dirt back on the coffin, or avoid the watchman a second time, or drag the chest all the way into camp... but you did let me do it!%SPEECH_OFF%\""
   },
   {
@@ -252,7 +252,7 @@
     "key": "sha256:8544eef9f48cb7bb4caa97958b094969c6b660c513927c56a906080a513f6881",
     "original": "Embarrassing.",
     "translation": "丢人了。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Embarrassing.\""
   }
 ]

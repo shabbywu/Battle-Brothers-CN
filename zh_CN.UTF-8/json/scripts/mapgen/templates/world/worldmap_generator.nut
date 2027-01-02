@@ -4,7 +4,7 @@
     "key": "Creating final ",
     "original": "Creating final ",
     "translation": "正在创建最终的",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logInfo('Creating final ' + finalRegions.len() + ' regions...')"
   },
   {
@@ -12,7 +12,7 @@
     "key": " separate regions.",
     "original": " separate regions.",
     "translation": " 个区域。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logInfo('Found ' + regions.len() + ' separate regions.')"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Building terrain...",
     "original": "Building terrain...",
     "translation": "正在构建 地形...",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logInfo('Building terrain...')"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Building regions...",
     "original": "Building regions...",
     "translation": "正在构建 地区…",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logInfo('Building regions...')"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Created ",
     "original": "Created ",
     "translation": "已创建",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logInfo('Created ' + settlementTiles.len() + ' settlements.')"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Spacing terrain...",
     "original": "Spacing terrain...",
     "translation": "布置 地形间隔中…",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logInfo('Spacing terrain...')"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Failed to find decent spot for region label.",
     "original": "Failed to find decent spot for region label.",
     "translation": "未找到适合显示地区名的位置。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logInfo('Failed to find decent spot for region label.')"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Building settlements...",
     "original": "Building settlements...",
     "translation": "正在构建 定居点…",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logInfo('Building settlements...')"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Found ",
     "original": "Found ",
     "translation": "找到 ",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logInfo('Found ' + regions.len() + ' separate regions.')"
   },
   {
@@ -76,7 +76,7 @@
     "key": "Placing abandoned fortresses...",
     "original": "Placing abandoned fortresses...",
     "translation": "放置废弃的要塞……",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logInfo('Placing abandoned fortresses...')"
   },
   {
@@ -84,7 +84,7 @@
     "key": "World accepted.",
     "original": "World accepted.",
     "translation": "世界已采用。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logInfo('World accepted.')"
   },
   {
@@ -92,7 +92,7 @@
     "key": "World rejected. Creating new one...",
     "original": "World rejected. Creating new one...",
     "translation": "世界被驳回。创建新的世界中...",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logInfo('World rejected. Creating new one...')"
   },
   {
@@ -100,7 +100,7 @@
     "key": " regions...",
     "original": " regions...",
     "translation": "区域",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logInfo('Creating final ' + finalRegions.len() + ' regions...')"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Building additional roads...",
     "original": "Building additional roads...",
     "translation": "正在构建 更多道路...",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logInfo('Building additional roads...')"
   },
   {
@@ -116,7 +116,7 @@
     "key": " settlements.",
     "original": " settlements.",
     "translation": "定居点。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logInfo('Created ' + settlementTiles.len() + ' settlements.')"
   },
   {
@@ -124,7 +124,7 @@
     "key": "Building roads...",
     "original": "Building roads...",
     "translation": "正在构建 道路...",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logInfo('Building roads...')"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Building land and sea...",
     "original": "Building land and sea...",
     "translation": "正在构建 陆地和海洋...",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logInfo('Building land and sea...')"
   }
 ]

@@ -4,7 +4,7 @@
     "key": " is hit for [b]",
     "original": " is hit for [b]",
     "translation": "被击中，受到[b]",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.logEx(this.Const.UI.getColorizedEntityName(this.getContainer().getActor()) + \"'s \" + this.getName() + ' is hit for [b]' + this.Math.floor(_damage) + '[/b] damage')"
   },
   {
@@ -20,7 +20,7 @@
     "key": "[/b] damage",
     "original": "[/b] damage",
     "translation": "[/b]点伤害",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.logEx(this.Const.UI.getColorizedEntityName(this.getContainer().getActor()) + \"'s \" + this.getName() + ' is hit for [b]' + this.Math.floor(_damage) + '[/b] damage')"
   },
   {
@@ -28,7 +28,7 @@
     "key": "[/b] damage and has been destroyed!",
     "original": "[/b] damage and has been destroyed!",
     "translation": "[/b]点伤害并被摧毁！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.logEx(this.Const.UI.getColorizedEntityName(this.getContainer().getActor()) + \"'s \" + this.getName() + ' is hit for [b]' + this.Math.floor(_damage) + '[/b] damage and has been destroyed!')"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Maximum Fatigue [color=",
     "original": "Maximum Fatigue [color=",
     "translation": "疲劳值上限 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Maximum Fatigue [color=' + this.Const.UI.Color.NegativeValue + ']' + this.m.StaminaModifier + '[/color]'"
   }
 ]

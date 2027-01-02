@@ -76,7 +76,7 @@
     "key": "It's done.",
     "original": "It's done.",
     "translation": "完成了。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"It's done.\""
   },
   {

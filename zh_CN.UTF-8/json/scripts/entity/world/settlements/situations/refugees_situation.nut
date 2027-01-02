@@ -4,7 +4,7 @@
     "key": " no longer has ",
     "original": " no longer has ",
     "translation": "不再有",
-    "stage": 1,
+    "stage": 5,
     "context": "return _s + ' no longer has ' + this.m.Name;"
   },
   {
@@ -12,7 +12,7 @@
     "key": "The beggars, the downtrodden, the fugitives, they all have to go somewhere. A large group of them just arrived at %settlement% from what I heard.",
     "original": "The beggars, the downtrodden, the fugitives, they all have to go somewhere. A large group of them just arrived at %settlement% from what I heard.",
     "translation": "乞丐，被压迫者，逃犯，他们都得去某个地方。据我所知，他们一大群人刚到 %settlement%。",
-    "stage": 1,
+    "stage": 5,
     "context": "'The beggars, the downtrodden, the fugitives, they all have to go somewhere. A large group of them just arrived at %settlement% from what I heard.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Refugees",
     "original": "Refugees",
     "translation": "难民",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Refugees'"
   },
   {
@@ -28,7 +28,7 @@
     "key": " now has ",
     "original": " now has ",
     "translation": "现在有",
-    "stage": 1,
+    "stage": 5,
     "context": "return _s + ' now has ' + this.m.Name;"
   },
   {
@@ -36,7 +36,7 @@
     "key": "With the war raging, a constant stream of refugees is pouring into this settlement. It puts a strain on local economy, but it also means cheap recruits for anyone that can offer work.",
     "original": "With the war raging, a constant stream of refugees is pouring into this settlement. It puts a strain on local economy, but it also means cheap recruits for anyone that can offer work.",
     "translation": "战火纷飞，难民不断涌入这座定居点。当地经济承受着压力，但谁能提供活计，谁就能以低价招到人手。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'With the war raging, a constant stream of refugees is pouring into this settlement. It puts a strain on local economy, but it also means cheap recruits for anyone that can offer work.'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "From what I've heard, %settlement% is flooded with refugees nowadays. Those cowards should have stayed and fought for their home, I'd say!",
     "original": "From what I've heard, %settlement% is flooded with refugees nowadays. Those cowards should have stayed and fought for their home, I'd say!",
     "translation": "据我所知，%settlement% 现在到处都是难民。要我说，那些懦夫应该留下来为他们的家而战！",
-    "stage": 1,
+    "stage": 5,
     "context": "\"From what I've heard, %settlement% is flooded with refugees nowadays. Those cowards should have stayed and fought for their home, I'd say!\""
   },
   {
@@ -52,7 +52,7 @@
     "key": "Come morning I'll head out to %settlement%. Word is a large group of refugees just arrived and I need more hands for my farm.",
     "original": "Come morning I'll head out to %settlement%. Word is a large group of refugees just arrived and I need more hands for my farm.",
     "translation": "等天一亮我就去%settlement%。听说有一大群难民刚到，我的农场需要更多的人手。",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Come morning I'll head out to %settlement%. Word is a large group of refugees just arrived and I need more hands for my farm.\""
   }
 ]

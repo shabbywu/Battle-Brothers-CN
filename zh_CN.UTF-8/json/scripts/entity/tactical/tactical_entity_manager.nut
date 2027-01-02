@@ -4,7 +4,7 @@
     "key": "Too few indebted in battle",
     "original": "Too few indebted in battle",
     "translation": "参战的负债者过少。",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.worsenMood(this.Const.MoodChange.TooFewSlavesInBattle, 'Too few indebted in battle')"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Too many participants, arg!",
     "original": "Too many participants, arg!",
     "translation": "参加人数太多了，烦死了！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logInfo('Too many participants, arg!')"
   },
   {

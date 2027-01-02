@@ -20,7 +20,7 @@
     "key": "Good to know.",
     "original": "Good to know.",
     "translation": "很高兴知道。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Good to know.'"
   }
 ]

@@ -4,7 +4,7 @@
     "key": "Heart of the Forest",
     "original": "Heart of the Forest",
     "translation": "森林之心",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Heart of the Forest'"
   },
   {

@@ -4,7 +4,7 @@
     "key": "Ritual Headpiece",
     "original": "Ritual Headpiece",
     "translation": "仪式头冠",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Ritual Headpiece'"
   }
 ]

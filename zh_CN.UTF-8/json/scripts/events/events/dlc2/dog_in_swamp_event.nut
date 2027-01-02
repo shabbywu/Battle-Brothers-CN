@@ -4,7 +4,7 @@
     "key": "%beastslayer%, you're used to deal with beasts. Know what this is?",
     "original": "%beastslayer%, you're used to deal with beasts. Know what this is?",
     "translation": "%beastslayer%，你习惯与野兽打交道。 知道这是什么吗？",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"%beastslayer%, you're used to deal with beasts. Know what this is?\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "Very good.",
     "original": "Very good.",
     "translation": "非常好。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Very good.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "[img]gfx/ui/events/event_09.png[/img]%helpbro% heads to the shoreline and draws his weapon. He wades into the mire like some ale strewn saint departing a crowd before they recognize his face. Such is his struggle that he topples over on top of the dog and",
     "original": "[img]gfx/ui/events/event_09.png[/img]%helpbro% heads to the shoreline and draws his weapon. He wades into the mire like some ale strewn saint departing a crowd before they recognize his face. Such is his struggle that he topples over on top of the dog and disappears into the froth and bubbles of the battle. You rush to his side and pull him ashore, the man covered in moss and his boots wrapped in lily pads and he's hacking nasty swamp water and picking out the brine which fermented it. There's no sight of the dog, just a slight ripple of water which trails away from the scene. Unnerved, its owner nods.%SPEECH_ON%Appreciate the effort, but it is what it is. The swamp sees to such things because it's a swamp and fark this goddam farkin' place I'd see this whole shitstain of geographical oddity drained and burned and salted to nothing but a wasteland whole if I could!%SPEECH_OFF%You raise an eyebrow and ask if he lives in the swamp. He takes a long breath and nods.%SPEECH_ON%Yessir. Rent free.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_09.png[/img]%helpbro%来到岸边并拔出武器。他像一位浑身酒气、生怕被人认出来而溜出人群的圣徒，踉踉跄跄地涉入泥潭。他艰难地挣扎着，最终跌倒在那只狗上面，随后消失在冒着泡沫的战场上。你赶到他的身边，并将他拖上岸。他浑身上下沾满了青苔，靴子上缠着睡莲，他一边咳出肮脏的沼泽水，一边抠出泡得发臭的杂物。狗的身影不见了，只剩下微小的水波荡漾。狗主人惊魂未定地点点头。%SPEECH_ON%感谢你的帮助，但事情就是这样。沼泽嘛，就是爱出这种事。去他妈的鬼地方！要是能办到，我非得把这片狗屎沼泽抽干、烧光、撒上盐，让它彻底变成荒地。%SPEECH_OFF%你抬起眉毛问他是否住在沼泽中。他深呼吸一口气，点点头。%SPEECH_ON%是的，没有租金。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_09.png[/img]%helpbro% heads to the shoreline and draws his weapon. He wades into the mire like some ale strewn saint departing a crowd before they recognize his face. Such is his struggle that he topples over on top of the dog and disappears into the froth and bubbles of the battle. You rush to his side and pull him ashore, the man covered in moss and his boots wrapped in lily pads and he's hacking nasty swamp water and picking out the brine which fermented it. There's no sight of the dog, just a slight ripple of water which trails away from the scene. Unnerved, its owner nods.%SPEECH_ON%Appreciate the effort, but it is what it is. The swamp sees to such things because it's a swamp and fark this goddam farkin' place I'd see this whole shitstain of geographical oddity drained and burned and salted to nothing but a wasteland whole if I could!%SPEECH_OFF%You raise an eyebrow and ask if he lives in the swamp. He takes a long breath and nods.%SPEECH_ON%Yessir. Rent free.%SPEECH_OFF%\""
   },
   {
@@ -28,7 +28,7 @@
     "key": "Maybe I can use one of our nets to save that dog.",
     "original": "Maybe I can use one of our nets to save that dog.",
     "translation": "也许我可以用我们的网来救那条狗。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Maybe I can use one of our nets to save that dog.'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "I think I'll name you... Swimmer.",
     "original": "I think I'll name you... Swimmer.",
     "translation": "以后你的名字就叫…泳者。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"I think I'll name you... Swimmer.\""
   },
   {
@@ -60,7 +60,7 @@
     "key": "This ain't our business.",
     "original": "This ain't our business.",
     "translation": "这不是我们的事。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"This ain't our business.\""
   },
   {
@@ -76,7 +76,7 @@
     "key": "[img]gfx/ui/events/event_09.png[/img]A shrill cry pierces the doldrums of the swamp. You rush forward and find a man thrashing about in the waters, his arms swinging ropes of kudzu. The water is foaming and bubbling and the snout of a dog briefly appears ",
     "original": "[img]gfx/ui/events/event_09.png[/img]A shrill cry pierces the doldrums of the swamp. You rush forward and find a man thrashing about in the waters, his arms swinging ropes of kudzu. The water is foaming and bubbling and the snout of a dog briefly appears and spends that second barking for help instead of breathing for any momentary extension of life. Seeing you, the dog's owner calls out.%SPEECH_ON%Please, help! Something's got my dog!%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_09.png[/img]一声刺耳的尖叫声打破了沼泽地的寂静。你匆忙前去，发现一名男子在水中挣扎，他的手臂缠绕着葛藤。水中泡沫和气泡不断涌起，一只狗的口鼻短暂地出现，它连喘口气续命都顾不上，趁那一瞬间吠叫着求救。看到你，那只狗的主人喊道。%SPEECH_ON%救救我的狗！有东西抓住了它！%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_09.png[/img]A shrill cry pierces the doldrums of the swamp. You rush forward and find a man thrashing about in the waters, his arms swinging ropes of kudzu. The water is foaming and bubbling and the snout of a dog briefly appears and spends that second barking for help instead of breathing for any momentary extension of life. Seeing you, the dog's owner calls out.%SPEECH_ON%Please, help! Something's got my dog!%SPEECH_OFF%\""
   },
   {
@@ -84,7 +84,7 @@
     "key": "What a shame. And what a gain!",
     "original": "What a shame. And what a gain!",
     "translation": "真可惜。 多大的收获啊！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'What a shame. And what a gain!'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "[img]gfx/ui/events/event_09.png[/img]%houndmaster% the houndmaster rushes forward to help, but the dog the swamp surface goes still. The man slips into the water and feels about. His hands clench and he stares back at the stranger.%SPEECH_ON%I'm a dog han",
     "original": "[img]gfx/ui/events/event_09.png[/img]%houndmaster% the houndmaster rushes forward to help, but the dog the swamp surface goes still. The man slips into the water and feels about. His hands clench and he stares back at the stranger.%SPEECH_ON%I'm a dog handler at heart. That means I train 'em to not get into this much trouble. But I ain't ever would need to train a dog to beware this here bog, which means this sonuvabitch here threw him in there, ain't that right?%SPEECH_OFF%The stranger's first words are excuses and so the houndmaster batters him. The stranger scissors his legs backwards so awkwardly his pants fall about his ankles and there in his drawers spill an assortment of treasures. The damned fool is a treasure hunter! %houndmaster% draws a weapon and looks ready to murder this man. Screaming, the stranger kicks his pants off and runs off into the swampwoods hooting and pallidly half naked like some potato sack governed by a ghost. Laughing, you crouch to sift through the departed's goods, not all of which is shiny.",
     "translation": "[img]gfx/ui/events/event_09.png[/img]驯犬师%houndmaster%冲上前去，可狗所在的那片水面已恢复平静。这个男人滑进水里摸索。他的手紧紧握住，盯着那个陌生人。%SPEECH_ON%我内心深处是个驯犬师。这意味着我训练他们不会陷入这么大的麻烦。但是我从来不需要训练一只狗提防这个沼泽，这意味着这个混蛋把他扔进去了，对吗？%SPEECH_OFF%陌生人的第一句话就是借口，所以驯犬师痛打他。陌生人狼狈地交错双腿往后退，裤子掉到脚踝，各种财宝从内裤里掉了出来。可恶的傻瓜是个宝藏猎人！%houndmaster% 拉出武器，准备谋杀这个人。陌生人尖叫着踢掉裤子，朝沼泽森林跑去，半裸着像被鬼魂控制的麻袋一样。你笑着蹲下来，寻找离去者的物品，其中并不都是闪亮的。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_09.png[/img]%houndmaster% the houndmaster rushes forward to help, but the dog the swamp surface goes still. The man slips into the water and feels about. His hands clench and he stares back at the stranger.%SPEECH_ON%I'm a dog handler at heart. That means I train 'em to not get into this much trouble. But I ain't ever would need to train a dog to beware this here bog, which means this sonuvabitch here threw him in there, ain't that right?%SPEECH_OFF%The stranger's first words are excuses and so the houndmaster batters him. The stranger scissors his legs backwards so awkwardly his pants fall about his ankles and there in his drawers spill an assortment of treasures. The damned fool is a treasure hunter! %houndmaster% draws a weapon and looks ready to murder this man. Screaming, the stranger kicks his pants off and runs off into the swampwoods hooting and pallidly half naked like some potato sack governed by a ghost. Laughing, you crouch to sift through the departed's goods, not all of which is shiny.\""
   },
   {
@@ -100,7 +100,7 @@
     "key": "[img]gfx/ui/events/event_09.png[/img]You fetch a net from the inventory and toss it over the dog. Despite the thrashing, the rim of the net sifts ever so gently into the mire like a child would slowly capture a jittery fly. A few of the sellswords join yo",
     "original": "[img]gfx/ui/events/event_09.png[/img]You fetch a net from the inventory and toss it over the dog. Despite the thrashing, the rim of the net sifts ever so gently into the mire like a child would slowly capture a jittery fly. A few of the sellswords join your side and go into the bog and tighten the ropes then drag the net ashore. The dog's legs stick out the bindings every which way and even with its life on the line it stares blankly in some sort of shamed caninity. Whatever held the dog seems to have gotten a sense of danger and releases itself and you watch a slippery green rope unfurl and dive back into the water and it's gone in the slightest of ripples.\n\n %randombrother% notes the mutt's fit frame and obedient demeanor. Indeed, it already seems unaffected by its brush with death, offering a friendly bark as deposition. You tell the stranger the dog now belongs to the company.",
     "translation": "[img]gfx/ui/events/event_09.png[/img]你从库存中拿出一张网将其投向那只狗。尽管狗在拼命挣扎，网的边缘却像孩子慢慢捉住一个紧张的苍蝇一样，渐渐地沉入泥潭。几个雇佣兵赶来帮忙，走进泥潭，拉紧绳子，然后将网拖上岸。狗的腿四处乱晃，即使是在生死存亡的情况下，它也呆滞地看着，有一种惭愧的狗的表情。无论是什么抓住了这只狗，似乎已经意识到危险，放开了它。你看着一根滑溜溜的绿色绳子展开，然后潜入水中，最终在微小的涟漪中消失了。\n\n%randombrother% 注意到这只狗的身材匀称和顺从的态度。确实，它似乎已经把刚才的生死关头抛在了脑后，友好地吠叫着作为证据。你告诉陌生人这只狗现在是战团的。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_09.png[/img]You fetch a net from the inventory and toss it over the dog. Despite the thrashing, the rim of the net sifts ever so gently into the mire like a child would slowly capture a jittery fly. A few of the sellswords join your side and go into the bog and tighten the ropes then drag the net ashore. The dog's legs stick out the bindings every which way and even with its life on the line it stares blankly in some sort of shamed caninity. Whatever held the dog seems to have gotten a sense of danger and releases itself and you watch a slippery green rope unfurl and dive back into the water and it's gone in the slightest of ripples.\n\n %randombrother% notes the mutt's fit frame and obedient demeanor. Indeed, it already seems unaffected by its brush with death, offering a friendly bark as deposition. You tell the stranger the dog now belongs to the company.\""
   },
   {
@@ -108,7 +108,7 @@
     "key": "[img]gfx/ui/events/event_09.png[/img]%helpbro% wades into the swampwater with his arms out and swaying as though he were screwing the lid off a barrel. He lifts the weapon on high and the dog's owner nervously watches. A grin crosses the sellsword's face.",
     "original": "[img]gfx/ui/events/event_09.png[/img]%helpbro% wades into the swampwater with his arms out and swaying as though he were screwing the lid off a barrel. He lifts the weapon on high and the dog's owner nervously watches. A grin crosses the sellsword's face.%SPEECH_ON%Gotcha!%SPEECH_OFF%He skewers the swamp water and wrangles up a snake longer than any you've ever seen, the length of it flopping about as the mercenary parades its corpse like a colored rope of a reward. The owner goes for his dog, but it slips out his grasp as though his arms were but another snake and it sprints right to your side. You ask if it's his dog at all. He nods, then slowly shakes his head.%SPEECH_ON%I suppose it's yer dog now. He's a fighter, that one, but he ain't nothing at all if not a goddam shite swimmer. I'd see it a fair trade if I can keep that there snake.%SPEECH_OFF%You nod and make the trade, telling %helpbro% to hand over his newfound trophy.",
     "translation": "[img]gfx/ui/events/event_09.png[/img]%helpbro%伸出手臂，左右晃动，像拧开桶盖的样子迈入沼泽水中。他高高举起武器，狗的主人紧张地看着。一个得意的笑容浮现在佣兵的脸上。%SPEECH_ON%抓住你了！%SPEECH_OFF%他刺穿了沼泽的水并捕获了一条比你见过的任何一条蛇都长的蛇，佣兵得意地展示着蛇尸，长长的蛇身像一条彩色的缎带，在他手中晃来晃去。主人想去抓狗，但它从他的手中溜了出去，就像他的手臂是另一条蛇，它向你的身边奔去。你问他这是否是他的狗。他点了点头，然后缓慢地摇了摇头。%SPEECH_ON%我想现在这只狗是你的了。它挺能打，就是水性烂得要命。把那条蛇留给我，咱们就算公平交易。%SPEECH_OFF%你点点头，完成了交易，让%helpbro%交出他的新战利品。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_09.png[/img]%helpbro% wades into the swampwater with his arms out and swaying as though he were screwing the lid off a barrel. He lifts the weapon on high and the dog's owner nervously watches. A grin crosses the sellsword's face.%SPEECH_ON%Gotcha!%SPEECH_OFF%He skewers the swamp water and wrangles up a snake longer than any you've ever seen, the length of it flopping about as the mercenary parades its corpse like a colored rope of a reward. The owner goes for his dog, but it slips out his grasp as though his arms were but another snake and it sprints right to your side. You ask if it's his dog at all. He nods, then slowly shakes his head.%SPEECH_ON%I suppose it's yer dog now. He's a fighter, that one, but he ain't nothing at all if not a goddam shite swimmer. I'd see it a fair trade if I can keep that there snake.%SPEECH_OFF%You nod and make the trade, telling %helpbro% to hand over his newfound trophy.\""
   },
   {
@@ -116,7 +116,7 @@
     "key": "Well, that was a whorthwile endeavour.",
     "original": "Well, that was a whorthwile endeavour.",
     "translation": "好吧，这趟没白忙。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Well, that was a whorthwile endeavour.'"
   },
   {
@@ -124,7 +124,7 @@
     "key": "Maybe our houndmaster can help?",
     "original": "Maybe our houndmaster can help?",
     "translation": "也许我们的驯犬师能帮忙？",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Maybe our houndmaster can help?'"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Swimmer",
     "original": "Swimmer",
     "translation": "\"泳者\"",
-    "stage": 1,
+    "stage": 5,
     "context": "item.m.Name = 'Swimmer'"
   },
   {
@@ -140,7 +140,7 @@
     "key": "You gain ",
     "original": "You gain ",
     "translation": "你获得了",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain ' + item.getName()"
   },
   {
@@ -148,7 +148,7 @@
     "key": "Men, we've got to help that dog!",
     "original": "Men, we've got to help that dog!",
     "translation": "伙计们，我们得帮帮那条狗！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Men, we've got to help that dog!\""
   },
   {
@@ -156,7 +156,7 @@
     "key": " suffers light wounds",
     "original": " suffers light wounds",
     "translation": "受到了轻微伤",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Helper.getName() + ' suffers light wounds'"
   }
 ]

@@ -4,7 +4,7 @@
     "key": "Shaman",
     "original": "Shaman",
     "translation": "萨满",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Shaman'"
   }
 ]

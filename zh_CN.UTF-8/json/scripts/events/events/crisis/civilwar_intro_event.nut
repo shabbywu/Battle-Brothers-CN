@@ -4,7 +4,7 @@
     "key": "War is upon us.",
     "original": "War is upon us.",
     "translation": "战争就要来了。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'War is upon us.'"
   },
   {

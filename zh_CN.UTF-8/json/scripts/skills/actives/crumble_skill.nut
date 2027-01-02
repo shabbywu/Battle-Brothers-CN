@@ -4,7 +4,7 @@
     "key": "[/color] extra fatigue",
     "original": "[/color] extra fatigue",
     "translation": "[/color] 点疲劳值",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Inflicts [color=' + this.Const.UI.Color.DamageValue + ']' + this.Const.Combat.FatigueReceivedPerHit * 2 + '[/color] extra fatigue'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Has [color=",
     "original": "Has [color=",
     "translation": "武器施展不便，对近身敌人有 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Has [color=' + this.Const.UI.Color.NegativeValue + ']-15%[/color] chance to hit targets directly adjacent because the weapon is too unwieldy'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Inflicts [color=",
     "original": "Inflicts [color=",
     "translation": "额外施加 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Inflicts [color=' + this.Const.UI.Color.DamageValue + ']' + this.Const.Combat.FatigueReceivedPerHit * 2 + '[/color] extra fatigue'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "]-15%[/color] chance to hit targets directly adjacent because the weapon is too unwieldy",
     "original": "]-15%[/color] chance to hit targets directly adjacent because the weapon is too unwieldy",
     "translation": "]-15%[/color] 命中惩罚",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Has [color=' + this.Const.UI.Color.NegativeValue + ']-15%[/color] chance to hit targets directly adjacent because the weapon is too unwieldy'"
   },
   {

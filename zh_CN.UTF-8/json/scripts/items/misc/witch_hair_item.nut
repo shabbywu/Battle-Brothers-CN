@@ -12,7 +12,7 @@
     "key": "Witch Hair",
     "original": "Witch Hair",
     "translation": "女巫头发",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Witch Hair'"
   }
 ]

@@ -4,7 +4,7 @@
     "key": " persuaded him to join the company and you agreed to take him along. Hopefully, he's better fighting in the shield wall than he is wrangling whores.",
     "original": " persuaded him to join the company and you agreed to take him along. Hopefully, he's better fighting in the shield wall than he is wrangling whores.",
     "translation": "说服他加入了战团，你也同意收下他。希望他在盾墙里作战的本事比管教妓女的本事强。",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Dude.getBackground().m.RawDescription = 'While visiting ' + _event.m.Town.getName() + ', you found %name% quarreling with his only harlot. ' + _event.m.Monk.getName() + \" persuaded him to join the company and you agreed to take him along. Hopefully, he's better fighting in the shield wall than he is wrangling whores.\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "the Pimp",
     "original": "the Pimp",
     "translation": "皮条客",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Dude.setTitle('the Pimp')"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Cut a pimp down to size",
     "original": "Cut a pimp down to size",
     "translation": "拿剪刀挫了一个皮条客的威风",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Tailor.improveMood(1.0, 'Cut a pimp down to size')"
   },
   {
@@ -28,7 +28,7 @@
     "key": "No, thanks.",
     "original": "No, thanks.",
     "translation": "不了，谢谢。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'No, thanks.'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "[img]gfx/ui/events/event_92.png[/img]You give your answer.%SPEECH_ON%A pimp provides security. Just cause every swinging dick wants what's between your legs don't make you safe. The smallest slight can bring out a customer's darker, more violent nature.%S",
     "original": "[img]gfx/ui/events/event_92.png[/img]You give your answer.%SPEECH_ON%A pimp provides security. Just cause every swinging dick wants what's between your legs don't make you safe. The smallest slight can bring out a customer's darker, more violent nature.%SPEECH_OFF% The pimp nods.%SPEECH_ON%That's right! Listen to 'im!%SPEECH_OFF%Thinking, the prostitute nods before suddenly slapping the pimp across the face. He cries out and rubs the welt. The woman nods again.%SPEECH_ON%This lark is supposed to protect me, really? Good day, sirs.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_92.png[/img]你给出了你的答案。%SPEECH_ON%皮条客给你提供了保护。 别以为是个带把的都想要你两腿之间那点东西，你就安全了。 一次最轻微的怠慢也有可能激发一个顾客更加黑暗更加暴力的本性。%SPEECH_OFF% 皮条客点了点头。%SPEECH_ON%对嘛！听他的！%SPEECH_OFF%思考了一会，妓女点了点头，然后突然扇了皮条客一个耳光。 他哀嚎着捂着脸颊。 女人又点了点头。%SPEECH_ON%就这个弱鸡还说要来保护我？日安，先生。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_92.png[/img]You give your answer.%SPEECH_ON%A pimp provides security. Just cause every swinging dick wants what's between your legs don't make you safe. The smallest slight can bring out a customer's darker, more violent nature.%SPEECH_OFF% The pimp nods.%SPEECH_ON%That's right! Listen to 'im!%SPEECH_OFF%Thinking, the prostitute nods before suddenly slapping the pimp across the face. He cries out and rubs the welt. The woman nods again.%SPEECH_ON%This lark is supposed to protect me, really? Good day, sirs.%SPEECH_OFF%\""
   },
   {
@@ -44,7 +44,7 @@
     "key": "Looks like our minstrel has something to say.",
     "original": "Looks like our minstrel has something to say.",
     "translation": "看起来我们的吟游诗人有话要说。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Looks like our minstrel has something to say.'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Does our monk wish to speak about this... trade?",
     "original": "Does our monk wish to speak about this... trade?",
     "translation": "我们的僧侣对这门……行当有什么话想说吗？",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Does our monk wish to speak about this... trade?'"
   },
   {
@@ -68,7 +68,7 @@
     "key": " gains [color=",
     "original": " gains [color=",
     "translation": " 获得了 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Tailor.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+2[/color] Initiative'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "Damn. Thought he had a stronger pimp game.",
     "original": "Damn. Thought he had a stronger pimp game.",
     "translation": "该死的。我还以为他是一个厉害的皮条客。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Damn. Thought he had a stronger pimp game.'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "The company tailor might have some input here.",
     "original": "The company tailor might have some input here.",
     "translation": "战团里的裁缝可能会提供一些信息。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'The company tailor might have some input here.'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "[img]gfx/ui/events/event_92.png[/img]%monk% the monk steps forward. He takes the pimp by the hands. Were you to do that, the pimp would not doubt shrink back or strike you. But the holy man does it with such grace and humility that the pimp simply stares ",
     "original": "[img]gfx/ui/events/event_92.png[/img]%monk% the monk steps forward. He takes the pimp by the hands. Were you to do that, the pimp would not doubt shrink back or strike you. But the holy man does it with such grace and humility that the pimp simply stares at him. The monk smiles warmly.%SPEECH_ON%This is not the path for you, that much is clear. You have not the means to handle this woman, and this is but one woman, when a pimp really needs many. The old gods tell me you are meant for a different path, one which is for hardier men. I daresay you are fit for a mercenary company. Leave the women-wrangling to the snake handlers.%SPEECH_OFF%The pimp thinks for a time, but you can tell the words have gotten to him. He asks if you'd accept him into your company.",
     "translation": "[img]gfx/ui/events/event_92.png[/img]%monk% 这个僧侣走上前。 他抓住皮条客的手。 如果你那样做，皮条客肯定会退缩或打你。 但这位圣人是如此优雅和谦逊，皮条客只是盯着他看。 僧侣热情地笑了。%SPEECH_ON%这不是你要走的路，这一点很清楚。 你没有办法对付这个女人，而这只是一个女人，而皮条客需要很多。 旧神告诉我，你注定要走另一条路，一条适合更坚强的人的路。 我想说你适合加入一个雇佣兵战团。 管教女人这种活儿，就留给耍蛇人吧。%SPEECH_OFF%皮条客想了一会儿，但你可以看出他已经被这些话打动了。 他问你是否愿意接受他加入你的战团。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_92.png[/img]%monk% the monk steps forward. He takes the pimp by the hands. Were you to do that, the pimp would not doubt shrink back or strike you. But the holy man does it with such grace and humility that the pimp simply stares at him. The monk smiles warmly.%SPEECH_ON%This is not the path for you, that much is clear. You have not the means to handle this woman, and this is but one woman, when a pimp really needs many. The old gods tell me you are meant for a different path, one which is for hardier men. I daresay you are fit for a mercenary company. Leave the women-wrangling to the snake handlers.%SPEECH_OFF%The pimp thinks for a time, but you can tell the words have gotten to him. He asks if you'd accept him into your company.\""
   },
   {
@@ -100,7 +100,7 @@
     "key": "You gain [color=",
     "original": "You gain [color=",
     "translation": "你获得了[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain [color=' + this.Const.UI.Color.PositiveEventValue + ']' + money + '[/color] Crowns'"
   },
   {
@@ -116,7 +116,7 @@
     "key": "Nothing wrong with a sellwhore playing by her own rules.",
     "original": "Nothing wrong with a sellwhore playing by her own rules.",
     "translation": "一个妓女按自己的规则行事没什么错。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Nothing wrong with a sellwhore playing by her own rules.'"
   },
   {
@@ -124,7 +124,7 @@
     "key": "]+2[/color] Initiative",
     "original": "]+2[/color] Initiative",
     "translation": "]+2[/color]主动值",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Tailor.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+2[/color] Initiative'"
   },
   {
@@ -148,7 +148,7 @@
     "key": "Enchanted by his own poetry",
     "original": "Enchanted by his own poetry",
     "translation": "被他自己的诗迷住了",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Minstrel.improveMood(2.0, 'Enchanted by his own poetry')"
   },
   {
@@ -156,7 +156,7 @@
     "key": "Real nice work, minstrel.",
     "original": "Real nice work, minstrel.",
     "translation": "真是干得漂亮，吟游诗人。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Real nice work, minstrel.'"
   },
   {
@@ -164,7 +164,7 @@
     "key": "[/color] Crowns",
     "original": "[/color] Crowns",
     "translation": "[/color]克朗",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain [color=' + this.Const.UI.Color.PositiveEventValue + ']' + money + '[/color] Crowns'"
   },
   {
@@ -172,7 +172,7 @@
     "key": "Well done.",
     "original": "Well done.",
     "translation": "很出色。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Well done.'"
   },
   {
@@ -180,7 +180,7 @@
     "key": ", you found %name% quarreling with his only harlot. ",
     "original": ", you found %name% quarreling with his only harlot. ",
     "translation": "期间，你发现 %name% 正在和他唯一的妓女争吵。",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Dude.getBackground().m.RawDescription = 'While visiting ' + _event.m.Town.getName() + ', you found %name% quarreling with his only harlot. ' + _event.m.Monk.getName() + \" persuaded him to join the company and you agreed to take him along. Hopefully, he's better fighting in the shield wall than he is wrangling whores.\""
   },
   {
@@ -188,7 +188,7 @@
     "key": "Alright, we'll take you.",
     "original": "Alright, we'll take you.",
     "translation": "好的，我们带着你。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Alright, we'll take you.\""
   },
   {
@@ -196,7 +196,7 @@
     "key": "While visiting ",
     "original": "While visiting ",
     "translation": "在你访问",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Dude.getBackground().m.RawDescription = 'While visiting ' + _event.m.Town.getName() + ', you found %name% quarreling with his only harlot. ' + _event.m.Monk.getName() + \" persuaded him to join the company and you agreed to take him along. Hopefully, he's better fighting in the shield wall than he is wrangling whores.\""
   },
   {
@@ -204,7 +204,7 @@
     "key": "Pimps keep you safe in this world.",
     "original": "Pimps keep you safe in this world.",
     "translation": "有了皮条客才能让你在这个世界里更安全。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Pimps keep you safe in this world.'"
   },
   {
@@ -212,7 +212,7 @@
     "key": "[img]gfx/ui/events/event_92.png[/img]You come across a man and woman arguing outside one of the town's buildings.%SPEECH_ON%Why do I give you all of it? I'm the one doing all the work!%SPEECH_OFF%She yells. The man rubs his chin and responds.%SPEECH_ON%I ",
     "original": "[img]gfx/ui/events/event_92.png[/img]You come across a man and woman arguing outside one of the town's buildings.%SPEECH_ON%Why do I give you all of it? I'm the one doing all the work!%SPEECH_OFF%She yells. The man rubs his chin and responds.%SPEECH_ON%I manage the minge! How would you find work without me?%SPEECH_OFF%The woman, seeing you, turns and asks if you'd sleep with her. She could be shaped like two circles and a triangle and you'd probably still have a go. The woman throws her hands out.%SPEECH_ON%See? Half this world's ready for business if I so much as open my legs!%SPEECH_OFF%The wannabe-pimp asks you to talk some sense into his 'prospect.'",
     "translation": "[img]gfx/ui/events/event_92.png[/img]你在小镇的一栋建筑外面遇见了一个男人和一个女人正在争吵。%SPEECH_ON%为什么我要给你所有的东西？ 所有事都是我做的！%SPEECH_OFF%女人喊道。男人摸了摸下巴，回答道。%SPEECH_ON%我负责拉拢业务！ 如果没有我，你找得到活儿吗？%SPEECH_OFF%那个女人看见了你，回过头来问你愿不愿意跟她上床。 就算她长得只剩两个圆圈加一个三角，你大概也肯来上一回。 女人伸出手来，说道。%SPEECH_ON%看？只要我张开双腿，半个世界都准备着和我做生意。%SPEECH_OFF%想当皮条客的人请你劝劝这位“准雇员”。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_92.png[/img]You come across a man and woman arguing outside one of the town's buildings.%SPEECH_ON%Why do I give you all of it? I'm the one doing all the work!%SPEECH_OFF%She yells. The man rubs his chin and responds.%SPEECH_ON%I manage the minge! How would you find work without me?%SPEECH_OFF%The woman, seeing you, turns and asks if you'd sleep with her. She could be shaped like two circles and a triangle and you'd probably still have a go. The woman throws her hands out.%SPEECH_ON%See? Half this world's ready for business if I so much as open my legs!%SPEECH_OFF%The wannabe-pimp asks you to talk some sense into his 'prospect.'\""
   },
   {
@@ -220,7 +220,7 @@
     "key": "Led a man back onto the path of rightenousness",
     "original": "Led a man back onto the path of rightenousness",
     "translation": "带领一个人回到正确的道路上",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Monk.improveMood(1.0, 'Led a man back onto the path of rightenousness')"
   },
   {
@@ -228,7 +228,7 @@
     "key": "The pimp game isn't for everyone.",
     "original": "The pimp game isn't for everyone.",
     "translation": "不是谁都能当皮条客的。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"The pimp game isn't for everyone.\""
   }
 ]

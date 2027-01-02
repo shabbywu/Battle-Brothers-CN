@@ -4,7 +4,7 @@
     "key": "Having just landed a hit, this character is ready to perform a powerful followup strike! The next attack will inflict [color=",
     "original": "Having just landed a hit, this character is ready to perform a powerful followup strike! The next attack will inflict [color=",
     "translation": "在刚刚完成了一次命中后，这个角色准备好进行更强大的后续攻击！下一次攻击会对单个目标额外造成 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'Having just landed a hit, this character is ready to perform a powerful followup strike! The next attack will inflict [color=' + this.Const.UI.Color.PositiveValue + ']+20%[/color] damage to a single target. If multiple targets are hit, only the first one will receive increased damage. If the attack misses, the effect is wasted.';"
   },
   {

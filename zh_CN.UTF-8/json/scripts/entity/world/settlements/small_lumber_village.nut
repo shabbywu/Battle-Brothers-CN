@@ -12,7 +12,7 @@
     "key": "Dunkeltal",
     "original": "Dunkeltal",
     "translation": "林翳谷",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Dunkelwald",
     "original": "Dunkelwald",
     "translation": "阴翳林",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Tannheim",
     "original": "Tannheim",
     "translation": "冷杉乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Ehrwalden",
     "original": "Ehrwalden",
     "translation": "荣光林",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Waidhof",
     "original": "Waidhof",
     "translation": "菘蓝乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Elkshorn",
     "original": "Elkshorn",
     "translation": "麋鹿岬",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -76,7 +76,7 @@
     "key": "Weilersheim",
     "original": "Weilersheim",
     "translation": "小村乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Eichholz",
     "original": "Eichholz",
     "translation": "橡树乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Taubenmoos",
     "original": "Taubenmoos",
     "translation": "空苔镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -100,7 +100,7 @@
     "key": "Kleinholz",
     "original": "Kleinholz",
     "translation": "小乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Hirschbach",
     "original": "Hirschbach",
     "translation": "马鹿溪",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -116,7 +116,7 @@
     "key": "Westerholz",
     "original": "Westerholz",
     "translation": "西风林",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -124,7 +124,7 @@
     "key": "Filzmoos",
     "original": "Filzmoos",
     "translation": "毛苔镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Neufarn",
     "original": "Neufarn",
     "translation": "新蕨镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -140,7 +140,7 @@
     "key": "Eulenkrug",
     "original": "Eulenkrug",
     "translation": "枭鹰驿",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -148,7 +148,7 @@
     "key": "Damwald",
     "original": "Damwald",
     "translation": "林坝镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -156,7 +156,7 @@
     "key": "Grunforst",
     "original": "Grunforst",
     "translation": "绿林镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -164,7 +164,7 @@
     "key": "Nesselwald",
     "original": "Nesselwald",
     "translation": "荨麻林",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -172,7 +172,7 @@
     "key": "Hagermoos",
     "original": "Hagermoos",
     "translation": "苔圃乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -180,7 +180,7 @@
     "key": "Langholz",
     "original": "Langholz",
     "translation": "长林镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -188,7 +188,7 @@
     "key": "Finsterwalde",
     "original": "Finsterwalde",
     "translation": "幽林森",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -196,7 +196,7 @@
     "key": "Finsterweiler",
     "original": "Finsterweiler",
     "translation": "幽林乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -204,7 +204,7 @@
     "key": "Jungholz",
     "original": "Jungholz",
     "translation": "新木林",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -212,7 +212,7 @@
     "key": "Waldhain",
     "original": "Waldhain",
     "translation": "密林森",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -220,7 +220,7 @@
     "key": "Tiefenforst",
     "original": "Tiefenforst",
     "translation": "洼林镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -228,7 +228,7 @@
     "key": "Grossholz",
     "original": "Grossholz",
     "translation": "广林镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -236,7 +236,7 @@
     "key": "Eisenholz",
     "original": "Eisenholz",
     "translation": "铁石庄",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -244,7 +244,7 @@
     "key": "Nordholz",
     "original": "Nordholz",
     "translation": "北林镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -252,7 +252,7 @@
     "key": "Friedewald",
     "original": "Friedewald",
     "translation": "宁安林",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -260,7 +260,7 @@
     "key": "Tannenweiler",
     "original": "Tannenweiler",
     "translation": "杉林乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -268,7 +268,7 @@
     "key": "Ettelwald",
     "original": "Ettelwald",
     "translation": "故乡林",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -276,7 +276,7 @@
     "key": "Waidtal",
     "original": "Waidtal",
     "translation": "菘蓝谷",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -284,7 +284,7 @@
     "key": "Grunenbach",
     "original": "Grunenbach",
     "translation": "林绿溪",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -292,7 +292,7 @@
     "key": "Eschbach",
     "original": "Eschbach",
     "translation": "白蜡溪",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -300,7 +300,7 @@
     "key": "Eichendorf",
     "original": "Eichendorf",
     "translation": "橡树镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -308,7 +308,7 @@
     "key": "Tanndorf",
     "original": "Tanndorf",
     "translation": "杉树乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -316,7 +316,7 @@
     "key": "Talbach",
     "original": "Talbach",
     "translation": "溪谷镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   },
   {
@@ -324,7 +324,7 @@
     "key": "Holzschlag",
     "original": "Holzschlag",
     "translation": "林耕地",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Westerholz','Langholz','Grossholz','Tanndorf','Waldhain','Elkshorn','Dunkeltal','Eichholz','Eulenkrug','Nordholz','Finsterwalde','Damwald','Tannheim','Filzmoos','Dunkelwald','Hagermoos','Neufarn','Taubenmoos','Waidhof','Waidtal','Eichendorf','Holzschlag','Hirschbach','Friedewald','Talbach','Finsterweiler','Tannenweiler','Weilersheim','Grunforst','Tiefenforst','Eschbach','Grunenbach','Nesselwald','Kleinholz','Jungholz','Eisenholz','Ehrwalden','Ettelwald'])"
   }
 ]

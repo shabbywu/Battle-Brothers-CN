@@ -4,7 +4,7 @@
     "key": "Flailing at an opponent. Somewhat unpredictable in damage, but able to strike over or around shield cover.",
     "original": "Flailing at an opponent. Somewhat unpredictable in damage, but able to strike over or around shield cover.",
     "translation": "甩出链枷攻击对手。其伤害不定，却可以从上方或侧方绕过盾牌的防御。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Flailing at an opponent. Somewhat unpredictable in damage, but able to strike over or around shield cover.'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Ignores the bonus to Melee Defense granted by shields",
     "original": "Ignores the bonus to Melee Defense granted by shields",
     "translation": "无视盾牌提供的近战防御加成",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Ignores the bonus to Melee Defense granted by shields'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Flail",
     "original": "Flail",
     "translation": "链枷打击",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Flail'"
   }
 ]

@@ -12,7 +12,7 @@
     "key": "Well, at least someone is enjoying themselves.",
     "original": "Well, at least someone is enjoying themselves.",
     "translation": "好吧，至少有些人很享受。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Well, at least someone is enjoying themselves.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Enjoyed the view from atop a mountain",
     "original": "Enjoyed the view from atop a mountain",
     "translation": "从山顶欣赏风景",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Miner.improveMood(2.0, 'Enjoyed the view from atop a mountain')"
   },
   {

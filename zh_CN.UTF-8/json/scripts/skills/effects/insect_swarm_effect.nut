@@ -4,7 +4,7 @@
     "key": "A thousand black flies buzz around this character, trying to crawl into every small opening of armor, into every orifice of the body. A terrible curse that makes it nigh impossible to fight for [color=",
     "original": "A thousand black flies buzz around this character, trying to crawl into every small opening of armor, into every orifice of the body. A terrible curse that makes it nigh impossible to fight for [color=",
     "translation": "成千只黑苍蝇绕着这个角色嗡嗡作响，试图爬进盔甲上的每个小缝，再钻进人体上每个能钻的孔里。这个可怕的诅咒使他基本不能战斗，效果还会持续 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'A thousand black flies buzz around this character, trying to crawl into every small opening of armor, into every orifice of the body. A terrible curse that makes it nigh impossible to fight for [color=' + this.Const.UI.Color.NegativeValue + ']' + this.m.TurnsLeft + '[/color] more turn(s).';"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Swarm of Insects",
     "original": "Swarm of Insects",
     "translation": "虫群笼罩",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Swarm of Insects'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "]-50%[/color] Initiative",
     "original": "]-50%[/color] Initiative",
     "translation": "]-50%[/color]主动值",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + ']-50%[/color] Initiative'"
   },
   {
@@ -68,7 +68,7 @@
     "key": " repels insects with his unnatural physiology",
     "original": " repels insects with his unnatural physiology",
     "translation": "靠他的后天生理机能逼退了虫群",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(this.getContainer().getActor()) + ' repels insects with his unnatural physiology')"
   }
 ]

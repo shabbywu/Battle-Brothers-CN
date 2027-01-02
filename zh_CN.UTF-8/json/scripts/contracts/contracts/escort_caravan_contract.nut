@@ -396,7 +396,7 @@
     "key": "Provisions for the way are provided to your men",
     "original": "Provisions for the way are provided to your men",
     "translation": "为你的人准备了路上的食物",
-    "stage": 1,
+    "stage": 5,
     "context": "'Provisions for the way are provided to your men'"
   },
   {
@@ -564,7 +564,7 @@
     "key": "Trading Caravan",
     "original": "Trading Caravan",
     "translation": "贸易车队",
-    "stage": 1,
+    "stage": 5,
     "context": "faction.spawnEntity(this.m.Home.getTile(), 'Trading Caravan', False, this.Const.World.Spawn.CaravanEscort, this.m.Home.getResources() * 0.4000000059604645)"
   },
   {

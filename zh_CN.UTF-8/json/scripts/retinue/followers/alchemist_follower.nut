@@ -4,7 +4,7 @@
     "key": "The Alchemist is knowledgeable in crafting all kinds of mysterious contraptions and concoctions from exotic ingredients when given access to taxidermist equipment, and uses less material to do so.",
     "original": "The Alchemist is knowledgeable in crafting all kinds of mysterious contraptions and concoctions from exotic ingredients when given access to taxidermist equipment, and uses less material to do so.",
     "translation": "炼金术士精通用珍奇材料制作神秘器具和调配合剂的技艺。只要能用上剥制屋的设备，他就能省下不少材料。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'The Alchemist is knowledgeable in crafting all kinds of mysterious contraptions and concoctions from exotic ingredients when given access to taxidermist equipment, and uses less material to do so.'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "/15 items at the taxidermist",
     "original": "/15 items at the taxidermist",
     "translation": "/15件物品",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Requirements[0].Text = 'Crafted ' + this.Math.min(15, this.World.Statistics.getFlags().getAsInt('ItemsCrafted')) + '/15 items at the taxidermist'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Has a 25% chance of not consuming any crafting component used by you",
     "original": "Has a 25% chance of not consuming any crafting component used by you",
     "translation": "有25%的几率不消耗你使用的原料",
-    "stage": 1,
+    "stage": 5,
     "context": "'Has a 25% chance of not consuming any crafting component used by you'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Unlocks 'Snake Oil' recipe to earn money by crafting from various low tier components",
     "original": "Unlocks 'Snake Oil' recipe to earn money by crafting from various low tier components",
     "translation": "解锁“蛇油”配方，该物品可用多种低级原料制成，可以拿来卖钱",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Unlocks 'Snake Oil' recipe to earn money by crafting from various low tier components\""
   },
   {
@@ -36,7 +36,7 @@
     "key": "The Alchemist",
     "original": "The Alchemist",
     "translation": "炼金术士",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'The Alchemist'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Crafted ",
     "original": "Crafted ",
     "translation": "在剥制屋里制作",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Requirements[0].Text = 'Crafted ' + this.Math.min(15, this.World.Statistics.getFlags().getAsInt('ItemsCrafted')) + '/15 items at the taxidermist'"
   }
 ]

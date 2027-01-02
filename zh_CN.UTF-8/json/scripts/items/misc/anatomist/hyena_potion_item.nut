@@ -4,7 +4,7 @@
     "key": "Mutates the body, causing sickness",
     "original": "Mutates the body, causing sickness",
     "translation": "会让使用者的身体发生突变并导致疾病",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Mutates the body, causing sickness'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Bloodgate Brew",
     "original": "Bloodgate Brew",
     "translation": "血门关药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Bloodgate Brew'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Right-click or drag onto the currently selected character in order to drink. This item will be consumed in the process.",
     "original": "Right-click or drag onto the currently selected character in order to drink. This item will be consumed in the process.",
     "translation": "右键单击或拖动到当前选定的角色上进行饮用。此物品会在使用过程中消耗掉。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Right-click or drag onto the currently selected character in order to drink. This item will be consumed in the process.'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Brewed with a previously unknown gland from the savage desert hyena, this hearty brew transforms even the frailest man into a font of endurance. Even the most grievous of wounds will stop bleeding and close in a fraction of the time.",
     "original": "Brewed with a previously unknown gland from the savage desert hyena, this hearty brew transforms even the frailest man into a font of endurance. Even the most grievous of wounds will stop bleeding and close in a fraction of the time.",
     "translation": "这剂劲道十足的药是用沙漠鬣狗身上一种此前无人知晓的腺体熬制的，能让最虚弱的人也拥有过人的耐力。即使是最严重的伤口也能在短时间内止血并愈合。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Brewed with a previously unknown gland from the savage desert hyena, this hearty brew transforms even the frailest man into a font of endurance. Even the most grievous of wounds will stop bleeding and close in a fraction of the time.'"
   }
 ]
