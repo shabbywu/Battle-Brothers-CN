@@ -12,7 +12,7 @@
     "key": "This character's wrists have mutated in such a way that the they dampen the initial shock of opposing forces. In more practical terms, they reduce the protective qualities of an enemy's armor when struck. They can also make some pretty outlandish shadow p",
     "original": "This character's wrists have mutated in such a way that the they dampen the initial shock of opposing forces. In more practical terms, they reduce the protective qualities of an enemy's armor when struck. They can also make some pretty outlandish shadow puppets.",
     "translation": "该角色的手腕发生了变异，能缓冲接触瞬间的反作用力。说得直白点，他打起人来，敌人的盔甲就没那么管用了。此外，他还能做出一些匪夷所思的手影。",
-    "stage": 1,
+    "stage": 5,
     "context": "return \"This character's wrists have mutated in such a way that the they dampen the initial shock of opposing forces. In more practical terms, they reduce the protective qualities of an enemy's armor when struck. They can also make some pretty outlandish shadow puppets.\";"
   },
   {

@@ -12,7 +12,7 @@
     "key": "The former farmhand, %name%, soon left the %companyname%. He purchased a bit of land out {south | north | east | west} and was doing quite well for himself - until noble soldiers hanged him from a tree for refusing to hand over all his crops.",
     "original": "The former farmhand, %name%, soon left the %companyname%. He purchased a bit of land out {south | north | east | west} and was doing quite well for himself - until noble soldiers hanged him from a tree for refusing to hand over all his crops.",
     "translation": "没多久，前雇农%name%就离开了%companyname%。他在{南方 | 北方 | 东方 | 西方}买了一小块地，日子过得挺不错，直到他拒绝交出全部收成，被贵族士兵吊死在树上。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.BadEnding = 'The former farmhand, %name%, soon left the %companyname%. He purchased a bit of land out {south | north | east | west} and was doing quite well for himself - until noble soldiers hanged him from a tree for refusing to hand over all his crops.'"
   },
   {

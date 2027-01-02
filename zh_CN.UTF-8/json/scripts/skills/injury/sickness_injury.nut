@@ -36,7 +36,7 @@
     "key": "Struck with sickness and disease, this character isn't feeling well at all and hardly in a condition to fight. If the fever doesn't take him, it'll probably pass in time.",
     "original": "Struck with sickness and disease, this character isn't feeling well at all and hardly in a condition to fight. If the fever doesn't take him, it'll probably pass in time.",
     "translation": "该角色病得厉害，几乎没法战斗。只要没让这场高烧要了命，过些日子大概就会好起来。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = \"Struck with sickness and disease, this character isn't feeling well at all and hardly in a condition to fight. If the fever doesn't take him, it'll probably pass in time.\""
   },
   {

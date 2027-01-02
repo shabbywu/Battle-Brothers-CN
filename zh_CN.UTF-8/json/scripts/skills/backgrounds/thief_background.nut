@@ -4,7 +4,7 @@
     "key": "%name% the thief read the lines being drawn in the sands and retired from the %companyname% while he still could. He took what money he had made and threw together a crew of thieves and brigands. Last you heard, he pulled off a perfect heist only for one ",
     "original": "%name% the thief read the lines being drawn in the sands and retired from the %companyname% while he still could. He took what money he had made and threw together a crew of thieves and brigands. Last you heard, he pulled off a perfect heist only for one of his partners to stab him in the back and take off with all the goods.",
     "translation": "盗贼%name%嗅出了征兆，趁还来得及的时候退出了%companyname%。他带着积攒的钱财纠集了一伙盗贼和强盗。最后你听说他们完成了一场完美的大劫案，只可惜其中一位同伴却从背后捅了他一刀，卷走了所有赃物。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.BadEnding = '%name% the thief read the lines being drawn in the sands and retired from the %companyname% while he still could. He took what money he had made and threw together a crew of thieves and brigands. Last you heard, he pulled off a perfect heist only for one of his partners to stab him in the back and take off with all the goods.'"
   },
   {

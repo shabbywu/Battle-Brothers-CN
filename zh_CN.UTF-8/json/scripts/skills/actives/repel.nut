@@ -28,7 +28,7 @@
     "key": "Poke and shove at a target in order to force it away from the user by one tile. Targets hit will be staggered and lose initiative, and may take damage if they are pushed down several levels of height. Shieldwall, Spearwall and Riposte will be canceled for",
     "original": "Poke and shove at a target in order to force it away from the user by one tile. Targets hit will be staggered and lose initiative, and may take damage if they are pushed down several levels of height. Shieldwall, Spearwall and Riposte will be canceled for a target that is successfully repelled. A rooted target can not be repelled.",
     "translation": "推刺目标，迫使其后退1格。被命中的目标会陷入趔趄，主动值降低。若被推下多层高度，还可能受伤。成功逼退目标会解除其盾墙、矛墙和还击。被定身的目标无法被逼退。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Poke and shove at a target in order to force it away from the user by one tile. Targets hit will be staggered and lose initiative, and may take damage if they are pushed down several levels of height. Shieldwall, Spearwall and Riposte will be canceled for a target that is successfully repelled. A rooted target can not be repelled.'"
   },
   {

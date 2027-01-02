@@ -36,7 +36,7 @@
     "key": "Land a deadly hit on a debilitated target to finish it off.",
     "original": "Land a deadly hit on a debilitated target to finish it off.",
     "translation": "对已遭削弱的目标施以致命一击，了结它。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Land a deadly hit on a debilitated target to finish it off.'"
   },
   {

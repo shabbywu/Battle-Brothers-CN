@@ -12,7 +12,7 @@
     "key": "]+20%[/color] damage to a single target. If multiple targets are hit, only the first one will receive increased damage. If the attack misses, the effect is wasted.",
     "original": "]+20%[/color] damage to a single target. If multiple targets are hit, only the first one will receive increased damage. If the attack misses, the effect is wasted.",
     "translation": "]+20%[/color] 伤害。如果命中多个目标，只有第一个被命中的目标会受到额外伤害。如果攻击未命中，此效果会被浪费。",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'Having just landed a hit, this character is ready to perform a powerful followup strike! The next attack will inflict [color=' + this.Const.UI.Color.PositiveValue + ']+20%[/color] damage to a single target. If multiple targets are hit, only the first one will receive increased damage. If the attack misses, the effect is wasted.';"
   },
   {

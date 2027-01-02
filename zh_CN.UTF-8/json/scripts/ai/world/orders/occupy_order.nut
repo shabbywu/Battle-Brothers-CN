@@ -11,6 +11,6 @@
     "key": "Occupying",
     "original": "Occupying",
     "translation": "驻守中",
-    "stage": 1
+    "stage": 5
   }
 ]

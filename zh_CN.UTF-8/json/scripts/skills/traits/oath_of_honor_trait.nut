@@ -4,7 +4,7 @@
     "key": "This character has taken an Oath of Honor, and is sworn to seize victory up close.",
     "original": "This character has taken an Oath of Honor, and is sworn to seize victory up close.",
     "translation": "该角色立下了荣誉誓言，发誓将用近身战斗夺取胜利。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'This character has taken an Oath of Honor, and is sworn to seize victory up close.'"
   },
   {

@@ -12,7 +12,7 @@
     "key": "A curved sword typically found only in the southern reaches. Excellent for slashing, but not for thrusting or penetrating armor.",
     "original": "A curved sword typically found only in the southern reaches. Excellent for slashing, but not for thrusting or penetrating armor.",
     "translation": "一柄通常只有在南方才能见到的弯剑。极适合挥砍，却不擅长刺击和穿甲。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A curved sword typically found only in the southern reaches. Excellent for slashing, but not for thrusting or penetrating armor.'"
   },
   {

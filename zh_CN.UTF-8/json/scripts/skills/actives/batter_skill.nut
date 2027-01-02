@@ -52,7 +52,7 @@
     "key": "A strike that can cover the distance of 2 tiles. Its effect can be felt through the thickest of armor.",
     "original": "A strike that can cover the distance of 2 tiles. Its effect can be felt through the thickest of armor.",
     "translation": "一记远达2格的重击。哪怕隔着最厚的盔甲，也能感受到它的威力。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A strike that can cover the distance of 2 tiles. Its effect can be felt through the thickest of armor.'"
   },
   {

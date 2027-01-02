@@ -68,7 +68,7 @@
     "key": "Potion of Inner Phylactery",
     "original": "Potion of Inner Phylactery",
     "translation": "内藏护命匣药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "potionName = 'Potion of Inner Phylactery'"
   },
   {

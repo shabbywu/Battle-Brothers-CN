@@ -3252,7 +3252,7 @@
     "key": "Last Hope's End",
     "original": "Last Hope's End",
     "translation": "最后希望的尽头",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Last Hope's End\""
   },
   {
@@ -4028,7 +4028,7 @@
     "key": "Reckless Brothers' Camp",
     "original": "Reckless Brothers' Camp",
     "translation": "鲁莽兄弟营地",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Reckless Brothers' Camp\""
   },
   {
@@ -4492,7 +4492,7 @@
     "key": "Retreat of the Puppet Master",
     "original": "Retreat of the Puppet Master",
     "translation": "傀儡师隐居地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Retreat of the Puppet Master'"
   },
   {
@@ -5124,7 +5124,7 @@
     "key": "Forsaken Vault",
     "original": "Forsaken Vault",
     "translation": "被遗弃的墓室",
-    "stage": 1,
+    "stage": 5,
     "context": "'Forsaken Vault'"
   },
   {
@@ -5820,7 +5820,7 @@
     "key": "White Bones Hollow",
     "original": "White Bones Hollow",
     "translation": "白骨洼地",
-    "stage": 1,
+    "stage": 5,
     "context": "'White Bones Hollow'"
   },
   {

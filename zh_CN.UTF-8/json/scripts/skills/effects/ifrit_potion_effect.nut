@@ -20,7 +20,7 @@
     "key": "This character's skin has mutated and now forms hard, rock-like patches that are much hardier and difficult to puncture. When broken, these patches will gradually reform in what is apparently a rather painful, uncomfortable process. You should tell them t",
     "original": "This character's skin has mutated and now forms hard, rock-like patches that are much hardier and difficult to puncture. When broken, these patches will gradually reform in what is apparently a rather painful, uncomfortable process. You should tell them to stop picking at that scab.",
     "translation": "该角色的皮肤发生了突变，长出一块块岩石般坚硬的硬斑，很难刺穿。硬斑破裂后会慢慢长回来，看得出这个过程相当痛苦。你该叫他别再抠那块痂了。",
-    "stage": 1,
+    "stage": 5,
     "context": "return \"This character's skin has mutated and now forms hard, rock-like patches that are much hardier and difficult to puncture. When broken, these patches will gradually reform in what is apparently a rather painful, uncomfortable process. You should tell them to stop picking at that scab.\";"
   },
   {

@@ -20,7 +20,7 @@
     "key": "This character's blood is highly pressurized and burns upon prolonged exposure to air. Attackers who break skin will find themselves unpleasantly surprised by the resultant spray.",
     "original": "This character's blood is highly pressurized and burns upon prolonged exposure to air. Attackers who break skin will find themselves unpleasantly surprised by the resultant spray.",
     "translation": "该角色的血压极高，血液长时间暴露在空气中便会产生灼蚀作用。谁要是划破他的皮肤，喷出来的鲜血可够他受的。",
-    "stage": 1,
+    "stage": 5,
     "context": "return \"This character's blood is highly pressurized and burns upon prolonged exposure to air. Attackers who break skin will find themselves unpleasantly surprised by the resultant spray.\";"
   },
   {
@@ -28,7 +28,7 @@
     "key": "This character's blood burns with acid, damaging adjacent attackers whenever they deal hitpoint damage",
     "original": "This character's blood burns with acid, damaging adjacent attackers whenever they deal hitpoint damage",
     "translation": "该角色的血液具有强酸性。每当相邻的攻击者对他造成生命值伤害时，也会受到酸血的伤害",
-    "stage": 1,
+    "stage": 5,
     "context": "text = \"This character's blood burns with acid, damaging adjacent attackers whenever they deal hitpoint damage\""
   }
 ]

@@ -4,7 +4,7 @@
     "key": "[/color] less fatigue",
     "original": "[/color] less fatigue",
     "translation": "[/color] 点疲劳值",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Weapon skills build up [color=' + this.Const.UI.Color.PositiveValue + ']' + this.m.FatigueOnSkillUse + '[/color] less fatigue'"
   },
   {

@@ -20,7 +20,7 @@
     "key": "You afraid of snakes? A lot have been seen near %settlement% lately, some as long as my arm, some as long as a whole trader's wagon!",
     "original": "You afraid of snakes? A lot have been seen near %settlement% lately, some as long as my arm, some as long as a whole trader's wagon!",
     "translation": "你怕蛇吗？最近在 %settlement% 附近发现了不少，有的像我的胳膊那么长，有的像商人一整辆货车那么长！",
-    "stage": 1,
+    "stage": 5,
     "context": "\"You afraid of snakes? A lot have been seen near %settlement% lately, some as long as my arm, some as long as a whole trader's wagon!\""
   },
   {

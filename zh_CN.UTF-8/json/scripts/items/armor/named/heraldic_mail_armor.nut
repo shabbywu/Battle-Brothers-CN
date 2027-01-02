@@ -52,7 +52,7 @@
     "key": "Duty",
     "original": "Duty",
     "translation": "荣誉",
-    "stage": 1,
+    "stage": 5,
     "context": "'Duty'"
   },
   {

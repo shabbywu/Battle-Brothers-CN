@@ -20,7 +20,7 @@
     "key": "The character draws strength from some limitless source, with the health and durability of two men. You pretend to not notice the eviscerated corpses you sometimes find in their wake.",
     "original": "The character draws strength from some limitless source, with the health and durability of two men. You pretend to not notice the eviscerated corpses you sometimes find in their wake.",
     "translation": "该角色从某种无限的源泉中汲取力量，其健康和耐力倍于常人。偶尔你会在他走过的地方发现被掏空内脏的尸体，只当自己没看见。",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'The character draws strength from some limitless source, with the health and durability of two men. You pretend to not notice the eviscerated corpses you sometimes find in their wake.';"
   },
   {

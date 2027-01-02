@@ -68,7 +68,7 @@
     "key": "A killer on the run may kill again, and he knows where to aim.",
     "original": "A killer on the run may kill again, and he knows where to aim.",
     "translation": "在逃杀人犯不吝杀人，也知道该怎么杀。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.BackgroundDescription = 'A killer on the run may kill again, and he knows where to aim.'"
   },
   {

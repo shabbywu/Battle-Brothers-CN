@@ -4,7 +4,7 @@
     "key": "A spear of southern design with an explosive charge that will spew fire over two tiles when ignited. The charge is only usable once per battle, but automatically refilled after battle.",
     "original": "A spear of southern design with an explosive charge that will spew fire over two tiles when ignited. The charge is only usable once per battle, but automatically refilled after battle.",
     "translation": "一柄南方设计的矛，上装有一包火药，点燃后能喷出两格远的火焰。药包在每场战斗只能使用一次，但会在战斗后自动补充。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A spear of southern design with an explosive charge that will spew fire over two tiles when ignited. The charge is only usable once per battle, but automatically refilled after battle.'"
   },
   {

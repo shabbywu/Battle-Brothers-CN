@@ -4,7 +4,7 @@
     "key": "{[img]gfx/ui/events/event_183.png[/img]{%oathtaker% the oathtaker joins you by the campfire. He nods.%SPEECH_ON%Respectfully, captain, I can say that it is a big ask to require a man to be of genuine goodness. When I first knew ya, I didn't think you had ",
     "original": "{[img]gfx/ui/events/event_183.png[/img]{%oathtaker% the oathtaker joins you by the campfire. He nods.%SPEECH_ON%Respectfully, captain, I can say that it is a big ask to require a man to be of genuine goodness. When I first knew ya, I didn't think you had the chops for such an undertaking. I thought this world's creeping darkness would wither you away, grind you down like sand to a stone. But here you are. Stalwart. Keeping to the Oaths, one after the other. Good on ya. I think Young Anselm would be proud.%SPEECH_OFF%You thank the Oathtaker for the kind words.}",
     "translation": "{[img]gfx/ui/events/event_183.png[/img]{执誓者%oathtaker%在篝火旁加入了你。他点了点头。%SPEECH_ON%尊敬的队长，要一个人真正做到心地善良，可不是个小要求。当我初次认识你时，我不认为你有这样的能力。我本以为这世间步步逼近的黑暗会让你日渐憔悴，像风沙磨蚀岩石一样磨垮你。但你在这里，坚定不移。一次次遵守誓言。干得好。我想小安瑟姆也会为你感到自豪的。%SPEECH_OFF%你感谢执誓者的夸奖。}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"{[img]gfx/ui/events/event_183.png[/img]{%oathtaker% the oathtaker joins you by the campfire. He nods.%SPEECH_ON%Respectfully, captain, I can say that it is a big ask to require a man to be of genuine goodness. When I first knew ya, I didn't think you had the chops for such an undertaking. I thought this world's creeping darkness would wither you away, grind you down like sand to a stone. But here you are. Stalwart. Keeping to the Oaths, one after the other. Good on ya. I think Young Anselm would be proud.%SPEECH_OFF%You thank the Oathtaker for the kind words.}\""
   },
   {

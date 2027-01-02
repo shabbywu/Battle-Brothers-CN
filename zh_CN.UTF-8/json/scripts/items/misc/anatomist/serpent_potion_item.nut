@@ -20,7 +20,7 @@
     "key": "Gain an additional [color=",
     "original": "Gain an additional [color=",
     "translation": "目标身边每有一名友军，你就能额外获得 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Gain an additional [color=' + this.Const.UI.Color.PositiveValue + ']+3%[/color] chance to hit in melee for every ally adjacent to your target'"
   },
   {

@@ -76,7 +76,7 @@
     "key": "Kobmanhaven",
     "original": "Kobmanhaven",
     "translation": "商人港",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seestadt','Wikstadt','Konigshaven','Grafenhaven','Holnisland','Nieweland','Kampstadt','Krakenland','Blankenstadt','Harkenstadt','Tiefenstadt','Weissenstadt','Kobmanhaven','Grotenhaven','Konigswasser','Konigsmunde','Kronenkoog','Steinkai','Deichstadt'])"
   },
   {

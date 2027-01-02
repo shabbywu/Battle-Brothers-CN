@@ -132,7 +132,7 @@
     "key": "Hellested",
     "original": "Hellested",
     "translation": "平岩镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tondersted','Jarlsted','Lydersted','Bolasted','Ravested','Hellested','Hornsted','Hejsted','Sommersted','Brammingsted','Vardested','Norrested','Grimsted','Ognasted','Eidsted','Gersted','Asested','Gunnsted','Hammarsted','Arsasted','Rollarsted','Skagensted','Harkensted','Agersted','Svarrested','Ovarsted'])"
   },
   {

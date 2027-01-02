@@ -28,7 +28,7 @@
     "key": "/4 caravans",
     "original": "/4 caravans",
     "translation": "/4支商队",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Requirements[0].Text = 'Raided ' + this.Math.min(4, this.World.Statistics.getFlags().getAsInt('CaravansRaided')) + '/4 caravans'"
   },
   {

@@ -4,7 +4,7 @@
     "key": "That's the bottom line.",
     "original": "That's the bottom line.",
     "translation": "说到底就是这笔账。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.SuccessButtonText = \"That's the bottom line.\""
   },
   {

@@ -28,7 +28,7 @@
     "key": "Be quick as a cat! This potion promises to heighten your senses and sharpen your reflexes. Drink responsibly. Lasts for the next battle.",
     "original": "Be quick as a cat! This potion promises to heighten your senses and sharpen your reflexes. Drink responsibly. Lasts for the next battle.",
     "translation": "敏捷如猫！据说这种药剂能让你的感觉更敏锐，反应更迅速。谨慎服用。效果持续整个下一场战斗。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Be quick as a cat! This potion promises to heighten your senses and sharpen your reflexes. Drink responsibly. Lasts for the next battle.'"
   },
   {

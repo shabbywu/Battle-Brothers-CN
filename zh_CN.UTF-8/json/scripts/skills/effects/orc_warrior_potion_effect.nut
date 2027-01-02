@@ -28,7 +28,7 @@
     "key": "This character's body has mutated to develop a number of redundant synapses, allowing them to maintain a degree of control over sight, hearing, and muscle control even when struck with debilitating blows.",
     "original": "This character's body has mutated to develop a number of redundant synapses, allowing them to maintain a degree of control over sight, hearing, and muscle control even when struck with debilitating blows.",
     "translation": "该角色的身体发生了突变，长出了许多备用突触。即便挨了足以让人失去行动能力的重击，他仍能在一定程度上保持视听能力，控制自己的肌肉。",
-    "stage": 1,
+    "stage": 5,
     "context": "return \"This character's body has mutated to develop a number of redundant synapses, allowing them to maintain a degree of control over sight, hearing, and muscle control even when struck with debilitating blows.\";"
   }
 ]

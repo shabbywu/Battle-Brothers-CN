@@ -12,7 +12,7 @@
     "key": "A spiked metal head on a wooden shaft, crude but effective in bashing in heads.",
     "original": "A spiked metal head on a wooden shaft, crude but effective in bashing in heads.",
     "translation": "木柄上装着带刺的金属锤头，做工粗糙，砸起脑袋来却很管用。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A spiked metal head on a wooden shaft, crude but effective in bashing in heads.'"
   },
   {

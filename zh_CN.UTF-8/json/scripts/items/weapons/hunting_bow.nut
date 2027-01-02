@@ -20,7 +20,7 @@
     "key": "A refined bow usually used for hunting down animals. Deadly against unarmored targets, but requires some expertise to use effectively.",
     "original": "A refined bow usually used for hunting down animals. Deadly against unarmored targets, but requires some expertise to use effectively.",
     "translation": "一张通常用来狩猎的精制弓。对无甲目标堪称致命，但需要一些经验才能有效运用。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A refined bow usually used for hunting down animals. Deadly against unarmored targets, but requires some expertise to use effectively.'"
   }
 ]

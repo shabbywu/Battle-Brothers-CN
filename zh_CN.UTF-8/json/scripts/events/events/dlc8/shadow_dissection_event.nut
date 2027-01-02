@@ -100,7 +100,7 @@
     "key": "Inspired by ",
     "original": "Inspired by ",
     "translation": "深受鼓舞，多亏了",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(1.0, 'Inspired by ' + _event.m.Monk.getName())"
   },
   {

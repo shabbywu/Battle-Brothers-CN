@@ -44,7 +44,7 @@
     "key": "[img]gfx/ui/events/event_97.png[/img]{Your suspicions about the juggler volunteering to be sent to help are confirmed true as you soon see him throwing daggers and axes into the air and wowing the public at large. Seeing the crowds gather, he places a hat",
     "original": "[img]gfx/ui/events/event_97.png[/img]{Your suspicions about the juggler volunteering to be sent to help are confirmed true as you soon see him throwing daggers and axes into the air and wowing the public at large. Seeing the crowds gather, he places a hat upon the cobblestones and continues the act. They throw plenty of coin in, and the applause is deafening as he plays out his final act of five maces at the same time. Bowing, he picks up the hat and rushes back over.%SPEECH_ON%A fine day's work, aye sir?%SPEECH_OFF%Nodding, you ask about the boy's broken sword. He clears the sweat from his brow.%SPEECH_ON%What you say, sir? Get back with the company? Aye sir, I'll get back with the company now.%SPEECH_OFF%Pursing your lips, you look back toward the smithery to see the boy bent over an anvil and taking a sound leather hiding from the returned blacksmith.}",
     "translation": "[img]gfx/ui/events/event_97.png[/img]{你怀疑那耍杂技的并不是真的打算去帮那孩子的忙，果然，你看到他将匕首和斧头扔向空中，人们欢声雀跃起来。看到人群聚拢过来，他把帽子放在卵石路上，继续着他的表演。他们投了很多硬币，等到他做出了同时抛接五把钉锤的终极表演时，现场的掌声更是震耳欲聋。他欠身鞠躬，拿起了帽子，匆匆忙忙地走了回来。%SPEECH_ON%我干得不错吧，长官？%SPEECH_OFF%你点点头，问起那个男孩断掉的剑。他擦了擦额头上的汗水。%SPEECH_ON%什么，长官？你说让我归队吗？是，长官，我马上归队。%SPEECH_OFF%你撅起了嘴唇，向铁匠铺看去，那小男孩正趴在一块铁砧上，被刚回来的铁匠用皮带抽得噼啪作响。}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_97.png[/img]{Your suspicions about the juggler volunteering to be sent to help are confirmed true as you soon see him throwing daggers and axes into the air and wowing the public at large. Seeing the crowds gather, he places a hat upon the cobblestones and continues the act. They throw plenty of coin in, and the applause is deafening as he plays out his final act of five maces at the same time. Bowing, he picks up the hat and rushes back over.%SPEECH_ON%A fine day's work, aye sir?%SPEECH_OFF%Nodding, you ask about the boy's broken sword. He clears the sweat from his brow.%SPEECH_ON%What you say, sir? Get back with the company? Aye sir, I'll get back with the company now.%SPEECH_OFF%Pursing your lips, you look back toward the smithery to see the boy bent over an anvil and taking a sound leather hiding from the returned blacksmith.}\""
   },
   {
@@ -156,7 +156,7 @@
     "key": "You're a killer with the kid, %killer%.",
     "original": "You're a killer with the kid, %killer%.",
     "translation": "你杀死了他的童心，%killer%。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"You're a killer with the kid, %killer%.\""
   },
   {

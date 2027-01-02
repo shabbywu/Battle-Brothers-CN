@@ -116,7 +116,7 @@
     "key": " the Anatomist rescued %name% from being buried alive for carrying some strange disease. Now he has the unique pleasure of both bearing the plague AND being a lab rat for some researchers. Stay over there, please.",
     "original": " the Anatomist rescued %name% from being buried alive for carrying some strange disease. Now he has the unique pleasure of both bearing the plague AND being a lab rat for some researchers. Stay over there, please.",
     "translation": "救下了他。因为得了怪病，%name%差点被活埋。现在他可以一边享受他的怪病，一边给解剖学家当小白鼠了。离我远点，谢谢。",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Dude.getBackground().m.RawDescription = '' + _event.m.Anatomist.getNameOnly() + ' the Anatomist rescued %name% from being buried alive for carrying some strange disease. Now he has the unique pleasure of both bearing the plague AND being a lab rat for some researchers. Stay over there, please.'"
   },
   {

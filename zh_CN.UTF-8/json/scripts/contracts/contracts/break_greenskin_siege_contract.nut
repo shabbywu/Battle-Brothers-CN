@@ -284,7 +284,7 @@
     "key": "Failed to break the siege of ",
     "original": "Failed to break the siege of ",
     "translation": "没能阻止绿皮围攻",
-    "stage": 2,
+    "stage": 5,
     "context": "this.World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation(this.Const.World.Assets.RelationNobleContractFail, 'Failed to break the siege of ' + this.Flags.get('ObjectiveName'))"
   },
   {

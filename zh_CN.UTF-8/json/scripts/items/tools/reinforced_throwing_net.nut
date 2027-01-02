@@ -52,7 +52,7 @@
     "key": "Chance to break free is reduced by [color=",
     "original": "Chance to break free is reduced by [color=",
     "translation": "挣脱几率 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Chance to break free is reduced by [color=' + this.Const.UI.Color.NegativeValue + ']-15[/color]'"
   },
   {

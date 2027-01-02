@@ -4,7 +4,7 @@
     "key": "Our company is ill-prepared to fight armored opponents. We shall train two men\nto master the hammer in combat, and no knight will be safe from us.",
     "original": "Our company is ill-prepared to fight armored opponents. We shall train two men\nto master the hammer in combat, and no knight will be safe from us.",
     "translation": "战团还没准备好对付重甲敌人。\n我们要练出两名战锤高手，让骑士也休想安然脱身。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.ButtonText = 'Our company is ill-prepared to fight armored opponents. We shall train two men\nto master the hammer in combat, and no knight will be safe from us.'"
   },
   {

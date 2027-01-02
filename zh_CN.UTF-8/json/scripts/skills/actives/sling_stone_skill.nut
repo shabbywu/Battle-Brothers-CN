@@ -60,7 +60,7 @@
     "key": "Propel a stone towards a target with your sling. Accuracy drops sharply with distance. Can not be used while engaged in melee.",
     "original": "Propel a stone towards a target with your sling. Accuracy drops sharply with distance. Can not be used while engaged in melee.",
     "translation": "用投石杖向目标抛射石块。准确度随着距离急剧下降。无法在陷入近战时使用。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Propel a stone towards a target with your sling. Accuracy drops sharply with distance. Can not be used while engaged in melee.'"
   },
   {

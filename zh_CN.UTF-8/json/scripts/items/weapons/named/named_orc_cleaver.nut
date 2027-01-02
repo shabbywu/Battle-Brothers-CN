@@ -12,7 +12,7 @@
     "key": "A sharp and crude shard of metal with a wrapped grip resembling a sword but a lot heavier. Not made for human hands.",
     "original": "A sharp and crude shard of metal with a wrapped grip resembling a sword but a lot heavier. Not made for human hands.",
     "translation": "一块只是缠出了握把的锋利金属片，类似于剑，但要重了许多。这不是给人类使的。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A sharp and crude shard of metal with a wrapped grip resembling a sword but a lot heavier. Not made for human hands.'"
   }
 ]

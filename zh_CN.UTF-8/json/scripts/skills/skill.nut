@@ -156,7 +156,7 @@
     "key": "Immune to being knocked back or hooked",
     "original": "Immune to being knocked back or hooked",
     "translation": "免疫击退和钩拽技能",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Immune to being knocked back or hooked'"
   },
   {

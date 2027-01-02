@@ -28,7 +28,7 @@
     "key": "This character's body reacts to physical trauma, secreting a calciferous substance that causes their muscles to reflexively sieze and contract at points of impact to minimize muscle damage.",
     "original": "This character's body reacts to physical trauma, secreting a calciferous substance that causes their muscles to reflexively sieze and contract at points of impact to minimize muscle damage.",
     "translation": "该角色受到外伤时，身体会分泌一种含钙物质，使受击部位的肌肉反射性地绷紧、收缩，尽量减轻肌肉损伤。",
-    "stage": 1,
+    "stage": 5,
     "context": "return \"This character's body reacts to physical trauma, secreting a calciferous substance that causes their muscles to reflexively sieze and contract at points of impact to minimize muscle damage.\";"
   }
 ]

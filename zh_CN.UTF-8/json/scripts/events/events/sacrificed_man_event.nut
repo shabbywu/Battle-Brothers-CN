@@ -60,7 +60,7 @@
     "key": "You found this man as a sacrifice, but he arose from his fate to be a servant of Davkul. He asked to fight for you, and you, for some reason, actually agreed.",
     "original": "You found this man as a sacrifice, but he arose from his fate to be a servant of Davkul. He asked to fight for you, and you, for some reason, actually agreed.",
     "translation": "这人被当作祭品献祭，却在命运的安排下复活了，成了达库尔的仆人。他提出为你而战，而你竟然真的同意了。",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Dude.getBackground().m.RawDescription = 'You found this man as a sacrifice, but he arose from his fate to be a servant of Davkul. He asked to fight for you, and you, for some reason, actually agreed.'"
   },
   {

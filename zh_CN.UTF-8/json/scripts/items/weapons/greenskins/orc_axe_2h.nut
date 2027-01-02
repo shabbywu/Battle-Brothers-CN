@@ -12,7 +12,7 @@
     "key": "A huge and crudely built double headed battleaxe too heavy to be used effectively by the average human.",
     "original": "A huge and crudely built double headed battleaxe too heavy to be used effectively by the average human.",
     "translation": "一把巨大的粗制双刃战斧，沉得一般人根本使不顺手。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A huge and crudely built double headed battleaxe too heavy to be used effectively by the average human.'"
   },
   {

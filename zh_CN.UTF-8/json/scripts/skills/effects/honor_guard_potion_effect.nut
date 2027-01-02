@@ -36,7 +36,7 @@
     "key": "Subdermal Stitching",
     "original": "Subdermal Stitching",
     "translation": "表皮自愈",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Subdermal Stitching'"
   },
   {

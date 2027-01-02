@@ -4,7 +4,7 @@
     "key": "This character has strange visions of things that have been and things to come. While less than cheery around the campfire, it does seem to give them a certain ability to connect and internalize new experiences faster.",
     "original": "This character has strange visions of things that have been and things to come. While less than cheery around the campfire, it does seem to give them a certain ability to connect and internalize new experiences faster.",
     "translation": "该角色会看见奇异的幻象，有时是往昔的情景，有时是未来的事。虽说这让他坐在营火旁时不太讨喜，却似乎能帮他更快地融会贯通，吸收新的经验。",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'This character has strange visions of things that have been and things to come. While less than cheery around the campfire, it does seem to give them a certain ability to connect and internalize new experiences faster.';"
   },
   {

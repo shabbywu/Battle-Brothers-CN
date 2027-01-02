@@ -12,7 +12,7 @@
     "key": "Lighter than a common spear, but heavier than a javelin, this weapon is intended to be thrown over short distances. The tip will bend on impact, potentially rendering shields unusable. Can be used against unshielded opponents as well for great effect.",
     "original": "Lighter than a common spear, but heavier than a javelin, this weapon is intended to be thrown over short distances. The tip will bend on impact, potentially rendering shields unusable. Can be used against unshielded opponents as well for great effect.",
     "translation": "一根用于短距离投掷的矛，重过标枪，又比常见的矛轻。矛尖会在受冲击时弯曲，有可能让盾牌彻底失去作用。对付无盾牌的对手效果也非常好。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Lighter than a common spear, but heavier than a javelin, this weapon is intended to be thrown over short distances. The tip will bend on impact, potentially rendering shields unusable. Can be used against unshielded opponents as well for great effect.'"
   },
   {
