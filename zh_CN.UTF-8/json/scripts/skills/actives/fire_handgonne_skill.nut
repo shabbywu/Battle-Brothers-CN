@@ -20,7 +20,7 @@
     "key": "Ignite the fuse of your Handgonne. Can hit many targets at once, but targets farther away are less likely to be hit. Can not be used while engaged in melee.",
     "original": "Ignite the fuse of your Handgonne. Can hit many targets at once, but targets farther away are less likely to be hit. Can not be used while engaged in melee.",
     "translation": "点燃火铳的导火索。可以同时击中多个目标，目标越远，命中率越低。无法在陷入近战时使用。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Ignite the fuse of your Handgonne. Can hit many targets at once, but targets farther away are less likely to be hit. Can not be used while engaged in melee.'"
   },
   {

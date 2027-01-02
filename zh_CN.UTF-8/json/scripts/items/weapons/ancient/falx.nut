@@ -20,7 +20,7 @@
     "key": "A short and heavy blade with a curved edge designed for hacking and ripping bleeding wounds. Dulled over the years.",
     "original": "A short and heavy blade with a curved edge designed for hacking and ripping bleeding wounds. Dulled over the years.",
     "translation": "一把短而沉的弯刃砍刀，一刀下去就能撕开血淋淋的伤口。年深日久，刀刃已经钝了。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A short and heavy blade with a curved edge designed for hacking and ripping bleeding wounds. Dulled over the years.'"
   }
 ]

@@ -4,7 +4,7 @@
     "key": "A massive wooden club with a spiked head. Receiving a blow from this weapon will leave anyone dazed and gasping for air, no matter their armor.",
     "original": "A massive wooden club with a spiked head. Receiving a blow from this weapon will leave anyone dazed and gasping for air, no matter their armor.",
     "translation": "一把头部装有钉刺的木制大棒。不管穿了什么盔甲，挨上一下都会陷入茫然，喘不过气来。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A massive wooden club with a spiked head. Receiving a blow from this weapon will leave anyone dazed and gasping for air, no matter their armor.'"
   },
   {

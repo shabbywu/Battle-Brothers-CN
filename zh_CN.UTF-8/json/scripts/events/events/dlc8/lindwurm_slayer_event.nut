@@ -68,7 +68,7 @@
     "key": "{%name% is a supposedly famous monster hunter with a particular talent for slaying lindwurms. He says he is the son of Dirk the Dragonslayer, the monster hunter who ostensibly slew the last living dragon.}",
     "original": "{%name% is a supposedly famous monster hunter with a particular talent for slaying lindwurms. He says he is the son of Dirk the Dragonslayer, the monster hunter who ostensibly slew the last living dragon.}",
     "translation": "{据说%name%是一位有名的怪物猎人，擅长杀死林德蠕龙。他自称是屠龙者德克的儿子。据说这位怪物猎人杀死了世上最后一条活龙。}",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Dude.getBackground().m.RawDescription = '{%name% is a supposedly famous monster hunter with a particular talent for slaying lindwurms. He says he is the son of Dirk the Dragonslayer, the monster hunter who ostensibly slew the last living dragon.}'"
   },
   {

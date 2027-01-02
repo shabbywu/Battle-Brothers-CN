@@ -116,7 +116,7 @@
     "key": "Your lord will hear of this. ",
     "original": "Your lord will hear of this. ",
     "translation": "你的领主会听到的。 ",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Your lord will hear of this. '"
   },
   {

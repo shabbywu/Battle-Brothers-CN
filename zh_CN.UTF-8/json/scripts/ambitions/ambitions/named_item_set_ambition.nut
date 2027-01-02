@@ -36,7 +36,7 @@
     "key": "A famed company is recognized by their equipment. We should head out\nand claim a prestigious weapon, shield, armor and helmet to increase our renown.",
     "original": "A famed company is recognized by their equipment. We should head out\nand claim a prestigious weapon, shield, armor and helmet to increase our renown.",
     "translation": "看装备就知道一支战团有多大名气。咱们去\n弄齐著名武器、盾牌、盔甲和头盔各一件，提高战团的名望！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.ButtonText = 'A famed company is recognized by their equipment. We should head out\nand claim a prestigious weapon, shield, armor and helmet to increase our renown.'"
   }
 ]

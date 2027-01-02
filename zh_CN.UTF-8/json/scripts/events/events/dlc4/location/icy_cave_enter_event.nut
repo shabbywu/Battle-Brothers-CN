@@ -124,7 +124,7 @@
     "key": "I need you to scout ahead, ",
     "original": "I need you to scout ahead, ",
     "translation": "前头探路，",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'I need you to scout ahead, ' + bro.getName() + '.'"
   }
 ]

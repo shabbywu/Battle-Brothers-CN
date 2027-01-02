@@ -20,7 +20,7 @@
     "key": "A gaping hole is all that is left of the nose, making this character hard to look at.",
     "original": "A gaping hole is all that is left of the nose, making this character hard to look at.",
     "translation": "鼻子上只剩下一个大洞，这让这个角色很难看。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A gaping hole is all that is left of the nose, making this character hard to look at.'"
   }
 ]

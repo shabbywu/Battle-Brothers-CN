@@ -12,7 +12,7 @@
     "key": "Strange mushrooms that have anyone chewing them enter a trance-like state of rage where they don't feel any pain and exhibit significantly increased aggression. Eat responsibly. Lasts for the next battle.",
     "original": "Strange mushrooms that have anyone chewing them enter a trance-like state of rage where they don't feel any pain and exhibit significantly increased aggression. Eat responsibly. Lasts for the next battle.",
     "translation": "奇怪的蘑菇，迫使咀嚼它的人进入一种恍惚的狂怒状态，他们会感觉不到疼痛，攻击性也会大大增强。谨慎食用。效果持续整个下一场战斗。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = \"Strange mushrooms that have anyone chewing them enter a trance-like state of rage where they don't feel any pain and exhibit significantly increased aggression. Eat responsibly. Lasts for the next battle.\""
   },
   {

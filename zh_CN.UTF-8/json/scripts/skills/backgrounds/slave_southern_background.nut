@@ -20,7 +20,7 @@
     "key": "You purchased %name% as an indebted and after your retiring, he went on with the %companyname%. Word of the mercenary band's problems have trickled in, but nothing about the indebted's current situation. Knowing how this world works, he has either been pu",
     "original": "You purchased %name% as an indebted and after your retiring, he went on with the %companyname%. Word of the mercenary band's problems have trickled in, but nothing about the indebted's current situation. Knowing how this world works, he has either been put into the vanguard as fodder or perhaps even been sold off to recoup profits. Either way, the world isn't easy on a sellsword, and it isn't easy on an indebted, and the man is unfortunately both.",
     "translation": "你将%name%买作战团的负债者，且在你退出后，他继续留在%companyname%的队伍里。战团遭遇困境的消息陆续传来，却始终没有这名负债者的近况。照这世道，他要么被派去打头阵当炮灰，要么甚至已经被卖掉抵亏空了。无论如何，这世道当佣兵不容易，当负债者也不容易，偏偏他两样都占了。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.BadEnding = \"You purchased %name% as an indebted and after your retiring, he went on with the %companyname%. Word of the mercenary band's problems have trickled in, but nothing about the indebted's current situation. Knowing how this world works, he has either been put into the vanguard as fodder or perhaps even been sold off to recoup profits. Either way, the world isn't easy on a sellsword, and it isn't easy on an indebted, and the man is unfortunately both.\""
   },
   {

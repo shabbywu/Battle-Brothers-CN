@@ -28,7 +28,7 @@
     "key": "%name% the juggler retired from fighting. He was performing for a gaudy nobleman in the {south | north | east | west} when an act went horribly wrong. Word has it he was thrown off a tower for his mistake, but you prefer to not believe that.",
     "original": "%name% the juggler retired from fighting. He was performing for a gaudy nobleman in the {south | north | east | west} when an act went horribly wrong. Word has it he was thrown off a tower for his mistake, but you prefer to not believe that.",
     "translation": "杂耍者%name%告别了佣兵生涯。他在{南部地区 | 北部地区 | 东部地区 | 西部地区}为一个艳俗的贵族表演，结果某个节目出了大差错。听说他因为这场失误被人从塔楼上扔了下去，不过你宁愿相信这不是真的。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.BadEnding = '%name% the juggler retired from fighting. He was performing for a gaudy nobleman in the {south | north | east | west} when an act went horribly wrong. Word has it he was thrown off a tower for his mistake, but you prefer to not believe that.'"
   },
   {

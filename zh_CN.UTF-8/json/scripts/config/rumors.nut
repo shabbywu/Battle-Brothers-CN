@@ -76,7 +76,7 @@
     "key": "1st %townname% Company. Best lot of halfwits and scallywags I've ever served with. Wouldn't trade 'em for the world.",
     "original": "1st %townname% Company. Best lot of halfwits and scallywags I've ever served with. Wouldn't trade 'em for the world.",
     "translation": "我当兵时候，数%townname%第一团这帮混球最好。拿全世界来换我也舍不得。",
-    "stage": 1,
+    "stage": 5,
     "context": "\"1st %townname% Company. Best lot of halfwits and scallywags I've ever served with. Wouldn't trade 'em for the world.\""
   },
   {
@@ -460,7 +460,7 @@
     "key": "The captain of the guard deserted a while ago to join a raider camp hidden %terrain% to the %direction%. My uncle, who served under him, claims he raided the armory before leaving and grabbed a real prize.",
     "original": "The captain of the guard deserted a while ago to join a raider camp hidden %terrain% to the %direction%. My uncle, who served under him, claims he raided the armory before leaving and grabbed a real prize.",
     "translation": "前段时间开小差的那个卫队队长，跑到%direction%边的%terrain%当土匪去了。我舅舅当时当过他的兵，说他从军械库里带走了一件顶好的装备。",
-    "stage": 1,
+    "stage": 5,
     "context": "'The captain of the guard deserted a while ago to join a raider camp hidden %terrain% to the %direction%. My uncle, who served under him, claims he raided the armory before leaving and grabbed a real prize.'"
   },
   {
@@ -604,7 +604,7 @@
     "key": "Picking up desperate farmers and fishers for your company is all good and well, but you should look for recruits in a castle like this one. Here you'll find people who actually know which end of the sword goes where.",
     "original": "Picking up desperate farmers and fishers for your company is all good and well, but you should look for recruits in a castle like this one. Here you'll find people who actually know which end of the sword goes where.",
     "translation": "往战团里招些破罐子破摔的农民渔夫固然不错，但你也应该在这样的城堡里找找新兵。在这儿你才能找到那些对怎么用剑心里有数的人。",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Picking up desperate farmers and fishers for your company is all good and well, but you should look for recruits in a castle like this one. Here you'll find people who actually know which end of the sword goes where.\""
   },
   {
@@ -892,7 +892,7 @@
     "key": "Buncha lowlifes tried raiding a caravan %terrain% %distance% from here. They all got slain, but rumor has it that some valuable weapon went missing during the fight. The caravan guards have been searching for it frantically since.",
     "original": "Buncha lowlifes tried raiding a caravan %terrain% %distance% from here. They all got slain, but rumor has it that some valuable weapon went missing during the fight. The caravan guards have been searching for it frantically since.",
     "translation": "一群贱民企图在%distance%的%terrain%掠夺一支商队。他们都被杀死了，但传言说，一件价值连城的武器遗失在了那场战斗中。那支商队的护卫从那以后发了疯似的到处寻找。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Buncha lowlifes tried raiding a caravan %terrain% %distance% from here. They all got slain, but rumor has it that some valuable weapon went missing during the fight. The caravan guards have been searching for it frantically since.'"
   },
   {
@@ -924,7 +924,7 @@
     "key": "There's a place called %location% %terrain% to the %direction% of here. Most people know about it, I think, but few would venture there.",
     "original": "There's a place called %location% %terrain% to the %direction% of here. Most people know about it, I think, but few would venture there.",
     "translation": "这儿%direction%边的%terrain%上有个叫%location%的地方。我想大多数人都知道它，但很少有人去那里冒险。",
-    "stage": 1,
+    "stage": 5,
     "context": "\"There's a place called %location% %terrain% to the %direction% of here. Most people know about it, I think, but few would venture there.\""
   },
   {
@@ -948,7 +948,7 @@
     "key": "The nobles are on their back foot, and nobody knows how to stop the undead menace coming for us. I have to keep my mind off of it - inkeeper! Another!",
     "original": "The nobles are on their back foot, and nobody knows how to stop the undead menace coming for us. I have to keep my mind off of it - inkeeper! Another!",
     "translation": "贵族们现在束手无策，没人知道如何阻止那些步步紧逼的亡灵。我得把心思从它身上移开 —— 掌柜的！再来一杯！",
-    "stage": 1,
+    "stage": 5,
     "context": "'The nobles are on their back foot, and nobody knows how to stop the undead menace coming for us. I have to keep my mind off of it - inkeeper! Another!'"
   },
   {
@@ -1028,7 +1028,7 @@
     "key": "An opulent armor is said to be hidden out %terrain% %direction% from here. Many treasure seekers failed to claim it so far but maybe you have more luck?",
     "original": "An opulent armor is said to be hidden out %terrain% %direction% from here. Many treasure seekers failed to claim it so far but maybe you have more luck?",
     "translation": "据说%direction%边的%terrain%上，藏着一套华丽的盔甲，许多寻宝者都没能找到它。或许你会是好运的那一个？",
-    "stage": 1,
+    "stage": 5,
     "context": "'An opulent armor is said to be hidden out %terrain% %direction% from here. Many treasure seekers failed to claim it so far but maybe you have more luck?'"
   },
   {
@@ -1260,7 +1260,7 @@
     "key": "Familiar with orcs? Massive beasts and strong as oxen! A mercenary band that called themselves %randommercenarycompany% came through and headed %direction% to hunt them down some weeks ago. They never returned, but their leader wore the most impressive ar",
     "original": "Familiar with orcs? Massive beasts and strong as oxen! A mercenary band that called themselves %randommercenarycompany% came through and headed %direction% to hunt them down some weeks ago. They never returned, but their leader wore the most impressive armor I've ever seen in my life!",
     "translation": "跟兽人熟吗？那群壮得像牛的大家伙！几周前，一队自称是%randommercenarycompany%的佣兵团来过这里，往%direction%边猎杀兽人去了。不过他们一直也没回来过，他们头子穿的那件甲，我现在还记忆犹新呢！",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Familiar with orcs? Massive beasts and strong as oxen! A mercenary band that called themselves %randommercenarycompany% came through and headed %direction% to hunt them down some weeks ago. They never returned, but their leader wore the most impressive armor I've ever seen in my life!\""
   },
   {
@@ -1468,7 +1468,7 @@
     "key": "It's you and the %companyname%! Remember me from %randomtown%? We talked about... well, I don't really remember, but here we are! Let's drink! How have you been faring?",
     "original": "It's you and the %companyname%! Remember me from %randomtown%? We talked about... well, I don't really remember, but here we are! Let's drink! How have you been faring?",
     "translation": "是你和%companyname%！还记得我吗？%randomtown%和你聊过的那个……好吧，聊过什么来着，但既然我们能再在这里见面！来，喝一杯！你们最近怎么样？",
-    "stage": 1,
+    "stage": 5,
     "context": "\"It's you and the %companyname%! Remember me from %randomtown%? We talked about... well, I don't really remember, but here we are! Let's drink! How have you been faring?\""
   },
   {
@@ -1476,7 +1476,7 @@
     "key": "We hear stories of more and more farms and hamlets getting burned every day. It's greenskins raiding the countryside.",
     "original": "We hear stories of more and more farms and hamlets getting burned every day. It's greenskins raiding the countryside.",
     "translation": "每天都有越来越多的农场和村庄被夷为平地。绿皮又在掠夺乡村了。",
-    "stage": 1,
+    "stage": 5,
     "context": "\"We hear stories of more and more farms and hamlets getting burned every day. It's greenskins raiding the countryside.\""
   },
   {
@@ -1612,7 +1612,7 @@
     "key": "Came across %location% on your way here? Why, it's %terrain% to the %direction%. Someone should hire you to burn that thing to the ground. Nothing good's coming from there, that's for sure.",
     "original": "Came across %location% on your way here? Why, it's %terrain% to the %direction%. Someone should hire you to burn that thing to the ground. Nothing good's coming from there, that's for sure.",
     "translation": "来的时候路过%location%了吗？喏，那地方就在%direction%边的%terrain%上。真该有人雇你把它烧成灰的。我敢肯定，那儿可没有好东西。",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Came across %location% on your way here? Why, it's %terrain% to the %direction%. Someone should hire you to burn that thing to the ground. Nothing good's coming from there, that's for sure.\""
   },
   {
@@ -1644,7 +1644,7 @@
     "key": "I used to be trading with some of the not-so-wild barbarians %direction% of here. When I last visited them there was a magnificent shield hanging in one of their huts. They might still be hanging out there %terrain%.",
     "original": "I used to be trading with some of the not-so-wild barbarians %direction% of here. When I last visited them there was a magnificent shield hanging in one of their huts. They might still be hanging out there %terrain%.",
     "translation": "我曾经和%direction%边一些不那么野蛮的野蛮人做过买卖。上次去的时候，他们的一间小屋里还挂着一面华丽的盾牌呢。他们可能还在那边的%terrain%上。",
-    "stage": 1,
+    "stage": 5,
     "context": "'I used to be trading with some of the not-so-wild barbarians %direction% of here. When I last visited them there was a magnificent shield hanging in one of their huts. They might still be hanging out there %terrain%.'"
   }
 ]

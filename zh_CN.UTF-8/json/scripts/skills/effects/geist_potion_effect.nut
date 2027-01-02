@@ -36,7 +36,7 @@
     "key": "Kinetic Coating",
     "original": "Kinetic Coating",
     "translation": "应激动能分泌",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Kinetic Coating'"
   }
 ]

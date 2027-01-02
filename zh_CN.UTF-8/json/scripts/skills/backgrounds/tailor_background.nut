@@ -76,7 +76,7 @@
     "key": "the Peculiar",
     "original": "the Peculiar",
     "translation": "精打细算者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Peculiar'"
   }
 ]

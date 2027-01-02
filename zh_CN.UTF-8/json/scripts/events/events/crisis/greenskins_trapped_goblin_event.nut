@@ -12,7 +12,7 @@
     "key": "[img]gfx/ui/events/event_69.png[/img]This is a war of annihilation and no greenskin can be allowed to live. You step into the field and slay the foul thing. With it out of the way, you roll the dead man's body over and loot all that's worth taking. Just a",
     "original": "[img]gfx/ui/events/event_69.png[/img]This is a war of annihilation and no greenskin can be allowed to live. You step into the field and slay the foul thing. With it out of the way, you roll the dead man's body over and loot all that's worth taking. Just as you get ready to leave, a gargling growl rumbles from the treeline. %randombrother% takes out his weapon and points.%SPEECH_ON%Nachzehrers!%SPEECH_OFF%Damn! They must have smelled the dying goblin and came to feast. Some of them are already picking their teeth with orc bones...",
     "translation": "[img]gfx/ui/events/event_69.png[/img]这是一场你死我活的战争，没有一个绿皮可以活着。 你走到田野里，杀死这个肮脏的东西。 解决了它，你把尸体翻过来，搜走所有值得拿走的东西。 正当你准备离开的时候，一声咕噜作响的咆哮声从树林中传来。%randombrother% 拿出武器并伸出手指。%SPEECH_ON%食尸鬼！%SPEECH_OFF%该死！他们一定是闻到了濒死的地精的味道，才来享用的。 他们中的一些人已经在用兽人的骨头剔牙了…",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_69.png[/img]This is a war of annihilation and no greenskin can be allowed to live. You step into the field and slay the foul thing. With it out of the way, you roll the dead man's body over and loot all that's worth taking. Just as you get ready to leave, a gargling growl rumbles from the treeline. %randombrother% takes out his weapon and points.%SPEECH_ON%Nachzehrers!%SPEECH_OFF%Damn! They must have smelled the dying goblin and came to feast. Some of them are already picking their teeth with orc bones...\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "[img]gfx/ui/events/event_25.png[/img]You're not going to risk the company over a single measly goblin and a dead man who may or may not have anything valuable. The company gives a wide berth to the clearing and continue on through the forest without any i",
     "original": "[img]gfx/ui/events/event_25.png[/img]You're not going to risk the company over a single measly goblin and a dead man who may or may not have anything valuable. The company gives a wide berth to the clearing and continue on through the forest without any issue.",
     "translation": "[img]gfx/ui/events/event_25.png[/img]你不会为了一个微不足道的地精和一个身上未必有值钱东西的死人而拿整个战团去冒险的。 战团远远绕过那片空地，继续穿过森林，没有遇到任何麻烦。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_25.png[/img]You're not going to risk the company over a single measly goblin and a dead man who may or may not have anything valuable. The company gives a wide berth to the clearing and continue on through the forest without any issue.\""
   },
   {

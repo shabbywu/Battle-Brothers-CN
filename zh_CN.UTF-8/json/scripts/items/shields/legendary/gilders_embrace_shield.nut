@@ -4,7 +4,7 @@
     "key": " is dazed by the Gilder's Embrace",
     "original": " is dazed by the Gilder's Embrace",
     "translation": "因镀金者之拥而陷入茫然",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(_attacker) + \" is dazed by the Gilder's Embrace\")"
   },
   {

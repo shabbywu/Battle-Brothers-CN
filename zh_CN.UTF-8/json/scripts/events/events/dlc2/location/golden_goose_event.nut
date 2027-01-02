@@ -20,7 +20,7 @@
     "key": "It's not worth investigating now.",
     "original": "It's not worth investigating now.",
     "translation": "现在不是探查的时候。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"It's not worth investigating now.\""
   },
   {

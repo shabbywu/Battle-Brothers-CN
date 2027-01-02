@@ -12,7 +12,7 @@
     "key": "A close swing split this character's nose in two and made any attempt to breathe an exercise in swallowing copious amounts of blood.",
     "original": "A close swing split this character's nose in two and made any attempt to breathe an exercise in swallowing copious amounts of blood.",
     "translation": "一刀擦过面门，把该角色的鼻子劈成了两半。现在他每喘一口气，都得咽下好大一口血。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = \"A close swing split this character's nose in two and made any attempt to breathe an exercise in swallowing copious amounts of blood.\""
   },
   {

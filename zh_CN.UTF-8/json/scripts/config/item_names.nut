@@ -260,7 +260,7 @@
     "key": "Estoc",
     "original": "Estoc",
     "translation": "穿甲剑",
-    "stage": 1,
+    "stage": 5,
     "context": "'Estoc'"
   },
   {
@@ -1940,7 +1940,7 @@
     "key": "Lance",
     "original": "Lance",
     "translation": "骑枪",
-    "stage": 1,
+    "stage": 5,
     "context": "'Lance'"
   },
   {
@@ -1956,7 +1956,7 @@
     "key": "Battle-scarred",
     "original": "Battle-scarred",
     "translation": "战痕累累的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Battle-scarred'"
   },
   {
@@ -2628,7 +2628,7 @@
     "key": "Cover",
     "original": "Cover",
     "translation": "掩护",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cover'"
   },
   {
@@ -2756,7 +2756,7 @@
     "key": "Spit",
     "original": "Spit",
     "translation": "刺矛",
-    "stage": 1,
+    "stage": 5,
     "context": "'Spit'"
   },
   {
@@ -3100,7 +3100,7 @@
     "key": "Battle-hardened",
     "original": "Battle-hardened",
     "translation": "久经沙场的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Battle-hardened'"
   },
   {

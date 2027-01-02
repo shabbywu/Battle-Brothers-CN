@@ -4,7 +4,7 @@
     "key": "Even holy men have tricks of the trade.",
     "original": "Even holy men have tricks of the trade.",
     "translation": "即便圣人也会取巧。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Even holy men have tricks of the trade.'"
   },
   {

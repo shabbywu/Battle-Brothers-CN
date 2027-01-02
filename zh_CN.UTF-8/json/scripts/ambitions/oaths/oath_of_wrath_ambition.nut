@@ -60,7 +60,7 @@
     "key": "]+15%[/color] chance to hit when using two-handed or double-gripped melee weapons, and their attacks will always cause fatalities if able.",
     "original": "]+15%[/color] chance to hit when using two-handed or double-gripped melee weapons, and their attacks will always cause fatalities if able.",
     "translation": "]+15%[/color] 命中率加成（使用双手近战武器或双手持握单手近战武器时）。只要武器允许，所有击杀都将是必死击杀。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.OathBoonText = 'Your men have [color=' + this.Const.UI.Color.PositiveValue + ']+15%[/color] chance to hit when using two-handed or double-gripped melee weapons, and their attacks will always cause fatalities if able.'"
   },
   {

@@ -28,7 +28,7 @@
     "key": " is now a Monk turned Flagellant",
     "original": " is now a Monk turned Flagellant",
     "translation": "从僧侣变成了自笞者",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Monk.getName() + ' is now a Monk turned Flagellant'"
   },
   {

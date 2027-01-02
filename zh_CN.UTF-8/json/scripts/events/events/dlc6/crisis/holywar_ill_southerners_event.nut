@@ -60,7 +60,7 @@
     "key": "May the flies feast upon your decrepit flesh.",
     "original": "May the flies feast upon your decrepit flesh.",
     "translation": "愿苍蝇享用你衰老的肉体。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'May the flies feast upon your decrepit flesh.'"
   },
   {

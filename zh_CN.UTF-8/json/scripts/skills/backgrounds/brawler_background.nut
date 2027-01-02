@@ -4,7 +4,7 @@
     "key": "Brawlers are unmatched in unarmed combat, and physical exercise tends to leave them in good shape.",
     "original": "Brawlers are unmatched in unarmed combat, and physical exercise tends to leave them in good shape.",
     "translation": "格斗家在徒手格斗中无可匹敌，常年锻炼也让他们大多体格健壮。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.BackgroundDescription = 'Brawlers are unmatched in unarmed combat, and physical exercise tends to leave them in good shape.'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "%name% the brawler left the company when it became clear it would soon dissolve and probably end up killing everyone who stayed onboard. He returned to prizefighting, grinding out the following years in brutal, weekly bouts. As he got older, his chin disa",
     "original": "%name% the brawler left the company when it became clear it would soon dissolve and probably end up killing everyone who stayed onboard. He returned to prizefighting, grinding out the following years in brutal, weekly bouts. As he got older, his chin disappeared, as did his speed and power. He was left jobbing, intentionally taking falls and losing badly when he didn't. Eventually, no one would give him a fight. A nobleman offered him a large sum to wrestle a bear and the desperate %name% took him up on it. When the 'fight' was over, the brawler lay dead, mangled beyond recognition, being dragged around the mud by a ferocious beast as drunken highborn cheered and clapped.",
     "translation": "鉴于留下只有死路一条，%name%退出了行将解体的战团。他重回拳台靠奖金糊口，往后几年就在每周一场的残酷搏斗中苦熬。随着年龄增长，他越来越不经打，速度和力量也大不如前。最后只能给人当陪衬，打假拳故意倒地，就算不放水也照样输得很惨。最终，没有人愿意和他比赛了。一个贵族给出了高价佣金，让他和一只熊搏斗，绝望的%name%接受了这个挑战。贵族喝得酩酊大醉，在他们的欢呼叫好声中，这场“战斗”结束了，面目全非的格斗家毫无生气地躺在泥水中，任由凶猛的野兽拖来拖去。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.BadEnding = \"%name% the brawler left the company when it became clear it would soon dissolve and probably end up killing everyone who stayed onboard. He returned to prizefighting, grinding out the following years in brutal, weekly bouts. As he got older, his chin disappeared, as did his speed and power. He was left jobbing, intentionally taking falls and losing badly when he didn't. Eventually, no one would give him a fight. A nobleman offered him a large sum to wrestle a bear and the desperate %name% took him up on it. When the 'fight' was over, the brawler lay dead, mangled beyond recognition, being dragged around the mud by a ferocious beast as drunken highborn cheered and clapped.\""
   },
   {
@@ -44,7 +44,7 @@
     "key": "A brawler like %name% is dangerous with just his fists, and proved himself similarly savage with weapons. Before you left the %companyname%, you talked to the fighter about whether or not he'd stay in the band. He said he had no desire to return to prizef",
     "original": "A brawler like %name% is dangerous with just his fists, and proved himself similarly savage with weapons. Before you left the %companyname%, you talked to the fighter about whether or not he'd stay in the band. He said he had no desire to return to prizefighting, shook your hand, and thanked you for giving him the opportunity. Last you heard, the company chose him for a one-on-one, winner take all fight to settle compensation differences with a competing mercenary band. He won in the first round.",
     "translation": "像%name%这样的格斗家，只用拳头就很有威胁，而他也成功证明自己，用起武器也毫不逊色。在你离开%companyname%之前，你曾问他愿不愿意留在战团。他说他不想重返拳击比赛，并和你握手，感谢你给了他这个机会。最近你听说，战团和另一支佣兵团在报酬上起了争执，约好各派一人单挑，赢家通吃。战团选了他上场，他第一回合就赢了。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.GoodEnding = \"A brawler like %name% is dangerous with just his fists, and proved himself similarly savage with weapons. Before you left the %companyname%, you talked to the fighter about whether or not he'd stay in the band. He said he had no desire to return to prizefighting, shook your hand, and thanked you for giving him the opportunity. Last you heard, the company chose him for a one-on-one, winner take all fight to settle compensation differences with a competing mercenary band. He won in the first round.\""
   }
 ]

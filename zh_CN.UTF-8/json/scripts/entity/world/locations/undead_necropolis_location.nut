@@ -12,7 +12,7 @@
     "key": "Ruins of ",
     "original": "Ruins of ",
     "translation": "已成废墟的",
-    "stage": 1,
+    "stage": 5,
     "context": "this.world_entity.setName('Ruins of ' + _n)"
   }
 ]

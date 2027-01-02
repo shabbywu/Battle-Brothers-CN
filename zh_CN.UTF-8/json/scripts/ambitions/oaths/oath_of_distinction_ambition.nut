@@ -68,7 +68,7 @@
     "key": "]+10%[/color] damage if there are no allies on adjacent tiles.",
     "original": "]+10%[/color] damage if there are no allies on adjacent tiles.",
     "translation": "]+10%[/color]。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.OathBoonText = 'Your men get [color=' + this.Const.UI.Color.PositiveValue + ']+10[/color] Resolve, [color=' + this.Const.UI.Color.PositiveValue + ']+3[/color] Fatigue Recovery per turn, and deal [color=' + this.Const.UI.Color.PositiveValue + ']+10%[/color] damage if there are no allies on adjacent tiles.'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Oath of Distinction",
     "original": "Oath of Distinction",
     "translation": "超群誓言",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.OathName = 'Oath of Distinction'"
   }
 ]

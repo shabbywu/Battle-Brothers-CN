@@ -4,7 +4,7 @@
     "key": "This character has received so heavy a blow that they are off-balance, scrambling and late to act. Will wear off in [color=",
     "original": "This character has received so heavy a blow that they are off-balance, scrambling and late to act. Will wear off in [color=",
     "translation": "该角色遭到重击，脚步踉跄，行动迟缓。效果还将持续 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'This character has received so heavy a blow that they are off-balance, scrambling and late to act. Will wear off in [color=' + this.Const.UI.Color.NegativeValue + ']' + this.m.TurnsLeft + '[/color] turn(s).';"
   },
   {

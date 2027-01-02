@@ -12,7 +12,7 @@
     "key": "[p=c][img]gfx/ui/events/event_172.png[/img][/p][p]Constant conflict between city states and nomads makes for good business. The bulk of your outfit are captives, forced to fight to earn their freedom, and their ranks grow after each battle.\n\n[color=#bcad8",
     "original": "[p=c][img]gfx/ui/events/event_172.png[/img][/p][p]Constant conflict between city states and nomads makes for good business. The bulk of your outfit are captives, forced to fight to earn their freedom, and their ranks grow after each battle.\n\n[color=#bcad8c]Army of Captives:[/color] Start with two manhunters and four indebted. Take up to 16 men into battle at once. Having equal or fewer indebted than non-indebted will make your men dissatisfied.\n[color=#bcad8c]Overseers:[/color] All non-indebted can whip indebted in combat to reset their morale and buff their stats.\n[color=#bcad8c]Captives:[/color] Indebted earn 10% more experience, are capped at level 7, and will die if struck down.[/p]",
     "translation": "[p=c][img]gfx/ui/events/event_172.png[/img][/p][p]城邦与游牧民冲突不断，正是做生意的好时候。你手下大多是俘虏，为了重获自由而被迫战斗。每打完一仗，他们的行列就会壮大几分。\n\n[color=#bcad8c]俘虏大军：[/color] 开局有两名猎奴者和四名负债者。每场战斗最多可派16人参战。负债者人数少于或等于非负债者人数时，队员会心生不满。\n[color=#bcad8c]监工：[/color] 所有非负债者都能在战斗中鞭打负债者，重置其士气并提高其属性。\n[color=#bcad8c]俘虏：[/color] 负债者获得的经验增加10%，上限为7级，如果被击倒将直接死亡。[/p]",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = '[p=c][img]gfx/ui/events/event_172.png[/img][/p][p]Constant conflict between city states and nomads makes for good business. The bulk of your outfit are captives, forced to fight to earn their freedom, and their ranks grow after each battle.\n\n[color=#bcad8c]Army of Captives:[/color] Start with two manhunters and four indebted. Take up to 16 men into battle at once. Having equal or fewer indebted than non-indebted will make your men dissatisfied.\n[color=#bcad8c]Overseers:[/color] All non-indebted can whip indebted in combat to reset their morale and buff their stats.\n[color=#bcad8c]Captives:[/color] Indebted earn 10% more experience, are capped at level 7, and will die if struck down.[/p]'"
   },
   {
@@ -108,7 +108,7 @@
     "key": "{You found %name% being lawed by city guards. It looked like they were gonna play a game of 'catch the scimitar' with his wrists until you intervened, opining that he owed the Gilder far before he owed any man. You hoped to offload him to high-paying Vizi",
     "original": "{You found %name% being lawed by city guards. It looked like they were gonna play a game of 'catch the scimitar' with his wrists until you intervened, opining that he owed the Gilder far before he owed any man. You hoped to offload him to high-paying Viziers, but none would take him as he was too 'learned' and seemed the exact sort of threat to spur an uprising. Unusual to a man of his standing, he does harbor a fair bit of respect for you.}",
     "translation": "{你撞见城卫兵正要惩治%name%。眼看他们就要拿他的手腕玩一出“接弯刀”的把戏，你出面拦住了他们，说这人欠镀金者的债，得排在欠任何人的债前头。你本想把他高价转卖给维齐尔们，谁知没人肯要。他实在太“博学”，一看就是能煽动叛乱的那种人。像他这样的人竟然对你颇为敬重，倒叫人意外。}",
-    "stage": 1,
+    "stage": 5,
     "context": "bros[2].getBackground().m.RawDescription = \"{You found %name% being lawed by city guards. It looked like they were gonna play a game of 'catch the scimitar' with his wrists until you intervened, opining that he owed the Gilder far before he owed any man. You hoped to offload him to high-paying Viziers, but none would take him as he was too 'learned' and seemed the exact sort of threat to spur an uprising. Unusual to a man of his standing, he does harbor a fair bit of respect for you.}\""
   },
   {
@@ -156,7 +156,7 @@
     "key": "Feels cursed to have deserted one army only to end up an indebted in another",
     "original": "Feels cursed to have deserted one army only to end up an indebted in another",
     "translation": "刚从一支军队里逃出来，又成了另一支军队的负债者，觉得自己准是受了诅咒",
-    "stage": 1,
+    "stage": 5,
     "context": "bros[4].worsenMood(0.5, 'Feels cursed to have deserted one army only to end up an indebted in another')"
   },
   {

@@ -12,7 +12,7 @@
     "key": "Let loose a cascade of three striking heads on your opponent. Will strike over or around shield cover.",
     "original": "Let loose a cascade of three striking heads on your opponent. Will strike over or around shield cover.",
     "translation": "挥动链枷，让三颗锤头接连砸向对手。能越过或绕开盾牌的掩护。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Let loose a cascade of three striking heads on your opponent. Will strike over or around shield cover.'"
   },
   {

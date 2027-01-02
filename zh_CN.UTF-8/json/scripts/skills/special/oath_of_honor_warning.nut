@@ -12,7 +12,7 @@
     "key": "This character has taken an Oath of Honor and refuses to use the currently equipped ranged weapon or tool!",
     "original": "This character has taken an Oath of Honor and refuses to use the currently equipped ranged weapon or tool!",
     "translation": "该角色立下了荣誉誓言，拒绝使用当前装备的远程武器或道具！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'This character has taken an Oath of Honor and refuses to use the currently equipped ranged weapon or tool!'"
   }
 ]

@@ -36,7 +36,7 @@
     "key": "A well-placed slashing attack that is likely to inflict debilitating injuries.",
     "original": "A well-placed slashing attack that is likely to inflict debilitating injuries.",
     "translation": "一记瞄准要害的挥砍，很容易造成削弱对手战斗力的创伤。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A well-placed slashing attack that is likely to inflict debilitating injuries.'"
   },
   {

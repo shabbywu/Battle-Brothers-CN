@@ -4,7 +4,7 @@
     "key": "A flask filled with the concentrate of a Lindwurm's acidic blood. It is highly corrosive to many materials and burns through armor quickly. Can be thrown at short ranges.",
     "original": "A flask filled with the concentrate of a Lindwurm's acidic blood. It is highly corrosive to many materials and burns through armor quickly. Can be thrown at short ranges.",
     "translation": "一瓶浓缩的林德蠕龙酸血。对很多材料都有极高的腐蚀性，能在短时间内烧穿盔甲。可以短距离投掷。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = \"A flask filled with the concentrate of a Lindwurm's acidic blood. It is highly corrosive to many materials and burns through armor quickly. Can be thrown at short ranges.\""
   },
   {

@@ -20,7 +20,7 @@
     "key": "Traded for with a mysterious traveler named Yuchi, the contents of this jug promises to be a magical drink that grants strength beyond imagining.",
     "original": "Traded for with a mysterious traveler named Yuchi, the contents of this jug promises to be a magical drink that grants strength beyond imagining.",
     "translation": "与一位名叫尉迟的神秘旅行者交易而来，这水罐的内容物许诺有神奇魔力，能赋予饮用者无法想象的力量。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Traded for with a mysterious traveler named Yuchi, the contents of this jug promises to be a magical drink that grants strength beyond imagining.'"
   },
   {

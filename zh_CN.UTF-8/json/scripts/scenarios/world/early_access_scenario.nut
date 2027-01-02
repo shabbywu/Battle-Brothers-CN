@@ -4,7 +4,7 @@
     "key": "{You saved %name%'s life in a battle against brigands, and he returned the favor in an alley ambush by thieves. Given that common criminals are a few levels beneath brigands, you often joke with him that he is still a little behind on the 'saving each oth",
     "original": "{You saved %name%'s life in a battle against brigands, and he returned the favor in an alley ambush by thieves. Given that common criminals are a few levels beneath brigands, you often joke with him that he is still a little behind on the 'saving each other's asses' debt.}",
     "translation": "{有回和强盗交手，你救了%name%一命。后来你在巷子里遭窃贼伏击，他也救了你一回。可普通毛贼比强盗差了好几个档次，你常拿这事打趣他，说算起互相救命这笔账，他还欠你那么一点儿。}",
-    "stage": 1,
+    "stage": 5,
     "context": "bros[0].getBackground().m.RawDescription = \"{You saved %name%'s life in a battle against brigands, and he returned the favor in an alley ambush by thieves. Given that common criminals are a few levels beneath brigands, you often joke with him that he is still a little behind on the 'saving each other's asses' debt.}\""
   },
   {

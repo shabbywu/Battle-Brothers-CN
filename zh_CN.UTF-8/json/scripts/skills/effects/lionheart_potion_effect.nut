@@ -28,7 +28,7 @@
     "key": "Thanks to a cocktail of psychoactive substances, this character's fears are inhibited along with their ability to reasonably judge the situation, and they have found courage instead to face impossible odds.",
     "original": "Thanks to a cocktail of psychoactive substances, this character's fears are inhibited along with their ability to reasonably judge the situation, and they have found courage instead to face impossible odds.",
     "translation": "得益于一瓶混合各种精神活性物质的药水，这个角色的恐惧连同理性判断局势的能力都一起被抑制了，使他即使面对毫无胜算的局面也敢挺身而上。",
-    "stage": 1,
+    "stage": 5,
     "context": "return \"Thanks to a cocktail of psychoactive substances, this character's fears are inhibited along with their ability to reasonably judge the situation, and they have found courage instead to face impossible odds.\";"
   }
 ]

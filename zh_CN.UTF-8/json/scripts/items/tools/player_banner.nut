@@ -4,7 +4,7 @@
     "key": "A company standard to take into battle. Held high, allies will rally around it with renewed resolve, and enemies will know well who is about to crush them.",
     "original": "A company standard to take into battle. Held high, allies will rally around it with renewed resolve, and enemies will know well who is about to crush them.",
     "translation": "一面带入战斗的战团旗帜。高举战旗能激励周围友军的决心，让敌人知道是谁击溃了他们。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A company standard to take into battle. Held high, allies will rally around it with renewed resolve, and enemies will know well who is about to crush them.'"
   },
   {

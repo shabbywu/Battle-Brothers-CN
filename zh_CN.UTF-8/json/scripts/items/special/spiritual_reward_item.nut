@@ -4,7 +4,7 @@
     "key": "Traded for with a malevolent witch at the expense of another man's life, this mysterious concoction promises to be a magical drink for the spirit, and to grant wisdom and insight as if having fought a dozen battles.",
     "original": "Traded for with a malevolent witch at the expense of another man's life, this mysterious concoction promises to be a magical drink for the spirit, and to grant wisdom and insight as if having fought a dozen battles.",
     "translation": "用他人的生命与女巫交易而来，这瓶神秘合剂许诺能和精神共鸣，带来经历十几场战斗才能获得的智慧和启发。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = \"Traded for with a malevolent witch at the expense of another man's life, this mysterious concoction promises to be a magical drink for the spirit, and to grant wisdom and insight as if having fought a dozen battles.\""
   },
   {

@@ -36,7 +36,7 @@
     "key": "Earthside",
     "original": "Earthside",
     "translation": "地底人",
-    "stage": 1,
+    "stage": 5,
     "context": "'Earthside'"
   },
   {

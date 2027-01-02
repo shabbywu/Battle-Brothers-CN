@@ -4,7 +4,7 @@
     "key": "This character has taken an Oath of Distinction, and is sworn to seek his own victories without the support of allies.",
     "original": "This character has taken an Oath of Distinction, and is sworn to seek his own victories without the support of allies.",
     "translation": "该角色立下了超群誓言，发誓在寻求胜利时不得借助盟友的支持。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'This character has taken an Oath of Distinction, and is sworn to seek his own victories without the support of allies.'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Oath of Distinction",
     "original": "Oath of Distinction",
     "translation": "超群誓言",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Oath of Distinction'"
   },
   {

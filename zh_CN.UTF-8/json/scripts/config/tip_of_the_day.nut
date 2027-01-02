@@ -316,7 +316,7 @@
     "key": "Fulfilling ambitions will raise everyone's mood and grant you renown, as well as some unique rewards.",
     "original": "Fulfilling ambitions will raise everyone's mood and grant you renown, as well as some unique rewards.",
     "translation": "实现野心会激励每个战团成员，提高战团名望，还能提供一些独特奖励。",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Fulfilling ambitions will raise everyone's mood and grant you renown, as well as some unique rewards.\""
   },
   {
@@ -676,7 +676,7 @@
     "key": "Use throwing nets to restrict the movement of particularly dangerous enemies.",
     "original": "Use throwing nets to restrict the movement of particularly dangerous enemies.",
     "translation": "使用投网来限制个别危险敌人的行动。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Use throwing nets to restrict the movement of particularly dangerous enemies.'"
   },
   {

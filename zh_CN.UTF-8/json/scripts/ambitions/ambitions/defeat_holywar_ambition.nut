@@ -28,7 +28,7 @@
     "key": "The fires of religious turmoil threaten to engulf the lands. Let the company be forged\nstronger than ever by its heat and flames, and earn a fortune by winning the war!",
     "original": "The fires of religious turmoil threaten to engulf the lands. Let the company be forged\nstronger than ever by its heat and flames, and earn a fortune by winning the war!",
     "translation": "宗教动乱之火恐要吞噬这片土地。\n让战团在烈火中淬炼得更加强大，赢下这场战争，发一笔横财！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.ButtonText = 'The fires of religious turmoil threaten to engulf the lands. Let the company be forged\nstronger than ever by its heat and flames, and earn a fortune by winning the war!'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Just started",
     "original": "Just started",
     "translation": "短兵相接",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Just started'"
   },
   {

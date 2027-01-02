@@ -12,7 +12,7 @@
     "key": "Should a battle or two go against us we may find ourselves out of pocket and\nshort of equipment. The company will therefore build a reserve of 10,000 crowns.",
     "original": "Should a battle or two go against us we may find ourselves out of pocket and\nshort of equipment. The company will therefore build a reserve of 10,000 crowns.",
     "translation": "要是有一两仗打得不顺，我们就可能囊中羞涩、\n装备短缺。为此，战团得存下10,000克朗备用。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.ButtonText = 'Should a battle or two go against us we may find ourselves out of pocket and\nshort of equipment. The company will therefore build a reserve of 10,000 crowns.'"
   },
   {

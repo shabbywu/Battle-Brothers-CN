@@ -4,7 +4,7 @@
     "key": "This character's legs have been mutated, allowing them to make swift, complex movements more smoothly and with greater rapidity. When at rest, the muscles can still occasionally be seen twitching underneath the skin.",
     "original": "This character's legs have been mutated, allowing them to make swift, complex movements more smoothly and with greater rapidity. When at rest, the muscles can still occasionally be seen twitching underneath the skin.",
     "translation": "这个角色的腿部发生了变异，使他能更流畅、更迅速地做出复杂动作。在休息时，偶尔能看到肌肉还在皮肤下面抽动。",
-    "stage": 1,
+    "stage": 5,
     "context": "return \"This character's legs have been mutated, allowing them to make swift, complex movements more smoothly and with greater rapidity. When at rest, the muscles can still occasionally be seen twitching underneath the skin.\";"
   },
   {
