@@ -4,7 +4,7 @@
     "key": "Further mutations will cause a longer period of sickness",
     "original": "Further mutations will cause a longer period of sickness",
     "translation": "下次喝下突变药剂会导致更长时间的疾病",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Further mutations will cause a longer period of sickness'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Kinetic Blows",
     "original": "Kinetic Blows",
     "translation": "动能打击",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Kinetic Blows'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Attacks have an additional [color=",
     "original": "Attacks have an additional [color=",
     "translation": "攻击对护甲有额外的 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Attacks have an additional [color=' + this.Const.UI.Color.PositiveValue + ']+10%[/color] effectiveness against armor'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "]+10%[/color] effectiveness against armor",
     "original": "]+10%[/color] effectiveness against armor",
     "translation": "]+10%[/color] 伤害",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Attacks have an additional [color=' + this.Const.UI.Color.PositiveValue + ']+10%[/color] effectiveness against armor'"
   }
 ]

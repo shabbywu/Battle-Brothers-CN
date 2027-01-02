@@ -12,7 +12,7 @@
     "key": "Horn Plate",
     "original": "Horn Plate",
     "translation": "角质甲板",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Horn Plate'"
   },
   {

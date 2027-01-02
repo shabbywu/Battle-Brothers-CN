@@ -4,7 +4,7 @@
     "key": "After the battle...",
     "original": "After the battle...",
     "translation": "战斗之后……",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Title = \"After the battle...\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "As you approach...",
     "original": "As you approach...",
     "translation": "当你接近时……",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Title = \"As you approach...\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "Hurry it up, too.",
     "original": "Hurry it up, too.",
     "translation": "看来我们得快一点了。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Hurry it up, too.\""
   },
   {
@@ -28,7 +28,7 @@
     "key": "Let's get out of here!",
     "original": "Let's get out of here!",
     "translation": "快离开这个地方！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Let's get out of here!\""
   },
   {
@@ -36,7 +36,7 @@
     "key": "To battle!",
     "original": "To battle!",
     "translation": "战斗！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"To battle!\""
   },
   {
@@ -44,7 +44,7 @@
     "key": "We'll be back.",
     "original": "We'll be back.",
     "translation": "我们还会回来的。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"We'll be back.\""
   },
   {
@@ -52,7 +52,7 @@
     "key": "You gain ",
     "original": "You gain ",
     "translation": "你获得了",
-    "stage": 1,
+    "stage": 5,
     "context": "\"You gain \" + item.getName()"
   },
   {

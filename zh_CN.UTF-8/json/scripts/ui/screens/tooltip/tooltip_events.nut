@@ -52,7 +52,7 @@
     "key": "\n\n[color=",
     "original": "\n\n[color=",
     "translation": "\n\n[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "ret[1][7] += '\n\n[color=' + this.Const.UI.Color.NegativeValue + \"]This DLC is missing. It's available for free on Steam and GOG![/color]\""
   },
   {
@@ -132,7 +132,7 @@
     "key": "Medical supplies consist of bandages, herbs, salves and the like, and are used to heal the more severe injuries sustained by your men in battle. One point of medical supplies is required each day for every injury to improve and ultimately heal. Lost hitpo",
     "original": "Medical supplies consist of bandages, herbs, salves and the like, and are used to heal the more severe injuries sustained by your men in battle. One point of medical supplies is required each day for every injury to improve and ultimately heal. Lost hitpoints heal on their own.\n\nRunning out of medical supplies will leave your men unable to recover from severe injuries.",
     "translation": "医疗用品包括绷带、草药、药膏等，用于治疗队员在战斗中受到的较重创伤。每处创伤每天需要消耗1点医疗用品，才能逐渐好转，直至痊愈。损失的生命值会自行恢复。\n\n一旦耗尽医疗用品，队员的重伤就无法恢复。",
-    "stage": 1,
+    "stage": 5,
     "context": "local desc = 'Medical supplies consist of bandages, herbs, salves and the like, and are used to heal the more severe injuries sustained by your men in battle. One point of medical supplies is required each day for every injury to improve and ultimately heal. Lost hitpoints heal on their own.\n\nRunning out of medical supplies will leave your men unable to recover from severe injuries.'"
   },
   {
@@ -180,7 +180,7 @@
     "key": "[/color] crowns per day.\n\n[color=",
     "original": "[/color] crowns per day.\n\n[color=",
     "translation": "[/color] 克朗。\n\n[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'The amount of coin your mercenary company has. Used to pay every man daily, as well as to hire new men and purchase equipment.\n\nYou pay out [color=' + this.Const.UI.Color.PositiveValue + ']' + dailyMoney + '[/color] crowns per day.\n\n[color=' + this.Const.UI.Color.NegativeValue + ']You have no more crowns to pay your men with! Earn some crowns fast or let some people go before they desert you one by one.[/color]'"
   },
   {
@@ -380,7 +380,7 @@
     "key": "\n\nHealing up all your men will take between [color=",
     "original": "\n\nHealing up all your men will take between [color=",
     "translation": "\n\n治愈所有人需要花上[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "desc = desc + '\n\nHealing up all your men will take between [color=' + this.Const.UI.Color.PositiveValue + ']' + heal.DaysMin + '[/color] and [color=' + this.Const.UI.Color.PositiveValue + ']' + heal.DaysMax + '[/color] days and requires between '"
   },
   {
@@ -516,7 +516,7 @@
     "key": "Contracts will pay less, and deserters will take their equipment with them.\n\nRecommended for experts in the game who want more of a challenge managing the company's funds and supplies.",
     "original": "Contracts will pay less, and deserters will take their equipment with them.\n\nRecommended for experts in the game who want more of a challenge managing the company's funds and supplies.",
     "translation": "合同报酬更少，逃兵会带走装备。\n\n推荐给那些希望在管理战团资金和补给方面遇到更多挑战的专家级玩家。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = \"Contracts will pay less, and deserters will take their equipment with them.\n\nRecommended for experts in the game who want more of a challenge managing the company's funds and supplies.\""
   },
   {
@@ -524,7 +524,7 @@
     "key": "Switch to viewing the perks of the currently selected character.\n\nThe number in braces, if any, is the number of available perk points.",
     "original": "Switch to viewing the perks of the currently selected character.\n\nThe number in braces, if any, is the number of available perk points.",
     "translation": "切换到当前角色的特技一览。\n\n括号中的数字（如有）是可用的特技点数。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Switch to viewing the perks of the currently selected character.\n\nThe number in braces, if any, is the number of available perk points.'"
   },
   {
@@ -532,7 +532,7 @@
     "key": "The amount of coin your mercenary company has. Used to pay every man daily at noon, as well as to hire new people and purchase equipment.\n\nYou currently don't pay anyone.",
     "original": "The amount of coin your mercenary company has. Used to pay every man daily at noon, as well as to hire new people and purchase equipment.\n\nYou currently don't pay anyone.",
     "translation": "战团持有的克朗总数，用于每天中午发放日薪、雇佣新人和购买装备。\n\n你目前无需向任何人支付日薪。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = \"The amount of coin your mercenary company has. Used to pay every man daily at noon, as well as to hire new people and purchase equipment.\n\nYou currently don't pay anyone.\""
   },
   {
@@ -556,7 +556,7 @@
     "key": "The character's level measures experience in battle. Characters rise in levels as they gain experience and are able to increase their attributes and gain perks that make them better at the mercenary profession.\n\nBeyond the 11th character level, characters",
     "original": "The character's level measures experience in battle. Characters rise in levels as they gain experience and are able to increase their attributes and gain perks that make them better at the mercenary profession.\n\nBeyond the 11th character level, characters are veterans and will no longer gain perk points, but can still continue to improve.",
     "translation": "角色等级反映了战斗经验。积累经验就能升级，提升属性并习得特技，成为更出色的佣兵。\n\n超过11级后，角色就成为老兵，升级时不再获得特技点，但仍能提高属性。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = \"The character's level measures experience in battle. Characters rise in levels as they gain experience and are able to increase their attributes and gain perks that make them better at the mercenary profession.\n\nBeyond the 11th character level, characters are veterans and will no longer gain perk points, but can still continue to improve.\""
   },
   {
@@ -580,7 +580,7 @@
     "key": "Your opponents will be more challenging and numerous.\n\nRecommended for experts in the game who want an even deadlier challenge.",
     "original": "Your opponents will be more challenging and numerous.\n\nRecommended for experts in the game who want an even deadlier challenge.",
     "translation": "你将面对更多更强的对手。\n\n推荐给喜欢险中求胜的专家级玩家。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Your opponents will be more challenging and numerous.\n\nRecommended for experts in the game who want an even deadlier challenge.'"
   },
   {
@@ -596,7 +596,7 @@
     "key": "The total amount of provisions you carry. The average man requires 2 provisions per day and more on difficult terrain. Your men will eat the provisions closest to expiring first. Running out of provisions will lower morale and will eventually lead to your",
     "original": "The total amount of provisions you carry. The average man requires 2 provisions per day and more on difficult terrain. Your men will eat the provisions closest to expiring first. Running out of provisions will lower morale and will eventually lead to your people deserting you before dying of starvation.\n\nYou use [color=",
     "translation": "战团携带的食物总量。通常每人每天需要2点食物，在难走的地形上消耗更多。队员会先吃最早到期的食物。断粮会降低士气，队员为了避免饿死，最终会离你而去。\n\n你每天消耗[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'The total amount of provisions you carry. The average man requires 2 provisions per day and more on difficult terrain. Your men will eat the provisions closest to expiring first. Running out of provisions will lower morale and will eventually lead to your people deserting you before dying of starvation.\n\nYou use [color=' + this.Const.UI.Color.PositiveValue + ']' + dailyFood + '[/color] provisions per day.\n\n[color=' + this.Const.UI.Color.NegativeValue + ']You have no more provisions to feed your men! Buy new provisions as fast as possible or your men will desert you one by one before they starve![/color]'"
   },
   {
@@ -684,7 +684,7 @@
     "key": "An optional way to play the game where the map is entirely unexplored and not visible to you at the start of your campaign. You'll have to discover everything on your own, which makes your campaign more difficult, but potentially also more exciting.\n\nReco",
     "original": "An optional way to play the game where the map is entirely unexplored and not visible to you at the start of your campaign. You'll have to discover everything on your own, which makes your campaign more difficult, but potentially also more exciting.\n\nRecommended only for experienced players that know what they're doing.",
     "translation": "一种可选的游玩方式，游戏开始时，整个地图都会处于未探索、不可见的状态。所有东西都要自己探索，提高了游戏难度，也让游戏更加刺激。\n\n只推荐给了解游戏的老练玩家。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = \"An optional way to play the game where the map is entirely unexplored and not visible to you at the start of your campaign. You'll have to discover everything on your own, which makes your campaign more difficult, but potentially also more exciting.\n\nRecommended only for experienced players that know what they're doing.\""
   },
   {
@@ -756,7 +756,7 @@
     "key": "Shows the current and maximium number of men placed in formation to fight in the next battle.\n\nDrag and drop your men to where you want them to be; the top row is the front facing the enemy, the second row is your back row, and the bottom row is your rese",
     "original": "Shows the current and maximium number of men placed in formation to fight in the next battle.\n\nDrag and drop your men to where you want them to be; the top row is the front facing the enemy, the second row is your back row, and the bottom row is your reserves of characters not taking part in battle.",
     "translation": "显示当前以及最大参战人数。\n\n将你的士兵拖放至预定位置；顶排为面向敌人的前线，次排为后排，底排则为不参与战斗的预备队成员。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Shows the current and maximium number of men placed in formation to fight in the next battle.\n\nDrag and drop your men to where you want them to be; the top row is the front facing the enemy, the second row is your back row, and the bottom row is your reserves of characters not taking part in battle.'"
   },
   {
@@ -1164,7 +1164,7 @@
     "key": "The amount of coin your mercenary company has. Used to pay every man daily, as well as to hire new men and purchase equipment.\n\nYou pay out [color=",
     "original": "The amount of coin your mercenary company has. Used to pay every man daily, as well as to hire new men and purchase equipment.\n\nYou pay out [color=",
     "translation": "你的佣兵战团拥有的钱币数量。用于支付日薪，或是雇佣新人、购买装备。\n\n日薪支出为 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'The amount of coin your mercenary company has. Used to pay every man daily, as well as to hire new men and purchase equipment.\n\nYou pay out [color=' + this.Const.UI.Color.PositiveValue + ']' + dailyMoney + '[/color] crowns per day.\n\n[color=' + this.Const.UI.Color.NegativeValue + ']You have no more crowns to pay your men with! Earn some crowns fast or let some people go before they desert you one by one.[/color]'"
   },
   {
@@ -1180,7 +1180,7 @@
     "key": "You'll face fewer and less challenging opponents, your men gain experience slightly faster, and retreating from battle is easier.\n\nYour men get a small bonus to hit chance, and the enemy gets a small penalty, to ease you into the game.\n\nRecommended for pl",
     "original": "You'll face fewer and less challenging opponents, your men gain experience slightly faster, and retreating from battle is easier.\n\nYour men get a small bonus to hit chance, and the enemy gets a small penalty, to ease you into the game.\n\nRecommended for players new to the game.",
     "translation": "你将面对较少较弱的对手，你的队员获得经验的速度略快，更容易从战斗中撤退。\n\n你的人会有小额命中率加成，敌人则会有小额命中率惩罚，以便你逐步熟悉游戏。\n\n推荐给本游戏的新玩家。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = \"You'll face fewer and less challenging opponents, your men gain experience slightly faster, and retreating from battle is easier.\n\nYour men get a small bonus to hit chance, and the enemy gets a small penalty, to ease you into the game.\n\nRecommended for players new to the game.\""
   },
   {
@@ -1364,7 +1364,7 @@
     "key": "Ironman mode disables manual saving. Only a single save will exist for the company, and the game is automatically saved during the game and on exiting it. Losing the whole company means losing the save. Recommended for the best experience once you've lear",
     "original": "Ironman mode disables manual saving. Only a single save will exist for the company, and the game is automatically saved during the game and on exiting it. Losing the whole company means losing the save. Recommended for the best experience once you've learned the game.\n\nNote that on weaker computers autosaves may result in the game pausing for a few seconds.",
     "translation": "铁人模式下无法手动保存。每支战团只有一个存档，游玩期间和退出游戏时都会自动保存。战团全军覆没，存档也会随之消失。熟悉游戏后，推荐选择此模式以获得最佳体验。\n\n请注意，在配置较低的电脑上，自动保存可能会使游戏暂停几秒钟。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = \"Ironman mode disables manual saving. Only a single save will exist for the company, and the game is automatically saved during the game and on exiting it. Losing the whole company means losing the save. Recommended for the best experience once you've learned the game.\n\nNote that on weaker computers autosaves may result in the game pausing for a few seconds.\""
   },
   {
@@ -1404,7 +1404,7 @@
     "key": "Spend these points to increase any 3 out of 8 attributes per levelup by a random amount. A single attribute can only be increased once per levelup.\n\nStars mean that a character is especially talented with a specific attribute, resulting in consistently be",
     "original": "Spend these points to increase any 3 out of 8 attributes per levelup by a random amount. A single attribute can only be increased once per levelup.\n\nStars mean that a character is especially talented with a specific attribute, resulting in consistently better dice rolls.",
     "translation": "每次升级时，可花费这些点数，从8项属性中任选3项提升。提升幅度由掷骰决定，同一属性每次升级只能提升一次。\n\n星标表示角色在该属性上特别有天赋，掷出的成长值通常更高。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Spend these points to increase any 3 out of 8 attributes per levelup by a random amount. A single attribute can only be increased once per levelup.\n\nStars mean that a character is especially talented with a specific attribute, resulting in consistently better dice rolls.'"
   },
   {
@@ -1572,7 +1572,7 @@
     "key": "[/color] provisions per day.\n\n[color=",
     "original": "[/color] provisions per day.\n\n[color=",
     "translation": "[/color]点食物。\n\n[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'The total amount of provisions you carry. The average man requires 2 provisions per day and more on difficult terrain. Your men will eat the provisions closest to expiring first. Running out of provisions will lower morale and will eventually lead to your people deserting you before dying of starvation.\n\nYou use [color=' + this.Const.UI.Color.PositiveValue + ']' + dailyFood + '[/color] provisions per day.\n\n[color=' + this.Const.UI.Color.NegativeValue + ']You have no more provisions to feed your men! Buy new provisions as fast as possible or your men will desert you one by one before they starve![/color]'"
   },
   {
@@ -1924,7 +1924,7 @@
     "key": "Morale is one of five states and represents the mental condition of combatants and their effectiveness in battle. At the lowest state, fleeing, a character will be outside your control - although they may eventually rally again. Morale changes as the batt",
     "original": "Morale is one of five states and represents the mental condition of combatants and their effectiveness in battle. At the lowest state, fleeing, a character will be outside your control - although they may eventually rally again. Morale changes as the battle unfolds, with characters that have high resolve less likely to fall to low morale states. Many of your opponents are affected by morale as well.\n\nMorale checks trigger on these occasions:\n- Killing an enemy\n- Seeing an enemy be killed\n- Seeing an ally be killed\n- Seeing an ally flee\n- Being hit for 15 or more damage to hitpoints\n- Being engaged by more than one opponent\n- Using certain skills, like 'Rally'",
     "translation": "士气代表战斗人员的心理状态及其在战斗中的效能，有五个等级。士气的最低等级是溃逃，此状态下的角色将会脱离玩家控制，不过他们仍有可能重新集结。随着战斗展开，士气会发生变化，具有高决心的角色更不容易陷入士气低落状态。你的许多对手也受到士气的影响。\n\n士气检定在这些情况下触发：\n- 杀敌\n- 看到敌人被杀\n- 看到队友被杀\n- 看到队友溃逃\n- 受到15点或以上的生命值伤害\n- 同时被两名或更多对手缠住\n- 使用某些技能，例如“集结”",
-    "stage": 1,
+    "stage": 5,
     "context": "text = \"Morale is one of five states and represents the mental condition of combatants and their effectiveness in battle. At the lowest state, fleeing, a character will be outside your control - although they may eventually rally again. Morale changes as the battle unfolds, with characters that have high resolve less likely to fall to low morale states. Many of your opponents are affected by morale as well.\n\nMorale checks trigger on these occasions:\n- Killing an enemy\n- Seeing an enemy be killed\n- Seeing an ally be killed\n- Seeing an ally flee\n- Being hit for 15 or more damage to hitpoints\n- Being engaged by more than one opponent\n- Using certain skills, like 'Rally'\""
   },
   {
@@ -1956,7 +1956,7 @@
     "key": "\n\nRepairing all your equipment will take [color=",
     "original": "\n\nRepairing all your equipment will take [color=",
     "translation": "\n\n修理你所有装备需要[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "desc = desc + '\n\nRepairing all your equipment will take [color=' + this.Const.UI.Color.PositiveValue + ']' + repair.Hours + '[/color] hours and requires '"
   },
   {
@@ -2196,7 +2196,7 @@
     "key": "Provides for a balanced playing experience that can be quite challenging.\n\nRecommended for veterans of the game or the genre.",
     "original": "Provides for a balanced playing experience that can be quite challenging.\n\nRecommended for veterans of the game or the genre.",
     "translation": "提供具有挑战性的平衡游戏体验。\n\n推荐给本游戏或这类游戏的资深玩家。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Provides for a balanced playing experience that can be quite challenging.\n\nRecommended for veterans of the game or the genre.'"
   },
   {
@@ -2260,7 +2260,7 @@
     "key": "Contracts will pay more, and you'll be able to carry more resources at once.\n\nRecommended for players new to the game.",
     "original": "Contracts will pay more, and you'll be able to carry more resources at once.\n\nRecommended for players new to the game.",
     "translation": "合同报酬更多，携带资源上限提高。\n\n推荐给本游戏的新玩家。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = \"Contracts will pay more, and you'll be able to carry more resources at once.\n\nRecommended for players new to the game.\""
   },
   {
@@ -2580,7 +2580,7 @@
     "key": "Your relations with a faction determine whether they'll fight or deal peacefully with you, their willingness to hire you for contracts, as well as the prices they give you and the number of recruits available to you at their settlements.\n\nRelations increa",
     "original": "Your relations with a faction determine whether they'll fight or deal peacefully with you, their willingness to hire you for contracts, as well as the prices they give you and the number of recruits available to you at their settlements.\n\nRelations increase when working successfully for factions, and decrease on failing to do so, betraying or attacking them. Over time, relations slowly trend back towards neutral.",
     "translation": "与派系的关系决定了他们会与你交战还是和平往来、是否愿意雇佣你执行合约、在他们的定居点交易的价格以及可招募新兵的数量。\n\n如果你成功完成了派系安排的工作，则会增进你们之间的关系。相反，如果没能完成工作，甚至背叛或主动发起攻击，则会损害你们的关系。随着时间流逝，关系会逐渐趋于中立。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = \"Your relations with a faction determine whether they'll fight or deal peacefully with you, their willingness to hire you for contracts, as well as the prices they give you and the number of recruits available to you at their settlements.\n\nRelations increase when working successfully for factions, and decrease on failing to do so, betraying or attacking them. Over time, relations slowly trend back towards neutral.\""
   },
   {
@@ -2636,7 +2636,7 @@
     "key": "The amount of coin your mercenary company has. Used to pay every man daily at noon, as well as to hire new people and purchase equipment.\n\nYou pay out [color=",
     "original": "The amount of coin your mercenary company has. Used to pay every man daily at noon, as well as to hire new people and purchase equipment.\n\nYou pay out [color=",
     "translation": "你的佣兵战团拥有的钱币数量。用于每天中午时支付日薪，或是雇佣新人、购买装备。\n\n日薪支出为 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'The amount of coin your mercenary company has. Used to pay every man daily at noon, as well as to hire new people and purchase equipment.\n\nYou pay out [color=' + this.Const.UI.Color.PositiveValue + ']' + dailyMoney + '[/color] crowns per day. Your [color=' + this.Const.UI.Color.PositiveValue + ']' + money + '[/color] crowns will last you for [color=' + this.Const.UI.Color.PositiveValue + ']' + time + '[/color] more days.'"
   },
   {
@@ -2652,7 +2652,7 @@
     "key": "You'll start with more crowns and resources.\n\nRecommended for new players.",
     "original": "You'll start with more crowns and resources.\n\nRecommended for new players.",
     "translation": "起始时拥有更多克朗和资源。\n\n推荐给新玩家。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = \"You'll start with more crowns and resources.\n\nRecommended for new players.\""
   },
   {
@@ -3292,7 +3292,7 @@
     "key": "You'll start with fewer crowns and resources.\n\nRecommended for expert players.",
     "original": "You'll start with fewer crowns and resources.\n\nRecommended for expert players.",
     "translation": "起始时拥有的克朗和资源更少。\n\n推荐给专家级玩家。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = \"You'll start with fewer crowns and resources.\n\nRecommended for expert players.\""
   },
   {
@@ -3308,7 +3308,7 @@
     "key": "Characters gain experience as they or their allies slay enemies in battles. If a character has accumulated sufficient experience, he'll level up and be able to increase his attributes and pick a perk that grants a unique bonus.\n\nBeyond the 11th character ",
     "original": "Characters gain experience as they or their allies slay enemies in battles. If a character has accumulated sufficient experience, he'll level up and be able to increase his attributes and pick a perk that grants a unique bonus.\n\nBeyond the 11th character level, characters are veterans and will no longer gain perk points, but can still continue to improve.",
     "translation": "角色能在自己或队友杀敌时获得经验。如果角色积累了足够经验，他会升级并提高自己的属性，还能选择一项能带来独特加成的特技。\n\n超过11级后，角色就成为老兵，升级时不再获得特技点，但仍能提高属性。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = \"Characters gain experience as they or their allies slay enemies in battles. If a character has accumulated sufficient experience, he'll level up and be able to increase his attributes and pick a perk that grants a unique bonus.\n\nBeyond the 11th character level, characters are veterans and will no longer gain perk points, but can still continue to improve.\""
   },
   {
@@ -3428,7 +3428,7 @@
     "key": "88db53a63f827d82b96391635807887a97f8f2edcc50c0b49f5a3a1ede600912",
     "original": "Shows the current and maximum number of men placed in formation to fight in the next battle.\n\nDrag and drop your men to where you want them to be; the top row is the front facing the enemy, the second row is your back row, and the bottom row is your reserves of characters not taking part in battle.",
     "translation": "显示当前以及最大参战人数。\n\n将你的士兵拖放至预定位置；顶排为面向敌人的前线，次排为后排，底排则为不参与战斗的预备队成员。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = \"Shows the current and maximum number of men placed in formation to fight in the next battle.\n\nDrag and drop your men to where you want them to be; the top row is the front facing the enemy, the second row is your back row, and the bottom row is your reserves of characters not taking part in battle.\""
   },
   {
@@ -3436,7 +3436,7 @@
     "key": "58589017ed158190a5f1a4294b670e7a0941ad734d8daefcfd44f3889696a037",
     "original": "Set time to pass even faster than normal. Use judiciously.",
     "translation": "使时间流动速度比平常快得多。请谨慎使用。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = \"Set time to pass even faster than normal. Use judiciously.\""
   },
   {
@@ -3444,7 +3444,7 @@
     "key": "53a92a66da11de09b0be17f53a6bdcc40b0856a348a9dca5dc2476fc50abbdb8",
     "original": "Very Fast Speed (3)",
     "translation": "很快 (3)",
-    "stage": 1,
+    "stage": 5,
     "context": "text = \"Very Fast Speed (3)\""
   }
 ]

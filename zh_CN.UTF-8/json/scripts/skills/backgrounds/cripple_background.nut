@@ -4,7 +4,7 @@
     "key": "It's shocking that a man of %name%'s stature survived at all, but the cripple did retire from the %companyname% with a sizeable stack of crowns. He runs an orphanage these days, spending his crowns to help the world's broken and abandoned children. That, ",
     "original": "It's shocking that a man of %name%'s stature survived at all, but the cripple did retire from the %companyname% with a sizeable stack of crowns. He runs an orphanage these days, spending his crowns to help the world's broken and abandoned children. That, or it's just a front for cheap labor. Can't be too sure these days.",
     "translation": "出人意料的是，身体状况如此之差，%name%还是活了下来，带着一大笔钱从%companyname%退役。如今他经营着一家孤儿院，把钱花在那些受伤被遗弃的孩子身上。说不定只是压榨廉价劳动力的幌子，如今这世道谁又说得准呢。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.GoodEnding = \"It's shocking that a man of %name%'s stature survived at all, but the cripple did retire from the %companyname% with a sizeable stack of crowns. He runs an orphanage these days, spending his crowns to help the world's broken and abandoned children. That, or it's just a front for cheap labor. Can't be too sure these days.\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "The only thing swift about a cripple is his expected demise in a real battle.",
     "original": "The only thing swift about a cripple is his expected demise in a real battle.",
     "translation": "如果说残废有哪儿快，那就只有死得快。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.BackgroundDescription = 'The only thing swift about a cripple is his expected demise in a real battle.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "the Broken",
     "original": "the Broken",
     "translation": "废人",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Broken'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "the Cripple",
     "original": "the Cripple",
     "translation": "残废",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Cripple'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "the Maimed",
     "original": "the Maimed",
     "translation": "残废者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Maimed'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "the Grotesque",
     "original": "the Grotesque",
     "translation": "奇形者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Grotesque'"
   }
 ]

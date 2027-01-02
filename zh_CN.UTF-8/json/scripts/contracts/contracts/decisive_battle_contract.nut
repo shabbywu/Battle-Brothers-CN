@@ -140,7 +140,7 @@
     "key": "Unfortunate, but it had to be done.",
     "original": "Unfortunate, but it had to be done.",
     "translation": "很不幸，但必须如此。",
-    "stage": 2,
+    "stage": 5,
     "context": "Text = 'Unfortunate, but it had to be done.'"
   },
   {
@@ -452,7 +452,7 @@
     "key": "I'm sure %noblehouse% will appreciate it.",
     "original": "I'm sure %noblehouse% will appreciate it.",
     "translation": "我相信%noblehouse%会很感激的。",
-    "stage": 2,
+    "stage": 5,
     "context": "Text = \"I'm sure %noblehouse% will appreciate it.\""
   },
   {
@@ -540,7 +540,7 @@
     "key": "Assist the army in their battle against %feudfamily%",
     "original": "Assist the army in their battle against %feudfamily%",
     "translation": "协助军队对抗%feudfamily%",
-    "stage": 2,
+    "stage": 5,
     "context": "'Assist the army in their battle against %feudfamily%'"
   },
   {
@@ -556,7 +556,7 @@
     "key": "Win the battle for %noblehouse%",
     "original": "Win the battle for %noblehouse%",
     "translation": "为%noblehouse%赢得战斗",
-    "stage": 2,
+    "stage": 5,
     "context": "'Win the battle for %noblehouse%'"
   },
   {
@@ -628,7 +628,7 @@
     "key": "Let's get this over with...",
     "original": "Let's get this over with...",
     "translation": "让我们结束这一切……",
-    "stage": 2,
+    "stage": 5,
     "context": "Text = \"Let's get this over with...\""
   },
   {

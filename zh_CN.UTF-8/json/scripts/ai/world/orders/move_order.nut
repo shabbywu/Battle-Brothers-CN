@@ -4,6 +4,6 @@
     "key": "Moving",
     "original": "Moving",
     "translation": "移动中",
-    "stage": 1
+    "stage": 5
   }
 ]

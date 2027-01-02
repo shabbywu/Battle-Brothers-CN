@@ -4,7 +4,7 @@
     "key": "Hohenburg",
     "original": "Hohenburg",
     "translation": "高山堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hohenburg','Wolfenburg','Felsburg','Eisenburg','Jadeburg','Gronenburg','Thalburg','Sattelburg','Windburg','Turmburg','Adlerburg','Scharfenburg','Wolfenstein','Brunwald','Heldenburg','Wurmburg','Schwertburg','Lanzenburg','Himmelsburg','Granitschanze','Erzburg','Wolkenburg','Hochburg','Windfall','Gemmenburg','Hohenstein','Oberburg'])"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Gemmenburg",
     "original": "Gemmenburg",
     "translation": "原石堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hohenburg','Wolfenburg','Felsburg','Eisenburg','Jadeburg','Gronenburg','Thalburg','Sattelburg','Windburg','Turmburg','Adlerburg','Scharfenburg','Wolfenstein','Brunwald','Heldenburg','Wurmburg','Schwertburg','Lanzenburg','Himmelsburg','Granitschanze','Erzburg','Wolkenburg','Hochburg','Windfall','Gemmenburg','Hohenstein','Oberburg'])"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Wurmburg",
     "original": "Wurmburg",
     "translation": "蠕龙堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hohenburg','Wolfenburg','Felsburg','Eisenburg','Jadeburg','Gronenburg','Thalburg','Sattelburg','Windburg','Turmburg','Adlerburg','Scharfenburg','Wolfenstein','Brunwald','Heldenburg','Wurmburg','Schwertburg','Lanzenburg','Himmelsburg','Granitschanze','Erzburg','Wolkenburg','Hochburg','Windfall','Gemmenburg','Hohenstein','Oberburg'])"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Scharfenburg",
     "original": "Scharfenburg",
     "translation": "尖石堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hohenburg','Wolfenburg','Felsburg','Eisenburg','Jadeburg','Gronenburg','Thalburg','Sattelburg','Windburg','Turmburg','Adlerburg','Scharfenburg','Wolfenstein','Brunwald','Heldenburg','Wurmburg','Schwertburg','Lanzenburg','Himmelsburg','Granitschanze','Erzburg','Wolkenburg','Hochburg','Windfall','Gemmenburg','Hohenstein','Oberburg'])"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Jadeburg",
     "original": "Jadeburg",
     "translation": "翡翠堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hohenburg','Wolfenburg','Felsburg','Eisenburg','Jadeburg','Gronenburg','Thalburg','Sattelburg','Windburg','Turmburg','Adlerburg','Scharfenburg','Wolfenstein','Brunwald','Heldenburg','Wurmburg','Schwertburg','Lanzenburg','Himmelsburg','Granitschanze','Erzburg','Wolkenburg','Hochburg','Windfall','Gemmenburg','Hohenstein','Oberburg'])"
   },
   {
@@ -52,7 +52,7 @@
     "key": "A stone keep that is towering high over the surrounding mountains. Lookouts on the towers can see approaching troops from miles away.",
     "original": "A stone keep that is towering high over the surrounding mountains. Lookouts on the towers can see approaching troops from miles away.",
     "translation": "一座高耸于周围群山之上的石堡。塔楼上的哨兵可以看到几英里外正在接近的部队。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A stone keep that is towering high over the surrounding mountains. Lookouts on the towers can see approaching troops from miles away.'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Hochburg",
     "original": "Hochburg",
     "translation": "峰顶堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hohenburg','Wolfenburg','Felsburg','Eisenburg','Jadeburg','Gronenburg','Thalburg','Sattelburg','Windburg','Turmburg','Adlerburg','Scharfenburg','Wolfenstein','Brunwald','Heldenburg','Wurmburg','Schwertburg','Lanzenburg','Himmelsburg','Granitschanze','Erzburg','Wolkenburg','Hochburg','Windfall','Gemmenburg','Hohenstein','Oberburg'])"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Gronenburg",
     "original": "Gronenburg",
     "translation": "萌绿堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hohenburg','Wolfenburg','Felsburg','Eisenburg','Jadeburg','Gronenburg','Thalburg','Sattelburg','Windburg','Turmburg','Adlerburg','Scharfenburg','Wolfenstein','Brunwald','Heldenburg','Wurmburg','Schwertburg','Lanzenburg','Himmelsburg','Granitschanze','Erzburg','Wolkenburg','Hochburg','Windfall','Gemmenburg','Hohenstein','Oberburg'])"
   },
   {
@@ -76,7 +76,7 @@
     "key": "Sattelburg",
     "original": "Sattelburg",
     "translation": "山鞍堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hohenburg','Wolfenburg','Felsburg','Eisenburg','Jadeburg','Gronenburg','Thalburg','Sattelburg','Windburg','Turmburg','Adlerburg','Scharfenburg','Wolfenstein','Brunwald','Heldenburg','Wurmburg','Schwertburg','Lanzenburg','Himmelsburg','Granitschanze','Erzburg','Wolkenburg','Hochburg','Windfall','Gemmenburg','Hohenstein','Oberburg'])"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Windburg",
     "original": "Windburg",
     "translation": "拂风堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hohenburg','Wolfenburg','Felsburg','Eisenburg','Jadeburg','Gronenburg','Thalburg','Sattelburg','Windburg','Turmburg','Adlerburg','Scharfenburg','Wolfenstein','Brunwald','Heldenburg','Wurmburg','Schwertburg','Lanzenburg','Himmelsburg','Granitschanze','Erzburg','Wolkenburg','Hochburg','Windfall','Gemmenburg','Hohenstein','Oberburg'])"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Granitschanze",
     "original": "Granitschanze",
     "translation": "花岗砦",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hohenburg','Wolfenburg','Felsburg','Eisenburg','Jadeburg','Gronenburg','Thalburg','Sattelburg','Windburg','Turmburg','Adlerburg','Scharfenburg','Wolfenstein','Brunwald','Heldenburg','Wurmburg','Schwertburg','Lanzenburg','Himmelsburg','Granitschanze','Erzburg','Wolkenburg','Hochburg','Windfall','Gemmenburg','Hohenstein','Oberburg'])"
   },
   {
@@ -100,7 +100,7 @@
     "key": "Oberburg",
     "original": "Oberburg",
     "translation": "高堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hohenburg','Wolfenburg','Felsburg','Eisenburg','Jadeburg','Gronenburg','Thalburg','Sattelburg','Windburg','Turmburg','Adlerburg','Scharfenburg','Wolfenstein','Brunwald','Heldenburg','Wurmburg','Schwertburg','Lanzenburg','Himmelsburg','Granitschanze','Erzburg','Wolkenburg','Hochburg','Windfall','Gemmenburg','Hohenstein','Oberburg'])"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Wolkenburg",
     "original": "Wolkenburg",
     "translation": "云堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hohenburg','Wolfenburg','Felsburg','Eisenburg','Jadeburg','Gronenburg','Thalburg','Sattelburg','Windburg','Turmburg','Adlerburg','Scharfenburg','Wolfenstein','Brunwald','Heldenburg','Wurmburg','Schwertburg','Lanzenburg','Himmelsburg','Granitschanze','Erzburg','Wolkenburg','Hochburg','Windfall','Gemmenburg','Hohenstein','Oberburg'])"
   },
   {
@@ -116,7 +116,7 @@
     "key": "Brunwald",
     "original": "Brunwald",
     "translation": "棕林堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hohenburg','Wolfenburg','Felsburg','Eisenburg','Jadeburg','Gronenburg','Thalburg','Sattelburg','Windburg','Turmburg','Adlerburg','Scharfenburg','Wolfenstein','Brunwald','Heldenburg','Wurmburg','Schwertburg','Lanzenburg','Himmelsburg','Granitschanze','Erzburg','Wolkenburg','Hochburg','Windfall','Gemmenburg','Hohenstein','Oberburg'])"
   },
   {
@@ -124,7 +124,7 @@
     "key": "Erzburg",
     "original": "Erzburg",
     "translation": "铁石堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hohenburg','Wolfenburg','Felsburg','Eisenburg','Jadeburg','Gronenburg','Thalburg','Sattelburg','Windburg','Turmburg','Adlerburg','Scharfenburg','Wolfenstein','Brunwald','Heldenburg','Wurmburg','Schwertburg','Lanzenburg','Himmelsburg','Granitschanze','Erzburg','Wolkenburg','Hochburg','Windfall','Gemmenburg','Hohenstein','Oberburg'])"
   },
   {
@@ -132,7 +132,7 @@
     "key": "A stone keep that is towering high over the surrounding mountains",
     "original": "A stone keep that is towering high over the surrounding mountains",
     "translation": "高耸于周围山脉之上的一座石堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.UIDescription = 'A stone keep that is towering high over the surrounding mountains'"
   },
   {
@@ -140,7 +140,7 @@
     "key": "Schwertburg",
     "original": "Schwertburg",
     "translation": "剑堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hohenburg','Wolfenburg','Felsburg','Eisenburg','Jadeburg','Gronenburg','Thalburg','Sattelburg','Windburg','Turmburg','Adlerburg','Scharfenburg','Wolfenstein','Brunwald','Heldenburg','Wurmburg','Schwertburg','Lanzenburg','Himmelsburg','Granitschanze','Erzburg','Wolkenburg','Hochburg','Windfall','Gemmenburg','Hohenstein','Oberburg'])"
   },
   {
@@ -148,7 +148,7 @@
     "key": "Heldenburg",
     "original": "Heldenburg",
     "translation": "英杰堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hohenburg','Wolfenburg','Felsburg','Eisenburg','Jadeburg','Gronenburg','Thalburg','Sattelburg','Windburg','Turmburg','Adlerburg','Scharfenburg','Wolfenstein','Brunwald','Heldenburg','Wurmburg','Schwertburg','Lanzenburg','Himmelsburg','Granitschanze','Erzburg','Wolkenburg','Hochburg','Windfall','Gemmenburg','Hohenstein','Oberburg'])"
   },
   {
@@ -156,7 +156,7 @@
     "key": "Adlerburg",
     "original": "Adlerburg",
     "translation": "老鹰堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hohenburg','Wolfenburg','Felsburg','Eisenburg','Jadeburg','Gronenburg','Thalburg','Sattelburg','Windburg','Turmburg','Adlerburg','Scharfenburg','Wolfenstein','Brunwald','Heldenburg','Wurmburg','Schwertburg','Lanzenburg','Himmelsburg','Granitschanze','Erzburg','Wolkenburg','Hochburg','Windfall','Gemmenburg','Hohenstein','Oberburg'])"
   },
   {
@@ -164,7 +164,7 @@
     "key": "Turmburg",
     "original": "Turmburg",
     "translation": "塔堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hohenburg','Wolfenburg','Felsburg','Eisenburg','Jadeburg','Gronenburg','Thalburg','Sattelburg','Windburg','Turmburg','Adlerburg','Scharfenburg','Wolfenstein','Brunwald','Heldenburg','Wurmburg','Schwertburg','Lanzenburg','Himmelsburg','Granitschanze','Erzburg','Wolkenburg','Hochburg','Windfall','Gemmenburg','Hohenstein','Oberburg'])"
   },
   {
@@ -172,7 +172,7 @@
     "key": "Lanzenburg",
     "original": "Lanzenburg",
     "translation": "枪刺堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hohenburg','Wolfenburg','Felsburg','Eisenburg','Jadeburg','Gronenburg','Thalburg','Sattelburg','Windburg','Turmburg','Adlerburg','Scharfenburg','Wolfenstein','Brunwald','Heldenburg','Wurmburg','Schwertburg','Lanzenburg','Himmelsburg','Granitschanze','Erzburg','Wolkenburg','Hochburg','Windfall','Gemmenburg','Hohenstein','Oberburg'])"
   },
   {
@@ -180,7 +180,7 @@
     "key": "Eisenburg",
     "original": "Eisenburg",
     "translation": "钢铁堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hohenburg','Wolfenburg','Felsburg','Eisenburg','Jadeburg','Gronenburg','Thalburg','Sattelburg','Windburg','Turmburg','Adlerburg','Scharfenburg','Wolfenstein','Brunwald','Heldenburg','Wurmburg','Schwertburg','Lanzenburg','Himmelsburg','Granitschanze','Erzburg','Wolkenburg','Hochburg','Windfall','Gemmenburg','Hohenstein','Oberburg'])"
   },
   {
@@ -188,7 +188,7 @@
     "key": "Windfall",
     "original": "Windfall",
     "translation": "落风堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hohenburg','Wolfenburg','Felsburg','Eisenburg','Jadeburg','Gronenburg','Thalburg','Sattelburg','Windburg','Turmburg','Adlerburg','Scharfenburg','Wolfenstein','Brunwald','Heldenburg','Wurmburg','Schwertburg','Lanzenburg','Himmelsburg','Granitschanze','Erzburg','Wolkenburg','Hochburg','Windfall','Gemmenburg','Hohenstein','Oberburg'])"
   },
   {
@@ -196,7 +196,7 @@
     "key": "Wolfenstein",
     "original": "Wolfenstein",
     "translation": "狼居石",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hohenburg','Wolfenburg','Felsburg','Eisenburg','Jadeburg','Gronenburg','Thalburg','Sattelburg','Windburg','Turmburg','Adlerburg','Scharfenburg','Wolfenstein','Brunwald','Heldenburg','Wurmburg','Schwertburg','Lanzenburg','Himmelsburg','Granitschanze','Erzburg','Wolkenburg','Hochburg','Windfall','Gemmenburg','Hohenstein','Oberburg'])"
   },
   {
@@ -204,7 +204,7 @@
     "key": "Hohenstein",
     "original": "Hohenstein",
     "translation": "石山卫",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hohenburg','Wolfenburg','Felsburg','Eisenburg','Jadeburg','Gronenburg','Thalburg','Sattelburg','Windburg','Turmburg','Adlerburg','Scharfenburg','Wolfenstein','Brunwald','Heldenburg','Wurmburg','Schwertburg','Lanzenburg','Himmelsburg','Granitschanze','Erzburg','Wolkenburg','Hochburg','Windfall','Gemmenburg','Hohenstein','Oberburg'])"
   },
   {
@@ -212,7 +212,7 @@
     "key": "Wolfenburg",
     "original": "Wolfenburg",
     "translation": "狼居堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hohenburg','Wolfenburg','Felsburg','Eisenburg','Jadeburg','Gronenburg','Thalburg','Sattelburg','Windburg','Turmburg','Adlerburg','Scharfenburg','Wolfenstein','Brunwald','Heldenburg','Wurmburg','Schwertburg','Lanzenburg','Himmelsburg','Granitschanze','Erzburg','Wolkenburg','Hochburg','Windfall','Gemmenburg','Hohenstein','Oberburg'])"
   },
   {
@@ -220,7 +220,7 @@
     "key": "Thalburg",
     "original": "Thalburg",
     "translation": "树海堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hohenburg','Wolfenburg','Felsburg','Eisenburg','Jadeburg','Gronenburg','Thalburg','Sattelburg','Windburg','Turmburg','Adlerburg','Scharfenburg','Wolfenstein','Brunwald','Heldenburg','Wurmburg','Schwertburg','Lanzenburg','Himmelsburg','Granitschanze','Erzburg','Wolkenburg','Hochburg','Windfall','Gemmenburg','Hohenstein','Oberburg'])"
   },
   {
@@ -228,7 +228,7 @@
     "key": "Felsburg",
     "original": "Felsburg",
     "translation": "坚岩堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Hohenburg','Wolfenburg','Felsburg','Eisenburg','Jadeburg','Gronenburg','Thalburg','Sattelburg','Windburg','Turmburg','Adlerburg','Scharfenburg','Wolfenstein','Brunwald','Heldenburg','Wurmburg','Schwertburg','Lanzenburg','Himmelsburg','Granitschanze','Erzburg','Wolkenburg','Hochburg','Windfall','Gemmenburg','Hohenstein','Oberburg'])"
   }
 ]

@@ -4,7 +4,7 @@
     "key": ": Using Indomitable!",
     "original": ": Using Indomitable!",
     "translation": "：使用不屈！",
-    "stage": 1,
+    "stage": 5,
     "context": "\"* \" + _entity.getName() + \": Using Indomitable!\""
   }
 ]

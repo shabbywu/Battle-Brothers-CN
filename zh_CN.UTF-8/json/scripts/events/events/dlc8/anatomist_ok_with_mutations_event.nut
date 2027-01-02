@@ -12,7 +12,7 @@
     "key": "Glad you're feeling better, %anatomist%.",
     "original": "Glad you're feeling better, %anatomist%.",
     "translation": "很高兴你感觉好些了，解剖学家（%anatomist%）",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Glad you're feeling better, %anatomist%.\""
   },
   {
@@ -28,7 +28,7 @@
     "key": "Has come to terms with his mutations",
     "original": "Has come to terms with his mutations",
     "translation": "接受了自己身上的变异",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Anatomist.improveMood(1.0, 'Has come to terms with his mutations')"
   }
 ]

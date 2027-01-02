@@ -4,7 +4,7 @@
     "key": " stands ready to fight. Who shall join him?",
     "original": " stands ready to fight. Who shall join him?",
     "translation": " 已准备好出战。派谁与他并肩作战？",
-    "stage": 1,
+    "stage": 5,
     "context": "this[2] += _event.m.Bro1.getName() + ' stands ready to fight. Who shall join him?'"
   },
   {
@@ -12,7 +12,7 @@
     "key": " to fight. Is there another who shall help reclaim Young Anselm's jawbone?",
     "original": " to fight. Is there another who shall help reclaim Young Anselm's jawbone?",
     "translation": "去决斗。还有没有其他人可以帮助夺回小安瑟姆的下颌骨？",
-    "stage": 1,
+    "stage": 5,
     "context": "this[2] += \"You've already chosen \" + _event.m.Bro1.getName() + ' and ' + _event.m.Bro2.getName() + \" to fight. Is there another who shall help reclaim Young Anselm's jawbone?\""
   },
   {
@@ -28,7 +28,7 @@
     "key": "It had to be this way.",
     "original": "It had to be this way.",
     "translation": "这就是必然。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'It had to be this way.'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "The company lost to Oathbringers",
     "original": "The company lost to Oathbringers",
     "translation": "战团输给了渡誓者。",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.worsenMood(1.5, 'The company lost to Oathbringers')"
   },
   {
@@ -44,7 +44,7 @@
     "key": "{Represent us in this fight | Be our champion | Reclaim Anselm's jawbone | Kill these Oathbringers}, ",
     "original": "{Represent us in this fight | Be our champion | Reclaim Anselm's jawbone | Kill these Oathbringers}, ",
     "translation": "{代表我们出战 | 做我们的勇士 | 夺回安瑟姆的下颌骨 | 杀了这些渡誓者}，",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"{Represent us in this fight | Be our champion | Reclaim Anselm's jawbone | Kill these Oathbringers}, \" + bro.getName() + '.'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "[img]gfx/ui/events/event_180.png[/img]{The company is still not ready. You are worried that they will leave you entirely, infuriated as they are, but you'd rather they be pissed than flat dead in the ground. With the decision weighing on your heart, and t",
     "original": "[img]gfx/ui/events/event_180.png[/img]{The company is still not ready. You are worried that they will leave you entirely, infuriated as they are, but you'd rather they be pissed than flat dead in the ground. With the decision weighing on your heart, and the Oathbringers screaming insults into your ear, you have the company once again march from the fight.}",
     "translation": "[img]gfx/ui/events/event_180.png[/img]{战团还没有准备好。队员们气成这样，你担心他们会弃你而去，可你宁愿他们生气，也不愿看他们送命。你心情沉重，耳边尽是渡誓者的叫骂声，还是再一次下令让战团避战离开。}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_180.png[/img]{The company is still not ready. You are worried that they will leave you entirely, infuriated as they are, but you'd rather they be pissed than flat dead in the ground. With the decision weighing on your heart, and the Oathbringers screaming insults into your ear, you have the company once again march from the fight.}\""
   },
   {
@@ -68,7 +68,7 @@
     "key": "[img]gfx/ui/events/event_180.png[/img]{The Oathbringers are back. One grins wildly as he steps forward.%SPEECH_ON%Shall we see through Young Anselm's visions, or will you drop trou and shit on divine providence once again, Oathtaker?%SPEECH_OFF%You look a",
     "original": "[img]gfx/ui/events/event_180.png[/img]{The Oathbringers are back. One grins wildly as he steps forward.%SPEECH_ON%Shall we see through Young Anselm's visions, or will you drop trou and shit on divine providence once again, Oathtaker?%SPEECH_OFF%You look at your men and decide...}",
     "translation": "[img]gfx/ui/events/event_180.png[/img]{渡誓者又来了。其中一人狞笑着上前一步。%SPEECH_ON%执誓者，这次咱们是要让小安瑟姆的预言应验，还是说你又要脱下裤子，往神意上头拉一泡屎？%SPEECH_OFF%你看了看队员们，决定…}",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Text = \"[img]gfx/ui/events/event_180.png[/img]{The Oathbringers are back. One grins wildly as he steps forward.%SPEECH_ON%Shall we see through Young Anselm's visions, or will you drop trou and shit on divine providence once again, Oathtaker?%SPEECH_OFF%You look at your men and decide...}\""
   },
   {
@@ -76,7 +76,7 @@
     "key": "We can't win this. No fight.",
     "original": "We can't win this. No fight.",
     "translation": "我们无法赢得这场战斗。放弃吧。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"We can't win this. No fight.\""
   },
   {
@@ -84,7 +84,7 @@
     "key": "You refused to fight Oathbringers, given the chance",
     "original": "You refused to fight Oathbringers, given the chance",
     "translation": "你有机会却拒绝与渡誓者战斗。",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.worsenMood(2.0, 'You refused to fight Oathbringers, given the chance')"
   },
   {
@@ -92,7 +92,7 @@
     "key": "[img]gfx/ui/events/event_87.png[/img]{You stare in disbelief as your chosen fighters go down. A thought crosses your mind to kill the Oathbringers, but rules are rules and you wouldn't dare infringe on Young Anselm's oath of proper combat. You watch as an",
     "original": "[img]gfx/ui/events/event_87.png[/img]{You stare in disbelief as your chosen fighters go down. A thought crosses your mind to kill the Oathbringers, but rules are rules and you wouldn't dare infringe on Young Anselm's oath of proper combat. You watch as an Oathbringer takes up Young Anselm's jawbone, presses thumb to mandible, and promptly snaps the relic in half.%SPEECH_ON%Despite our victory, even we Oathbringers can see that we've both our errors. So let schism grace schism! Through us we all take on the Oath of Failure, and see unto this world that we find true followers of the Oaths...%SPEECH_OFF%The Oathbringer stares at you through the broken bones, himself shielded by a dead man's decree.%SPEECH_ON%When Young Anselm's guidance finds fulfillment, only then shall he be made whole again.%SPEECH_OFF%The Oathbringer turns and leaves. Your heart races with ideas of stabbing him in the back, cobbling Anselm's remains back together, and completing your ultimate task. But the notion passes. To do such a thing would curse you forever with having ruined your firmest beliefs. You simply watch the Oathbringer go, knowing that the Oaths and all its believers may one day come back together, but it will not be in your lifetime.}",
     "translation": "[img]gfx/ui/events/event_87.png[/img]{你难以置信地看着你选择的战士被打倒在地。 一瞬间，你想杀光这些渡誓者。可规矩就是规矩，你不敢违背小安瑟姆关于公平决斗的誓言。 你看着一个渡誓者捡起小安瑟姆的下颌骨，用拇指抵住骨头，然后迅速地把这件圣物掰成两段。%SPEECH_ON%尽管我们赢了，连我们渡誓者也看得出来，双方都有过错。那么，就让这裂痕映照咱们的分裂吧！借由我们，所有人都立下失败誓言，去世间寻找真正信奉誓言的人…%SPEECH_OFF%那个渡誓者透过断骨盯着你，一个死人的谕令庇护着他。%SPEECH_ON%只有当小安瑟姆的指引化为现实，他才能重归完整。%SPEECH_OFF%那个渡誓者转身离开。 你心跳加速，想从背后给他一刀，把安瑟姆的遗骨重新拼好，完成你最终的使命。 但这些念头最终还是全部烟消云散。 这么做会亲手毁掉你最坚定的信仰，让你永受诅咒。你只能望着那个渡誓者离去。你知道，或许终有一天，誓言和所有信徒会重归一统，只是你此生无缘得见了。}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_87.png[/img]{You stare in disbelief as your chosen fighters go down. A thought crosses your mind to kill the Oathbringers, but rules are rules and you wouldn't dare infringe on Young Anselm's oath of proper combat. You watch as an Oathbringer takes up Young Anselm's jawbone, presses thumb to mandible, and promptly snaps the relic in half.%SPEECH_ON%Despite our victory, even we Oathbringers can see that we've both our errors. So let schism grace schism! Through us we all take on the Oath of Failure, and see unto this world that we find true followers of the Oaths...%SPEECH_OFF%The Oathbringer stares at you through the broken bones, himself shielded by a dead man's decree.%SPEECH_ON%When Young Anselm's guidance finds fulfillment, only then shall he be made whole again.%SPEECH_OFF%The Oathbringer turns and leaves. Your heart races with ideas of stabbing him in the back, cobbling Anselm's remains back together, and completing your ultimate task. But the notion passes. To do such a thing would curse you forever with having ruined your firmest beliefs. You simply watch the Oathbringer go, knowing that the Oaths and all its believers may one day come back together, but it will not be in your lifetime.}\""
   },
   {
@@ -100,7 +100,7 @@
     "key": "You're still not ready!",
     "original": "You're still not ready!",
     "translation": "你们还没准备好！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"You're still not ready!\""
   },
   {
@@ -108,7 +108,7 @@
     "key": "[img]gfx/ui/events/event_180.png[/img]{'We'll be seeing you someday,' they said, spoken softly like old friends, but they meant it, meant it in only the way enemies can. Them. The Oathbringers. Now standing before you in glinting steel, chins up and weapo",
     "original": "[img]gfx/ui/events/event_180.png[/img]{'We'll be seeing you someday,' they said, spoken softly like old friends, but they meant it, meant it in only the way enemies can. Them. The Oathbringers. Now standing before you in glinting steel, chins up and weapons readied, a salient of hate, manifest from the untimely demise of Young Anselm. You thought you would find them in much larger number, but now only two stand wishing to confront the %companyname%. One steps forward. You see Young Anselm's jawbone dangling from his neck. The Oathbringer nods.%SPEECH_ON%I knew it the day we departed that it were only a matter of time until we saw each other again. I can see you have been fighting many a battle, as have we. It is clear that Young Anselm's prophecies bore such weight that this world would see us brought together one final time, not robbed of the ceremony on account of some brigand or greenskin. You and I both have been shielded by fate, clothed in the invincibility of one very certain inevitability. Oathtakers. Oathbringers. Let us settle this schism once and for all. As Young Anselm decreed, choose your finest fighters, and we shall see which of us are most deserving of upholding the Oaths!%SPEECH_OFF%}",
     "translation": "[img]gfx/ui/events/event_180.png[/img]{“总有一天我们会再见。”当初他们说这话时语气轻柔，像是老友道别，却带着仇敌才有的那份决绝。他们。渡誓者。此刻就站在你面前，身披闪亮的钢甲，昂首执兵，仿佛是小安瑟姆早逝所引发的仇恨化作了人形。你本以为会有更多人，可眼下只有两人要向 %companyname% 挑战。其中一人上前一步。 你看见小安瑟姆的下颌骨在他的脖子上晃悠。那个渡誓者点点头。%SPEECH_ON%我们分开那天我就知道再次遇到你就只是个时间问题。 我能看出来你们一直在打仗，我们也是一样。 小安瑟姆的预言果然分量十足。天地要让我们最后相会一次，区区强盗或绿皮也休想夺走我们这场仪式。命运庇佑着你我，这场注定的相逢使我们在此之前无往不胜。执誓者。渡誓者。我们来一劳永逸地解决这个分歧吧。 遵照小安瑟姆的谕令，选出你最出色的战士，让我们来看看我们之间谁更有资格维护这神圣的誓言！%SPEECH_OFF%}",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Text = \"[img]gfx/ui/events/event_180.png[/img]{'We'll be seeing you someday,' they said, spoken softly like old friends, but they meant it, meant it in only the way enemies can. Them. The Oathbringers. Now standing before you in glinting steel, chins up and weapons readied, a salient of hate, manifest from the untimely demise of Young Anselm. You thought you would find them in much larger number, but now only two stand wishing to confront the %companyname%. One steps forward. You see Young Anselm's jawbone dangling from his neck. The Oathbringer nods.%SPEECH_ON%I knew it the day we departed that it were only a matter of time until we saw each other again. I can see you have been fighting many a battle, as have we. It is clear that Young Anselm's prophecies bore such weight that this world would see us brought together one final time, not robbed of the ceremony on account of some brigand or greenskin. You and I both have been shielded by fate, clothed in the invincibility of one very certain inevitability. Oathtakers. Oathbringers. Let us settle this schism once and for all. As Young Anselm decreed, choose your finest fighters, and we shall see which of us are most deserving of upholding the Oaths!%SPEECH_OFF%}\""
   },
   {
@@ -116,7 +116,7 @@
     "key": "And death to the Oathbringers...",
     "original": "And death to the Oathbringers...",
     "translation": "让渡誓者去死吧…",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'And death to the Oathbringers...'"
   },
   {
@@ -124,7 +124,7 @@
     "key": "You refused to fight Oathbringers, given multiple chances",
     "original": "You refused to fight Oathbringers, given multiple chances",
     "translation": "你有多次机会，却拒绝与渡誓者战斗。",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.worsenMood(2.5, 'You refused to fight Oathbringers, given multiple chances')"
   },
   {
@@ -132,7 +132,7 @@
     "key": "You've already chosen ",
     "original": "You've already chosen ",
     "translation": "你已经委派了 ",
-    "stage": 1,
+    "stage": 5,
     "context": "this[2] += \"You've already chosen \" + _event.m.Bro1.getName() + ' and ' + _event.m.Bro2.getName() + \" to fight. Is there another who shall help reclaim Young Anselm's jawbone?\""
   },
   {
@@ -140,7 +140,7 @@
     "key": " and ",
     "original": " and ",
     "translation": " 和 ",
-    "stage": 1,
+    "stage": 5,
     "context": "this[2] += \"You've already chosen \" + _event.m.Bro1.getName() + ' and ' + _event.m.Bro2.getName() + \" to fight. Is there another who shall help reclaim Young Anselm's jawbone?\""
   },
   {
@@ -148,7 +148,7 @@
     "key": "[img]gfx/ui/events/event_180.png[/img]{Against every fiber of your being, you turn the fight down. The reality is simple: the %companyname% is not ready for this battle. Unsurprisingly, the Oathtakers are not especially happy about this, and in fact show ",
     "original": "[img]gfx/ui/events/event_180.png[/img]{Against every fiber of your being, you turn the fight down. The reality is simple: the %companyname% is not ready for this battle. Unsurprisingly, the Oathtakers are not especially happy about this, and in fact show considerable concern that you would take a rare opportunity at slaying Oathbringers and piss all over it. As for the Oathbringers themselves, they laugh and crow at you as you leave.%SPEECH_ON%Young Anselm saw nothing good in you, Oathtakers! Your visions of him are a lie! Your whole existence is a lie! I'd say join us while you can, but we want nothing to do with you worms!%SPEECH_OFF%You pray that in the coming days you will be able to prove to your men that you made the right decision here.}",
     "translation": "[img]gfx/ui/events/event_180.png[/img]{你的每一根神经都在反抗，但你还是拒绝了这场战斗。现实很简单： %companyname% 没有为这场战斗做好准备。不出所料，执誓者们很不高兴。眼看你把斩杀渡誓者的大好机会白白糟蹋了，他们实在忧心忡忡。至于渡誓者们，你离开时他们还在得意地冲你大笑叫嚣。%SPEECH_ON%执誓者们，小安瑟姆压根就没看上你们！你们说见过他的幻象，那是谎言！你们的存在本身就是谎言！我本想劝你们趁早投奔我们，可我们才不想跟你们这些臭虫扯上关系！%SPEECH_OFF%你祈祷在接下来的日子里，你能够向你的士兵证明你在这里做出了正确的决定。}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_180.png[/img]{Against every fiber of your being, you turn the fight down. The reality is simple: the %companyname% is not ready for this battle. Unsurprisingly, the Oathtakers are not especially happy about this, and in fact show considerable concern that you would take a rare opportunity at slaying Oathbringers and piss all over it. As for the Oathbringers themselves, they laugh and crow at you as you leave.%SPEECH_ON%Young Anselm saw nothing good in you, Oathtakers! Your visions of him are a lie! Your whole existence is a lie! I'd say join us while you can, but we want nothing to do with you worms!%SPEECH_OFF%You pray that in the coming days you will be able to prove to your men that you made the right decision here.}\""
   },
   {
@@ -164,7 +164,7 @@
     "key": "Damnit!",
     "original": "Damnit!",
     "translation": "该死的！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Damnit!'"
   },
   {
@@ -172,7 +172,7 @@
     "key": "You gain ",
     "original": "You gain ",
     "translation": "你获得了",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain ' + item.getName()"
   },
   {
@@ -180,7 +180,7 @@
     "key": "I've selected everyone I wish to. Now defeat those Oathbringers!",
     "original": "I've selected everyone I wish to. Now defeat those Oathbringers!",
     "translation": "人选定了。现在去打败那些渡誓者！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"I've selected everyone I wish to. Now defeat those Oathbringers!\""
   },
   {
@@ -188,7 +188,7 @@
     "key": "[img]gfx/ui/events/event_180.png[/img]The Oathbringers stand before you, waiting for you to pick your champions.\n\n",
     "original": "[img]gfx/ui/events/event_180.png[/img]The Oathbringers stand before you, waiting for you to pick your champions.\n\n",
     "translation": "[img]gfx/ui/events/event_180.png[/img]渡誓者站在你面前，等你挑选出战的勇士。\n\n",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Text = '[img]gfx/ui/events/event_180.png[/img]The Oathbringers stand before you, waiting for you to pick your champions.\n\n'"
   },
   {
@@ -196,7 +196,7 @@
     "key": "Reclaimed Young Anselm's jawbone",
     "original": "Reclaimed Young Anselm's jawbone",
     "translation": "夺回了小安瑟姆的下颌骨",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(2.0, \"Reclaimed Young Anselm's jawbone\")"
   }
 ]

@@ -4,7 +4,7 @@
     "key": "Root",
     "original": "Root",
     "translation": "定身",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Root'"
   }
 ]

@@ -4,7 +4,7 @@
     "key": "Footman's Armor",
     "original": "Footman's Armor",
     "translation": "步兵甲",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = \"Footman's Armor\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "A transitional armor consisting of a long mail shirt and a rivetted leather gambeson.",
     "original": "A transitional armor consisting of a long mail shirt and a rivetted leather gambeson.",
     "translation": "一件由长身链甲衫和铆钉皮制软甲组成的过渡型铠甲。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A transitional armor consisting of a long mail shirt and a rivetted leather gambeson.'"
   }
 ]

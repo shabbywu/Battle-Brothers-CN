@@ -4,7 +4,7 @@
     "key": "Pierced Hand",
     "original": "Pierced Hand",
     "translation": "手部穿孔",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Pierced Hand'"
   },
   {

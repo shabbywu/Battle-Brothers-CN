@@ -4,7 +4,7 @@
     "key": "%name% the barbarian took all the coin he earned with the company and ventured north. With his money, he gathered a band of warriors and conquered so many tribes that, last you heard, he had been ordained 'king of the north'.",
     "original": "%name% the barbarian took all the coin he earned with the company and ventured north. With his money, he gathered a band of warriors and conquered so many tribes that, last you heard, he had been ordained 'king of the north'.",
     "translation": "野蛮人%name%带着他在战团挣到的钱，前往北方冒险。他用他的钱召集了一群战士，征服了许多部落，据你上次听到的消息，他被拥立为了“北方之王”。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.GoodEnding = \"%name% the barbarian took all the coin he earned with the company and ventured north. With his money, he gathered a band of warriors and conquered so many tribes that, last you heard, he had been ordained 'king of the north'.\""
   },
   {
@@ -28,7 +28,7 @@
     "key": "{%name% survived the battle between yourself and his own tribe of warriors. He offered himself to your company or to your sword. Impressed by his bravery, you chose to take him in. A foreign brute, he hardly speaks your native tongue and he is not well li",
     "original": "{%name% survived the battle between yourself and his own tribe of warriors. He offered himself to your company or to your sword. Impressed by his bravery, you chose to take him in. A foreign brute, he hardly speaks your native tongue and he is not well liked by the rest of the company. But if anything can bond two men it is fighting beside one another, killing when it counts, and drinking the night away at the tavern.}",
     "translation": "{在你和他部落的战斗中，%name%幸存了下来。他要求加入你的战团，或是接受你的处决。你被他的勇敢打动，收留了他。作为一个化外之民，他只会说几句你的家乡话，也不受战团里的人待见。但要说有什么能把两个人联系在一起，那无疑是并肩作战，紧要关头合力杀敌，然后在酒馆里痛饮一夜。}",
-    "stage": 1,
+    "stage": 5,
     "context": "return '{%name% survived the battle between yourself and his own tribe of warriors. He offered himself to your company or to your sword. Impressed by his bravery, you chose to take him in. A foreign brute, he hardly speaks your native tongue and he is not well liked by the rest of the company. But if anything can bond two men it is fighting beside one another, killing when it counts, and drinking the night away at the tavern.}';"
   }
 ]

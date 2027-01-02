@@ -4,7 +4,7 @@
     "key": " seconds.",
     "original": " seconds.",
     "translation": "秒。",
-    "stage": 1,
+    "stage": 5,
     "context": "\"[] Evaluating \" + this.getID() + \" took \" + timeTaken + \" seconds.\""
   },
   {
@@ -12,7 +12,7 @@
     "key": " took ",
     "original": " took ",
     "translation": "用时",
-    "stage": 1,
+    "stage": 5,
     "context": "\"[] Evaluating \" + this.getID() + \" took \" + timeTaken + \" seconds.\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "[] Evaluating ",
     "original": "[] Evaluating ",
     "translation": "[]评估",
-    "stage": 1,
+    "stage": 5,
     "context": "\"[] Evaluating \" + this.getID() + \" took \" + timeTaken + \" seconds.\""
   }
 ]

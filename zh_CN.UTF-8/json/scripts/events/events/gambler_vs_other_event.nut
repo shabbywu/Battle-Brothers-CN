@@ -4,7 +4,7 @@
     "key": " suffers light wounds",
     "original": " suffers light wounds",
     "translation": "受到了轻微伤",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Gambler.getName() + ' suffers light wounds'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Save it for battle.",
     "original": "Save it for battle.",
     "translation": "把力气留到上战场的时候吧。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Save it for battle.'"
   },
   {

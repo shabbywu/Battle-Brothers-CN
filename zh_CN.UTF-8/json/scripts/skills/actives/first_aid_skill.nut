@@ -12,7 +12,7 @@
     "key": "Save yourself from bleeding to death by applying pressure and provisional bandaging to any such wound. Does not heal hitpoints. Can not be used while engaged in melee.",
     "original": "Save yourself from bleeding to death by applying pressure and provisional bandaging to any such wound. Does not heal hitpoints. Can not be used while engaged in melee.",
     "translation": "通过对伤口施加压力并进行临时包扎防止自己流血致死。不能恢复生命值。无法在陷入近战时使用。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Save yourself from bleeding to death by applying pressure and provisional bandaging to any such wound. Does not heal hitpoints. Can not be used while engaged in melee.'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "]Can not be used because this character is engaged in melee[/color]",
     "original": "]Can not be used because this character is engaged in melee[/color]",
     "translation": "]角色陷入近战，无法使用[/color]",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + ']Can not be used because this character is engaged in melee[/color]'"
   },
   {

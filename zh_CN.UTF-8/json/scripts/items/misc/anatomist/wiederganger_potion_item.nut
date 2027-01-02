@@ -4,7 +4,7 @@
     "key": "Potion of Leather Skin",
     "original": "Potion of Leather Skin",
     "translation": "厚皮药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Potion of Leather Skin'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Mutates the body, causing sickness",
     "original": "Mutates the body, causing sickness",
     "translation": "会让使用者的身体发生突变并导致疾病",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Mutates the body, causing sickness'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "When consumed, this powerful concoction alters the flesh to react immediately to sudden blows, protecting the body from severe injury! Don't mind the smell, that's just a sign of its potency.",
     "original": "When consumed, this powerful concoction alters the flesh to react immediately to sudden blows, protecting the body from severe injury! Don't mind the smell, that's just a sign of its potency.",
     "translation": "饮下这剂强效药水后，你的血肉就能在遭受突如其来的打击时立刻作出反应，护你免受严重创伤！别嫌味道难闻，那正说明它药力十足。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = \"When consumed, this powerful concoction alters the flesh to react immediately to sudden blows, protecting the body from severe injury! Don't mind the smell, that's just a sign of its potency.\""
   },
   {
@@ -36,7 +36,7 @@
     "key": "Right-click or drag onto the currently selected character in order to drink. This item will be consumed in the process.",
     "original": "Right-click or drag onto the currently selected character in order to drink. This item will be consumed in the process.",
     "translation": "右键单击或拖动到当前选定的角色上进行饮用。此物品会在使用过程中消耗掉。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Right-click or drag onto the currently selected character in order to drink. This item will be consumed in the process.'"
   }
 ]

@@ -12,7 +12,7 @@
     "key": "Increases the amount of trade goods for sale by 1 for each location that produces them, like salt near salt mines, allowing you to trade at higher volumes",
     "original": "Increases the amount of trade goods for sale by 1 for each location that produces them, like salt near salt mines, allowing you to trade at higher volumes",
     "translation": "使每个产出贸易商品（如盐）的定居点附属地点（如盐矿）供货量加1，以便你以更大数量进行交易",
-    "stage": 1,
+    "stage": 5,
     "context": "'Increases the amount of trade goods for sale by 1 for each location that produces them, like salt near salt mines, allowing you to trade at higher volumes'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "The Trader",
     "original": "The Trader",
     "translation": "商人",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'The Trader'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Sold ",
     "original": "Sold ",
     "translation": "售出",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Requirements[0].Text = 'Sold ' + this.Math.min(25, this.World.Statistics.getFlags().getAsInt('TradeGoodsSold')) + '/25 trade goods'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Southern traders are renowned for their bartering skills. Lucky you that you could convince one such master of haggling to join your company. And at such a bargain!",
     "original": "Southern traders are renowned for their bartering skills. Lucky you that you could convince one such master of haggling to join your company. And at such a bargain!",
     "translation": "南方商人以讨价还价的本事闻名。你竟能说动这么一位砍价高手加入战团，真够走运的。还只花了这么点钱！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Southern traders are renowned for their bartering skills. Lucky you that you could convince one such master of haggling to join your company. And at such a bargain!'"
   }
 ]

@@ -4,7 +4,7 @@
     "key": "Coat",
     "original": "Coat",
     "translation": "外衣",
-    "stage": 1,
+    "stage": 5,
     "context": "'Coat'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Mail Shirt",
     "original": "Mail Shirt",
     "translation": "链甲衫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mail Shirt'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Black",
     "original": "Black",
     "translation": "黑甲",
-    "stage": 1,
+    "stage": 5,
     "context": "'Black'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Skin",
     "original": "Skin",
     "translation": "皮肤",
-    "stage": 1,
+    "stage": 5,
     "context": "'Skin'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "A well-crafted and hardened leather armor supported by a padded gambeson and chainmail. Light to wear but very sturdy.",
     "original": "A well-crafted and hardened leather armor supported by a padded gambeson and chainmail. Light to wear but very sturdy.",
     "translation": "一件穿在填充软甲和链甲外的精制硬化皮甲。穿着虽轻但非常结实。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A well-crafted and hardened leather armor supported by a padded gambeson and chainmail. Light to wear but very sturdy.'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Peel",
     "original": "Peel",
     "translation": "外皮",
-    "stage": 1,
+    "stage": 5,
     "context": "'Peel'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Nightcloak",
     "original": "Nightcloak",
     "translation": "夜斗篷",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nightcloak'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Guard",
     "original": "Guard",
     "translation": "守卫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Guard'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Leather Armor",
     "original": "Leather Armor",
     "translation": "皮甲",
-    "stage": 1,
+    "stage": 5,
     "context": "'Leather Armor'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "Leather Cuirass",
     "original": "Leather Cuirass",
     "translation": "皮胸甲",
-    "stage": 1,
+    "stage": 5,
     "context": "'Leather Cuirass'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Dark Omen",
     "original": "Dark Omen",
     "translation": "黑暗预兆",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dark Omen'"
   }
 ]

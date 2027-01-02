@@ -12,7 +12,7 @@
     "key": " suffers light wounds",
     "original": " suffers light wounds",
     "translation": "受到了轻微伤",
-    "stage": 1,
+    "stage": 5,
     "context": "text = bro.getName() + ' suffers light wounds'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "What a dame.",
     "original": "What a dame.",
     "translation": "这老太婆可真有一套。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'What a dame.'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "You gain ",
     "original": "You gain ",
     "translation": "你获得了",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain ' + item.getName()"
   },
   {
@@ -44,7 +44,7 @@
     "key": "[/color] Crowns",
     "original": "[/color] Crowns",
     "translation": "[/color]克朗",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain [color=' + this.Const.UI.Color.PositiveEventValue + ']' + money + '[/color] Crowns'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "[img]gfx/ui/events/event_11.png[/img]{You take a good look around you. If the hag had an ambush waiting somewhere you certainly don't see it. With a wave of your hand, you order the company to ransack her place. A few brothers slide into her tent and star",
     "original": "[img]gfx/ui/events/event_11.png[/img]{You take a good look around you. If the hag had an ambush waiting somewhere you certainly don't see it. With a wave of your hand, you order the company to ransack her place. A few brothers slide into her tent and start picking it apart, flipping tables and yanking out drawers. The old woman steps aside, and keeps stepping, and keeps stepping. She's... grinning?%SPEECH_ON%Ay, take a look at this thing!%SPEECH_OFF%You turn back to see one of the mercenaries grabbing an orb that hangs from the tent ceiling. He yanks it down. The chain goes taut, snags, and there's a clank of a wire snapping loose. Blue sparks sidewind up the chain and zip down the length right into the orb. You don't hear a thing. The tent rips apart in a burst of blue flame and the pole punches into the sky and the silhouettes of sellswords stumble through the hot smoke. Grey and burning daisies twist through the air. You augur your ears to get your hearing back and then look to see where the woman is, but she's gone. Pursing your lips, you rush to see what damage has been done.}",
     "translation": "[img]gfx/ui/events/event_11.png[/img]{你仔细环顾四周。就算这老太婆设了埋伏，你也没看出什么端倪。你挥了一下手，让战团洗劫她的帐篷。几名兄弟溜进她的帐篷，开始翻找，翻桌子，拉抽屉。老妇人退到了一边，然后继续退，一边退一边...在笑？%SPEECH_ON%看看这个东西！%SPEECH_OFF%你转过身去，看到其中一名佣兵拿着一颗悬挂在帐篷天花板上的珠子。他把它拽了下来。链子绷紧，突然卡住，随即传来一声金属丝崩脱的脆响。蓝色的火花沿着链子蜿蜒而上，又飞快地蹿回珠子里。你没听到声音。帐篷在一片蓝色的火焰中炸开，帐篷的支杆冲过了天际，佣兵们的剪影笨拙地从火烟中走出。灰色而燃烧的雏菊在空中扭曲。你掏了掏耳朵，想恢复听力，然后看看老妇人在哪里，但她已经不见了。抿着嘴，你赶紧查看造成了什么样的伤害。}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_11.png[/img]{You take a good look around you. If the hag had an ambush waiting somewhere you certainly don't see it. With a wave of your hand, you order the company to ransack her place. A few brothers slide into her tent and start picking it apart, flipping tables and yanking out drawers. The old woman steps aside, and keeps stepping, and keeps stepping. She's... grinning?%SPEECH_ON%Ay, take a look at this thing!%SPEECH_OFF%You turn back to see one of the mercenaries grabbing an orb that hangs from the tent ceiling. He yanks it down. The chain goes taut, snags, and there's a clank of a wire snapping loose. Blue sparks sidewind up the chain and zip down the length right into the orb. You don't hear a thing. The tent rips apart in a burst of blue flame and the pole punches into the sky and the silhouettes of sellswords stumble through the hot smoke. Grey and burning daisies twist through the air. You augur your ears to get your hearing back and then look to see where the woman is, but she's gone. Pursing your lips, you rush to see what damage has been done.}\""
   },
   {
@@ -60,7 +60,7 @@
     "key": "[img]gfx/ui/events/event_11.png[/img]{A card reader such as this has probably done a fair bit of business, enough so that you wouldn't mind taking it for yourself. You order the company to pick the place apart. The woman says nothing as you move her out o",
     "original": "[img]gfx/ui/events/event_11.png[/img]{A card reader such as this has probably done a fair bit of business, enough so that you wouldn't mind taking it for yourself. You order the company to pick the place apart. The woman says nothing as you move her out of the way, and she says nothing as the sellswords swarm her tent and tilt its pole to the ground. She smiles a little as they throw the goatskin tarp off to see the loot like magicians unveiling a failed trick. The smile fades as they begin to pick through her things, their boots crushing and smashing anything of no use to them. The hag shrugs and holds up two cards seemingly pulled right out of her sleeves.%SPEECH_ON%Tell me, sellsword, what do you see?%SPEECH_OFF%You take a look. The tarot cards depict a group of knights ransacking a village, and another is of a graveyard guarded by a particularly punitive keeper. You shrug and tell her she keeps those two cards tucked for events just like this and you're no fool to the notion of a helpless hag being runover on the road. You tell her she may have scared a few robbers with that trick, but you're not so easily fooled. She laughs.%SPEECH_ON%You are as wise as you are cruel.%SPEECH_OFF%Damn straight. Now let's see what the company has found.}",
     "translation": "[img]gfx/ui/events/event_11.png[/img]{这样的占卜师想必赚了不少，你倒不介意把那些钱据为己有。你命战团把这里翻个底朝天。你把老妇人推到一边，她一声不吭。佣兵们一拥而上，扳倒帐篷的支杆，她依然沉默。他们掀开山羊皮篷布查看战利品，活像戏法变砸了还要揭幕的戏法师。她微微一笑，等他们翻起她的家当，把没用的东西一脚脚踩碎，那点笑意就消失了。老巫婆耸了耸肩，从袖子里拿出两张牌。%SPEECH_ON%告诉我，雇佣兵，你看到了什么？%SPEECH_OFF%你看了看。一张塔罗牌描绘了一群骑士正在抢劫一座村庄，另一张牌则是一片墓地，由一个动辄施以严惩的守墓人看守。你耸耸肩，告诉她你早就看出她把这两张牌藏在袖子里就是为了应付这种场面。路边有个任人欺凌的无助老太婆？你可没傻到相信这套说辞。这把戏也许吓跑过几个劫匪，可骗不了你。她笑了。%SPEECH_ON%你既聪明又残忍。%SPEECH_OFF%你说得没错。现在让我们看看战团找到了什么。}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_11.png[/img]{A card reader such as this has probably done a fair bit of business, enough so that you wouldn't mind taking it for yourself. You order the company to pick the place apart. The woman says nothing as you move her out of the way, and she says nothing as the sellswords swarm her tent and tilt its pole to the ground. She smiles a little as they throw the goatskin tarp off to see the loot like magicians unveiling a failed trick. The smile fades as they begin to pick through her things, their boots crushing and smashing anything of no use to them. The hag shrugs and holds up two cards seemingly pulled right out of her sleeves.%SPEECH_ON%Tell me, sellsword, what do you see?%SPEECH_OFF%You take a look. The tarot cards depict a group of knights ransacking a village, and another is of a graveyard guarded by a particularly punitive keeper. You shrug and tell her she keeps those two cards tucked for events just like this and you're no fool to the notion of a helpless hag being runover on the road. You tell her she may have scared a few robbers with that trick, but you're not so easily fooled. She laughs.%SPEECH_ON%You are as wise as you are cruel.%SPEECH_OFF%Damn straight. Now let's see what the company has found.}\""
   },
   {
@@ -92,7 +92,7 @@
     "key": "[img]gfx/ui/events/event_11.png[/img]{The tent closes shut as you step in. An orange glow flicks and bobs from a lantern. Groaning, the old woman leans into it with a candlestick and broadens the light to a table and two chairs. She motions toward them.%S",
     "original": "[img]gfx/ui/events/event_11.png[/img]{The tent closes shut as you step in. An orange glow flicks and bobs from a lantern. Groaning, the old woman leans into it with a candlestick and broadens the light to a table and two chairs. She motions toward them.%SPEECH_ON%Sit.%SPEECH_OFF%You sit. She sits. She smacks her lips over toothless gums and nods and begins flipping the cards.%SPEECH_ON%First there is...%SPEECH_OFF%You lean forward to get a better look and the table breaks beneath your weight. The cards go fluttering and the woman falls backwards and the candle goes flying. You catch its stick midair with one hand and rush to save the lady from falling with the other. You set her back down and give her candle back. She stares at you, grinning with a black rim of a smile, her eyes squinted into dots.%SPEECH_ON%Let's forget this happened and say you get all that you ever wished for, sellsword, starting with this.%SPEECH_OFF%She gives you a slobbery kiss on the forehead and prods you with a dagger handle.%SPEECH_ON%Deal!%SPEECH_OFF%}",
     "translation": "[img]gfx/ui/events/event_11.png[/img]{当你走进帐篷，帐篷就闭上了。一盏灯笼发出橙色的光芒。老婆子哼哼着把烛台凑过去点火，烛光照亮了一张桌子和两把椅子。她朝着桌子做了一个手势。%SPEECH_ON%坐下。%SPEECH_OFF%你坐了下来，她也坐了下来。她咂着嘴唇，嚼动着没有牙齿的牙龈，点点头，开始翻牌。%SPEECH_ON%先是这张牌...%SPEECH_OFF%你向前靠了一下，想看得更仔细，结果当你的重量落在桌子上的时候，桌子断裂了。牌飞舞着，老婆子向后倒去，蜡烛也飞了出去。你一手在半空接住烛台，另一手赶紧扶住老婆子。你让她重新坐下，把烛台还给她。她看着你，露出了一丝黑边的笑容，眯起眼睛看着你。%SPEECH_ON%咱们就当这事没发生过，算你往后心想事成，佣兵。先从这个开始。%SPEECH_OFF%她在你额头上吧唧亲了一口，留下一摊口水，又用匕首柄戳了戳你。%SPEECH_ON%成交！%SPEECH_OFF%}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_11.png[/img]{The tent closes shut as you step in. An orange glow flicks and bobs from a lantern. Groaning, the old woman leans into it with a candlestick and broadens the light to a table and two chairs. She motions toward them.%SPEECH_ON%Sit.%SPEECH_OFF%You sit. She sits. She smacks her lips over toothless gums and nods and begins flipping the cards.%SPEECH_ON%First there is...%SPEECH_OFF%You lean forward to get a better look and the table breaks beneath your weight. The cards go fluttering and the woman falls backwards and the candle goes flying. You catch its stick midair with one hand and rush to save the lady from falling with the other. You set her back down and give her candle back. She stares at you, grinning with a black rim of a smile, her eyes squinted into dots.%SPEECH_ON%Let's forget this happened and say you get all that you ever wished for, sellsword, starting with this.%SPEECH_OFF%She gives you a slobbery kiss on the forehead and prods you with a dagger handle.%SPEECH_ON%Deal!%SPEECH_OFF%}\""
   },
   {
@@ -116,7 +116,7 @@
     "key": "[img]gfx/ui/events/event_11.png[/img]{You step into the tent. A concerned %randombrother% looks in as the folds close him and the rest of the world out. The old woman lights a candle and carries it to her seat. Ironically, her olden shapes take further pr",
     "original": "[img]gfx/ui/events/event_11.png[/img]{You step into the tent. A concerned %randombrother% looks in as the folds close him and the rest of the world out. The old woman lights a candle and carries it to her seat. Ironically, her olden shapes take further prominence in the dark as shadows find crevices you never knew could exist on a person, and her skin brims with lightning brought permanence. She immediately starts flipping cards and speaking.%SPEECH_ON%Defeat. Speculation. Doubt.%SPEECH_OFF%Poorly painted knights come and go, their limbs askew in bizarre poses.%SPEECH_ON%More defeat. But, also, victory. Many victories. You forget weakness. You grow tired of its contagious nature. You become powerful. Strength is survival. And there you are. Old. You die.%SPEECH_OFF%Raising an eyebrow you grab that last card and slide it into the light. You see a man with a long grey beard sitting in a chair. You tell the woman you've never really been able to grow a beard and she snuffs the candle out and shoos you out of the tent.}",
     "translation": "[img]gfx/ui/events/event_11.png[/img]{你迈步走进帐篷，%randombrother%担忧地朝里张望，帐帘合拢，将他和外面的世界一同隔绝。老妇人点燃蜡烛，拿到她的位置上。讽刺的是，在黑暗中，她反而更显苍老。阴影填满了你想不到人身上会有的沟壑，皮肤上仿佛刻满了一道道闪电。她立刻翻牌并开始占卜。%SPEECH_ON%失败。猜测。怀疑。%SPEECH_OFF%一张张画得粗陋的骑士牌在眼前掠过，他们的肢体扭曲成奇怪的姿势。%SPEECH_ON%更多的失败，但也有胜利。许多胜利。你忘记了脆弱，你对它的传染性感到厌倦。你变得强大。强者才能活下来。你老了。你死了。%SPEECH_OFF%你挑起眉毛看着最后一张牌并将它推到了光线下。你看到一个留着长长灰胡子的男人坐在一个椅子上。你告诉这位妇人你从未真正长出胡子，她就吹灭了蜡烛并把你撵出了帐篷。}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_11.png[/img]{You step into the tent. A concerned %randombrother% looks in as the folds close him and the rest of the world out. The old woman lights a candle and carries it to her seat. Ironically, her olden shapes take further prominence in the dark as shadows find crevices you never knew could exist on a person, and her skin brims with lightning brought permanence. She immediately starts flipping cards and speaking.%SPEECH_ON%Defeat. Speculation. Doubt.%SPEECH_OFF%Poorly painted knights come and go, their limbs askew in bizarre poses.%SPEECH_ON%More defeat. But, also, victory. Many victories. You forget weakness. You grow tired of its contagious nature. You become powerful. Strength is survival. And there you are. Old. You die.%SPEECH_OFF%Raising an eyebrow you grab that last card and slide it into the light. You see a man with a long grey beard sitting in a chair. You tell the woman you've never really been able to grow a beard and she snuffs the candle out and shoos you out of the tent.}\""
   },
   {
@@ -124,7 +124,7 @@
     "key": "You gain [color=",
     "original": "You gain [color=",
     "translation": "你获得了[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain [color=' + this.Const.UI.Color.PositiveEventValue + ']' + money + '[/color] Crowns'"
   },
   {
@@ -132,7 +132,7 @@
     "key": "I should stop shaving.",
     "original": "I should stop shaving.",
     "translation": "我应该停止刮胡子。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'I should stop shaving.'"
   },
   {

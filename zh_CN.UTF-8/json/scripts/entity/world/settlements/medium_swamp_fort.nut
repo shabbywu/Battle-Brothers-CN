@@ -4,7 +4,7 @@
     "key": "Kolkburg",
     "original": "Kolkburg",
     "translation": "流蚀堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Teichburg",
     "original": "Teichburg",
     "translation": "湖堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Marschburg",
     "original": "Marschburg",
     "translation": "沼地堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Schwarzburg",
     "original": "Schwarzburg",
     "translation": "黑堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Muckenburg",
     "original": "Muckenburg",
     "translation": "蝇咬堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Nebelburg",
     "original": "Nebelburg",
     "translation": "云雾堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Furthburg",
     "original": "Furthburg",
     "translation": "河渡堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Pfuhlburg",
     "original": "Pfuhlburg",
     "translation": "浊池堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -76,7 +76,7 @@
     "key": "Krautburg",
     "original": "Krautburg",
     "translation": "甘蓝堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Egelburg",
     "original": "Egelburg",
     "translation": "水蛭堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Schlammburg",
     "original": "Schlammburg",
     "translation": "泥沙堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -100,7 +100,7 @@
     "key": "Froschburg",
     "original": "Froschburg",
     "translation": "蛙鸣堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Fennburg",
     "original": "Fennburg",
     "translation": "淤地堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -116,7 +116,7 @@
     "key": "Moosburg",
     "original": "Moosburg",
     "translation": "覆苔堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -124,7 +124,7 @@
     "key": "A stone keep controlling routes through and access to the surrounding swamps and marshes.",
     "original": "A stone keep controlling routes through and access to the surrounding swamps and marshes.",
     "translation": "这座石堡扼守着通往和穿过周边沼泽湿地的道路。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A stone keep controlling routes through and access to the surrounding swamps and marshes.'"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Molchburg",
     "original": "Molchburg",
     "translation": "蝾螈堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -140,7 +140,7 @@
     "key": "Schilfburg",
     "original": "Schilfburg",
     "translation": "芦苇堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -148,7 +148,7 @@
     "key": "Grunburg",
     "original": "Grunburg",
     "translation": "绿堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -156,7 +156,7 @@
     "key": "Bruchburg",
     "original": "Bruchburg",
     "translation": "裂沼堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -164,7 +164,7 @@
     "key": "Schlickburg",
     "original": "Schlickburg",
     "translation": "淤泥堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -172,7 +172,7 @@
     "key": "Kaltenburg",
     "original": "Kaltenburg",
     "translation": "寒水堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -180,7 +180,7 @@
     "key": "Moorburg",
     "original": "Moorburg",
     "translation": "沼堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -188,7 +188,7 @@
     "key": "Torfburg",
     "original": "Torfburg",
     "translation": "泥炭堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -196,7 +196,7 @@
     "key": "Birkenburg",
     "original": "Birkenburg",
     "translation": "桦林堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -204,7 +204,7 @@
     "key": "Brookburg",
     "original": "Brookburg",
     "translation": "流溪堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -212,7 +212,7 @@
     "key": "Riedburg",
     "original": "Riedburg",
     "translation": "芦苇堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -220,7 +220,7 @@
     "key": "Dunkelburg",
     "original": "Dunkelburg",
     "translation": "林翳堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -228,7 +228,7 @@
     "key": "Senkburg",
     "original": "Senkburg",
     "translation": "潜堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -236,7 +236,7 @@
     "key": "Morastburg",
     "original": "Morastburg",
     "translation": "泥塘堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -244,7 +244,7 @@
     "key": "Suhlburg",
     "original": "Suhlburg",
     "translation": "泥潭堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -252,7 +252,7 @@
     "key": "Rohrburg",
     "original": "Rohrburg",
     "translation": "苇荡堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -260,7 +260,7 @@
     "key": "Brackenburg",
     "original": "Brackenburg",
     "translation": "犬吠堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -268,7 +268,7 @@
     "key": "Stakenburg",
     "original": "Stakenburg",
     "translation": "撑船堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   },
   {
@@ -276,7 +276,7 @@
     "key": "Brunnburg",
     "original": "Brunnburg",
     "translation": "井堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Schwarzburg','Moosburg','Pfuhlburg','Moorburg','Furthburg','Stakenburg','Kolkburg','Torfburg','Krautburg','Birkenburg','Brunnburg','Kaltenburg','Grunburg','Suhlburg','Brookburg','Muckenburg','Egelburg','Dunkelburg','Nebelburg','Bruchburg','Morastburg','Froschburg','Schlammburg','Brackenburg','Molchburg','Teichburg','Fennburg','Riedburg','Schlickburg','Senkburg','Rohrburg','Marschburg','Schilfburg'])"
   }
 ]

@@ -12,7 +12,7 @@
     "key": "]100%[/color] chance to severely stun on a hit",
     "original": "]100%[/color] chance to severely stun on a hit",
     "translation": "]100%[/color] 几率严重击晕目标",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Has a [color=' + this.Const.UI.Color.PositiveValue + ']100%[/color] chance to severely stun on a hit'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Has a [color=",
     "original": "Has a [color=",
     "translation": "命中时有 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Has a [color=' + this.Const.UI.Color.PositiveValue + ']' + this.m.StunChance + '%[/color] chance to stun for two turns on a hit'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "%[/color] chance to stun for two turns on a hit",
     "original": "%[/color] chance to stun for two turns on a hit",
     "translation": "%[/color] 几率击晕目标 2 回合",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Has a [color=' + this.Const.UI.Color.PositiveValue + ']' + this.m.StunChance + '%[/color] chance to stun for two turns on a hit'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "b9822957444db8781f1b5beea201a5c0706428ebdd8ea39cf50754a7dfd488f0",
     "original": "]100%[/color] chance to stun for two turns on a hit",
     "translation": "]100%[/color]几率造成昏迷2回合",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Has a [color=\" + this.Const.UI.Color.PositiveValue + \"]100%[/color] chance to stun for two turns on a hit\""
   }
 ]

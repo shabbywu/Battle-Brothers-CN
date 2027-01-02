@@ -4,7 +4,7 @@
     "key": ": Using Adrenaline!",
     "original": ": Using Adrenaline!",
     "translation": ": 使用肾上腺素！",
-    "stage": 1,
+    "stage": 5,
     "context": "\"* \" + _entity.getName() + \": Using Adrenaline!\""
   },
   {
@@ -12,7 +12,7 @@
     "key": ": Waiting until using Adrenaline!",
     "original": ": Waiting until using Adrenaline!",
     "translation": "：等待直到使用肾上腺素！",
-    "stage": 1,
+    "stage": 5,
     "context": "\"* \" + _entity.getName() + \": Waiting until using Adrenaline!\""
   }
 ]

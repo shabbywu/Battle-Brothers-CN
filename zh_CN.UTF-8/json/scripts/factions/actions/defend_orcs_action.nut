@@ -12,7 +12,7 @@
     "key": "Orcs",
     "original": "Orcs",
     "translation": "兽人",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getFaction().spawnEntity(spawnpoints[i], 'Orcs', False, this.Const.World.Spawn.OrcDefenders, this.m.Settlement.getResources() * 0.6600000262260437)"
   }
 ]

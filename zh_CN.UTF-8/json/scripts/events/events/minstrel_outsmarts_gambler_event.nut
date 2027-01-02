@@ -12,7 +12,7 @@
     "key": "Cheeky little git.",
     "original": "Cheeky little git.",
     "translation": "这臭小子，脸皮真厚。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Cheeky little git.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Has outsmarted ",
     "original": "Has outsmarted ",
     "translation": "智胜 ",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Minstrel.improveMood(1.0, 'Has outsmarted ' + _event.m.Gambler.getName())"
   },
   {

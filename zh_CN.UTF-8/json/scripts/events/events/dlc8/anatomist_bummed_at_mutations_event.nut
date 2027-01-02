@@ -4,7 +4,7 @@
     "key": "Feel better soon, %anatomist%.",
     "original": "Feel better soon, %anatomist%.",
     "translation": "早日康复，%anatomist%。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Feel better soon, %anatomist%.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Upset at how his mutations have changed him",
     "original": "Upset at how his mutations have changed him",
     "translation": "变异对他的改变令他感到不安。",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Anatomist.worsenMood(1.25, 'Upset at how his mutations have changed him')"
   }
 ]

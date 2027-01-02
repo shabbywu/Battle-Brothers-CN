@@ -4,7 +4,7 @@
     "key": "Further mutations will cause a longer period of sickness",
     "original": "Further mutations will cause a longer period of sickness",
     "translation": "下次喝下突变药剂会导致更长时间的疾病",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Further mutations will cause a longer period of sickness'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Sensory Redundancy",
     "original": "Sensory Redundancy",
     "translation": "感官冗余",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Sensory Redundancy'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "]33%[/color] chance to resist the Dazed, Staggered, Stunned, Distracted, and Withered status effects",
     "original": "]33%[/color] chance to resist the Dazed, Staggered, Stunned, Distracted, and Withered status effects",
     "translation": "]33%[/color] 的几率抵抗茫然、趔趄、昏迷、分神和凋零效果",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.PositiveValue + ']33%[/color] chance to resist the Dazed, Staggered, Stunned, Distracted, and Withered status effects'"
   },
   {

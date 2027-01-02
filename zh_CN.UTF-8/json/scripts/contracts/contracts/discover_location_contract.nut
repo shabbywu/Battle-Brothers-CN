@@ -236,7 +236,7 @@
     "key": "At %townname%",
     "original": "At %townname%",
     "translation": "%townname%里",
-    "stage": 1,
+    "stage": 5,
     "context": "Title = 'At %townname%'"
   },
   {

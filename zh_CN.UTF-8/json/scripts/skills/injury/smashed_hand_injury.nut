@@ -12,7 +12,7 @@
     "key": "Smashed Hand",
     "original": "Smashed Hand",
     "translation": "手粉碎性骨折",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Smashed Hand'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "A hand smashed by blunt force makes it almost impossible to hold on to any kind of weapon.",
     "original": "A hand smashed by blunt force makes it almost impossible to hold on to any kind of weapon.",
     "translation": "这只手被重击砸得粉碎，几乎握不住任何武器。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A hand smashed by blunt force makes it almost impossible to hold on to any kind of weapon.'"
   }
 ]

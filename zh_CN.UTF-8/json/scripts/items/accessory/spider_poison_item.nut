@@ -4,7 +4,7 @@
     "key": "Is destroyed on use",
     "original": "Is destroyed on use",
     "translation": "使用即摧毁",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Is destroyed on use'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "A flask of oil laced with concentrated webknecht poison. Can be used to coat your weapons and arrowtips.",
     "original": "A flask of oil laced with concentrated webknecht poison. Can be used to coat your weapons and arrowtips.",
     "translation": "一瓶混合了浓缩蛛魔毒液的油，可以涂在你的武器和箭头上。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A flask of oil laced with concentrated webknecht poison. Can be used to coat your weapons and arrowtips.'"
   }
 ]

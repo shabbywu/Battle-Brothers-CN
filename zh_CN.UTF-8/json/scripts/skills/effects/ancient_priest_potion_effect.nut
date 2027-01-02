@@ -4,7 +4,7 @@
     "key": "Can not be reduced to Fleeing morale, only Breaking",
     "original": "Can not be reduced to Fleeing morale, only Breaking",
     "translation": "士气最低降至崩溃，不会溃逃",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Can not be reduced to Fleeing morale, only Breaking'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Further mutations will cause a longer period of sickness",
     "original": "Further mutations will cause a longer period of sickness",
     "translation": "下次喝下突变药剂会导致更长时间的疾病",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Further mutations will cause a longer period of sickness'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Synapse Blockage",
     "original": "Synapse Blockage",
     "translation": "突触阻塞",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Synapse Blockage'"
   },
   {

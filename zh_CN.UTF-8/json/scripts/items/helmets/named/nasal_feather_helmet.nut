@@ -4,7 +4,7 @@
     "key": "Ward",
     "original": "Ward",
     "translation": "守护",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ward'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Feathered Nasal Helmet",
     "original": "Feathered Nasal Helmet",
     "translation": "羽饰护鼻盔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Feathered Nasal Helmet'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Reinforced Helm",
     "original": "Reinforced Helm",
     "translation": "强化盔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Reinforced Helm'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Protector",
     "original": "Protector",
     "translation": "保护者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Protector'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Headguard",
     "original": "Headguard",
     "translation": "护头",
-    "stage": 1,
+    "stage": 5,
     "context": "'Headguard'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "A hardened nasal helmet with a unique neckguard made from leather scales.",
     "original": "A hardened nasal helmet with a unique neckguard made from leather scales.",
     "translation": "一顶带有特制皮鳞甲护颈的加硬护鼻盔。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A hardened nasal helmet with a unique neckguard made from leather scales.'"
   }
 ]

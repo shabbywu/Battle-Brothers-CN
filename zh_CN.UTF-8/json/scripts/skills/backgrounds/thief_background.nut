@@ -12,7 +12,7 @@
     "key": "the Snake",
     "original": "the Snake",
     "translation": "蛇",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Snake'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "the Burglar",
     "original": "the Burglar",
     "translation": "恶贼",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Burglar'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "the Snatcher",
     "original": "the Snatcher",
     "translation": "抢掠者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Snatcher'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "the Raven",
     "original": "the Raven",
     "translation": "·渡鸦",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Raven'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "the Thief",
     "original": "the Thief",
     "translation": "盗贼",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Thief'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "the Black Cat",
     "original": "the Black Cat",
     "translation": "黑猫",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Black Cat'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Quickfingers",
     "original": "Quickfingers",
     "translation": "快指",
-    "stage": 1,
+    "stage": 5,
     "context": "'Quickfingers'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "%name% the thief retired from fighting and disappeared off the map. You haven't heard word of the man since, but there are rumors that a certain nobleman had one of his vaults completely drained in a perfectly executed heist.",
     "original": "%name% the thief retired from fighting and disappeared off the map. You haven't heard word of the man since, but there are rumors that a certain nobleman had one of his vaults completely drained in a perfectly executed heist.",
     "translation": "盗贼%name%金盆洗手，不再打仗，随后便销声匿迹了。从那以后你再没听过他的消息，倒是有传言说，一位贵族的一座金库被人洗劫一空，整桩劫案干得天衣无缝。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.GoodEnding = \"%name% the thief retired from fighting and disappeared off the map. You haven't heard word of the man since, but there are rumors that a certain nobleman had one of his vaults completely drained in a perfectly executed heist.\""
   },
   {
@@ -76,7 +76,7 @@
     "key": "the Shadow",
     "original": "the Shadow",
     "translation": "影子",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Shadow'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "the Prince",
     "original": "the Prince",
     "translation": "王子",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Prince'"
   },
   {
@@ -100,7 +100,7 @@
     "key": "the Cutpurse",
     "original": "the Cutpurse",
     "translation": "掏包儿",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Cutpurse'"
   },
   {
@@ -108,7 +108,7 @@
     "key": "A good thief will have quick reflexes and the ability to evade any captors.",
     "original": "A good thief will have quick reflexes and the ability to evade any captors.",
     "translation": "一个厉害的盗贼反应迅速，能躲避任何抓捕者。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.BackgroundDescription = 'A good thief will have quick reflexes and the ability to evade any captors.'"
   },
   {

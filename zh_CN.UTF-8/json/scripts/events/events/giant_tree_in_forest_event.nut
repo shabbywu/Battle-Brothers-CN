@@ -12,7 +12,7 @@
     "key": "Saw a godtree with his own eyes",
     "original": "Saw a godtree with his own eyes",
     "translation": "亲眼看见一棵神树",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Monk.improveMood(2.0, 'Saw a godtree with his own eyes')"
   },
   {
@@ -28,7 +28,7 @@
     "key": "sha256:8c0fe2615e44db7e0f9708047193f6eea5e90331873812d64a08baec7fd89757",
     "original": "Fascinating.",
     "translation": "真不错。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Fascinating.\""
   }
 ]

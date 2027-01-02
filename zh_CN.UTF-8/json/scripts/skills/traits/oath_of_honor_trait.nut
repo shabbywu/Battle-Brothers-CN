@@ -12,7 +12,7 @@
     "key": "Starts combat at Confident morale if permitted by mood",
     "original": "Starts combat at Confident morale if permitted by mood",
     "translation": "如果心情允许，将以自信士气开始战斗",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Starts combat at Confident morale if permitted by mood'"
   },
   {

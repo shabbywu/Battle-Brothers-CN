@@ -4,7 +4,7 @@
     "key": "Looted Reinforced Mail",
     "original": "Looted Reinforced Mail",
     "translation": "掳获强化链甲",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Looted Reinforced Mail'"
   }
 ]

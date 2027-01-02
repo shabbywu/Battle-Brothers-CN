@@ -44,7 +44,7 @@
     "key": "Inflicts additional damage, the higher the user's current Initiative",
     "original": "Inflicts additional damage, the higher the user's current Initiative",
     "translation": "造成额外伤害，使用者当前主动值越高，伤害越高",
-    "stage": 1,
+    "stage": 5,
     "context": "text = \"Inflicts additional damage, the higher the user's current Initiative\""
   },
   {

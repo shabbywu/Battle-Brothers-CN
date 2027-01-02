@@ -12,7 +12,7 @@
     "key": "[img]gfx/ui/events/event_59.png[/img]You order your men to take what they can. The refugees reel back in horror. Women cry out, children, more confused than understanding, do the same. Some tearful men beg that you simply leave. Unfortunately for this ban",
     "original": "[img]gfx/ui/events/event_59.png[/img]You order your men to take what they can. The refugees reel back in horror. Women cry out, children, more confused than understanding, do the same. Some tearful men beg that you simply leave. Unfortunately for this band of useless tramps, the %companyname% takes what it wants. Your men freely sift through the crowds, eventually returning with their hauls.",
     "translation": "[img]gfx/ui/events/event_59.png[/img]你命令你的人拿走他们能拿走的东西。 难民们吓得东倒西歪。 妇女们哭喊起来，孩子们虽不明就里，也跟着哭喊。 一些泪流满面的人乞求你离开。 不幸的是，对于这帮无家可归的流浪汉来说，%companyname% 可以随心所欲。 你的手下在人群中肆意搜刮，最终带着他们的战利品返回了。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = '[img]gfx/ui/events/event_59.png[/img]You order your men to take what they can. The refugees reel back in horror. Women cry out, children, more confused than understanding, do the same. Some tearful men beg that you simply leave. Unfortunately for this band of useless tramps, the %companyname% takes what it wants. Your men freely sift through the crowds, eventually returning with their hauls.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "%refugee_bro%, you used to be a refugee. Talk to them?",
     "original": "%refugee_bro%, you used to be a refugee. Talk to them?",
     "translation": "%refugee_bro%，你以前是个难民。 和他们谈谈？",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = '%refugee_bro%, you used to be a refugee. Talk to them?'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Leave those poor folk alone.",
     "original": "Leave those poor folk alone.",
     "translation": "别再骚扰那些可怜的人了。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Leave those poor folk alone.'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "[img]gfx/ui/events/event_59.png[/img]You order your men to take what they can. The refugees reel back in horror and some protest as your brothers file into their ranks. Suddenly, one of the refugees takes a large stone and bashes %injured_bro% over the he",
     "original": "[img]gfx/ui/events/event_59.png[/img]You order your men to take what they can. The refugees reel back in horror and some protest as your brothers file into their ranks. Suddenly, one of the refugees takes a large stone and bashes %injured_bro% over the head with it. Women and children scream and a few other men grab onto the mercenaries, fighting over weapons still sheathed. But the wandering souls haven't eaten in days and their weakened bodies are no match for your men. The %companyname% takes what it wants.",
     "translation": "[img]gfx/ui/events/event_59.png[/img]你命令你的人拿走他们能拿走的东西。 当你的兄弟们列队进入难民的队伍时，难民们带着恐惧开始抗议。 突然，其中一个难民拿起一块大石头，砸向了 %injured_bro% 的头。 妇女和儿童尖叫着，其他几个男人抓住雇佣兵，争抢着他身上的武器。 但是这些瘦弱的人们已经好几天没有吃东西了，他们虚弱的身体根本无法与你的人匹敌。 %companyname% 拿走了他们想要的一切。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_59.png[/img]You order your men to take what they can. The refugees reel back in horror and some protest as your brothers file into their ranks. Suddenly, one of the refugees takes a large stone and bashes %injured_bro% over the head with it. Women and children scream and a few other men grab onto the mercenaries, fighting over weapons still sheathed. But the wandering souls haven't eaten in days and their weakened bodies are no match for your men. The %companyname% takes what it wants.\""
   },
   {
@@ -60,7 +60,7 @@
     "key": "Nice work with the niceties.",
     "original": "Nice work with the niceties.",
     "translation": "这几句好话说得漂亮。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Nice work with the niceties.'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "You gain ",
     "original": "You gain ",
     "translation": "你获得了",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain ' + this.Const.Strings.getArticle(sword.getName()) + sword.getName()"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Know your place, you fools.",
     "original": "Know your place, you fools.",
     "translation": "摆清楚你们的位置，白痴们。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Know your place, you fools.'"
   },
   {
@@ -100,7 +100,7 @@
     "key": "Share some of our provisions with those poor folk.",
     "original": "Share some of our provisions with those poor folk.",
     "translation": "和那些穷人分享我们的一些食物。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Share some of our provisions with those poor folk.'"
   },
   {
@@ -108,7 +108,7 @@
     "key": "They know better than to resist.",
     "original": "They know better than to resist.",
     "translation": "他们知道最好不要反抗。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'They know better than to resist.'"
   },
   {
@@ -116,7 +116,7 @@
     "key": "[img]gfx/ui/events/event_59.png[/img]{You tell %randombrother% to give the refugees some food. The disconcerted group stares at you incredulously as they're handed some bread and a carboy of water. An elderly fellow walks up and shakenly gets to his knees",
     "original": "[img]gfx/ui/events/event_59.png[/img]{You tell %randombrother% to give the refugees some food. The disconcerted group stares at you incredulously as they're handed some bread and a carboy of water. An elderly fellow walks up and shakenly gets to his knees to kiss your feet. You lift the man back up and tell him there is no need for such theatrics. A few of the mercenaries snicker and call you the 'The Dough of Doughs, the Stale Bread King.' | These people would be easily robbed, but you get the feeling such news wouldn't sit kindly when word of it spread about the region. Instead, you order %randombrother% to start handing out food and water. The refugees are annoyingly happy, glomming onto you as though you were a god throwing mana out of your hands. You've just some old food to get rid of. Then again, some say that when the old gods were more human, the men were more divine.}",
     "translation": "[img]gfx/ui/events/event_59.png[/img]{你叫 %randombrother% 给难民们一些食物。 当他们拿到一些面包和水的时候，不知所措的人们不可思议地盯着你。 一个老人走上前来，颤颤巍巍地跪下来亲吻你的脚。 你把他扶起来，告诉他没必要这么夸张。 你手下的一些雇佣兵窃笑着称你为“面团中的面团，陈面包大王”。 | 这些人很容易被抢劫，但是当这些消息在这个地区传开的时候，你觉得这样的消息不会是好消息。 相反，你命令 %randombrother% 去给这些难民分发食物和水。 难民们非常高兴，缠着你不放，仿佛你是个挥手就能撒下天粮的神。 而你只是扔掉了一些快要变质的食物。 不过，也有人说，当旧神更像人的时候，人也更接近神。}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_59.png[/img]{You tell %randombrother% to give the refugees some food. The disconcerted group stares at you incredulously as they're handed some bread and a carboy of water. An elderly fellow walks up and shakenly gets to his knees to kiss your feet. You lift the man back up and tell him there is no need for such theatrics. A few of the mercenaries snicker and call you the 'The Dough of Doughs, the Stale Bread King.' | These people would be easily robbed, but you get the feeling such news wouldn't sit kindly when word of it spread about the region. Instead, you order %randombrother% to start handing out food and water. The refugees are annoyingly happy, glomming onto you as though you were a god throwing mana out of your hands. You've just some old food to get rid of. Then again, some say that when the old gods were more human, the men were more divine.}\""
   },
   {
@@ -124,7 +124,7 @@
     "key": "Travel safely.",
     "original": "Travel safely.",
     "translation": "一路平安。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Travel safely.'"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Search them for valuables!",
     "original": "Search them for valuables!",
     "translation": "搜他们的贵重物品！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Search them for valuables!'"
   }
 ]

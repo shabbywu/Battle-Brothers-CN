@@ -4,7 +4,7 @@
     "key": "[img]gfx/ui/events/event_05.png[/img]You get up and shake the hands of each man. While you loudly state that you wish it didn't come to this, you are secretly beaming at the fact you now have more crowns at your disposal.",
     "original": "[img]gfx/ui/events/event_05.png[/img]You get up and shake the hands of each man. While you loudly state that you wish it didn't come to this, you are secretly beaming at the fact you now have more crowns at your disposal.",
     "translation": "[img]gfx/ui/events/event_05.png[/img]你站起来和每个人握手。 当你大声地说你希望事情不会发展到这个地步时，你却暗自庆幸自己现在有了更多的克朗可以支配。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]You get up and shake the hands of each man. While you loudly state that you wish it didn't come to this, you are secretly beaming at the fact you now have more crowns at your disposal.\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "Let's go hire some more men for the company!",
     "original": "Let's go hire some more men for the company!",
     "translation": "来让我们雇佣更多的人加入战团！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Let's go hire some more men for the company!\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "This is the way we shall do it then - thank you all for your sacrifice.",
     "original": "This is the way we shall do it then - thank you all for your sacrifice.",
     "translation": "那就这么办吧，感谢各位的牺牲。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'This is the way we shall do it then - thank you all for your sacrifice.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Lost confidence in your leadership",
     "original": "Lost confidence in your leadership",
     "translation": "怀疑你的领导能力",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.worsenMood(1, 'Lost confidence in your leadership')"
   },
   {
@@ -36,7 +36,7 @@
     "key": "[img]gfx/ui/events/event_05.png[/img]You let the men know that you've not the crowns to take on more sellswords. They collectively sigh and nod.%SPEECH_ON%That's alright, sir. T'was only a suggestion. As always, we shall march on your orders.%SPEECH_OFF%T",
     "original": "[img]gfx/ui/events/event_05.png[/img]You let the men know that you've not the crowns to take on more sellswords. They collectively sigh and nod.%SPEECH_ON%That's alright, sir. T'was only a suggestion. As always, we shall march on your orders.%SPEECH_OFF%The men turn and leave, a little slouched over and quieter than before.",
     "translation": "[img]gfx/ui/events/event_05.png[/img]你告诉他们，战团没有克朗再雇更多佣兵了。他们一齐叹气，点了点头。%SPEECH_ON%没关系，先生。这只是一个建议。 就如同以前一样，我们还是会听你的命令。%SPEECH_OFF%人们转身离开了，他们微微耷拉着肩膀，比先前更沉默了。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]You let the men know that you've not the crowns to take on more sellswords. They collectively sigh and nod.%SPEECH_ON%That's alright, sir. T'was only a suggestion. As always, we shall march on your orders.%SPEECH_OFF%The men turn and leave, a little slouched over and quieter than before.\""
   },
   {
@@ -44,7 +44,7 @@
     "key": "We'll reinforce the company with new men soon - you have my word.",
     "original": "We'll reinforce the company with new men soon - you have my word.",
     "translation": "我们很快就会有新人加入团队－我向你保证。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"We'll reinforce the company with new men soon - you have my word.\""
   },
   {
@@ -52,7 +52,7 @@
     "key": "[img]gfx/ui/events/event_05.png[/img]Fanning your arms out and pressing forth a smile that couldn't sell water to a thirsty man, you lie.%SPEECH_ON%We've simply not the coffers to take on more men.%SPEECH_OFF%The men don't take it well. One immediately tu",
     "original": "[img]gfx/ui/events/event_05.png[/img]Fanning your arms out and pressing forth a smile that couldn't sell water to a thirsty man, you lie.%SPEECH_ON%We've simply not the coffers to take on more men.%SPEECH_OFF%The men don't take it well. One immediately turns around and exits the tent, a wake of curses and swears in the wake of his leaving. Another brother momentarily reaches behind his back. You glance at your sword again. He sees you doing this, and then puts his hands back where you can see them. Finally, he nods.%SPEECH_ON%We'll do as told, sir. For now.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_05.png[/img]你摊开双臂，挤出一个连渴汉都不肯买你水喝的笑容，撒了个谎。%SPEECH_ON%我们根本没有足够的资金来雇用更多的人。%SPEECH_OFF%面前这些人根本不接受你的说法。 一个人立刻转身离开帐篷，离开后你就听到一连串咒骂声。 另一个弟兄向自己背后伸出手。 你又瞥了一眼你的剑。 他看到你这样做，然后把手放回你能看到的地方。最后，他朝你点头致意。%SPEECH_ON%我们会听从命令，先生。暂时如此。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]Fanning your arms out and pressing forth a smile that couldn't sell water to a thirsty man, you lie.%SPEECH_ON%We've simply not the coffers to take on more men.%SPEECH_OFF%The men don't take it well. One immediately turns around and exits the tent, a wake of curses and swears in the wake of his leaving. Another brother momentarily reaches behind his back. You glance at your sword again. He sees you doing this, and then puts his hands back where you can see them. Finally, he nods.%SPEECH_ON%We'll do as told, sir. For now.%SPEECH_OFF%\""
   },
   {
@@ -60,7 +60,7 @@
     "key": "[img]gfx/ui/events/event_05.png[/img]You look the men over. They are solemn creatures, not the ones you last saw grinning and laughing over their latest victory or triumph. While you can't yet afford to get them more men, there really is no need to cut th",
     "original": "[img]gfx/ui/events/event_05.png[/img]You look the men over. They are solemn creatures, not the ones you last saw grinning and laughing over their latest victory or triumph. While you can't yet afford to get them more men, there really is no need to cut their pay.%SPEECH_ON%I appreciate the selflessness and bravery it must've took to suggest such a thing, but I cannot possibly consider myself a man of honor and grant you this request. Your savings shall remain untouched.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_05.png[/img]你看了看这些人。 他们的表情认真严肃，而不是之前那副为最近的胜利或凯旋而咧嘴大笑的模样。 虽然你雇佣不起更多的兄弟，但真的没有必要削减他们的工资。%SPEECH_ON%我很敬佩你们提出这样的建议时所表现出的无私和勇敢，但我要是答应了你们的请求，就没脸自称是个有荣誉感的人了。 你们的存款将保持原样。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]You look the men over. They are solemn creatures, not the ones you last saw grinning and laughing over their latest victory or triumph. While you can't yet afford to get them more men, there really is no need to cut their pay.%SPEECH_ON%I appreciate the selflessness and bravery it must've took to suggest such a thing, but I cannot possibly consider myself a man of honor and grant you this request. Your savings shall remain untouched.%SPEECH_OFF%\""
   },
   {
@@ -76,7 +76,7 @@
     "key": "You gain [color=",
     "original": "You gain [color=",
     "translation": "你获得了[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain [color=' + this.Const.UI.Color.PositiveEventValue + ']' + 1000 + '[/color] Crowns'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "[img]gfx/ui/events/event_05.png[/img]When you let the men know that you've not enough crowns on hand to hire more men, they nod.%SPEECH_ON%We thought you might say that. So here's our suggestion, and we don't say this lightly, but each of us will give you",
     "original": "[img]gfx/ui/events/event_05.png[/img]When you let the men know that you've not enough crowns on hand to hire more men, they nod.%SPEECH_ON%We thought you might say that. So here's our suggestion, and we don't say this lightly, but each of us will give you part of what we saved up for retirement so that you may hire others. And you'll pay us back with our wages.%SPEECH_OFF%You quickly glance up, the suggestion seemingly coming out of nowhere.",
     "translation": "[img]gfx/ui/events/event_05.png[/img]当他们听到你说没有足够的克朗去雇佣新的伙伴时，他们点了点头。%SPEECH_ON%我们想到你会这么说。 我们有一个建议，把这说出来不是一件很轻松的事情，我们每人都愿意拿出一部分养老钱给你，好让你多招些人。以后你发薪时再一并还给我们。%SPEECH_OFF%你迅速抬头看了一眼他们，这提议实在出乎你的意料。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]When you let the men know that you've not enough crowns on hand to hire more men, they nod.%SPEECH_ON%We thought you might say that. So here's our suggestion, and we don't say this lightly, but each of us will give you part of what we saved up for retirement so that you may hire others. And you'll pay us back with our wages.%SPEECH_OFF%You quickly glance up, the suggestion seemingly coming out of nowhere.\""
   },
   {
@@ -92,7 +92,7 @@
     "key": "Gained confidence in your leadership",
     "original": "Gained confidence in your leadership",
     "translation": "越发相信你的领导能力",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(1.0, 'Gained confidence in your leadership')"
   },
   {
@@ -100,7 +100,7 @@
     "key": "Things will pick up for the company, I'm sure.",
     "original": "Things will pick up for the company, I'm sure.",
     "translation": "我相信战团的情况会好转的。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Things will pick up for the company, I'm sure.\""
   },
   {
@@ -108,7 +108,7 @@
     "key": " crowns a day",
     "original": " crowns a day",
     "translation": "克朗",
-    "stage": 1,
+    "stage": 5,
     "context": "text = bro.getName() + ' is now paid ' + bro.getDailyCost() + ' crowns a day'"
   },
   {
@@ -116,7 +116,7 @@
     "key": "That could be a problem...",
     "original": "That could be a problem...",
     "translation": "这可能真的是一个问题…",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'That could be a problem...'"
   },
   {
@@ -124,7 +124,7 @@
     "key": "[/color] Crowns",
     "original": "[/color] Crowns",
     "translation": "[/color]克朗",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain [color=' + this.Const.UI.Color.PositiveEventValue + ']' + 1000 + '[/color] Crowns'"
   },
   {
@@ -140,7 +140,7 @@
     "key": "I'd hire more men if only we could afford it.",
     "original": "I'd hire more men if only we could afford it.",
     "translation": "要是付得起钱，我早就多招些人了。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"I'd hire more men if only we could afford it.\""
   },
   {
@@ -148,7 +148,7 @@
     "key": "[img]gfx/ui/events/event_05.png[/img]You immediately stand up and rap the table with your knuckles.%SPEECH_ON%The best of minds truly must think alike for I have already set aside some crowns for hiring new brothers!%SPEECH_OFF%The anxious, almost sad fac",
     "original": "[img]gfx/ui/events/event_05.png[/img]You immediately stand up and rap the table with your knuckles.%SPEECH_ON%The best of minds truly must think alike for I have already set aside some crowns for hiring new brothers!%SPEECH_OFF%The anxious, almost sad faces on the men slowly begin to change. They smile and nod and say things like 'alright' and 'that's good.' When they turn to leave, you notice they've got daggers sheathed behind their backs.",
     "translation": "[img]gfx/ui/events/event_05.png[/img]你马上站了起来并且用指关节叩了叩桌面让你面前的兄弟们注意你的讲话。%SPEECH_ON%脑子聪明的人总会不谋而合，我已经预留了克朗去招募新的兄弟了！%SPEECH_OFF%兄弟们脸上焦急、近乎悲伤的表情慢慢地开始改变。 他们笑着点头，嘴里说着“好啊”“那就好”之类的话。 当他们转身离开时，你注意到他们的背后别着带鞘的匕首。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]You immediately stand up and rap the table with your knuckles.%SPEECH_ON%The best of minds truly must think alike for I have already set aside some crowns for hiring new brothers!%SPEECH_OFF%The anxious, almost sad faces on the men slowly begin to change. They smile and nod and say things like 'alright' and 'that's good.' When they turn to leave, you notice they've got daggers sheathed behind their backs.\""
   },
   {
@@ -156,7 +156,7 @@
     "key": " is now paid ",
     "original": " is now paid ",
     "translation": "的日薪现在为",
-    "stage": 1,
+    "stage": 5,
     "context": "text = bro.getName() + ' is now paid ' + bro.getDailyCost() + ' crowns a day'"
   },
   {
@@ -164,7 +164,7 @@
     "key": "Was lied to and lost confidence in your leadership",
     "original": "Was lied to and lost confidence in your leadership",
     "translation": "因受骗而对你的领导失去信心",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.worsenMood(this.Math.rand(1, 6), 'Was lied to and lost confidence in your leadership')"
   },
   {
@@ -172,7 +172,7 @@
     "key": "I appreciate the offer, nontheless.",
     "original": "I appreciate the offer, nontheless.",
     "translation": "无论如何都谢谢你们的支持。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'I appreciate the offer, nontheless.'"
   },
   {
@@ -180,7 +180,7 @@
     "key": "That won't be necessary.",
     "original": "That won't be necessary.",
     "translation": "没那个必要。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"That won't be necessary.\""
   },
   {
@@ -188,7 +188,7 @@
     "key": "Time to hire new men.",
     "original": "Time to hire new men.",
     "translation": "是时候雇佣新人了。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Time to hire new men.'"
   },
   {
@@ -196,7 +196,7 @@
     "key": "There is no need to hire men, we're doing fine this way.",
     "original": "There is no need to hire men, we're doing fine this way.",
     "translation": "用不着招人，我们这样就挺好。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"There is no need to hire men, we're doing fine this way.\""
   },
   {

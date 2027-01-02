@@ -4,7 +4,7 @@
     "key": "Drums of War",
     "original": "Drums of War",
     "translation": "战鼓",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Drums of War'"
   }
 ]

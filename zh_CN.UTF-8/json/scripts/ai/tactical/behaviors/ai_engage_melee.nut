@@ -4,7 +4,7 @@
     "key": "), accepted_distance=",
     "original": "), accepted_distance=",
     "translation": "), 接战距离 =",
-    "stage": 1,
+    "stage": 5,
     "context": "\"* \" + _entity.getName() + \": Engaging to melee range with \" + this.m.TargetActor.getName() + \" (\" + this.m.TargetActor.getTile().IsVisibleForEntity ? \"visible\" : \"not visible\" + \"), accepted_distance=\" + this.m.TargetDistance + \", value=\" + this.queryTargetValue(_entity, this.m.TargetActor)"
   },
   {
@@ -12,7 +12,7 @@
     "key": ", value=",
     "original": ", value=",
     "translation": "，评估值=",
-    "stage": 1,
+    "stage": 5,
     "context": "\"* \" + _entity.getName() + \": Engaging to melee range with \" + this.m.TargetActor.getName() + \" (\" + this.m.TargetActor.getTile().IsVisibleForEntity ? \"visible\" : \"not visible\" + \"), accepted_distance=\" + this.m.TargetDistance + \", value=\" + this.queryTargetValue(_entity, this.m.TargetActor)"
   },
   {
@@ -20,7 +20,7 @@
     "key": ": Engaging to melee range with ",
     "original": ": Engaging to melee range with ",
     "translation": "：接近至近战距离，目标为",
-    "stage": 1,
+    "stage": 5,
     "context": "\"* \" + _entity.getName() + \": Engaging to melee range with \" + this.m.TargetActor.getName() + \" (\" + this.m.TargetActor.getTile().IsVisibleForEntity ? \"visible\" : \"not visible\" + \"), accepted_distance=\" + this.m.TargetDistance + \", value=\" + this.queryTargetValue(_entity, this.m.TargetActor)"
   },
   {
@@ -28,7 +28,7 @@
     "key": ": Failed to execute path for Melee Engage - No path found",
     "original": ": Failed to execute path for Melee Engage - No path found",
     "translation": "：执行近战接敌路径失败 —  未找到路径。",
-    "stage": 1,
+    "stage": 5,
     "context": "\"* \" + _entity.getName() + \": Failed to execute path for Melee Engage - No path found\""
   },
   {
@@ -36,7 +36,7 @@
     "key": ": Reached engage destination",
     "original": ": Reached engage destination",
     "translation": "：抵达交战地点",
-    "stage": 1,
+    "stage": 5,
     "context": "\"* \" + _entity.getName() + \": Reached engage destination\""
   },
   {
@@ -44,7 +44,7 @@
     "key": ": Stopped before reaching destination",
     "original": ": Stopped before reaching destination",
     "translation": "：在抵达目标地点之前停下。",
-    "stage": 1,
+    "stage": 5,
     "context": "\"* \" + _entity.getName() + \": Stopped before reaching destination\""
   },
   {
@@ -52,7 +52,7 @@
     "key": ": Waiting until others have moved!",
     "original": ": Waiting until others have moved!",
     "translation": ": 等待直到其他人移动！",
-    "stage": 1,
+    "stage": 5,
     "context": "\"* \" + _entity.getName() + \": Waiting until others have moved!\""
   },
   {
@@ -60,14 +60,14 @@
     "key": "Waiting before move!",
     "original": "Waiting before move!",
     "translation": "移动前等待！",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 629143823,
     "key": "not visible",
     "original": "not visible",
     "translation": "不可见的",
-    "stage": 1,
+    "stage": 5,
     "context": "\"* \" + _entity.getName() + \": Engaging to melee range with \" + this.m.TargetActor.getName() + \" (\" + this.m.TargetActor.getTile().IsVisibleForEntity ? \"visible\" : \"not visible\" + \"), accepted_distance=\" + this.m.TargetDistance + \", value=\" + this.queryTargetValue(_entity, this.m.TargetActor)"
   },
   {
@@ -75,7 +75,7 @@
     "key": "visible",
     "original": "visible",
     "translation": "可见的",
-    "stage": 1,
+    "stage": 5,
     "context": "\"* \" + _entity.getName() + \": Engaging to melee range with \" + this.m.TargetActor.getName() + \" (\" + this.m.TargetActor.getTile().IsVisibleForEntity ? \"visible\" : \"not visible\" + \"), accepted_distance=\" + this.m.TargetDistance + \", value=\" + this.queryTargetValue(_entity, this.m.TargetActor)"
   }
 ]

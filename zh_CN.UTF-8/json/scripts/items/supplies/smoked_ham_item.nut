@@ -4,7 +4,7 @@
     "key": "Provisions. There are many ways to preserve food. This piece of ham has been treated in a smoking hut.",
     "original": "Provisions. There are many ways to preserve food. This piece of ham has been treated in a smoking hut.",
     "translation": "食物。保存食物的方法很多。这块火腿就是在熏肉坊里熏制的。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Provisions. There are many ways to preserve food. This piece of ham has been treated in a smoking hut.'"
   },
   {

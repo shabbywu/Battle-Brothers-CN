@@ -4,7 +4,7 @@
     "key": " gets fat",
     "original": " gets fat",
     "translation": "变得肥胖",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Glutton.getName() + ' gets fat'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Drop the pork. Now.",
     "original": "Drop the pork. Now.",
     "translation": "把猪肉放下，马上！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Drop the pork. Now.'"
   },
   {

@@ -12,7 +12,7 @@
     "key": " Company",
     "original": " Company",
     "translation": "战团",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getFaction().spawnEntity(waypoints[0].getTile(), waypoints[0].getName() + ' Company', True, this.Const.World.Spawn.Noble, this.Math.rand(120, 250) * this.getReputationToDifficultyLightMult())"
   }
 ]

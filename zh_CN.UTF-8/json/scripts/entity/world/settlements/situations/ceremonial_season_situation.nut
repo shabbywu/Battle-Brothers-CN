@@ -28,7 +28,7 @@
     "key": "Ceremonial Season",
     "original": "Ceremonial Season",
     "translation": "仪祭时节",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Ceremonial Season'"
   },
   {

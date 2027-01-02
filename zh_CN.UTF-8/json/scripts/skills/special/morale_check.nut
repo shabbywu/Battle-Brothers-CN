@@ -12,7 +12,7 @@
     "key": "We'll be victorious! This character is confident that victory will be his.",
     "original": "We'll be victorious! This character is confident that victory will be his.",
     "translation": "我们赢定了！这个角色相信他能取胜。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = \"We'll be victorious! This character is confident that victory will be his.\""
   },
   {
@@ -52,7 +52,7 @@
     "key": "Uh oh. This character is wavering and unsure if the battle will turn out to his advantage.",
     "original": "Uh oh. This character is wavering and unsure if the battle will turn out to his advantage.",
     "translation": "呃，糟了。该角色的士气开始动摇，拿不准这场仗能不能打赢。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Uh oh. This character is wavering and unsure if the battle will turn out to his advantage.'"
   },
   {

@@ -12,7 +12,7 @@
     "key": "A simple wooden stick, usually an improvised weapon.",
     "original": "A simple wooden stick, usually an improvised weapon.",
     "translation": "一根木棍罢了，临时充作武器。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A simple wooden stick, usually an improvised weapon.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Mace, One-Handed",
     "original": "Mace, One-Handed",
     "translation": "骨朵, 单手持",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Categories = 'Mace, One-Handed'"
   }
 ]

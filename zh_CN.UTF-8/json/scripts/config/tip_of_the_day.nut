@@ -4,7 +4,7 @@
     "key": "You can zoom in and out using the mouse wheel or Page Up and Page Down keys.",
     "original": "You can zoom in and out using the mouse wheel or Page Up and Page Down keys.",
     "translation": "你可以使用鼠标滚轮或Page Up、Page Down按键放大和缩小游戏画面。",
-    "stage": 1,
+    "stage": 5,
     "context": "'You can zoom in and out using the mouse wheel or Page Up and Page Down keys.'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "The Billhook, Pike and Longaxe can attack over 2 tiles, unlike most other melee weapons.",
     "original": "The Billhook, Pike and Longaxe can attack over 2 tiles, unlike most other melee weapons.",
     "translation": "与大多数其他近战武器不同，钩镰、长枪和长斧可以攻击2格外的目标。",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Billhook, Pike and Longaxe can attack over 2 tiles, unlike most other melee weapons.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Some parts of the world are more dangerous than others.",
     "original": "Some parts of the world are more dangerous than others.",
     "translation": "世界各地凶险程度不一。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Some parts of the world are more dangerous than others.'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Orc Berserkers gain rage and get tougher to take down, the more blood they have drawn.",
     "original": "Orc Berserkers gain rage and get tougher to take down, the more blood they have drawn.",
     "translation": "兽人狂战士让敌人流的血越多，就越狂怒，也越难击倒。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Orc Berserkers gain rage and get tougher to take down, the more blood they have drawn.'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Having men of different backgrounds in your company may enable you to perform different actions in events.",
     "original": "Having men of different backgrounds in your company may enable you to perform different actions in events.",
     "translation": "为战团雇佣不同背景的人能让你在事件中有更多选择。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Having men of different backgrounds in your company may enable you to perform different actions in events.'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Daggers can be used to attack weak spots in armor and deal damage directly to hitpoints.",
     "original": "Daggers can be used to attack weak spots in armor and deal damage directly to hitpoints.",
     "translation": "匕首用于攻击盔甲弱点，直接对生命值造成伤害。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Daggers can be used to attack weak spots in armor and deal damage directly to hitpoints.'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Heavy helmets can be hard to breathe in and limit the field of vision.",
     "original": "Heavy helmets can be hard to breathe in and limit the field of vision.",
     "translation": "重型头盔会让人呼吸困难，视野受限。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Heavy helmets can be hard to breathe in and limit the field of vision.'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Try playing a campaign in veteran mode once you've gained some experience - it's the recommended difficulty.",
     "original": "Try playing a campaign in veteran mode once you've gained some experience - it's the recommended difficulty.",
     "translation": "积累了一些经验后，试着开一局老兵难度游戏（战役），这是推荐的难度。",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Try playing a campaign in veteran mode once you've gained some experience - it's the recommended difficulty.\""
   },
   {
@@ -76,7 +76,7 @@
     "key": "Different types of shields are better suited against melee or ranged attacks.",
     "original": "Different types of shields are better suited against melee or ranged attacks.",
     "translation": "面对近战或远程攻击，各类盾牌各有所长。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Different types of shields are better suited against melee or ranged attacks.'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Roads are the fastest way to travel over land, but not always the safest.",
     "original": "Roads are the fastest way to travel over land, but not always the safest.",
     "translation": "道路是最快的陆路移动方式，但并不总是最安全的。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Roads are the fastest way to travel over land, but not always the safest.'"
   },
   {
@@ -100,7 +100,7 @@
     "key": "The 'Fast Adaptation' perk reduces variance of randomness.",
     "original": "The 'Fast Adaptation' perk reduces variance of randomness.",
     "translation": "“快速适应”特技可以减少随机性的影响。",
-    "stage": 1,
+    "stage": 5,
     "context": "\"The 'Fast Adaptation' perk reduces variance of randomness.\""
   },
   {
@@ -108,7 +108,7 @@
     "key": "Longswords and Greatswords can hit multiple targets with one strike.",
     "original": "Longswords and Greatswords can hit multiple targets with one strike.",
     "translation": "长剑和大剑可以一次命中多个目标。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Longswords and Greatswords can hit multiple targets with one strike.'"
   },
   {
@@ -116,7 +116,7 @@
     "key": "Use terrain and chokepoints to your advantage.",
     "original": "Use terrain and chokepoints to your advantage.",
     "translation": "利用地势和咽喉要道来抢占先机。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Use terrain and chokepoints to your advantage.'"
   },
   {
@@ -124,7 +124,7 @@
     "key": "Bows can not be fired and crossbows not be reloaded while engaged in melee.",
     "original": "Bows can not be fired and crossbows not be reloaded while engaged in melee.",
     "translation": "在近战中不能搭弓射箭，也不能装载弩矢。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bows can not be fired and crossbows not be reloaded while engaged in melee.'"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Shields take minor damage each time they are used to deflect an attack.",
     "original": "Shields take minor damage each time they are used to deflect an attack.",
     "translation": "盾牌在格挡攻击时会受到轻微损伤。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shields take minor damage each time they are used to deflect an attack.'"
   },
   {
@@ -140,7 +140,7 @@
     "key": "You can find contract offers in the top left of settlement screens.",
     "original": "You can find contract offers in the top left of settlement screens.",
     "translation": "你可以在定居点界面的左上找到合同提议。",
-    "stage": 1,
+    "stage": 5,
     "context": "'You can find contract offers in the top left of settlement screens.'"
   },
   {
@@ -148,7 +148,7 @@
     "key": "Use the spacebar key to pause on the worldmap.",
     "original": "Use the spacebar key to pause on the worldmap.",
     "translation": "在世界地图上时，按空格键可以暂停时间流逝。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Use the spacebar key to pause on the worldmap.'"
   },
   {
@@ -156,7 +156,7 @@
     "key": "Orcs rely on raw power and physical prowess.",
     "original": "Orcs rely on raw power and physical prowess.",
     "translation": "兽人依靠纯粹的力量和天生的体格。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Orcs rely on raw power and physical prowess.'"
   },
   {
@@ -164,7 +164,7 @@
     "key": "Nobles give contracts only to mercenary companies with professional renown.",
     "original": "Nobles give contracts only to mercenary companies with professional renown.",
     "translation": "贵族只会向达到“行家里手”名望的佣兵战团发布合同。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nobles give contracts only to mercenary companies with professional renown.'"
   },
   {
@@ -172,7 +172,7 @@
     "key": "Difficult terrain, such as mountains and swamp, has your men use more supplies on the worldmap.",
     "original": "Difficult terrain, such as mountains and swamp, has your men use more supplies on the worldmap.",
     "translation": "在世界地图上穿越山地、沼泽等复杂地形时，队员会消耗更多补给。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Difficult terrain, such as mountains and swamp, has your men use more supplies on the worldmap.'"
   },
   {
@@ -204,7 +204,7 @@
     "key": "Fortifications will only offer you contracts from the noble house that owns them.",
     "original": "Fortifications will only offer you contracts from the noble house that owns them.",
     "translation": "防御据点只提供当地统治家族的合同。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fortifications will only offer you contracts from the noble house that owns them.'"
   },
   {
@@ -220,7 +220,7 @@
     "key": "If contract negotiations turn sour, it will damage your relations with your potential employer.",
     "original": "If contract negotiations turn sour, it will damage your relations with your potential employer.",
     "translation": "失败的合同谈判会损害你与潜在雇主的关系。",
-    "stage": 1,
+    "stage": 5,
     "context": "'If contract negotiations turn sour, it will damage your relations with your potential employer.'"
   },
   {
@@ -228,7 +228,7 @@
     "key": "A 95% chance to hit is also a 5% chance to miss.",
     "original": "A 95% chance to hit is also a 5% chance to miss.",
     "translation": "95%的命中率意味着5%的失手率。",
-    "stage": 1,
+    "stage": 5,
     "context": "'A 95% chance to hit is also a 5% chance to miss.'"
   },
   {
@@ -244,7 +244,7 @@
     "key": "Breaking a contract will anger your employer - especially if you've received advance payment.",
     "original": "Breaking a contract will anger your employer - especially if you've received advance payment.",
     "translation": "撕毁合同会激怒你的雇主——尤其是付了预付款的。",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Breaking a contract will anger your employer - especially if you've received advance payment.\""
   },
   {
@@ -260,7 +260,7 @@
     "key": "Make camp to have your men heal and repair their equipment faster.",
     "original": "Make camp to have your men heal and repair their equipment faster.",
     "translation": "扎营让你的人能更快恢复并修好装备。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Make camp to have your men heal and repair their equipment faster.'"
   },
   {
@@ -268,7 +268,7 @@
     "key": "Use wardogs to hunt down elusive or fleeing enemies.",
     "original": "Use wardogs to hunt down elusive or fleeing enemies.",
     "translation": "使用战犬来剿灭善于避战或逃跑的敌人。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Use wardogs to hunt down elusive or fleeing enemies.'"
   },
   {
@@ -276,7 +276,7 @@
     "key": "The minimum hit chance for any attack is 5%, and the maximum hit chance for any attack is 95%.",
     "original": "The minimum hit chance for any attack is 5%, and the maximum hit chance for any attack is 95%.",
     "translation": "所有攻击均有5%的保底命中率和95%的极限命中率。",
-    "stage": 1,
+    "stage": 5,
     "context": "'The minimum hit chance for any attack is 5%, and the maximum hit chance for any attack is 95%.'"
   },
   {
@@ -284,7 +284,7 @@
     "key": "Highly talented characters can come from all backgrounds.",
     "original": "Highly talented characters can come from all backgrounds.",
     "translation": "天赋异禀的人物可以来自各行各业。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Highly talented characters can come from all backgrounds.'"
   },
   {
@@ -292,7 +292,7 @@
     "key": "Undead are unaffected by fatigue and morale.",
     "original": "Undead are unaffected by fatigue and morale.",
     "translation": "亡灵不受疲劳值和士气的影响。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Undead are unaffected by fatigue and morale.'"
   },
   {
@@ -300,7 +300,7 @@
     "key": "You can have your items repaired at the smith for a fee by using ALT + Right Click.",
     "original": "You can have your items repaired at the smith for a fee by using ALT + Right Click.",
     "translation": "在铁匠铺中，使用ALT + 鼠标右键单击，可以付费立即修复选中的物品。",
-    "stage": 1,
+    "stage": 5,
     "context": "'You can have your items repaired at the smith for a fee by using ALT + Right Click.'"
   },
   {
@@ -308,7 +308,7 @@
     "key": "Some difficult terrain, like swamp, gives combat penalties.",
     "original": "Some difficult terrain, like swamp, gives combat penalties.",
     "translation": "一些复杂地形，如沼泽地，会带来战斗减益。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Some difficult terrain, like swamp, gives combat penalties.'"
   },
   {
@@ -324,7 +324,7 @@
     "key": "Spears are good defensive weapons due to their Spearwall ability.",
     "original": "Spears are good defensive weapons due to their Spearwall ability.",
     "translation": "长矛具有“矛墙”能力，是很好的防御武器。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Spears are good defensive weapons due to their Spearwall ability.'"
   },
   {
@@ -332,7 +332,7 @@
     "key": "Not every contract is worth the risk.",
     "original": "Not every contract is worth the risk.",
     "translation": "并非每一份合同都值得冒险。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Not every contract is worth the risk.'"
   },
   {
@@ -340,7 +340,7 @@
     "key": "Consider putting injured characters in reserve until their wounds have healed.",
     "original": "Consider putting injured characters in reserve until their wounds have healed.",
     "translation": "考虑将受伤的角色放到预备队，伤口愈合后再加入战斗序列。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Consider putting injured characters in reserve until their wounds have healed.'"
   },
   {
@@ -348,7 +348,7 @@
     "key": "Forests can hide many dangers within.",
     "original": "Forests can hide many dangers within.",
     "translation": "森林里危机四伏。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Forests can hide many dangers within.'"
   },
   {
@@ -356,7 +356,7 @@
     "key": "Objects blocking tiles can be highlighted using the 'B' key.",
     "original": "Objects blocking tiles can be highlighted using the 'B' key.",
     "translation": "使用“B”键突出显示障碍物地格。",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Objects blocking tiles can be highlighted using the 'B' key.\""
   },
   {
@@ -364,7 +364,7 @@
     "key": "Use CTRL + Left Click to attack allied parties on the worldmap. This only works if you are currently unemployed.",
     "original": "Use CTRL + Left Click to attack allied parties on the worldmap. This only works if you are currently unemployed.",
     "translation": "使用CTRL + 左键单击来攻击世界地图上的友善队伍。仅可在未受雇佣时使用。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Use CTRL + Left Click to attack allied parties on the worldmap. This only works if you are currently unemployed.'"
   },
   {
@@ -372,7 +372,7 @@
     "key": "Success in Battle Brothers is also about picking the right fights.",
     "original": "Success in Battle Brothers is also about picking the right fights.",
     "translation": "要在战场兄弟中取得成功，选择正确的战斗也是一环。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Success in Battle Brothers is also about picking the right fights.'"
   },
   {
@@ -380,7 +380,7 @@
     "key": "Try to save some crowns for when things turn sour.",
     "original": "Try to save some crowns for when things turn sour.",
     "translation": "适当存钱，以防不测。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Try to save some crowns for when things turn sour.'"
   },
   {
@@ -388,7 +388,7 @@
     "key": "Some people will use you and throw you away.",
     "original": "Some people will use you and throw you away.",
     "translation": "有些人会卸磨杀驴、兔死狗烹。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Some people will use you and throw you away.'"
   },
   {
@@ -396,7 +396,7 @@
     "key": "You may find powerful named items far away from civilization by exploring or following tavern rumors.",
     "original": "You may find powerful named items far away from civilization by exploring or following tavern rumors.",
     "translation": "你可以通过亲身探索或是酒馆流言，找到那些远离文明世界的强大著名物品。",
-    "stage": 1,
+    "stage": 5,
     "context": "'You may find powerful named items far away from civilization by exploring or following tavern rumors.'"
   },
   {
@@ -404,7 +404,7 @@
     "key": "Clubs and maces can stun or incapacitate targets.",
     "original": "Clubs and maces can stun or incapacitate targets.",
     "translation": "棍棒和骨朵可以使目标昏迷或失能。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Clubs and maces can stun or incapacitate targets.'"
   },
   {
@@ -412,7 +412,7 @@
     "key": "Cleavers can inflict bleeding wounds.",
     "original": "Cleavers can inflict bleeding wounds.",
     "translation": "砍刀会造成流血伤口。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cleavers can inflict bleeding wounds.'"
   },
   {
@@ -420,7 +420,7 @@
     "key": "Throwing weapons can be deadly on short distances, but their accuracy drops sharply the farther away the target.",
     "original": "Throwing weapons can be deadly on short distances, but their accuracy drops sharply the farther away the target.",
     "translation": "在近距离上，投掷武器极为凶狠，但随目标距离变远，其精度会快速下降。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Throwing weapons can be deadly on short distances, but their accuracy drops sharply the farther away the target.'"
   },
   {
@@ -428,7 +428,7 @@
     "key": "Consider forming a shieldwall when surrounded.",
     "original": "Consider forming a shieldwall when surrounded.",
     "translation": "若被敌人包围，考虑组成盾墙。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Consider forming a shieldwall when surrounded.'"
   },
   {
@@ -436,7 +436,7 @@
     "key": "Ranged weapons work best when firing into groups of enemies - they are bound to hit someone.",
     "original": "Ranged weapons work best when firing into groups of enemies - they are bound to hit someone.",
     "translation": "远程武器最适合向成群的敌人射击，总会打到谁的。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ranged weapons work best when firing into groups of enemies - they are bound to hit someone.'"
   },
   {
@@ -444,7 +444,7 @@
     "key": "Each type of weapon has advantages and disadvantages.",
     "original": "Each type of weapon has advantages and disadvantages.",
     "translation": "每种武器各有优劣。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Each type of weapon has advantages and disadvantages.'"
   },
   {
@@ -452,7 +452,7 @@
     "key": "Expect to lose some men.",
     "original": "Expect to lose some men.",
     "translation": "把人员折损放在预期之内。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Expect to lose some men.'"
   },
   {
@@ -460,7 +460,7 @@
     "key": "If you keep losing to an enemy, change your tactics!",
     "original": "If you keep losing to an enemy, change your tactics!",
     "translation": "如果你一直输，那就换个战法！",
-    "stage": 1,
+    "stage": 5,
     "context": "'If you keep losing to an enemy, change your tactics!'"
   },
   {
@@ -468,7 +468,7 @@
     "key": "Two-handed axes can hit both head and body with a single hit.",
     "original": "Two-handed axes can hit both head and body with a single hit.",
     "translation": "双手斧可以在一次攻击中同时击中头部和身体。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Two-handed axes can hit both head and body with a single hit.'"
   },
   {
@@ -476,7 +476,7 @@
     "key": "Learn the 'Rotation' or 'Footwork' perks for additional mobility in battle.",
     "original": "Learn the 'Rotation' or 'Footwork' perks for additional mobility in battle.",
     "translation": "学习“换位”或“步法”特技，提高战斗中的机动性。",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Learn the 'Rotation' or 'Footwork' perks for additional mobility in battle.\""
   },
   {
@@ -484,7 +484,7 @@
     "key": "If a character waits their turn, their position in the turn order of the next round is determined with a penalty of 25% to Initiative.",
     "original": "If a character waits their turn, their position in the turn order of the next round is determined with a penalty of 25% to Initiative.",
     "translation": "如果一个角色在回合中选择等待，下一轮的回合排序中将受25%的主动值惩罚。",
-    "stage": 1,
+    "stage": 5,
     "context": "'If a character waits their turn, their position in the turn order of the next round is determined with a penalty of 25% to Initiative.'"
   },
   {
@@ -500,7 +500,7 @@
     "key": "A character with a height level advantage over their opponent is harder to hit.",
     "original": "A character with a height level advantage over their opponent is harder to hit.",
     "translation": "高度优势使角色更难被对手命中。",
-    "stage": 1,
+    "stage": 5,
     "context": "'A character with a height level advantage over their opponent is harder to hit.'"
   },
   {
@@ -508,7 +508,7 @@
     "key": "Try to negotiate payment modalities that guarantee you the most money for contracts.",
     "original": "Try to negotiate payment modalities that guarantee you the most money for contracts.",
     "translation": "试着协商报酬形式，最大化合同收益。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Try to negotiate payment modalities that guarantee you the most money for contracts.'"
   },
   {
@@ -516,7 +516,7 @@
     "key": "Characters may sometimes be struck down during combat, but not outright killed, and will survive with a permanent injury.",
     "original": "Characters may sometimes be struck down during combat, but not outright killed, and will survive with a permanent injury.",
     "translation": "在战斗中被击倒的角色有时不会彻底死亡，而是带着永久创伤幸存下来。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Characters may sometimes be struck down during combat, but not outright killed, and will survive with a permanent injury.'"
   },
   {
@@ -540,7 +540,7 @@
     "key": "Use ports to fast travel around the world.",
     "original": "Use ports to fast travel around the world.",
     "translation": "利用港口快速周游世界。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Use ports to fast travel around the world.'"
   },
   {
@@ -548,7 +548,7 @@
     "key": "Geists are lost between the physical world and the world beyond, constantly shifting between the two.",
     "original": "Geists are lost between the physical world and the world beyond, constantly shifting between the two.",
     "translation": "幽灵迷失在物质世界和冥界之间，在两者之间不断闪烁。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Geists are lost between the physical world and the world beyond, constantly shifting between the two.'"
   },
   {
@@ -588,7 +588,7 @@
     "key": "Different types of enemies require different tactics to beat reliably.",
     "original": "Different types of enemies require different tactics to beat reliably.",
     "translation": "面对不同敌人，最适合的战术不尽相同。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Different types of enemies require different tactics to beat reliably.'"
   },
   {
@@ -596,7 +596,7 @@
     "key": "Losing is fun.",
     "original": "Losing is fun.",
     "translation": "失败也是有趣的。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Losing is fun.'"
   },
   {
@@ -604,7 +604,7 @@
     "key": "Use trading to supplement your income.",
     "original": "Use trading to supplement your income.",
     "translation": "通过贸易补贴收入。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Use trading to supplement your income.'"
   },
   {
@@ -620,7 +620,7 @@
     "key": "Consider that enemy encampments on hills are harder to assault, especially if they are fortified.",
     "original": "Consider that enemy encampments on hills are harder to assault, especially if they are fortified.",
     "translation": "要想到，敌人在山上设立的营地更难攻打，筑有工事时尤其如此。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Consider that enemy encampments on hills are harder to assault, especially if they are fortified.'"
   },
   {
@@ -636,7 +636,7 @@
     "key": "Retreat. Flee. Don't fight every battle to the death.",
     "original": "Retreat. Flee. Don't fight every battle to the death.",
     "translation": "撤退。逃走。用不着老是拼命。",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Retreat. Flee. Don't fight every battle to the death.\""
   },
   {
@@ -644,7 +644,7 @@
     "key": "Trees can be hidden in combat using the 'T' key.",
     "original": "Trees can be hidden in combat using the 'T' key.",
     "translation": "在战斗中，按下“T”键可以隐藏树木。",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Trees can be hidden in combat using the 'T' key.\""
   },
   {
@@ -652,7 +652,7 @@
     "key": "The natural habitat of direwolves is the forest.",
     "original": "The natural habitat of direwolves is the forest.",
     "translation": "森林是恐狼的自然栖息地。",
-    "stage": 1,
+    "stage": 5,
     "context": "'The natural habitat of direwolves is the forest.'"
   },
   {
@@ -660,7 +660,7 @@
     "key": "Warhammers and Military Picks can make short work of heavy armor.",
     "original": "Warhammers and Military Picks can make short work of heavy armor.",
     "translation": "战锤和军用镐能迅速破坏重型盔甲。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Warhammers and Military Picks can make short work of heavy armor.'"
   },
   {
@@ -668,7 +668,7 @@
     "key": "Crossbows require less skill to fire accurately than bows, but are slower to use.",
     "original": "Crossbows require less skill to fire accurately than bows, but are slower to use.",
     "translation": "比起弓，弩对技巧的要求更低，但射速也更慢。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Crossbows require less skill to fire accurately than bows, but are slower to use.'"
   },
   {
@@ -684,7 +684,7 @@
     "key": "Characters can see farther, the higher they are positioned.",
     "original": "Characters can see farther, the higher they are positioned.",
     "translation": "站得越高，看得越远。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Characters can see farther, the higher they are positioned.'"
   },
   {
@@ -700,7 +700,7 @@
     "key": "Heavy armor offers great protection, but also slows down the wearer and makes him tire more quickly.",
     "original": "Heavy armor offers great protection, but also slows down the wearer and makes him tire more quickly.",
     "translation": "重型盔甲提供了很好的保护，但也降低了佩戴者的速度，使他更容易疲劳。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Heavy armor offers great protection, but also slows down the wearer and makes him tire more quickly.'"
   },
   {
@@ -716,7 +716,7 @@
     "key": "If your plan can fail with bad luck, maybe it isn't good enough of a plan.",
     "original": "If your plan can fail with bad luck, maybe it isn't good enough of a plan.",
     "translation": "如果运气不好就能让计划失败，或许只是计划还不够好。",
-    "stage": 1,
+    "stage": 5,
     "context": "\"If your plan can fail with bad luck, maybe it isn't good enough of a plan.\""
   },
   {
@@ -732,7 +732,7 @@
     "key": "Drag and drop your men in the inventory screen to where you want them to be in your formation.",
     "original": "Drag and drop your men in the inventory screen to where you want them to be in your formation.",
     "translation": "在物品界面，拖放人物可以改变他们在战斗队形中的位置。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Drag and drop your men in the inventory screen to where you want them to be in your formation.'"
   },
   {
@@ -748,7 +748,7 @@
     "key": "Elevated terrain like hills and mountains allow you to see farther on the worldmap.",
     "original": "Elevated terrain like hills and mountains allow you to see farther on the worldmap.",
     "translation": "丘陵山脉等高海拔地形，能让你在世界地图上看得更远。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Elevated terrain like hills and mountains allow you to see farther on the worldmap.'"
   },
   {
@@ -780,7 +780,7 @@
     "key": "You can change camera height levels using the + and - keys.",
     "original": "You can change camera height levels using the + and - keys.",
     "translation": "你可以使用 + 和 - 键更改相机高度级别。",
-    "stage": 1,
+    "stage": 5,
     "context": "'You can change camera height levels using the + and - keys.'"
   },
   {
@@ -836,7 +836,7 @@
     "key": "A human is no match for an adult orc physically.",
     "original": "A human is no match for an adult orc physically.",
     "translation": "在体格上，人类无法与成年兽人匹敌。",
-    "stage": 1,
+    "stage": 5,
     "context": "'A human is no match for an adult orc physically.'"
   },
   {
@@ -844,7 +844,7 @@
     "key": "Use ALT + Right Click to mark items for repair in your stash. Items equipped by your men are repaired automatically.",
     "original": "Use ALT + Right Click to mark items for repair in your stash. Items equipped by your men are repaired automatically.",
     "translation": "您可以使用ALT + 鼠标右键单击标记仓库中需要修理的物品。装备在战团成员身上的物品会自动被维修。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Use ALT + Right Click to mark items for repair in your stash. Items equipped by your men are repaired automatically.'"
   },
   {
@@ -852,7 +852,7 @@
     "key": "You can enable faster AI turns in the options menu.",
     "original": "You can enable faster AI turns in the options menu.",
     "translation": "您可以在选项中启用“更快的AI移动”。",
-    "stage": 1,
+    "stage": 5,
     "context": "'You can enable faster AI turns in the options menu.'"
   },
   {
@@ -860,7 +860,7 @@
     "key": "Shrubbery can hide characters from being detected from afar.",
     "original": "Shrubbery can hide characters from being detected from afar.",
     "translation": "灌木丛可以隐藏角色，避免被从远处发现。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shrubbery can hide characters from being detected from afar.'"
   },
   {
@@ -868,7 +868,7 @@
     "key": "Consider building up a reserve roster and rotating your men, so you can more easily deal with losses down the road.",
     "original": "Consider building up a reserve roster and rotating your men, so you can more easily deal with losses down the road.",
     "translation": "把建立预备队纳入日程，轮换队员，减轻战损带来的压力。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Consider building up a reserve roster and rotating your men, so you can more easily deal with losses down the road.'"
   },
   {
@@ -876,7 +876,7 @@
     "key": "Two-handed axes can hit up to 6 targets with a single round swing.",
     "original": "Two-handed axes can hit up to 6 targets with a single round swing.",
     "translation": "双手斧在一次“回旋斩”中可以击中最多6个目标。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Two-handed axes can hit up to 6 targets with a single round swing.'"
   },
   {
@@ -884,7 +884,7 @@
     "key": "Conserve your stamina when in prolonged engagements.",
     "original": "Conserve your stamina when in prolonged engagements.",
     "translation": "在持久战中要保存体力。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Conserve your stamina when in prolonged engagements.'"
   },
   {
@@ -892,7 +892,7 @@
     "key": "A goblin is no match for an adult human physically, so they rely on wit and dirty tricks.",
     "original": "A goblin is no match for an adult human physically, so they rely on wit and dirty tricks.",
     "translation": "在体格上，地精无法与成年人类相匹敌，他们仰赖于小聪明和卑鄙手段。",
-    "stage": 1,
+    "stage": 5,
     "context": "'A goblin is no match for an adult human physically, so they rely on wit and dirty tricks.'"
   },
   {
@@ -900,7 +900,7 @@
     "key": "Always keep a good stock of provisions - lest your men starve and desert you!",
     "original": "Always keep a good stock of provisions - lest your men starve and desert you!",
     "translation": "储备好粮食，免得你的人因挨饿弃你而去！",
-    "stage": 1,
+    "stage": 5,
     "context": "'Always keep a good stock of provisions - lest your men starve and desert you!'"
   },
   {
@@ -908,7 +908,7 @@
     "key": "Not every battle can be won.",
     "original": "Not every battle can be won.",
     "translation": "胜败乃兵家常事。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Not every battle can be won.'"
   },
   {
@@ -916,7 +916,7 @@
     "key": "Use a trained falcon to discover hidden enemies on difficult terrain.",
     "original": "Use a trained falcon to discover hidden enemies on difficult terrain.",
     "translation": "使用训练有素的猎鹰在复杂地形上发现隐藏的敌人。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Use a trained falcon to discover hidden enemies on difficult terrain.'"
   },
   {
@@ -924,7 +924,7 @@
     "key": "Every enemy in the game can be beat reliably with the right approach.",
     "original": "Every enemy in the game can be beat reliably with the right approach.",
     "translation": "只要方法得当，每种敌人都能被稳妥地击败。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Every enemy in the game can be beat reliably with the right approach.'"
   }
 ]

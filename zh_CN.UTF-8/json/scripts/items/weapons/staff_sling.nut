@@ -20,7 +20,7 @@
     "key": "Staff Sling",
     "original": "Staff Sling",
     "translation": "投石杖",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Staff Sling'"
   }
 ]

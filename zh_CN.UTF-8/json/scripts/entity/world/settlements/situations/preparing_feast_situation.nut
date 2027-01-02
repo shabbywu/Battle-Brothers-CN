@@ -4,7 +4,7 @@
     "key": "The nobles are preparing for a feast. Cook houses and kitchens are buying food in bulk.",
     "original": "The nobles are preparing for a feast. Cook houses and kitchens are buying food in bulk.",
     "translation": "贵族们正在准备宴会。烹调室和厨房大量购买食物。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'The nobles are preparing for a feast. Cook houses and kitchens are buying food in bulk.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Preparing Feast",
     "original": "Preparing Feast",
     "translation": "准备盛宴",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Preparing Feast'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "The oh-so-noble highborns are preparing a feast at %settlement% while us peasants have but old grain to choke on...",
     "original": "The oh-so-noble highborns are preparing a feast at %settlement% while us peasants have but old grain to choke on...",
     "translation": "那些高贵得不得了的老爷们正忙着在%settlement%筹备盛宴，咱们农民却只能啃些噎人的陈粮……",
-    "stage": 1,
+    "stage": 5,
     "context": "'The oh-so-noble highborns are preparing a feast at %settlement% while us peasants have but old grain to choke on...'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "My uncle is a servant at %settlement%, and he tells me that they're preparing a big feast. No point in going there unless you're invited, though.",
     "original": "My uncle is a servant at %settlement%, and he tells me that they're preparing a big feast. No point in going there unless you're invited, though.",
     "translation": "我叔叔是 %settlement% 的仆人，他告诉我他们正在准备一场盛大的宴会。不过，除非你被邀请，否则去那里没有意义。",
-    "stage": 1,
+    "stage": 5,
     "context": "\"My uncle is a servant at %settlement%, and he tells me that they're preparing a big feast. No point in going there unless you're invited, though.\""
   }
 ]

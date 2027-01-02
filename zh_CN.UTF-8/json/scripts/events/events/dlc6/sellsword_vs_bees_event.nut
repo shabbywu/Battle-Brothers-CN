@@ -4,7 +4,7 @@
     "key": "Let's go. Nothing good can come of this.",
     "original": "Let's go. Nothing good can come of this.",
     "translation": "走吧。掺和这事没好果子吃。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Let's go. Nothing good can come of this.\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "Was brutalized by bees",
     "original": "Was brutalized by bees",
     "translation": "被蜜蜂狠狠蜇了一通",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Dude.worsenMood(2.0, 'Was brutalized by bees')"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Buzz all you want, this honey is ours!",
     "original": "Buzz all you want, this honey is ours!",
     "translation": "尽管嗡嗡叫吧，这蜂蜜归我们了！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Buzz all you want, this honey is ours!'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Let's not do that again.",
     "original": "Let's not do that again.",
     "translation": "下次可别再这么干了。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Let's not do that again.\""
   },
   {
@@ -36,7 +36,7 @@
     "key": "Someone go fetch it!",
     "original": "Someone go fetch it!",
     "translation": "来个人把蜂蜜取回来！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Someone go fetch it!'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "%terrainImage%{The desert is not home to much of anything beyond the sands. So it is rather particular when you come across a lone tree setting out by itself, and even more stranger that hanging from a branch is a fat beehive with a cloud of workers swarm",
     "original": "%terrainImage%{The desert is not home to much of anything beyond the sands. So it is rather particular when you come across a lone tree setting out by itself, and even more stranger that hanging from a branch is a fat beehive with a cloud of workers swarming around its bulbous shape. Even at some distance, you can see the golden ember of their honey glistening...}",
     "translation": "%terrainImage%{沙漠里除了沙子几乎什么也没有，因此遇见一棵孤零零的树就已是桩稀罕事，更奇怪的是树枝上还有个肥厚的蜂巢和一片工蜂围绕着它。 哪怕隔着这段距离，你也看得见蜂蜜闪烁的金光……}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = '%terrainImage%{The desert is not home to much of anything beyond the sands. So it is rather particular when you come across a lone tree setting out by itself, and even more stranger that hanging from a branch is a fat beehive with a cloud of workers swarming around its bulbous shape. Even at some distance, you can see the golden ember of their honey glistening...}'"
   },
   {
@@ -52,7 +52,7 @@
     "key": " suffers light wounds",
     "original": " suffers light wounds",
     "translation": "受到了轻微伤",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Wildman.getName() + ' suffers light wounds'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Looks like %wildmanfull% wants to go for it.",
     "original": "Looks like %wildmanfull% wants to go for it.",
     "translation": "看起来 %wildmanfull% 想去试试。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Looks like %wildmanfull% wants to go for it.'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "Good... job",
     "original": "Good... job",
     "translation": "干得好...",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Good... job'"
   },
   {
@@ -100,7 +100,7 @@
     "key": " suffers heavy wounds",
     "original": " suffers heavy wounds",
     "translation": "遭受重伤",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Dude.getName() + ' suffers heavy wounds'"
   },
   {
@@ -108,7 +108,7 @@
     "key": "%terrainImage%{%chosen% confidently walks up toward the tree and the bees seem shunted away by his very presence. The noise of their fluttering thickens with angry vibrations, but otherwise they take no further offense. He carefully scoops some of the hon",
     "original": "%terrainImage%{%chosen% confidently walks up toward the tree and the bees seem shunted away by his very presence. The noise of their fluttering thickens with angry vibrations, but otherwise they take no further offense. He carefully scoops some of the honey into a jar and then eases back and steps away. He returns to the company.%SPEECH_ON%Easy peasy beehive squeezy, lads.%SPEECH_OFF%}",
     "translation": "%terrainImage%{%chosen% 自信地走向树，蜜蜂好似被他的存在驱赶开一样。 它们的振翅声带着愤怒的震动越来越大了，不过它们并没有发动攻击。他小心地挖了些蜂蜜装进罐子，慢慢退回战团。%SPEECH_ON%抠点蜜，没难题，伙计们。%SPEECH_OFF%}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = '%terrainImage%{%chosen% confidently walks up toward the tree and the bees seem shunted away by his very presence. The noise of their fluttering thickens with angry vibrations, but otherwise they take no further offense. He carefully scoops some of the honey into a jar and then eases back and steps away. He returns to the company.%SPEECH_ON%Easy peasy beehive squeezy, lads.%SPEECH_OFF%}'"
   },
   {
@@ -116,7 +116,7 @@
     "key": "Enjoyed some honey in the desert",
     "original": "Enjoyed some honey in the desert",
     "translation": "在沙漠里享受蜂蜜",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(0.75, 'Enjoyed some honey in the desert')"
   }
 ]

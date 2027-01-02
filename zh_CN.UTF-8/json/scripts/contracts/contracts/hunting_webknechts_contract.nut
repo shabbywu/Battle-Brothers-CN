@@ -76,7 +76,7 @@
     "key": "Hunt down Webknechts in the woods around ",
     "original": "Hunt down Webknechts in the woods around ",
     "translation": "猎杀林中蛛魔，大概在",
-    "stage": 2,
+    "stage": 5,
     "context": "'Hunt down Webknechts in the woods around ' + this.Contract.m.Home.getName()"
   },
   {

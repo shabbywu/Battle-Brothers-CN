@@ -4,7 +4,7 @@
     "key": "This character is entangled in a giant tentacle, drawing them ever closer to a gaping maw that threatens to devour them whole.",
     "original": "This character is entangled in a giant tentacle, drawing them ever closer to a gaping maw that threatens to devour them whole.",
     "translation": "该角色被一条巨大的触须缠住，正被一步步拖向一张足以将他整个吞下的血盆大口。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'This character is entangled in a giant tentacle, drawing them ever closer to a gaping maw that threatens to devour them whole.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "This character is entangled in a giant tentacle, drawing them ever closer to a gaping maw that threatens to devour them whole. Each turn, the tentacle threatens to crush them by gripping ever tighter, resulting in the loss of [color=",
     "original": "This character is entangled in a giant tentacle, drawing them ever closer to a gaping maw that threatens to devour them whole. Each turn, the tentacle threatens to crush them by gripping ever tighter, resulting in the loss of [color=",
     "translation": "该角色被一条巨大的触须缠住，正被一步步拖向一张足以将他整个吞下的血盆大口。触须越缠越紧，仿佛要将人勒断。受害者每回合失去[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = this.m.Mode == 0 ? this.getDescription() : 'This character is entangled in a giant tentacle, drawing them ever closer to a gaping maw that threatens to devour them whole. Each turn, the tentacle threatens to crush them by gripping ever tighter, resulting in the loss of [color=' + this.Const.UI.Color.NegativeValue + ']10[/color] hitpoints.'"
   },
   {

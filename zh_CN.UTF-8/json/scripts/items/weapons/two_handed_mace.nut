@@ -20,7 +20,7 @@
     "key": "Mace, Two-Handed",
     "original": "Mace, Two-Handed",
     "translation": "骨朵, 双手持",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Categories = 'Mace, Two-Handed'"
   }
 ]

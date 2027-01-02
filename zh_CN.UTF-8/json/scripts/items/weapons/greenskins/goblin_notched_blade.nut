@@ -4,7 +4,7 @@
     "key": "Notched Blade",
     "original": "Notched Blade",
     "translation": "凹刃刀",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Notched Blade'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "A long curved knife with a one sided blade used for slashing, hacking and stabbing at weak spots.",
     "original": "A long curved knife with a one sided blade used for slashing, hacking and stabbing at weak spots.",
     "translation": "一把长而弯曲的单锋小刀，能砍，能劈又能朝要害刺击。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A long curved knife with a one sided blade used for slashing, hacking and stabbing at weak spots.'"
   }
 ]

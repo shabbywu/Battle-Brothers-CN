@@ -20,7 +20,7 @@
     "key": "Farewell!",
     "original": "Farewell!",
     "translation": "再会！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Farewell!'"
   },
   {
@@ -28,7 +28,7 @@
     "key": " leaves the ",
     "original": " leaves the ",
     "translation": "离开了",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Dude.getName() + ' leaves the ' + this.World.Assets.getName()"
   }
 ]

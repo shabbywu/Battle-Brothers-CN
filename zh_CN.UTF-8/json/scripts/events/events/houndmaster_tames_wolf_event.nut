@@ -4,7 +4,7 @@
     "key": "Managed to tame a wolf",
     "original": "Managed to tame a wolf",
     "translation": "设法驯服了一头狼",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Houndmaster.improveMood(2.0, 'Managed to tame a wolf')"
   },
   {
@@ -12,7 +12,7 @@
     "key": "You gain ",
     "original": "You gain ",
     "translation": "你获得了",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain ' + item.getName()"
   },
   {
@@ -36,7 +36,7 @@
     "key": "A noble beast.",
     "original": "A noble beast.",
     "translation": "好一头高贵的野兽。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'A noble beast.'"
   }
 ]

@@ -4,7 +4,7 @@
     "key": "A Greater Flesh Golem",
     "original": "A Greater Flesh Golem",
     "translation": "一头大型血肉魔像",
-    "stage": 1,
+    "stage": 5,
     "context": "corpse.CorpseName = \"A Greater Flesh Golem\""
   }
 ]

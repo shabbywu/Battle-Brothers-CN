@@ -4,7 +4,7 @@
     "key": "Axe, One-Handed",
     "original": "Axe, One-Handed",
     "translation": "斧，单手持",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Categories = 'Axe, One-Handed'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "An axe explicitly designed for fighting armored opponents. Quite sturdy.",
     "original": "An axe explicitly designed for fighting armored opponents. Quite sturdy.",
     "translation": "一把专为对抗重装敌人设计的斧子。相当坚固。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'An axe explicitly designed for fighting armored opponents. Quite sturdy.'"
   },
   {

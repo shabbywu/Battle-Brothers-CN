@@ -4,7 +4,7 @@
     "key": "Wallendorf",
     "original": "Wallendorf",
     "translation": "湍流野",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wallendorf'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Improvised Burial Site",
     "original": "Improvised Burial Site",
     "translation": "简陋墓地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Improvised Burial Site'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Stonefist Keep Ruins",
     "original": "Stonefist Keep Ruins",
     "translation": "石拳要塞遗址",
-    "stage": 1,
+    "stage": 5,
     "context": "'Stonefist Keep Ruins'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Puppet Master's Cabinet",
     "original": "Puppet Master's Cabinet",
     "translation": "傀儡师密室",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Puppet Master's Cabinet\""
   },
   {
@@ -36,7 +36,7 @@
     "key": "Grave of Heimlands Battle",
     "original": "Grave of Heimlands Battle",
     "translation": "海姆兰古战场",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grave of Heimlands Battle'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Sandcovered Ruins",
     "original": "Sandcovered Ruins",
     "translation": "覆沙废墟",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sandcovered Ruins'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Kronland Castle",
     "original": "Kronland Castle",
     "translation": "克朗兰堡垒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Kronland Castle'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Coven of Midnight",
     "original": "Coven of Midnight",
     "translation": "午夜集会处",
-    "stage": 1,
+    "stage": 5,
     "context": "'Coven of Midnight'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "Deserted Towers",
     "original": "Deserted Towers",
     "translation": "被抛弃的塔楼",
-    "stage": 1,
+    "stage": 5,
     "context": "'Deserted Towers'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Circle of the Immortals",
     "original": "Circle of the Immortals",
     "translation": "不朽之环",
-    "stage": 1,
+    "stage": 5,
     "context": "'Circle of the Immortals'"
   },
   {
@@ -100,7 +100,7 @@
     "key": "Bastion of the Exiled",
     "original": "Bastion of the Exiled",
     "translation": "流放者的堡垒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bastion of the Exiled'"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Heathen's Secret Circle",
     "original": "Heathen's Secret Circle",
     "translation": "异教者隐秘之环",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Heathen's Secret Circle\""
   },
   {
@@ -116,7 +116,7 @@
     "key": "Kallesheim",
     "original": "Kallesheim",
     "translation": "颅骨野",
-    "stage": 1,
+    "stage": 5,
     "context": "'Kallesheim'"
   },
   {
@@ -124,7 +124,7 @@
     "key": "Retreat of the Wicked",
     "original": "Retreat of the Wicked",
     "translation": "恶徒隐居地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Retreat of the Wicked'"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Hideout of the Insane Master",
     "original": "Hideout of the Insane Master",
     "translation": "疯狂大师的藏身处",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hideout of the Insane Master'"
   },
   {
@@ -140,7 +140,7 @@
     "key": "Crypt of Jal-Fargo",
     "original": "Crypt of Jal-Fargo",
     "translation": "贾菲戈之墓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Crypt of Jal-Fargo'"
   },
   {
@@ -148,7 +148,7 @@
     "key": "Plundered Battlefield",
     "original": "Plundered Battlefield",
     "translation": "被抢掠的战场",
-    "stage": 1,
+    "stage": 5,
     "context": "'Plundered Battlefield'"
   },
   {
@@ -156,7 +156,7 @@
     "key": "Castle of the mumbling Prince",
     "original": "Castle of the mumbling Prince",
     "translation": "呢喃王子之城",
-    "stage": 1,
+    "stage": 5,
     "context": "'Castle of the mumbling Prince'"
   },
   {
@@ -164,7 +164,7 @@
     "key": "Ranger's Basecamp",
     "original": "Ranger's Basecamp",
     "translation": "游侠的大本营",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Ranger's Basecamp\""
   },
   {
@@ -172,7 +172,7 @@
     "key": "Burrowed Palace",
     "original": "Burrowed Palace",
     "translation": "被埋葬的宫殿",
-    "stage": 1,
+    "stage": 5,
     "context": "'Burrowed Palace'"
   },
   {
@@ -180,7 +180,7 @@
     "key": "Buried Castle of %randomname%",
     "original": "Buried Castle of %randomname%",
     "translation": "%randomname%被掩埋的城堡",
-    "stage": 1,
+    "stage": 5,
     "context": "'Buried Castle of %randomname%'"
   },
   {
@@ -188,7 +188,7 @@
     "key": "Vile Man's Retreat",
     "original": "Vile Man's Retreat",
     "translation": "卑鄙者隐居地",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Vile Man's Retreat\""
   },
   {
@@ -196,7 +196,7 @@
     "key": "Last Rest",
     "original": "Last Rest",
     "translation": "最后的安息之地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Last Rest'"
   },
   {
@@ -204,7 +204,7 @@
     "key": "Bloodluster's Coven",
     "original": "Bloodluster's Coven",
     "translation": "血光集会处",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Bloodluster's Coven\""
   },
   {
@@ -212,7 +212,7 @@
     "key": "Shabby Shack",
     "original": "Shabby Shack",
     "translation": "破旧的棚屋",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shabby Shack'"
   },
   {
@@ -220,7 +220,7 @@
     "key": "Shanarax",
     "original": "Shanarax",
     "translation": "沙纳拉斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shanarax'"
   },
   {
@@ -228,7 +228,7 @@
     "key": "Isenhagen",
     "original": "Isenhagen",
     "translation": "铁圃",
-    "stage": 1,
+    "stage": 5,
     "context": "'Isenhagen'"
   },
   {
@@ -236,7 +236,7 @@
     "key": "Urot Gash",
     "original": "Urot Gash",
     "translation": "奥鲁特加什",
-    "stage": 1,
+    "stage": 5,
     "context": "'Urot Gash'"
   },
   {
@@ -244,7 +244,7 @@
     "key": "Disturbed Massgrave",
     "original": "Disturbed Massgrave",
     "translation": "被惊扰的乱葬坑",
-    "stage": 1,
+    "stage": 5,
     "context": "'Disturbed Massgrave'"
   },
   {
@@ -252,7 +252,7 @@
     "key": "Coven of Midnight Terror",
     "original": "Coven of Midnight Terror",
     "translation": "午夜之怖集会",
-    "stage": 1,
+    "stage": 5,
     "context": "'Coven of Midnight Terror'"
   },
   {
@@ -260,7 +260,7 @@
     "key": "Debris of Ancient Times",
     "original": "Debris of Ancient Times",
     "translation": "古代残片",
-    "stage": 1,
+    "stage": 5,
     "context": "'Debris of Ancient Times'"
   },
   {
@@ -268,7 +268,7 @@
     "key": "Last Lord's Demise",
     "original": "Last Lord's Demise",
     "translation": "末代君王终结之地",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Last Lord's Demise\""
   },
   {
@@ -276,7 +276,7 @@
     "key": "Sunless Keep",
     "original": "Sunless Keep",
     "translation": "无光堡垒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sunless Keep'"
   },
   {
@@ -284,7 +284,7 @@
     "key": "Bone Eaters Encampment",
     "original": "Bone Eaters Encampment",
     "translation": "食骨者营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bone Eaters Encampment'"
   },
   {
@@ -292,7 +292,7 @@
     "key": "Tomb of Lords",
     "original": "Tomb of Lords",
     "translation": "贵族之墓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tomb of Lords'"
   },
   {
@@ -300,7 +300,7 @@
     "key": "Abandoned Graveyard",
     "original": "Abandoned Graveyard",
     "translation": "被遗弃的墓地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Abandoned Graveyard'"
   },
   {
@@ -308,7 +308,7 @@
     "key": "Weidenau",
     "original": "Weidenau",
     "translation": "河草滩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Weidenau'"
   },
   {
@@ -324,7 +324,7 @@
     "key": "Abandoned Walls",
     "original": "Abandoned Walls",
     "translation": "被抛弃的城塞",
-    "stage": 1,
+    "stage": 5,
     "context": "'Abandoned Walls'"
   },
   {
@@ -332,7 +332,7 @@
     "key": "Crumbled Homestead",
     "original": "Crumbled Homestead",
     "translation": "坍塌的住宅",
-    "stage": 1,
+    "stage": 5,
     "context": "'Crumbled Homestead'"
   },
   {
@@ -356,7 +356,7 @@
     "key": "Ottendorf",
     "original": "Ottendorf",
     "translation": "水獭野",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ottendorf'"
   },
   {
@@ -364,7 +364,7 @@
     "key": "Tomb of Tombe",
     "original": "Tomb of Tombe",
     "translation": "墓中之墓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tomb of Tombe'"
   },
   {
@@ -372,7 +372,7 @@
     "key": "Sinner's Den",
     "original": "Sinner's Den",
     "translation": "罪人窝点",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Sinner's Den\""
   },
   {
@@ -380,7 +380,7 @@
     "key": "Dead Oasis Camp",
     "original": "Dead Oasis Camp",
     "translation": "死亡绿洲营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dead Oasis Camp'"
   },
   {
@@ -388,7 +388,7 @@
     "key": "Nozik Grubb",
     "original": "Nozik Grubb",
     "translation": "诺兹克古伯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nozik Grubb'"
   },
   {
@@ -396,7 +396,7 @@
     "key": "Swallowed Castle",
     "original": "Swallowed Castle",
     "translation": "被吞没的城堡",
-    "stage": 1,
+    "stage": 5,
     "context": "'Swallowed Castle'"
   },
   {
@@ -412,7 +412,7 @@
     "key": "Ancestral Burial Grounds",
     "original": "Ancestral Burial Grounds",
     "translation": "先祖的埋骨之地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ancestral Burial Grounds'"
   },
   {
@@ -420,7 +420,7 @@
     "key": "Velok Kazul",
     "original": "Velok Kazul",
     "translation": "维洛克卡祖尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Velok Kazul'"
   },
   {
@@ -428,7 +428,7 @@
     "key": "Fortress of the Sunken King",
     "original": "Fortress of the Sunken King",
     "translation": "沉沦之王的要塞",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fortress of the Sunken King'"
   },
   {
@@ -436,7 +436,7 @@
     "key": "Last Rest of the Forgotten",
     "original": "Last Rest of the Forgotten",
     "translation": "被遗忘者的最后安息",
-    "stage": 1,
+    "stage": 5,
     "context": "'Last Rest of the Forgotten'"
   },
   {
@@ -444,7 +444,7 @@
     "key": "Rattling Bones Crypt",
     "original": "Rattling Bones Crypt",
     "translation": "吱呀作响的陵墓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rattling Bones Crypt'"
   },
   {
@@ -452,7 +452,7 @@
     "key": "Ruins of Ironheart Keep",
     "original": "Ruins of Ironheart Keep",
     "translation": "钢铁雄心要塞废墟",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ruins of Ironheart Keep'"
   },
   {
@@ -460,7 +460,7 @@
     "key": "Secret Halls of the Occultist",
     "original": "Secret Halls of the Occultist",
     "translation": "邪教徒的隐秘大厅",
-    "stage": 1,
+    "stage": 5,
     "context": "'Secret Halls of the Occultist'"
   },
   {
@@ -476,7 +476,7 @@
     "key": "Headcutter's Nest",
     "original": "Headcutter's Nest",
     "translation": "斩首者之巢",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Headcutter's Nest\""
   },
   {
@@ -484,7 +484,7 @@
     "key": "Coven of No Return",
     "original": "Coven of No Return",
     "translation": "不归者集会处",
-    "stage": 1,
+    "stage": 5,
     "context": "'Coven of No Return'"
   },
   {
@@ -492,7 +492,7 @@
     "key": "Forsaken Ruins",
     "original": "Forsaken Ruins",
     "translation": "被遗弃的废墟",
-    "stage": 1,
+    "stage": 5,
     "context": "'Forsaken Ruins'"
   },
   {
@@ -500,7 +500,7 @@
     "key": "Highwaymen's Hideout",
     "original": "Highwaymen's Hideout",
     "translation": "拦路强盗的藏身处",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Highwaymen's Hideout\""
   },
   {
@@ -508,7 +508,7 @@
     "key": "Sunken City",
     "original": "Sunken City",
     "translation": "沉沦的城市",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sunken City'"
   },
   {
@@ -516,7 +516,7 @@
     "key": "Stonefist Tower",
     "original": "Stonefist Tower",
     "translation": "石拳之塔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Stonefist Tower'"
   },
   {
@@ -524,7 +524,7 @@
     "key": "Abandoned Hut",
     "original": "Abandoned Hut",
     "translation": "被抛弃的小屋",
-    "stage": 1,
+    "stage": 5,
     "context": "'Abandoned Hut'"
   },
   {
@@ -532,7 +532,7 @@
     "key": "Green Menace Camp",
     "original": "Green Menace Camp",
     "translation": "绿皮灾祸营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Green Menace Camp'"
   },
   {
@@ -556,7 +556,7 @@
     "key": "Berek Wagash",
     "original": "Berek Wagash",
     "translation": "伯磊克沃加什",
-    "stage": 1,
+    "stage": 5,
     "context": "'Berek Wagash'"
   },
   {
@@ -572,7 +572,7 @@
     "key": "Circle of the Bloodbound",
     "original": "Circle of the Bloodbound",
     "translation": "血腥之环",
-    "stage": 1,
+    "stage": 5,
     "context": "'Circle of the Bloodbound'"
   },
   {
@@ -588,7 +588,7 @@
     "key": "Stabbers' Den",
     "original": "Stabbers' Den",
     "translation": "偷袭者窝点",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Stabbers' Den\""
   },
   {
@@ -596,7 +596,7 @@
     "key": "Monument to Hopelessness",
     "original": "Monument to Hopelessness",
     "translation": "绝望纪念碑",
-    "stage": 1,
+    "stage": 5,
     "context": "'Monument to Hopelessness'"
   },
   {
@@ -604,7 +604,7 @@
     "key": "Snickering Death's Camp",
     "original": "Snickering Death's Camp",
     "translation": "嗤笑死神营地",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Snickering Death's Camp\""
   },
   {
@@ -612,7 +612,7 @@
     "key": "Drafty Shack",
     "original": "Drafty Shack",
     "translation": "漏风的小屋",
-    "stage": 1,
+    "stage": 5,
     "context": "'Drafty Shack'"
   },
   {
@@ -644,7 +644,7 @@
     "key": "Grave of the Last Fellowship",
     "original": "Grave of the Last Fellowship",
     "translation": "最后的忠烈之墓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grave of the Last Fellowship'"
   },
   {
@@ -652,7 +652,7 @@
     "key": "Hamruden",
     "original": "Hamruden",
     "translation": "留居垦",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hamruden'"
   },
   {
@@ -660,7 +660,7 @@
     "key": "Dark Vault",
     "original": "Dark Vault",
     "translation": "幽暗墓室",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dark Vault'"
   },
   {
@@ -668,7 +668,7 @@
     "key": "Weilau",
     "original": "Weilau",
     "translation": "小村滩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Weilau'"
   },
   {
@@ -676,7 +676,7 @@
     "key": "Ironheart Tower",
     "original": "Ironheart Tower",
     "translation": "钢铁雄心之塔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ironheart Tower'"
   },
   {
@@ -684,7 +684,7 @@
     "key": "Walls under the Sands",
     "original": "Walls under the Sands",
     "translation": "沙中城",
-    "stage": 1,
+    "stage": 5,
     "context": "'Walls under the Sands'"
   },
   {
@@ -692,7 +692,7 @@
     "key": "Lair of the Unspeakable",
     "original": "Lair of the Unspeakable",
     "translation": "不可名状者的窝点",
-    "stage": 1,
+    "stage": 5,
     "context": "'Lair of the Unspeakable'"
   },
   {
@@ -700,7 +700,7 @@
     "key": "Bloga Kurk",
     "original": "Bloga Kurk",
     "translation": "波洛加库拉克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bloga Kurk'"
   },
   {
@@ -708,7 +708,7 @@
     "key": "Browbreakers Camp",
     "original": "Browbreakers Camp",
     "translation": "碎额者营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Browbreakers Camp'"
   },
   {
@@ -716,7 +716,7 @@
     "key": "Deserted Farmstead",
     "original": "Deserted Farmstead",
     "translation": "弃用农舍",
-    "stage": 1,
+    "stage": 5,
     "context": "'Deserted Farmstead'"
   },
   {
@@ -732,7 +732,7 @@
     "key": "Doomed City",
     "original": "Doomed City",
     "translation": "被毁灭的城市",
-    "stage": 1,
+    "stage": 5,
     "context": "'Doomed City'"
   },
   {
@@ -740,7 +740,7 @@
     "key": "Forester's Hideout",
     "original": "Forester's Hideout",
     "translation": "护林人藏身处",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Forester's Hideout\""
   },
   {
@@ -748,7 +748,7 @@
     "key": "Almor",
     "original": "Almor",
     "translation": "牧山甸",
-    "stage": 1,
+    "stage": 5,
     "context": "'Almor'"
   },
   {
@@ -756,7 +756,7 @@
     "key": "Castle of the Necrosavant",
     "original": "Castle of the Necrosavant",
     "translation": "死灵学者城堡",
-    "stage": 1,
+    "stage": 5,
     "context": "'Castle of the Necrosavant'"
   },
   {
@@ -764,7 +764,7 @@
     "key": "Auen",
     "original": "Auen",
     "translation": "大洪原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Auen'"
   },
   {
@@ -772,7 +772,7 @@
     "key": "Altdorf",
     "original": "Altdorf",
     "translation": "古野",
-    "stage": 1,
+    "stage": 5,
     "context": "'Altdorf'"
   },
   {
@@ -788,7 +788,7 @@
     "key": "Vrek Sapat",
     "original": "Vrek Sapat",
     "translation": "维克萨帕特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Vrek Sapat'"
   },
   {
@@ -796,7 +796,7 @@
     "key": "Outlaws' Hideaway",
     "original": "Outlaws' Hideaway",
     "translation": "法外狂徒藏身地",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Outlaws' Hideaway\""
   },
   {
@@ -804,7 +804,7 @@
     "key": "Black Hearts' Den",
     "original": "Black Hearts' Den",
     "translation": "黑心窝点",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Black Hearts' Den\""
   },
   {
@@ -812,7 +812,7 @@
     "key": "Morat Gragagash",
     "original": "Morat Gragagash",
     "translation": "莫拉特盖噶加什",
-    "stage": 1,
+    "stage": 5,
     "context": "'Morat Gragagash'"
   },
   {
@@ -820,7 +820,7 @@
     "key": "Burrowed Dwellings",
     "original": "Burrowed Dwellings",
     "translation": "被埋葬的住宅",
-    "stage": 1,
+    "stage": 5,
     "context": "'Burrowed Dwellings'"
   },
   {
@@ -828,7 +828,7 @@
     "key": "Wobbly Shelter",
     "original": "Wobbly Shelter",
     "translation": "摇摇欲坠的避难所",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wobbly Shelter'"
   },
   {
@@ -836,7 +836,7 @@
     "key": "Man Eaters Den",
     "original": "Man Eaters Den",
     "translation": "食人者营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Man Eaters Den'"
   },
   {
@@ -844,7 +844,7 @@
     "key": "Adventure's End",
     "original": "Adventure's End",
     "translation": "冒险之终结",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Adventure's End\""
   },
   {
@@ -852,7 +852,7 @@
     "key": "Crumbled Watchtower",
     "original": "Crumbled Watchtower",
     "translation": "坍塌的了望塔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Crumbled Watchtower'"
   },
   {
@@ -860,7 +860,7 @@
     "key": "Overgrown Stronghold",
     "original": "Overgrown Stronghold",
     "translation": "杂草丛生的要塞",
-    "stage": 1,
+    "stage": 5,
     "context": "'Overgrown Stronghold'"
   },
   {
@@ -876,7 +876,7 @@
     "key": "Abandoned Burial Mounds",
     "original": "Abandoned Burial Mounds",
     "translation": "被遗弃的墓地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Abandoned Burial Mounds'"
   },
   {
@@ -884,7 +884,7 @@
     "key": "Desecrated Crypt",
     "original": "Desecrated Crypt",
     "translation": "被亵渎的陵墓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Desecrated Crypt'"
   },
   {
@@ -892,7 +892,7 @@
     "key": "Forsaken Hut",
     "original": "Forsaken Hut",
     "translation": "废弃的小屋",
-    "stage": 1,
+    "stage": 5,
     "context": "'Forsaken Hut'"
   },
   {
@@ -908,7 +908,7 @@
     "key": "Overgrown Woodcutter's Hut",
     "original": "Overgrown Woodcutter's Hut",
     "translation": "杂草丛生的伐木工小屋",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Overgrown Woodcutter's Hut\""
   },
   {
@@ -916,7 +916,7 @@
     "key": "Rotting Cranks Camp",
     "original": "Rotting Cranks Camp",
     "translation": "腐臭怪人营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rotting Cranks Camp'"
   },
   {
@@ -924,7 +924,7 @@
     "key": "Schoenberg",
     "original": "Schoenberg",
     "translation": "丽景丘",
-    "stage": 1,
+    "stage": 5,
     "context": "'Schoenberg'"
   },
   {
@@ -932,7 +932,7 @@
     "key": "Retreat of the Harvester",
     "original": "Retreat of the Harvester",
     "translation": "收割者隐居地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Retreat of the Harvester'"
   },
   {
@@ -940,7 +940,7 @@
     "key": "Rubrokk",
     "original": "Rubrokk",
     "translation": "鲁布洛克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rubrokk'"
   },
   {
@@ -956,7 +956,7 @@
     "key": "Red Thirst's Home",
     "original": "Red Thirst's Home",
     "translation": "渴血者之家",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Red Thirst's Home\""
   },
   {
@@ -964,7 +964,7 @@
     "key": "Golden Tents",
     "original": "Golden Tents",
     "translation": "金色帐篷",
-    "stage": 1,
+    "stage": 5,
     "context": "'Golden Tents'"
   },
   {
@@ -980,7 +980,7 @@
     "key": "Manclubber's Hideout",
     "original": "Manclubber's Hideout",
     "translation": "杀人魔藏身处",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Manclubber's Hideout\""
   },
   {
@@ -988,7 +988,7 @@
     "key": "Desert Warriors' Tent City",
     "original": "Desert Warriors' Tent City",
     "translation": "沙漠勇士帐篷城",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Desert Warriors' Tent City\""
   },
   {
@@ -996,7 +996,7 @@
     "key": "Wildlands Lookout",
     "original": "Wildlands Lookout",
     "translation": "荒野哨塔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wildlands Lookout'"
   },
   {
@@ -1004,7 +1004,7 @@
     "key": "Church of the Dark Priest",
     "original": "Church of the Dark Priest",
     "translation": "黑暗祭司的教堂",
-    "stage": 1,
+    "stage": 5,
     "context": "'Church of the Dark Priest'"
   },
   {
@@ -1012,7 +1012,7 @@
     "key": "Dunkelwald",
     "original": "Dunkelwald",
     "translation": "阴翳林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dunkelwald'"
   },
   {
@@ -1020,7 +1020,7 @@
     "key": "Bone sprinkled Fields",
     "original": "Bone sprinkled Fields",
     "translation": "骸骨四散之地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bone sprinkled Fields'"
   },
   {
@@ -1028,7 +1028,7 @@
     "key": "Nocturnal Hunger's Crypt",
     "original": "Nocturnal Hunger's Crypt",
     "translation": "夜饥者之墓",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Nocturnal Hunger's Crypt\""
   },
   {
@@ -1036,7 +1036,7 @@
     "key": "Haraz Nox",
     "original": "Haraz Nox",
     "translation": "哈拉兹诺斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Haraz Nox'"
   },
   {
@@ -1044,7 +1044,7 @@
     "key": "Blackjack's Camp",
     "original": "Blackjack's Camp",
     "translation": "黑杰克营地",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Blackjack's Camp\""
   },
   {
@@ -1052,7 +1052,7 @@
     "key": "Viper's Den",
     "original": "Viper's Den",
     "translation": "蝰蛇窝点",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Viper's Den\""
   },
   {
@@ -1060,7 +1060,7 @@
     "key": "Nordic Huts",
     "original": "Nordic Huts",
     "translation": "北境营帐",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nordic Huts'"
   },
   {
@@ -1068,7 +1068,7 @@
     "key": "Crumbling Tombstones",
     "original": "Crumbling Tombstones",
     "translation": "崩裂的墓碑",
-    "stage": 1,
+    "stage": 5,
     "context": "'Crumbling Tombstones'"
   },
   {
@@ -1076,7 +1076,7 @@
     "key": "Slave Drivers' Camp",
     "original": "Slave Drivers' Camp",
     "translation": "蓄奴者营地",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Slave Drivers' Camp\""
   },
   {
@@ -1084,7 +1084,7 @@
     "key": "Flying Knives Camp",
     "original": "Flying Knives Camp",
     "translation": "飞刀营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Flying Knives Camp'"
   },
   {
@@ -1092,7 +1092,7 @@
     "key": "Mailcrunchers' Camp",
     "original": "Mailcrunchers' Camp",
     "translation": "碎甲者营地",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Mailcrunchers' Camp\""
   },
   {
@@ -1100,7 +1100,7 @@
     "key": "Wiesendorf",
     "original": "Wiesendorf",
     "translation": "大草地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wiesendorf'"
   },
   {
@@ -1108,7 +1108,7 @@
     "key": "Den of the Assassins",
     "original": "Den of the Assassins",
     "translation": "刺客窝点",
-    "stage": 1,
+    "stage": 5,
     "context": "'Den of the Assassins'"
   },
   {
@@ -1116,7 +1116,7 @@
     "key": "Jadaz Grat",
     "original": "Jadaz Grat",
     "translation": "加达兹格拉特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Jadaz Grat'"
   },
   {
@@ -1132,7 +1132,7 @@
     "key": "Camp of the Ancestors",
     "original": "Camp of the Ancestors",
     "translation": "先祖营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Camp of the Ancestors'"
   },
   {
@@ -1140,7 +1140,7 @@
     "key": "Hidden Temple",
     "original": "Hidden Temple",
     "translation": "隐秘的神殿",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hidden Temple'"
   },
   {
@@ -1164,7 +1164,7 @@
     "key": "Stronghold of the Perished",
     "original": "Stronghold of the Perished",
     "translation": "死亡要塞",
-    "stage": 1,
+    "stage": 5,
     "context": "'Stronghold of the Perished'"
   },
   {
@@ -1172,7 +1172,7 @@
     "key": "Camp of the Slavetakers",
     "original": "Camp of the Slavetakers",
     "translation": "奴隶贩子的营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Camp of the Slavetakers'"
   },
   {
@@ -1180,7 +1180,7 @@
     "key": "Forgotten Hut",
     "original": "Forgotten Hut",
     "translation": "被遗忘的小屋",
-    "stage": 1,
+    "stage": 5,
     "context": "'Forgotten Hut'"
   },
   {
@@ -1188,7 +1188,7 @@
     "key": "Duruk Hartak",
     "original": "Duruk Hartak",
     "translation": "杜鲁克哈塔克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Duruk Hartak'"
   },
   {
@@ -1196,7 +1196,7 @@
     "key": "Forgotten Ruins",
     "original": "Forgotten Ruins",
     "translation": "被遗忘的废墟",
-    "stage": 1,
+    "stage": 5,
     "context": "'Forgotten Ruins'"
   },
   {
@@ -1212,7 +1212,7 @@
     "key": "Tomb of the Mad King",
     "original": "Tomb of the Mad King",
     "translation": "疯王之墓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tomb of the Mad King'"
   },
   {
@@ -1220,7 +1220,7 @@
     "key": "Thirty Axes Encampment",
     "original": "Thirty Axes Encampment",
     "translation": "三十斧营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Thirty Axes Encampment'"
   },
   {
@@ -1228,7 +1228,7 @@
     "key": "Outpost of the Tribes",
     "original": "Outpost of the Tribes",
     "translation": "部落前哨",
-    "stage": 1,
+    "stage": 5,
     "context": "'Outpost of the Tribes'"
   },
   {
@@ -1236,7 +1236,7 @@
     "key": "Shadow Lurker's Encampment",
     "original": "Shadow Lurker's Encampment",
     "translation": "阴影潜伏者营地",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Shadow Lurker's Encampment\""
   },
   {
@@ -1244,7 +1244,7 @@
     "key": "Patched Abode",
     "original": "Patched Abode",
     "translation": "被修补过的住所",
-    "stage": 1,
+    "stage": 5,
     "context": "'Patched Abode'"
   },
   {
@@ -1252,7 +1252,7 @@
     "key": "Moving Tents",
     "original": "Moving Tents",
     "translation": "移动帐篷",
-    "stage": 1,
+    "stage": 5,
     "context": "'Moving Tents'"
   },
   {
@@ -1260,7 +1260,7 @@
     "key": "Remote Graveyard",
     "original": "Remote Graveyard",
     "translation": "偏远的墓地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Remote Graveyard'"
   },
   {
@@ -1268,7 +1268,7 @@
     "key": "Crumbled Shelter",
     "original": "Crumbled Shelter",
     "translation": "坍塌的掩体",
-    "stage": 1,
+    "stage": 5,
     "context": "'Crumbled Shelter'"
   },
   {
@@ -1276,7 +1276,7 @@
     "key": "Grat Bogat",
     "original": "Grat Bogat",
     "translation": "古特波盖特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grat Bogat'"
   },
   {
@@ -1284,7 +1284,7 @@
     "key": "Dead City",
     "original": "Dead City",
     "translation": "死亡之城",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dead City'"
   },
   {
@@ -1292,7 +1292,7 @@
     "key": "Lost Castle of the Doomed",
     "original": "Lost Castle of the Doomed",
     "translation": "被毁灭的失落城堡",
-    "stage": 1,
+    "stage": 5,
     "context": "'Lost Castle of the Doomed'"
   },
   {
@@ -1300,7 +1300,7 @@
     "key": "Shex Shex Shex",
     "original": "Shex Shex Shex",
     "translation": "西斯西斯西斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shex Shex Shex'"
   },
   {
@@ -1324,7 +1324,7 @@
     "key": "Hurgash Ghaal",
     "original": "Hurgash Ghaal",
     "translation": "哈加什噶尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hurgash Ghaal'"
   },
   {
@@ -1332,7 +1332,7 @@
     "key": "Ruins of Stormwatch Keep",
     "original": "Ruins of Stormwatch Keep",
     "translation": "风暴守卫要塞废墟",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ruins of Stormwatch Keep'"
   },
   {
@@ -1340,7 +1340,7 @@
     "key": "Shattered Stronghold",
     "original": "Shattered Stronghold",
     "translation": "支离破碎的堡垒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shattered Stronghold'"
   },
   {
@@ -1356,7 +1356,7 @@
     "key": "Ruins of Blackwatch Keep",
     "original": "Ruins of Blackwatch Keep",
     "translation": "黑色守望要塞废墟",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ruins of Blackwatch Keep'"
   },
   {
@@ -1364,7 +1364,7 @@
     "key": "Guardian's Keep Ruins",
     "original": "Guardian's Keep Ruins",
     "translation": "守护者城堡遗址",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Guardian's Keep Ruins\""
   },
   {
@@ -1388,7 +1388,7 @@
     "key": "Long Tusks Den",
     "original": "Long Tusks Den",
     "translation": "长獠牙巢穴",
-    "stage": 1,
+    "stage": 5,
     "context": "'Long Tusks Den'"
   },
   {
@@ -1396,7 +1396,7 @@
     "key": "Barbarian's Ritual Site",
     "original": "Barbarian's Ritual Site",
     "translation": "野蛮人祭祀场",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Barbarian's Ritual Site\""
   },
   {
@@ -1412,7 +1412,7 @@
     "key": "Arbegen",
     "original": "Arbegen",
     "translation": "隐士丘",
-    "stage": 1,
+    "stage": 5,
     "context": "'Arbegen'"
   },
   {
@@ -1420,7 +1420,7 @@
     "key": "Cruel Stalker's Garrison",
     "original": "Cruel Stalker's Garrison",
     "translation": "残忍潜行者驻扎地",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Cruel Stalker's Garrison\""
   },
   {
@@ -1428,7 +1428,7 @@
     "key": "Durbach",
     "original": "Durbach",
     "translation": "硬河湾",
-    "stage": 1,
+    "stage": 5,
     "context": "'Durbach'"
   },
   {
@@ -1436,7 +1436,7 @@
     "key": "Bloodguzzlers Camp",
     "original": "Bloodguzzlers Camp",
     "translation": "嗜血者营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bloodguzzlers Camp'"
   },
   {
@@ -1444,7 +1444,7 @@
     "key": "Improvised Shelter",
     "original": "Improvised Shelter",
     "translation": "简易庇护所",
-    "stage": 1,
+    "stage": 5,
     "context": "'Improvised Shelter'"
   },
   {
@@ -1452,7 +1452,7 @@
     "key": "Dornheim",
     "original": "Dornheim",
     "translation": "荆棘地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dornheim'"
   },
   {
@@ -1460,7 +1460,7 @@
     "key": "Altar of the Ancestors",
     "original": "Altar of the Ancestors",
     "translation": "先祖祭坛",
-    "stage": 1,
+    "stage": 5,
     "context": "'Altar of the Ancestors'"
   },
   {
@@ -1468,7 +1468,7 @@
     "key": "Marburg",
     "original": "Marburg",
     "translation": "琐语丘",
-    "stage": 1,
+    "stage": 5,
     "context": "'Marburg'"
   },
   {
@@ -1476,7 +1476,7 @@
     "key": "Rattling Bones Graveyard",
     "original": "Rattling Bones Graveyard",
     "translation": "吱吱作响的骸骨墓地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rattling Bones Graveyard'"
   },
   {
@@ -1484,7 +1484,7 @@
     "key": "Toppled Sandy Stones",
     "original": "Toppled Sandy Stones",
     "translation": "倾倒的砂石",
-    "stage": 1,
+    "stage": 5,
     "context": "'Toppled Sandy Stones'"
   },
   {
@@ -1492,7 +1492,7 @@
     "key": "Nomad Hideaway",
     "original": "Nomad Hideaway",
     "translation": "游牧者隐居地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nomad Hideaway'"
   },
   {
@@ -1500,7 +1500,7 @@
     "key": "Free Roamers Camp",
     "original": "Free Roamers Camp",
     "translation": "自由漫游者营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Free Roamers Camp'"
   },
   {
@@ -1508,7 +1508,7 @@
     "key": "Ruined Empire Walls",
     "original": "Ruined Empire Walls",
     "translation": "毁坏的帝国城墙",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ruined Empire Walls'"
   },
   {
@@ -1516,7 +1516,7 @@
     "key": "Bara Skrabsragash",
     "original": "Bara Skrabsragash",
     "translation": "巴拉斯卡拉波拉盖什",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bara Skrabsragash'"
   },
   {
@@ -1532,7 +1532,7 @@
     "key": "Hollow Bones Crypt",
     "original": "Hollow Bones Crypt",
     "translation": "空骨墓穴",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hollow Bones Crypt'"
   },
   {
@@ -1540,7 +1540,7 @@
     "key": "Hagen",
     "original": "Hagen",
     "translation": "大圃地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hagen'"
   },
   {
@@ -1548,7 +1548,7 @@
     "key": "Necropolis",
     "original": "Necropolis",
     "translation": "亡者之城",
-    "stage": 1,
+    "stage": 5,
     "context": "'Necropolis'"
   },
   {
@@ -1572,7 +1572,7 @@
     "key": "Crypt of the Hound",
     "original": "Crypt of the Hound",
     "translation": "猎犬之陵墓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Crypt of the Hound'"
   },
   {
@@ -1580,7 +1580,7 @@
     "key": "Bogenheim",
     "original": "Bogenheim",
     "translation": "蜿蜒原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bogenheim'"
   },
   {
@@ -1588,7 +1588,7 @@
     "key": "Ramshackle Hiding-Place",
     "original": "Ramshackle Hiding-Place",
     "translation": "摇摇欲坠的藏身处",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ramshackle Hiding-Place'"
   },
   {
@@ -1596,7 +1596,7 @@
     "key": "Ruined Farmhouse",
     "original": "Ruined Farmhouse",
     "translation": "毁坏的农庄",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ruined Farmhouse'"
   },
   {
@@ -1604,7 +1604,7 @@
     "key": "Cursed Grave Mounds",
     "original": "Cursed Grave Mounds",
     "translation": "被诅咒的墓穴",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cursed Grave Mounds'"
   },
   {
@@ -1628,7 +1628,7 @@
     "key": "Blukat Gash",
     "original": "Blukat Gash",
     "translation": "布鲁卡特加什",
-    "stage": 1,
+    "stage": 5,
     "context": "'Blukat Gash'"
   },
   {
@@ -1644,7 +1644,7 @@
     "key": "Black Fort",
     "original": "Black Fort",
     "translation": "漆黑要塞",
-    "stage": 1,
+    "stage": 5,
     "context": "'Black Fort'"
   },
   {
@@ -1652,7 +1652,7 @@
     "key": "Greedy Hearts Hideout",
     "original": "Greedy Hearts Hideout",
     "translation": "贪婪之心的藏身处",
-    "stage": 1,
+    "stage": 5,
     "context": "'Greedy Hearts Hideout'"
   },
   {
@@ -1668,7 +1668,7 @@
     "key": "Fleeting Camp",
     "original": "Fleeting Camp",
     "translation": "稍纵即逝的营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fleeting Camp'"
   },
   {
@@ -1676,7 +1676,7 @@
     "key": "Shalax Tchech",
     "original": "Shalax Tchech",
     "translation": "沙拉斯切奇",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shalax Tchech'"
   },
   {
@@ -1700,7 +1700,7 @@
     "key": "Reanimator's Abode",
     "original": "Reanimator's Abode",
     "translation": "唤尸者居所",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Reanimator's Abode\""
   },
   {
@@ -1716,7 +1716,7 @@
     "key": "Barbarian Encampment",
     "original": "Barbarian Encampment",
     "translation": "野蛮人大营",
-    "stage": 1,
+    "stage": 5,
     "context": "'Barbarian Encampment'"
   },
   {
@@ -1724,7 +1724,7 @@
     "key": "Reikmark Castle",
     "original": "Reikmark Castle",
     "translation": "瑞科马克堡垒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Reikmark Castle'"
   },
   {
@@ -1732,7 +1732,7 @@
     "key": "Sunless Palace",
     "original": "Sunless Palace",
     "translation": "无光宫殿",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sunless Palace'"
   },
   {
@@ -1740,7 +1740,7 @@
     "key": "Desert Scourge Camp",
     "original": "Desert Scourge Camp",
     "translation": "沙漠天灾营",
-    "stage": 1,
+    "stage": 5,
     "context": "'Desert Scourge Camp'"
   },
   {
@@ -1748,7 +1748,7 @@
     "key": "Bara Maratuk",
     "original": "Bara Maratuk",
     "translation": "巴拉马拉图克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bara Maratuk'"
   },
   {
@@ -1764,7 +1764,7 @@
     "key": "Travelers Rest",
     "original": "Travelers Rest",
     "translation": "旅行者的休息处",
-    "stage": 1,
+    "stage": 5,
     "context": "'Travelers Rest'"
   },
   {
@@ -1772,7 +1772,7 @@
     "key": "Sturmwind Castle",
     "original": "Sturmwind Castle",
     "translation": "暴风堡垒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sturmwind Castle'"
   },
   {
@@ -1780,7 +1780,7 @@
     "key": "Rallypoint of the Ten Tribes",
     "original": "Rallypoint of the Ten Tribes",
     "translation": "十部落集结地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rallypoint of the Ten Tribes'"
   },
   {
@@ -1788,7 +1788,7 @@
     "key": "Run-down Cottage",
     "original": "Run-down Cottage",
     "translation": "破旧的小屋",
-    "stage": 1,
+    "stage": 5,
     "context": "'Run-down Cottage'"
   },
   {
@@ -1796,7 +1796,7 @@
     "key": "Toghat Blok",
     "original": "Toghat Blok",
     "translation": "托格哈特波洛克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Toghat Blok'"
   },
   {
@@ -1812,7 +1812,7 @@
     "key": "Kragburg Castle",
     "original": "Kragburg Castle",
     "translation": "克格伯堡垒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Kragburg Castle'"
   },
   {
@@ -1836,7 +1836,7 @@
     "key": "Naragash",
     "original": "Naragash",
     "translation": "那拉盖什",
-    "stage": 1,
+    "stage": 5,
     "context": "'Naragash'"
   },
   {
@@ -1844,7 +1844,7 @@
     "key": "Daggercrest Cover",
     "original": "Daggercrest Cover",
     "translation": "匕首尖峰藏身地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Daggercrest Cover'"
   },
   {
@@ -1852,7 +1852,7 @@
     "key": "Long Pikes Den",
     "original": "Long Pikes Den",
     "translation": "长矛窝点",
-    "stage": 1,
+    "stage": 5,
     "context": "'Long Pikes Den'"
   },
   {
@@ -1860,7 +1860,7 @@
     "key": "Overgrown Tombstones",
     "original": "Overgrown Tombstones",
     "translation": "荒草丛生的墓碑",
-    "stage": 1,
+    "stage": 5,
     "context": "'Overgrown Tombstones'"
   },
   {
@@ -1868,7 +1868,7 @@
     "key": "Lawless Hideout",
     "original": "Lawless Hideout",
     "translation": "无法者藏身处",
-    "stage": 1,
+    "stage": 5,
     "context": "'Lawless Hideout'"
   },
   {
@@ -1876,7 +1876,7 @@
     "key": "Thum Tux",
     "original": "Thum Tux",
     "translation": "索姆图斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Thum Tux'"
   },
   {
@@ -1884,7 +1884,7 @@
     "key": "Varuk Ghul",
     "original": "Varuk Ghul",
     "translation": "瓦鲁克戈尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Varuk Ghul'"
   },
   {
@@ -1892,7 +1892,7 @@
     "key": "Gulgash Ghul",
     "original": "Gulgash Ghul",
     "translation": "古尔加什戈尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gulgash Ghul'"
   },
   {
@@ -1900,7 +1900,7 @@
     "key": "Tilted Gravemarkers",
     "original": "Tilted Gravemarkers",
     "translation": "歪斜的墓碑",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tilted Gravemarkers'"
   },
   {
@@ -1908,7 +1908,7 @@
     "key": "Malmkrog",
     "original": "Malmkrog",
     "translation": "白石角",
-    "stage": 1,
+    "stage": 5,
     "context": "'Malmkrog'"
   },
   {
@@ -1916,7 +1916,7 @@
     "key": "Sonneberg",
     "original": "Sonneberg",
     "translation": "照日丘",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sonneberg'"
   },
   {
@@ -1924,7 +1924,7 @@
     "key": "Sanctum of the Dark Arts",
     "original": "Sanctum of the Dark Arts",
     "translation": "黑魔法圣殿",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sanctum of the Dark Arts'"
   },
   {
@@ -1932,7 +1932,7 @@
     "key": "Ruins of Stalwart Keep",
     "original": "Ruins of Stalwart Keep",
     "translation": "坚韧要塞的废墟",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ruins of Stalwart Keep'"
   },
   {
@@ -1940,7 +1940,7 @@
     "key": "Desert Shelter",
     "original": "Desert Shelter",
     "translation": "沙漠避难所",
-    "stage": 1,
+    "stage": 5,
     "context": "'Desert Shelter'"
   },
   {
@@ -1956,7 +1956,7 @@
     "key": "Sackcloth Garrison",
     "original": "Sackcloth Garrison",
     "translation": "粗麻布驻地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sackcloth Garrison'"
   },
   {
@@ -1964,7 +1964,7 @@
     "key": "Rotten Lodge",
     "original": "Rotten Lodge",
     "translation": "腐朽的棚屋",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rotten Lodge'"
   },
   {
@@ -1980,7 +1980,7 @@
     "key": "Iron Shore Invaders Camp",
     "original": "Iron Shore Invaders Camp",
     "translation": "铁岸入侵者营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Iron Shore Invaders Camp'"
   },
   {
@@ -1988,7 +1988,7 @@
     "key": "Toppled Watchtower",
     "original": "Toppled Watchtower",
     "translation": "倒塌的了望塔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Toppled Watchtower'"
   },
   {
@@ -1996,7 +1996,7 @@
     "key": "Makeshift Camp",
     "original": "Makeshift Camp",
     "translation": "临时营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Makeshift Camp'"
   },
   {
@@ -2004,7 +2004,7 @@
     "key": "Forefathers Cemetery",
     "original": "Forefathers Cemetery",
     "translation": "先祖墓地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Forefathers Cemetery'"
   },
   {
@@ -2012,7 +2012,7 @@
     "key": "Tomb of the Forefathers",
     "original": "Tomb of the Forefathers",
     "translation": "祖先墓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tomb of the Forefathers'"
   },
   {
@@ -2020,7 +2020,7 @@
     "key": "Shattering Roar Camp",
     "original": "Shattering Roar Camp",
     "translation": "震天咆哮营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shattering Roar Camp'"
   },
   {
@@ -2028,7 +2028,7 @@
     "key": "Windau",
     "original": "Windau",
     "translation": "过风滩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Windau'"
   },
   {
@@ -2036,7 +2036,7 @@
     "key": "Tomb of the Great Seer",
     "original": "Tomb of the Great Seer",
     "translation": "大先知之墓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tomb of the Great Seer'"
   },
   {
@@ -2044,7 +2044,7 @@
     "key": "Entombed Citadel",
     "original": "Entombed Citadel",
     "translation": "深埋的要塞",
-    "stage": 1,
+    "stage": 5,
     "context": "'Entombed Citadel'"
   },
   {
@@ -2052,7 +2052,7 @@
     "key": "Guhlgarash",
     "original": "Guhlgarash",
     "translation": "古尔加拉什",
-    "stage": 1,
+    "stage": 5,
     "context": "'Guhlgarash'"
   },
   {
@@ -2068,7 +2068,7 @@
     "key": "Segeland",
     "original": "Segeland",
     "translation": "帆扬野",
-    "stage": 1,
+    "stage": 5,
     "context": "'Segeland'"
   },
   {
@@ -2076,7 +2076,7 @@
     "key": "Skarsnik Blot",
     "original": "Skarsnik Blot",
     "translation": "史卡斯尼克波洛特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Skarsnik Blot'"
   },
   {
@@ -2084,7 +2084,7 @@
     "key": "Widow Makers Camp",
     "original": "Widow Makers Camp",
     "translation": "寡妇制造者营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Widow Makers Camp'"
   },
   {
@@ -2092,7 +2092,7 @@
     "key": "Backstabbers' Ambush",
     "original": "Backstabbers' Ambush",
     "translation": "背刺者伏击点",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Backstabbers' Ambush\""
   },
   {
@@ -2100,7 +2100,7 @@
     "key": "Many Knives Hideout",
     "original": "Many Knives Hideout",
     "translation": "刃海藏匿处",
-    "stage": 1,
+    "stage": 5,
     "context": "'Many Knives Hideout'"
   },
   {
@@ -2108,7 +2108,7 @@
     "key": "Night Dwellers Temple",
     "original": "Night Dwellers Temple",
     "translation": "黑夜子民神殿",
-    "stage": 1,
+    "stage": 5,
     "context": "'Night Dwellers Temple'"
   },
   {
@@ -2116,7 +2116,7 @@
     "key": "Tilted Stones",
     "original": "Tilted Stones",
     "translation": "歪斜的巨石",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tilted Stones'"
   },
   {
@@ -2124,7 +2124,7 @@
     "key": "Barbarian Place of Power",
     "original": "Barbarian Place of Power",
     "translation": "野蛮人力量圣地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Barbarian Place of Power'"
   },
   {
@@ -2132,7 +2132,7 @@
     "key": "Nazatux",
     "original": "Nazatux",
     "translation": "那伽图斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nazatux'"
   },
   {
@@ -2140,7 +2140,7 @@
     "key": "Makeshift Barbarian Camp",
     "original": "Makeshift Barbarian Camp",
     "translation": "临时野蛮人营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Makeshift Barbarian Camp'"
   },
   {
@@ -2164,7 +2164,7 @@
     "key": "Visnik Zum",
     "original": "Visnik Zum",
     "translation": "维斯尼克祖姆",
-    "stage": 1,
+    "stage": 5,
     "context": "'Visnik Zum'"
   },
   {
@@ -2172,7 +2172,7 @@
     "key": "Lair of Dark Rituals",
     "original": "Lair of Dark Rituals",
     "translation": "黑暗祭礼窝点",
-    "stage": 1,
+    "stage": 5,
     "context": "'Lair of Dark Rituals'"
   },
   {
@@ -2180,7 +2180,7 @@
     "key": "Palace Below",
     "original": "Palace Below",
     "translation": "地底宫殿",
-    "stage": 1,
+    "stage": 5,
     "context": "'Palace Below'"
   },
   {
@@ -2196,7 +2196,7 @@
     "key": "Cemetery of the Restless",
     "original": "Cemetery of the Restless",
     "translation": "不得安息者的墓地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cemetery of the Restless'"
   },
   {
@@ -2204,7 +2204,7 @@
     "key": "Nomad Shelter",
     "original": "Nomad Shelter",
     "translation": "游牧者庇护所",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nomad Shelter'"
   },
   {
@@ -2220,7 +2220,7 @@
     "key": "Tordorf",
     "original": "Tordorf",
     "translation": "岩洞野",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tordorf'"
   },
   {
@@ -2228,7 +2228,7 @@
     "key": "Dread Fort",
     "original": "Dread Fort",
     "translation": "惊惧要塞",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dread Fort'"
   },
   {
@@ -2236,7 +2236,7 @@
     "key": "Mossy Shelter",
     "original": "Mossy Shelter",
     "translation": "长满苔藓的避难所",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mossy Shelter'"
   },
   {
@@ -2244,7 +2244,7 @@
     "key": "Wallsmashers' Encampment",
     "original": "Wallsmashers' Encampment",
     "translation": "破墙者营地",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Wallsmashers' Encampment\""
   },
   {
@@ -2252,7 +2252,7 @@
     "key": "Ancestor's Last Rest",
     "original": "Ancestor's Last Rest",
     "translation": "祖先的最后安息",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Ancestor's Last Rest\""
   },
   {
@@ -2260,7 +2260,7 @@
     "key": "Shelter between Ruins",
     "original": "Shelter between Ruins",
     "translation": "废墟间的掩体",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shelter between Ruins'"
   },
   {
@@ -2284,7 +2284,7 @@
     "key": "Orcbane Tower",
     "original": "Orcbane Tower",
     "translation": "兽人之灾哨塔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Orcbane Tower'"
   },
   {
@@ -2300,7 +2300,7 @@
     "key": "Dornen",
     "original": "Dornen",
     "translation": "荆生地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dornen'"
   },
   {
@@ -2308,7 +2308,7 @@
     "key": "Underground Palace",
     "original": "Underground Palace",
     "translation": "地下宫殿",
-    "stage": 1,
+    "stage": 5,
     "context": "'Underground Palace'"
   },
   {
@@ -2324,7 +2324,7 @@
     "key": "Pursecutters' Cover",
     "original": "Pursecutters' Cover",
     "translation": "劫财者藏身地",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Pursecutters' Cover\""
   },
   {
@@ -2332,7 +2332,7 @@
     "key": "Warcamp of the Boar Tribe",
     "original": "Warcamp of the Boar Tribe",
     "translation": "野猪部落营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Warcamp of the Boar Tribe'"
   },
   {
@@ -2340,7 +2340,7 @@
     "key": "Undone Fortress",
     "original": "Undone Fortress",
     "translation": "烂尾要塞",
-    "stage": 1,
+    "stage": 5,
     "context": "'Undone Fortress'"
   },
   {
@@ -2348,7 +2348,7 @@
     "key": "Weeping Tomb",
     "original": "Weeping Tomb",
     "translation": "嚎哭之墓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Weeping Tomb'"
   },
   {
@@ -2356,7 +2356,7 @@
     "key": "Hanging Man Fort",
     "original": "Hanging Man Fort",
     "translation": "绞刑要塞",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hanging Man Fort'"
   },
   {
@@ -2372,7 +2372,7 @@
     "key": "Vanished Keep",
     "original": "Vanished Keep",
     "translation": "消逝的要塞",
-    "stage": 1,
+    "stage": 5,
     "context": "'Vanished Keep'"
   },
   {
@@ -2380,7 +2380,7 @@
     "key": "Deserted Shelter",
     "original": "Deserted Shelter",
     "translation": "被放弃的避难所",
-    "stage": 1,
+    "stage": 5,
     "context": "'Deserted Shelter'"
   },
   {
@@ -2388,7 +2388,7 @@
     "key": "Bonebreakers Camp",
     "original": "Bonebreakers Camp",
     "translation": "碎骨者营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bonebreakers Camp'"
   },
   {
@@ -2404,7 +2404,7 @@
     "key": "Coven of the Masquerade",
     "original": "Coven of the Masquerade",
     "translation": "伪装者集会处",
-    "stage": 1,
+    "stage": 5,
     "context": "'Coven of the Masquerade'"
   },
   {
@@ -2412,7 +2412,7 @@
     "key": "Darak Ghul",
     "original": "Darak Ghul",
     "translation": "达拉克戈尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Darak Ghul'"
   },
   {
@@ -2420,7 +2420,7 @@
     "key": "Dead Gate Crypt",
     "original": "Dead Gate Crypt",
     "translation": "死亡之门墓穴",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dead Gate Crypt'"
   },
   {
@@ -2428,7 +2428,7 @@
     "key": "Sepulchre of the Restless",
     "original": "Sepulchre of the Restless",
     "translation": "无法安息的陵墓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sepulchre of the Restless'"
   },
   {
@@ -2436,7 +2436,7 @@
     "key": "Sharpshooters' Camp",
     "original": "Sharpshooters' Camp",
     "translation": "神射手营地",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Sharpshooters' Camp\""
   },
   {
@@ -2444,7 +2444,7 @@
     "key": "Crypt of Midnight",
     "original": "Crypt of Midnight",
     "translation": "午夜墓穴",
-    "stage": 1,
+    "stage": 5,
     "context": "'Crypt of Midnight'"
   },
   {
@@ -2452,7 +2452,7 @@
     "key": "Hidden Camp",
     "original": "Hidden Camp",
     "translation": "隐蔽营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hidden Camp'"
   },
   {
@@ -2460,7 +2460,7 @@
     "key": "Fortress Remnants",
     "original": "Fortress Remnants",
     "translation": "要塞遗迹",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fortress Remnants'"
   },
   {
@@ -2468,7 +2468,7 @@
     "key": "Uratosh Turum",
     "original": "Uratosh Turum",
     "translation": "奥拉托什图鲁姆",
-    "stage": 1,
+    "stage": 5,
     "context": "'Uratosh Turum'"
   },
   {
@@ -2476,7 +2476,7 @@
     "key": "Eisenstein",
     "original": "Eisenstein",
     "translation": "铁石山",
-    "stage": 1,
+    "stage": 5,
     "context": "'Eisenstein'"
   },
   {
@@ -2484,7 +2484,7 @@
     "key": "Wandering City",
     "original": "Wandering City",
     "translation": "游荡的城市",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wandering City'"
   },
   {
@@ -2492,7 +2492,7 @@
     "key": "Rotox Grubb",
     "original": "Rotox Grubb",
     "translation": "鲁特斯古伯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rotox Grubb'"
   },
   {
@@ -2500,7 +2500,7 @@
     "key": "Meatchoppers Dump",
     "original": "Meatchoppers Dump",
     "translation": "切肉者营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Meatchoppers Dump'"
   },
   {
@@ -2508,7 +2508,7 @@
     "key": "Grisnik Kadox",
     "original": "Grisnik Kadox",
     "translation": "格瑞斯尼克卡多斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grisnik Kadox'"
   },
   {
@@ -2516,7 +2516,7 @@
     "key": "Pointy Sticks Camp",
     "original": "Pointy Sticks Camp",
     "translation": "尖刺营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Pointy Sticks Camp'"
   },
   {
@@ -2532,7 +2532,7 @@
     "key": "Ancient Ruins",
     "original": "Ancient Ruins",
     "translation": "古代遗迹",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ancient Ruins'"
   },
   {
@@ -2540,7 +2540,7 @@
     "key": "Ruined Dwellings",
     "original": "Ruined Dwellings",
     "translation": "毁坏的住宅",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ruined Dwellings'"
   },
   {
@@ -2556,7 +2556,7 @@
     "key": "Forgotten Massgrave",
     "original": "Forgotten Massgrave",
     "translation": "被遗忘的乱葬坑",
-    "stage": 1,
+    "stage": 5,
     "context": "'Forgotten Massgrave'"
   },
   {
@@ -2564,7 +2564,7 @@
     "key": "Swallowed Ruins",
     "original": "Swallowed Ruins",
     "translation": "吞没的废墟",
-    "stage": 1,
+    "stage": 5,
     "context": "'Swallowed Ruins'"
   },
   {
@@ -2572,7 +2572,7 @@
     "key": "Almborg",
     "original": "Almborg",
     "translation": "堡甸丘",
-    "stage": 1,
+    "stage": 5,
     "context": "'Almborg'"
   },
   {
@@ -2580,7 +2580,7 @@
     "key": "Vanishing Stones",
     "original": "Vanishing Stones",
     "translation": "消失的石头",
-    "stage": 1,
+    "stage": 5,
     "context": "'Vanishing Stones'"
   },
   {
@@ -2588,7 +2588,7 @@
     "key": "Heretic's Hideout",
     "original": "Heretic's Hideout",
     "translation": "异端藏身处",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Heretic's Hideout\""
   },
   {
@@ -2596,7 +2596,7 @@
     "key": "Grinning Skulls Rest",
     "original": "Grinning Skulls Rest",
     "translation": "微笑颅骨之墓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grinning Skulls Rest'"
   },
   {
@@ -2612,7 +2612,7 @@
     "key": "House of Nightmares",
     "original": "House of Nightmares",
     "translation": "噩梦宅邸",
-    "stage": 1,
+    "stage": 5,
     "context": "'House of Nightmares'"
   },
   {
@@ -2620,7 +2620,7 @@
     "key": "Hammererden",
     "original": "Hammererden",
     "translation": "矿锤坪",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hammererden'"
   },
   {
@@ -2628,7 +2628,7 @@
     "key": "Thelox Tcharax",
     "original": "Thelox Tcharax",
     "translation": "祖罗斯切尔拉斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Thelox Tcharax'"
   },
   {
@@ -2636,7 +2636,7 @@
     "key": "Tadeln",
     "original": "Tadeln",
     "translation": "斑瑕丘",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tadeln'"
   },
   {
@@ -2644,7 +2644,7 @@
     "key": "Unreachable Citadel",
     "original": "Unreachable Citadel",
     "translation": "不可触及之城",
-    "stage": 1,
+    "stage": 5,
     "context": "'Unreachable Citadel'"
   },
   {
@@ -2652,7 +2652,7 @@
     "key": "Dorngard Castle",
     "original": "Dorngard Castle",
     "translation": "荆棘守卫堡垒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dorngard Castle'"
   },
   {
@@ -2660,7 +2660,7 @@
     "key": "Nomad Huts",
     "original": "Nomad Huts",
     "translation": "游牧小屋",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nomad Huts'"
   },
   {
@@ -2668,7 +2668,7 @@
     "key": "Ulmen",
     "original": "Ulmen",
     "translation": "榆树林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ulmen'"
   },
   {
@@ -2676,7 +2676,7 @@
     "key": "Crypt of Mourning",
     "original": "Crypt of Mourning",
     "translation": "哀悼之墓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Crypt of Mourning'"
   },
   {
@@ -2684,7 +2684,7 @@
     "key": "Burglers' Encampment",
     "original": "Burglers' Encampment",
     "translation": "窃贼营地",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Burglers' Encampment\""
   },
   {
@@ -2700,7 +2700,7 @@
     "key": "Reusdorf",
     "original": "Reusdorf",
     "translation": "巨人野",
-    "stage": 1,
+    "stage": 5,
     "context": "'Reusdorf'"
   },
   {
@@ -2708,7 +2708,7 @@
     "key": "Ten Tusks Camp",
     "original": "Ten Tusks Camp",
     "translation": "十獠牙营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ten Tusks Camp'"
   },
   {
@@ -2716,7 +2716,7 @@
     "key": "Den of the Undead",
     "original": "Den of the Undead",
     "translation": "亡灵巢穴",
-    "stage": 1,
+    "stage": 5,
     "context": "'Den of the Undead'"
   },
   {
@@ -2724,7 +2724,7 @@
     "key": "Garagash Rotak",
     "original": "Garagash Rotak",
     "translation": "盖尔加什鲁塔克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Garagash Rotak'"
   },
   {
@@ -2732,7 +2732,7 @@
     "key": "Fortress Below",
     "original": "Fortress Below",
     "translation": "地底要塞",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fortress Below'"
   },
   {
@@ -2740,7 +2740,7 @@
     "key": "Wandering Kingdom",
     "original": "Wandering Kingdom",
     "translation": "游荡的王国",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wandering Kingdom'"
   },
   {
@@ -2748,7 +2748,7 @@
     "key": "Heimwart Tower",
     "original": "Heimwart Tower",
     "translation": "海姆沃特哨塔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Heimwart Tower'"
   },
   {
@@ -2764,7 +2764,7 @@
     "key": "Thelox Grubb",
     "original": "Thelox Grubb",
     "translation": "吉罗斯古伯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Thelox Grubb'"
   },
   {
@@ -2772,7 +2772,7 @@
     "key": "Korashtum",
     "original": "Korashtum",
     "translation": "库拉斯托姆",
-    "stage": 1,
+    "stage": 5,
     "context": "'Korashtum'"
   },
   {
@@ -2780,7 +2780,7 @@
     "key": "Withered Duke's Coven",
     "original": "Withered Duke's Coven",
     "translation": "凋亡者公爵的集会处",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Withered Duke's Coven\""
   },
   {
@@ -2796,7 +2796,7 @@
     "key": "Hideout of the Death-Defyer",
     "original": "Hideout of the Death-Defyer",
     "translation": "逆转死亡者藏身处",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hideout of the Death-Defyer'"
   },
   {
@@ -2804,7 +2804,7 @@
     "key": "Maruk Blot",
     "original": "Maruk Blot",
     "translation": "马洛克波洛特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Maruk Blot'"
   },
   {
@@ -2812,7 +2812,7 @@
     "key": "Backstabbers' Nest",
     "original": "Backstabbers' Nest",
     "translation": "背刺者的巢穴",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Backstabbers' Nest\""
   },
   {
@@ -2820,7 +2820,7 @@
     "key": "Jagged Blades' Garrison",
     "original": "Jagged Blades' Garrison",
     "translation": "锯齿刀锋驻扎地",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Jagged Blades' Garrison\""
   },
   {
@@ -2828,7 +2828,7 @@
     "key": "Worn down Fortress",
     "original": "Worn down Fortress",
     "translation": "破败要塞",
-    "stage": 1,
+    "stage": 5,
     "context": "'Worn down Fortress'"
   },
   {
@@ -2836,7 +2836,7 @@
     "key": "Long lost Keep",
     "original": "Long lost Keep",
     "translation": "失落的要塞",
-    "stage": 1,
+    "stage": 5,
     "context": "'Long lost Keep'"
   },
   {
@@ -2852,7 +2852,7 @@
     "key": "Sandcovered Remnants",
     "original": "Sandcovered Remnants",
     "translation": "被沙土覆盖的遗迹",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sandcovered Remnants'"
   },
   {
@@ -2860,7 +2860,7 @@
     "key": "Ruins of Borgen",
     "original": "Ruins of Borgen",
     "translation": "伯尔根的废墟",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ruins of Borgen'"
   },
   {
@@ -2868,7 +2868,7 @@
     "key": "Cemetery of Old",
     "original": "Cemetery of Old",
     "translation": "古老者墓地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cemetery of Old'"
   },
   {
@@ -2876,7 +2876,7 @@
     "key": "Freemen Tents",
     "original": "Freemen Tents",
     "translation": "自由者帐篷",
-    "stage": 1,
+    "stage": 5,
     "context": "'Freemen Tents'"
   },
   {
@@ -2884,7 +2884,7 @@
     "key": "Wedemark",
     "original": "Wedemark",
     "translation": "掸子野",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wedemark'"
   },
   {
@@ -2892,7 +2892,7 @@
     "key": "Nomad Retreat",
     "original": "Nomad Retreat",
     "translation": "游牧退避所",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nomad Retreat'"
   },
   {
@@ -2908,7 +2908,7 @@
     "key": "Tomb of %randomname% the {Great | Cruel | Tyrant}",
     "original": "Tomb of %randomname% the {Great | Cruel | Tyrant}",
     "translation": "{大帝 | 厉君 | 暴君}%randomname%之墓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tomb of %randomname% the {Great | Cruel | Tyrant}'"
   },
   {
@@ -2916,7 +2916,7 @@
     "key": "Nomad City",
     "original": "Nomad City",
     "translation": "游牧城市",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nomad City'"
   },
   {
@@ -2924,7 +2924,7 @@
     "key": "Thalheim",
     "original": "Thalheim",
     "translation": "小树海",
-    "stage": 1,
+    "stage": 5,
     "context": "'Thalheim'"
   },
   {
@@ -2932,7 +2932,7 @@
     "key": "Finex Thum",
     "original": "Finex Thum",
     "translation": "菲尼斯索姆",
-    "stage": 1,
+    "stage": 5,
     "context": "'Finex Thum'"
   },
   {
@@ -2940,7 +2940,7 @@
     "key": "Eregash Hartak",
     "original": "Eregash Hartak",
     "translation": "埃尔加什哈塔克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Eregash Hartak'"
   },
   {
@@ -2948,7 +2948,7 @@
     "key": "%randomname%'s Defeat",
     "original": "%randomname%'s Defeat",
     "translation": "%randomname%折戟之地",
-    "stage": 1,
+    "stage": 5,
     "context": "\"%randomname%'s Defeat\""
   },
   {
@@ -2956,7 +2956,7 @@
     "key": "Overgrown Foundations",
     "original": "Overgrown Foundations",
     "translation": "杂草丛生的地基",
-    "stage": 1,
+    "stage": 5,
     "context": "'Overgrown Foundations'"
   },
   {
@@ -2964,7 +2964,7 @@
     "key": "Starkland Castle",
     "original": "Starkland Castle",
     "translation": "斯塔克兰堡垒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Starkland Castle'"
   },
   {
@@ -2972,7 +2972,7 @@
     "key": "Outcasts Den",
     "original": "Outcasts Den",
     "translation": "放逐者窝点",
-    "stage": 1,
+    "stage": 5,
     "context": "'Outcasts Den'"
   },
   {
@@ -2980,7 +2980,7 @@
     "key": "Rest of No Return",
     "original": "Rest of No Return",
     "translation": "不归之墓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rest of No Return'"
   },
   {
@@ -2996,7 +2996,7 @@
     "key": "Ferlangen",
     "original": "Ferlangen",
     "translation": "远攀莽",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ferlangen'"
   },
   {
@@ -3004,7 +3004,7 @@
     "key": "Unearthed Tomb",
     "original": "Unearthed Tomb",
     "translation": "破土而出的陵墓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Unearthed Tomb'"
   },
   {
@@ -3020,7 +3020,7 @@
     "key": "Fur Tent Encampment",
     "original": "Fur Tent Encampment",
     "translation": "毛皮帐篷大营",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fur Tent Encampment'"
   },
   {
@@ -3036,7 +3036,7 @@
     "key": "Free-Souls Encampment",
     "original": "Free-Souls Encampment",
     "translation": "自由灵魂营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Free-Souls Encampment'"
   },
   {
@@ -3044,7 +3044,7 @@
     "key": "Crimson Castle",
     "original": "Crimson Castle",
     "translation": "猩红城堡",
-    "stage": 1,
+    "stage": 5,
     "context": "'Crimson Castle'"
   },
   {
@@ -3052,7 +3052,7 @@
     "key": "Zugtak",
     "original": "Zugtak",
     "translation": "祖塔克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Zugtak'"
   },
   {
@@ -3060,7 +3060,7 @@
     "key": "Bazak Nox",
     "original": "Bazak Nox",
     "translation": "巴赞克诺斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bazak Nox'"
   },
   {
@@ -3068,7 +3068,7 @@
     "key": "Forgotten Woodcutter's Home",
     "original": "Forgotten Woodcutter's Home",
     "translation": "被遗忘的伐木工小屋",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Forgotten Woodcutter's Home\""
   },
   {
@@ -3076,7 +3076,7 @@
     "key": "Guardian's Keep",
     "original": "Guardian's Keep",
     "translation": "守护者要塞",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Guardian's Keep\""
   },
   {
@@ -3084,7 +3084,7 @@
     "key": "Ruined Abode",
     "original": "Ruined Abode",
     "translation": "毁坏的住所",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ruined Abode'"
   },
   {
@@ -3092,7 +3092,7 @@
     "key": "Heimland Castle",
     "original": "Heimland Castle",
     "translation": "海姆兰堡垒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Heimland Castle'"
   },
   {
@@ -3100,7 +3100,7 @@
     "key": "Red River Manor",
     "original": "Red River Manor",
     "translation": "红河庄园",
-    "stage": 1,
+    "stage": 5,
     "context": "'Red River Manor'"
   },
   {
@@ -3108,7 +3108,7 @@
     "key": "Lair of the snickering Evil",
     "original": "Lair of the snickering Evil",
     "translation": "嗤笑恶魔窝点",
-    "stage": 1,
+    "stage": 5,
     "context": "'Lair of the snickering Evil'"
   },
   {
@@ -3116,7 +3116,7 @@
     "key": "Rauthal",
     "original": "Rauthal",
     "translation": "参差原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rauthal'"
   },
   {
@@ -3124,7 +3124,7 @@
     "key": "Forgotten Fort",
     "original": "Forgotten Fort",
     "translation": "被遗忘的要塞",
-    "stage": 1,
+    "stage": 5,
     "context": "'Forgotten Fort'"
   },
   {
@@ -3132,7 +3132,7 @@
     "key": "Free Peoples Camp",
     "original": "Free Peoples Camp",
     "translation": "自由人营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Free Peoples Camp'"
   },
   {
@@ -3140,7 +3140,7 @@
     "key": "Abode of the Night",
     "original": "Abode of the Night",
     "translation": "暗夜居所",
-    "stage": 1,
+    "stage": 5,
     "context": "'Abode of the Night'"
   },
   {
@@ -3148,7 +3148,7 @@
     "key": "Lawmen's Demise",
     "original": "Lawmen's Demise",
     "translation": "执法者的末日",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Lawmen's Demise\""
   },
   {
@@ -3156,7 +3156,7 @@
     "key": "Red Moon Den",
     "original": "Red Moon Den",
     "translation": "血月窝点",
-    "stage": 1,
+    "stage": 5,
     "context": "'Red Moon Den'"
   },
   {
@@ -3164,7 +3164,7 @@
     "key": "Murderer's Hideaway",
     "original": "Murderer's Hideaway",
     "translation": "谋杀者藏身地",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Murderer's Hideaway\""
   },
   {
@@ -3172,7 +3172,7 @@
     "key": "Abandoned Castle Ruins",
     "original": "Abandoned Castle Ruins",
     "translation": "被遗弃的城堡废墟",
-    "stage": 1,
+    "stage": 5,
     "context": "'Abandoned Castle Ruins'"
   },
   {
@@ -3180,7 +3180,7 @@
     "key": "Ruined Temple",
     "original": "Ruined Temple",
     "translation": "毁坏的神殿",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ruined Temple'"
   },
   {
@@ -3188,7 +3188,7 @@
     "key": "Hunter's Shack",
     "original": "Hunter's Shack",
     "translation": "猎人小屋",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Hunter's Shack\""
   },
   {
@@ -3196,7 +3196,7 @@
     "key": "Ghul Blagash",
     "original": "Ghul Blagash",
     "translation": "戈尔巴拉盖什",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ghul Blagash'"
   },
   {
@@ -3212,7 +3212,7 @@
     "key": "Defended Barbarian Camp",
     "original": "Defended Barbarian Camp",
     "translation": "重兵驻守的野蛮人营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Defended Barbarian Camp'"
   },
   {
@@ -3220,7 +3220,7 @@
     "key": "Radeln",
     "original": "Radeln",
     "translation": "石竹田",
-    "stage": 1,
+    "stage": 5,
     "context": "'Radeln'"
   },
   {
@@ -3228,7 +3228,7 @@
     "key": "Waldrode",
     "original": "Waldrode",
     "translation": "垦耕林",
-    "stage": 1,
+    "stage": 5,
     "context": "'Waldrode'"
   },
   {
@@ -3236,7 +3236,7 @@
     "key": "Heap of Bones",
     "original": "Heap of Bones",
     "translation": "堆骨之地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Heap of Bones'"
   },
   {
@@ -3244,7 +3244,7 @@
     "key": "Nomad Conclave",
     "original": "Nomad Conclave",
     "translation": "游牧民集会地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nomad Conclave'"
   },
   {
@@ -3260,7 +3260,7 @@
     "key": "Ambushers' Hideout",
     "original": "Ambushers' Hideout",
     "translation": "伏击兵藏身处",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Ambushers' Hideout\""
   },
   {
@@ -3268,7 +3268,7 @@
     "key": "Minarken",
     "original": "Minarken",
     "translation": "塔窟",
-    "stage": 1,
+    "stage": 5,
     "context": "'Minarken'"
   },
   {
@@ -3276,7 +3276,7 @@
     "key": "Ruined Tomb",
     "original": "Ruined Tomb",
     "translation": "毁坏的墓穴",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ruined Tomb'"
   },
   {
@@ -3284,7 +3284,7 @@
     "key": "Neglected Hut",
     "original": "Neglected Hut",
     "translation": "被遗忘的小屋",
-    "stage": 1,
+    "stage": 5,
     "context": "'Neglected Hut'"
   },
   {
@@ -3300,7 +3300,7 @@
     "key": "Remote Gravestones",
     "original": "Remote Gravestones",
     "translation": "偏远的坟墓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Remote Gravestones'"
   },
   {
@@ -3308,7 +3308,7 @@
     "key": "Sawtooths Warcamp",
     "original": "Sawtooths Warcamp",
     "translation": "尖牙营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sawtooths Warcamp'"
   },
   {
@@ -3332,7 +3332,7 @@
     "key": "Castle of the Ancient Dead",
     "original": "Castle of the Ancient Dead",
     "translation": "古代亡者的城堡",
-    "stage": 1,
+    "stage": 5,
     "context": "'Castle of the Ancient Dead'"
   },
   {
@@ -3348,7 +3348,7 @@
     "key": "Circle of the Dark Powers",
     "original": "Circle of the Dark Powers",
     "translation": "黑暗力量之环",
-    "stage": 1,
+    "stage": 5,
     "context": "'Circle of the Dark Powers'"
   },
   {
@@ -3356,7 +3356,7 @@
     "key": "Coven of the Banished",
     "original": "Coven of the Banished",
     "translation": "被放逐者集会处",
-    "stage": 1,
+    "stage": 5,
     "context": "'Coven of the Banished'"
   },
   {
@@ -3364,7 +3364,7 @@
     "key": "Stormwatch Tower",
     "original": "Stormwatch Tower",
     "translation": "风暴守卫之塔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Stormwatch Tower'"
   },
   {
@@ -3372,7 +3372,7 @@
     "key": "Zulim Bax",
     "original": "Zulim Bax",
     "translation": "祖利姆巴斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Zulim Bax'"
   },
   {
@@ -3404,7 +3404,7 @@
     "key": "Lost Souls Harbor",
     "original": "Lost Souls Harbor",
     "translation": "失魂港湾",
-    "stage": 1,
+    "stage": 5,
     "context": "'Lost Souls Harbor'"
   },
   {
@@ -3412,7 +3412,7 @@
     "key": "Overgrown Homestead",
     "original": "Overgrown Homestead",
     "translation": "杂草丛生的住宅",
-    "stage": 1,
+    "stage": 5,
     "context": "'Overgrown Homestead'"
   },
   {
@@ -3420,7 +3420,7 @@
     "key": "Rest of Thousands",
     "original": "Rest of Thousands",
     "translation": "万人坑",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rest of Thousands'"
   },
   {
@@ -3436,7 +3436,7 @@
     "key": "Remnants of the Empire",
     "original": "Remnants of the Empire",
     "translation": "帝国遗迹",
-    "stage": 1,
+    "stage": 5,
     "context": "'Remnants of the Empire'"
   },
   {
@@ -3444,7 +3444,7 @@
     "key": "Skeleton Mountains",
     "original": "Skeleton Mountains",
     "translation": "骨架山",
-    "stage": 1,
+    "stage": 5,
     "context": "'Skeleton Mountains'"
   },
   {
@@ -3452,7 +3452,7 @@
     "key": "Stone of the Ancients",
     "original": "Stone of the Ancients",
     "translation": "古代之石",
-    "stage": 1,
+    "stage": 5,
     "context": "'Stone of the Ancients'"
   },
   {
@@ -3460,7 +3460,7 @@
     "key": "Varghul Blot",
     "original": "Varghul Blot",
     "translation": "沃古尔波洛特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Varghul Blot'"
   },
   {
@@ -3468,7 +3468,7 @@
     "key": "The Grim Tombs",
     "original": "The Grim Tombs",
     "translation": "冰冷的古坟",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Grim Tombs'"
   },
   {
@@ -3476,7 +3476,7 @@
     "key": "Greybeard's Crypt",
     "original": "Greybeard's Crypt",
     "translation": "灰胡子之墓",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Greybeard's Crypt\""
   },
   {
@@ -3484,7 +3484,7 @@
     "key": "Wandering Tents",
     "original": "Wandering Tents",
     "translation": "流浪帐篷",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wandering Tents'"
   },
   {
@@ -3492,7 +3492,7 @@
     "key": "Vargash Hartak",
     "original": "Vargash Hartak",
     "translation": "沃加什哈塔克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Vargash Hartak'"
   },
   {
@@ -3508,7 +3508,7 @@
     "key": "Unearthed Grave Mounds",
     "original": "Unearthed Grave Mounds",
     "translation": "破土而出的墓穴",
-    "stage": 1,
+    "stage": 5,
     "context": "'Unearthed Grave Mounds'"
   },
   {
@@ -3524,7 +3524,7 @@
     "key": "Coven of the Ancient",
     "original": "Coven of the Ancient",
     "translation": "古代集会处",
-    "stage": 1,
+    "stage": 5,
     "context": "'Coven of the Ancient'"
   },
   {
@@ -3532,7 +3532,7 @@
     "key": "Sunken Walls of the Markgraf",
     "original": "Sunken Walls of the Markgraf",
     "translation": "边境伯爵的沉陷城墙",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sunken Walls of the Markgraf'"
   },
   {
@@ -3540,7 +3540,7 @@
     "key": "Ancestral Cemetery",
     "original": "Ancestral Cemetery",
     "translation": "先祖的墓地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ancestral Cemetery'"
   },
   {
@@ -3548,7 +3548,7 @@
     "key": "Long Forgotten Tomb",
     "original": "Long Forgotten Tomb",
     "translation": "被遗忘的墓穴",
-    "stage": 1,
+    "stage": 5,
     "context": "'Long Forgotten Tomb'"
   },
   {
@@ -3556,7 +3556,7 @@
     "key": "Camp of a thousand Arrows",
     "original": "Camp of a thousand Arrows",
     "translation": "箭雨营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Camp of a thousand Arrows'"
   },
   {
@@ -3564,7 +3564,7 @@
     "key": "Wolf Pack Camp",
     "original": "Wolf Pack Camp",
     "translation": "狼群营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wolf Pack Camp'"
   },
   {
@@ -3572,7 +3572,7 @@
     "key": "Baden",
     "original": "Baden",
     "translation": "沐洗原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Baden'"
   },
   {
@@ -3580,7 +3580,7 @@
     "key": "Tumbled Keep",
     "original": "Tumbled Keep",
     "translation": "坍塌的要塞",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tumbled Keep'"
   },
   {
@@ -3588,7 +3588,7 @@
     "key": "Abandoned Cemetery",
     "original": "Abandoned Cemetery",
     "translation": "被抛弃的墓地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Abandoned Cemetery'"
   },
   {
@@ -3596,7 +3596,7 @@
     "key": "Mossy Ruins",
     "original": "Mossy Ruins",
     "translation": "长满苔藓的废墟",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mossy Ruins'"
   },
   {
@@ -3604,7 +3604,7 @@
     "key": "Tomb of the First Men",
     "original": "Tomb of the First Men",
     "translation": "先民之墓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tomb of the First Men'"
   },
   {
@@ -3612,7 +3612,7 @@
     "key": "The exiled Fort",
     "original": "The exiled Fort",
     "translation": "流亡要塞",
-    "stage": 1,
+    "stage": 5,
     "context": "'The exiled Fort'"
   },
   {
@@ -3620,7 +3620,7 @@
     "key": "Red Knives Camp",
     "original": "Red Knives Camp",
     "translation": "猩红剃刀营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Red Knives Camp'"
   },
   {
@@ -3628,7 +3628,7 @@
     "key": "Ancient Burial Site",
     "original": "Ancient Burial Site",
     "translation": "古代埋骨地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ancient Burial Site'"
   },
   {
@@ -3644,7 +3644,7 @@
     "key": "Thum Niox",
     "original": "Thum Niox",
     "translation": "索姆尼奥斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Thum Niox'"
   },
   {
@@ -3652,7 +3652,7 @@
     "key": "Castle of the Wicked",
     "original": "Castle of the Wicked",
     "translation": "恶徒城堡",
-    "stage": 1,
+    "stage": 5,
     "context": "'Castle of the Wicked'"
   },
   {
@@ -3660,7 +3660,7 @@
     "key": "Lost Cottage",
     "original": "Lost Cottage",
     "translation": "失落的小屋",
-    "stage": 1,
+    "stage": 5,
     "context": "'Lost Cottage'"
   },
   {
@@ -3676,7 +3676,7 @@
     "key": "Heimwart Castle Ruins",
     "original": "Heimwart Castle Ruins",
     "translation": "海姆沃特要塞遗迹",
-    "stage": 1,
+    "stage": 5,
     "context": "'Heimwart Castle Ruins'"
   },
   {
@@ -3692,7 +3692,7 @@
     "key": "Cursed Citadel",
     "original": "Cursed Citadel",
     "translation": "被诅咒的要塞",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cursed Citadel'"
   },
   {
@@ -3700,7 +3700,7 @@
     "key": "%randomname%'s Watch",
     "original": "%randomname%'s Watch",
     "translation": "%randomname%的了望塔",
-    "stage": 1,
+    "stage": 5,
     "context": "\"%randomname%'s Watch\""
   },
   {
@@ -3708,7 +3708,7 @@
     "key": "Nightmare Coven",
     "original": "Nightmare Coven",
     "translation": "噩梦集会处",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nightmare Coven'"
   },
   {
@@ -3716,7 +3716,7 @@
     "key": "Abandoned Shelter",
     "original": "Abandoned Shelter",
     "translation": "被抛弃的避难所",
-    "stage": 1,
+    "stage": 5,
     "context": "'Abandoned Shelter'"
   },
   {
@@ -3724,7 +3724,7 @@
     "key": "Scorched Ruins",
     "original": "Scorched Ruins",
     "translation": "烧焦的废墟",
-    "stage": 1,
+    "stage": 5,
     "context": "'Scorched Ruins'"
   },
   {
@@ -3732,7 +3732,7 @@
     "key": "Skullcracker Camp",
     "original": "Skullcracker Camp",
     "translation": "开颅者营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Skullcracker Camp'"
   },
   {
@@ -3740,7 +3740,7 @@
     "key": "Red Sands Camp",
     "original": "Red Sands Camp",
     "translation": "红沙营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Red Sands Camp'"
   },
   {
@@ -3756,7 +3756,7 @@
     "key": "Ancestors' Sepulchre",
     "original": "Ancestors' Sepulchre",
     "translation": "祖先之墓",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Ancestors' Sepulchre\""
   },
   {
@@ -3772,7 +3772,7 @@
     "key": "Warleader's Encampment",
     "original": "Warleader's Encampment",
     "translation": "战首营地",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Warleader's Encampment\""
   },
   {
@@ -3780,7 +3780,7 @@
     "key": "Sharp Blades Ambush",
     "original": "Sharp Blades Ambush",
     "translation": "刀锋埋伏之处",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sharp Blades Ambush'"
   },
   {
@@ -3788,7 +3788,7 @@
     "key": "Cursed Mausoleum",
     "original": "Cursed Mausoleum",
     "translation": "被诅咒的陵墓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cursed Mausoleum'"
   },
   {
@@ -3804,7 +3804,7 @@
     "key": "Coven of the Old Master",
     "original": "Coven of the Old Master",
     "translation": "旧主集会处",
-    "stage": 1,
+    "stage": 5,
     "context": "'Coven of the Old Master'"
   },
   {
@@ -3812,7 +3812,7 @@
     "key": "Zugghat Thul",
     "original": "Zugghat Thul",
     "translation": "祖格哈特索尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Zugghat Thul'"
   },
   {
@@ -3820,7 +3820,7 @@
     "key": "Uruk Zuga",
     "original": "Uruk Zuga",
     "translation": "乌鲁克祖加",
-    "stage": 1,
+    "stage": 5,
     "context": "'Uruk Zuga'"
   },
   {
@@ -3828,7 +3828,7 @@
     "key": "Grug Zugar",
     "original": "Grug Zugar",
     "translation": "古戈祖加尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grug Zugar'"
   },
   {
@@ -3836,7 +3836,7 @@
     "key": "Iron Jaws Den",
     "original": "Iron Jaws Den",
     "translation": "铁钳营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Iron Jaws Den'"
   },
   {
@@ -3844,7 +3844,7 @@
     "key": "Drowned Fortress",
     "original": "Drowned Fortress",
     "translation": "被淹没的要塞",
-    "stage": 1,
+    "stage": 5,
     "context": "'Drowned Fortress'"
   },
   {
@@ -3860,7 +3860,7 @@
     "key": "Lair of Forbidden Rituals",
     "original": "Lair of Forbidden Rituals",
     "translation": "禁忌仪式窝点",
-    "stage": 1,
+    "stage": 5,
     "context": "'Lair of Forbidden Rituals'"
   },
   {
@@ -3868,7 +3868,7 @@
     "key": "Rotten Hut",
     "original": "Rotten Hut",
     "translation": "腐朽的小屋",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rotten Hut'"
   },
   {
@@ -3876,7 +3876,7 @@
     "key": "Old Graveyard",
     "original": "Old Graveyard",
     "translation": "古老的墓地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Old Graveyard'"
   },
   {
@@ -3884,7 +3884,7 @@
     "key": "Hidden Tents",
     "original": "Hidden Tents",
     "translation": "隐秘的帐篷",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hidden Tents'"
   },
   {
@@ -3900,7 +3900,7 @@
     "key": "Shattered Axes Camp",
     "original": "Shattered Axes Camp",
     "translation": "碎斧营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shattered Axes Camp'"
   },
   {
@@ -3908,7 +3908,7 @@
     "key": "Blood Guzzlers Hideaway",
     "original": "Blood Guzzlers Hideaway",
     "translation": "嗜血者藏身处",
-    "stage": 1,
+    "stage": 5,
     "context": "'Blood Guzzlers Hideaway'"
   },
   {
@@ -3932,7 +3932,7 @@
     "key": "Thurgau",
     "original": "Thurgau",
     "translation": "汇流郊",
-    "stage": 1,
+    "stage": 5,
     "context": "'Thurgau'"
   },
   {
@@ -3940,7 +3940,7 @@
     "key": "Screaming Stones Graveyard",
     "original": "Screaming Stones Graveyard",
     "translation": "尖叫岩石墓地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Screaming Stones Graveyard'"
   },
   {
@@ -3948,7 +3948,7 @@
     "key": "Abandoned Remains",
     "original": "Abandoned Remains",
     "translation": "被遗弃的废墟",
-    "stage": 1,
+    "stage": 5,
     "context": "'Abandoned Remains'"
   },
   {
@@ -3956,7 +3956,7 @@
     "key": "Old Guard Tower",
     "original": "Old Guard Tower",
     "translation": "古老的哨塔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Old Guard Tower'"
   },
   {
@@ -3964,7 +3964,7 @@
     "key": "Hidden Burial Site",
     "original": "Hidden Burial Site",
     "translation": "隐藏的埋葬处",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hidden Burial Site'"
   },
   {
@@ -3980,7 +3980,7 @@
     "key": "Blazing Shelter",
     "original": "Blazing Shelter",
     "translation": "炽热的庇护所",
-    "stage": 1,
+    "stage": 5,
     "context": "'Blazing Shelter'"
   },
   {
@@ -3988,7 +3988,7 @@
     "key": "Broken Bones Mortuary",
     "original": "Broken Bones Mortuary",
     "translation": "断骨停尸间",
-    "stage": 1,
+    "stage": 5,
     "context": "'Broken Bones Mortuary'"
   },
   {
@@ -3996,7 +3996,7 @@
     "key": "Shaman's Warcamp",
     "original": "Shaman's Warcamp",
     "translation": "萨满的军营",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Shaman's Warcamp\""
   },
   {
@@ -4004,7 +4004,7 @@
     "key": "Fortified Barbarian Huts",
     "original": "Fortified Barbarian Huts",
     "translation": "设防的野蛮人棚屋",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fortified Barbarian Huts'"
   },
   {
@@ -4012,7 +4012,7 @@
     "key": "The Tramp Camp",
     "original": "The Tramp Camp",
     "translation": "流浪汉营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Tramp Camp'"
   },
   {
@@ -4020,7 +4020,7 @@
     "key": "Lost King's Castle",
     "original": "Lost King's Castle",
     "translation": "失落之王的城堡",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Lost King's Castle\""
   },
   {
@@ -4036,7 +4036,7 @@
     "key": "Nomad Encampment",
     "original": "Nomad Encampment",
     "translation": "游牧营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nomad Encampment'"
   },
   {
@@ -4044,7 +4044,7 @@
     "key": "Burrowed Castle",
     "original": "Burrowed Castle",
     "translation": "被埋没的城堡",
-    "stage": 1,
+    "stage": 5,
     "context": "'Burrowed Castle'"
   },
   {
@@ -4060,7 +4060,7 @@
     "key": "Coven of the Flying Dead",
     "original": "Coven of the Flying Dead",
     "translation": "飞行的亡者集会处",
-    "stage": 1,
+    "stage": 5,
     "context": "'Coven of the Flying Dead'"
   },
   {
@@ -4068,7 +4068,7 @@
     "key": "Seven Hills Castle",
     "original": "Seven Hills Castle",
     "translation": "七峰堡",
-    "stage": 1,
+    "stage": 5,
     "context": "'Seven Hills Castle'"
   },
   {
@@ -4076,7 +4076,7 @@
     "key": "Brittle Hovel",
     "original": "Brittle Hovel",
     "translation": "脆弱的小屋",
-    "stage": 1,
+    "stage": 5,
     "context": "'Brittle Hovel'"
   },
   {
@@ -4084,7 +4084,7 @@
     "key": "Forbidden Art's Sanctum",
     "original": "Forbidden Art's Sanctum",
     "translation": "禁术圣殿",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Forbidden Art's Sanctum\""
   },
   {
@@ -4092,7 +4092,7 @@
     "key": "Sunken Ruins",
     "original": "Sunken Ruins",
     "translation": "沉没的废墟",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sunken Ruins'"
   },
   {
@@ -4100,7 +4100,7 @@
     "key": "Frenzied Axes Den",
     "original": "Frenzied Axes Den",
     "translation": "狂斧窝点",
-    "stage": 1,
+    "stage": 5,
     "context": "'Frenzied Axes Den'"
   },
   {
@@ -4108,7 +4108,7 @@
     "key": "City of Golden Sands",
     "original": "City of Golden Sands",
     "translation": "金沙城",
-    "stage": 1,
+    "stage": 5,
     "context": "'City of Golden Sands'"
   },
   {
@@ -4116,7 +4116,7 @@
     "key": "Plague Graves",
     "original": "Plague Graves",
     "translation": "瘟疫坟墓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Plague Graves'"
   },
   {
@@ -4124,7 +4124,7 @@
     "key": "Wuruk Zagash",
     "original": "Wuruk Zagash",
     "translation": "乌鲁克赞加什",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wuruk Zagash'"
   },
   {
@@ -4132,7 +4132,7 @@
     "key": "Dulmen",
     "original": "Dulmen",
     "translation": "叠石原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dulmen'"
   },
   {
@@ -4148,7 +4148,7 @@
     "key": "Derelict Crypt",
     "original": "Derelict Crypt",
     "translation": "荒废的陵墓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Derelict Crypt'"
   },
   {
@@ -4156,7 +4156,7 @@
     "key": "Lost Crypt",
     "original": "Lost Crypt",
     "translation": "失落的陵墓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Lost Crypt'"
   },
   {
@@ -4172,7 +4172,7 @@
     "key": "Jagged Fangs Hideout",
     "original": "Jagged Fangs Hideout",
     "translation": "锯牙藏匿处",
-    "stage": 1,
+    "stage": 5,
     "context": "'Jagged Fangs Hideout'"
   },
   {
@@ -4180,7 +4180,7 @@
     "key": "Slave Driver's Base",
     "original": "Slave Driver's Base",
     "translation": "蓄奴者大本营",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Slave Driver's Base\""
   },
   {
@@ -4188,7 +4188,7 @@
     "key": "Hornburg Castle",
     "original": "Hornburg Castle",
     "translation": "号角堡",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hornburg Castle'"
   },
   {
@@ -4204,7 +4204,7 @@
     "key": "Circle of the Ancient Ones",
     "original": "Circle of the Ancient Ones",
     "translation": "古代存在之环",
-    "stage": 1,
+    "stage": 5,
     "context": "'Circle of the Ancient Ones'"
   },
   {
@@ -4212,7 +4212,7 @@
     "key": "Underground Refuge",
     "original": "Underground Refuge",
     "translation": "地下避难所",
-    "stage": 1,
+    "stage": 5,
     "context": "'Underground Refuge'"
   },
   {
@@ -4220,7 +4220,7 @@
     "key": "Pillagers' Camp",
     "original": "Pillagers' Camp",
     "translation": "抢劫者营地",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Pillagers' Camp\""
   },
   {
@@ -4228,7 +4228,7 @@
     "key": "Abandoned Burial Site",
     "original": "Abandoned Burial Site",
     "translation": "被遗弃的埋葬处",
-    "stage": 1,
+    "stage": 5,
     "context": "'Abandoned Burial Site'"
   },
   {
@@ -4236,7 +4236,7 @@
     "key": "Blackwatch Tower",
     "original": "Blackwatch Tower",
     "translation": "黑色守望之塔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Blackwatch Tower'"
   },
   {
@@ -4244,7 +4244,7 @@
     "key": "Felmern",
     "original": "Felmern",
     "translation": "丈度原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Felmern'"
   },
   {
@@ -4252,7 +4252,7 @@
     "key": "Dead Men Fort",
     "original": "Dead Men Fort",
     "translation": "死者要塞",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dead Men Fort'"
   },
   {
@@ -4268,7 +4268,7 @@
     "key": "Blood Spawn's Keep",
     "original": "Blood Spawn's Keep",
     "translation": "血族据点",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Blood Spawn's Keep\""
   },
   {
@@ -4276,7 +4276,7 @@
     "key": "Jagged Hatchet Den",
     "original": "Jagged Hatchet Den",
     "translation": "糙斧营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Jagged Hatchet Den'"
   },
   {
@@ -4284,7 +4284,7 @@
     "key": "Men Stomper's Rallyfield",
     "original": "Men Stomper's Rallyfield",
     "translation": "人类践踏者集结地",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Men Stomper's Rallyfield\""
   },
   {
@@ -4292,7 +4292,7 @@
     "key": "Secluded Burial Ground",
     "original": "Secluded Burial Ground",
     "translation": "隐蔽的埋骨之地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Secluded Burial Ground'"
   },
   {
@@ -4316,7 +4316,7 @@
     "key": "Shelter Inbetween Rocks",
     "original": "Shelter Inbetween Rocks",
     "translation": "岩石间的掩体",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shelter Inbetween Rocks'"
   },
   {
@@ -4324,7 +4324,7 @@
     "key": "Wagash Blot",
     "original": "Wagash Blot",
     "translation": "沃加什波洛特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wagash Blot'"
   },
   {
@@ -4332,7 +4332,7 @@
     "key": "Eternal Tomb",
     "original": "Eternal Tomb",
     "translation": "永恒之墓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Eternal Tomb'"
   },
   {
@@ -4340,7 +4340,7 @@
     "key": "Den of the Unwilling",
     "original": "Den of the Unwilling",
     "translation": "被压迫者窝点",
-    "stage": 1,
+    "stage": 5,
     "context": "'Den of the Unwilling'"
   },
   {
@@ -4348,7 +4348,7 @@
     "key": "Ramshackle Cottage",
     "original": "Ramshackle Cottage",
     "translation": "结构不稳的小屋",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ramshackle Cottage'"
   },
   {
@@ -4356,7 +4356,7 @@
     "key": "City of Silence",
     "original": "City of Silence",
     "translation": "寂静之城",
-    "stage": 1,
+    "stage": 5,
     "context": "'City of Silence'"
   },
   {
@@ -4364,7 +4364,7 @@
     "key": "The Outcast's Burrow",
     "original": "The Outcast's Burrow",
     "translation": "放逐者藏身地",
-    "stage": 1,
+    "stage": 5,
     "context": "\"The Outcast's Burrow\""
   },
   {
@@ -4372,7 +4372,7 @@
     "key": "Negex Zum",
     "original": "Negex Zum",
     "translation": "尼克斯祖姆",
-    "stage": 1,
+    "stage": 5,
     "context": "'Negex Zum'"
   },
   {
@@ -4380,7 +4380,7 @@
     "key": "Nomad Tents",
     "original": "Nomad Tents",
     "translation": "游牧帐篷",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nomad Tents'"
   },
   {
@@ -4396,7 +4396,7 @@
     "key": "Thousand Teeth's Encampment",
     "original": "Thousand Teeth's Encampment",
     "translation": "千牙营地",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Thousand Teeth's Encampment\""
   },
   {
@@ -4404,7 +4404,7 @@
     "key": "Rurak Barat",
     "original": "Rurak Barat",
     "translation": "鲁拉克巴拉特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rurak Barat'"
   },
   {
@@ -4412,7 +4412,7 @@
     "key": "Necromancer's Hidden Chambers",
     "original": "Necromancer's Hidden Chambers",
     "translation": "死灵法师的密室",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Necromancer's Hidden Chambers\""
   },
   {
@@ -4420,7 +4420,7 @@
     "key": "Puppet Master's Sanctum",
     "original": "Puppet Master's Sanctum",
     "translation": "傀儡师圣殿",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Puppet Master's Sanctum\""
   },
   {
@@ -4428,7 +4428,7 @@
     "key": "Lair of the Power Hungry",
     "original": "Lair of the Power Hungry",
     "translation": "渴求力量者的窝点",
-    "stage": 1,
+    "stage": 5,
     "context": "'Lair of the Power Hungry'"
   },
   {
@@ -4436,7 +4436,7 @@
     "key": "Hermit's Cottage",
     "original": "Hermit's Cottage",
     "translation": "隐士小屋",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Hermit's Cottage\""
   },
   {
@@ -4452,7 +4452,7 @@
     "key": "Albstadt",
     "original": "Albstadt",
     "translation": "夜魔郊",
-    "stage": 1,
+    "stage": 5,
     "context": "'Albstadt'"
   },
   {
@@ -4460,7 +4460,7 @@
     "key": "Ancient Outlook",
     "original": "Ancient Outlook",
     "translation": "古代哨塔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ancient Outlook'"
   },
   {
@@ -4468,7 +4468,7 @@
     "key": "Hope's Last Rest",
     "original": "Hope's Last Rest",
     "translation": "希望的安息之地",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Hope's Last Rest\""
   },
   {
@@ -4476,7 +4476,7 @@
     "key": "Slavetaker's Rest",
     "original": "Slavetaker's Rest",
     "translation": "捕奴者休息处",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Slavetaker's Rest\""
   },
   {
@@ -4484,7 +4484,7 @@
     "key": "Renegades' Bastion",
     "original": "Renegades' Bastion",
     "translation": "背叛者堡垒",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Renegades' Bastion\""
   },
   {
@@ -4500,7 +4500,7 @@
     "key": "Barbarian Tents",
     "original": "Barbarian Tents",
     "translation": "野蛮人营帐",
-    "stage": 1,
+    "stage": 5,
     "context": "'Barbarian Tents'"
   },
   {
@@ -4508,7 +4508,7 @@
     "key": "Muggers' Nest",
     "original": "Muggers' Nest",
     "translation": "劫匪之巢",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Muggers' Nest\""
   },
   {
@@ -4516,7 +4516,7 @@
     "key": "Nomad Camp",
     "original": "Nomad Camp",
     "translation": "游牧营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nomad Camp'"
   },
   {
@@ -4524,7 +4524,7 @@
     "key": "Crypt of the old Rulers",
     "original": "Crypt of the old Rulers",
     "translation": "古老统治者的陵墓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Crypt of the old Rulers'"
   },
   {
@@ -4532,7 +4532,7 @@
     "key": "Soulbinder's Sanctum",
     "original": "Soulbinder's Sanctum",
     "translation": "织魂者圣殿",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Soulbinder's Sanctum\""
   },
   {
@@ -4540,7 +4540,7 @@
     "key": "Forsaken Coven",
     "original": "Forsaken Coven",
     "translation": "被遗忘者集会处",
-    "stage": 1,
+    "stage": 5,
     "context": "'Forsaken Coven'"
   },
   {
@@ -4548,7 +4548,7 @@
     "key": "Blooddrinkers Nest",
     "original": "Blooddrinkers Nest",
     "translation": "嗜血者的巢穴",
-    "stage": 1,
+    "stage": 5,
     "context": "'Blooddrinkers Nest'"
   },
   {
@@ -4556,7 +4556,7 @@
     "key": "Den of the Surgeon",
     "original": "Den of the Surgeon",
     "translation": "外科医生的巢穴",
-    "stage": 1,
+    "stage": 5,
     "context": "'Den of the Surgeon'"
   },
   {
@@ -4564,7 +4564,7 @@
     "key": "Tribal Camp",
     "original": "Tribal Camp",
     "translation": "部落大营",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tribal Camp'"
   },
   {
@@ -4572,7 +4572,7 @@
     "key": "Berland Castle",
     "original": "Berland Castle",
     "translation": "伯兰堡垒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Berland Castle'"
   },
   {
@@ -4580,7 +4580,7 @@
     "key": "Sacrifical Altar",
     "original": "Sacrifical Altar",
     "translation": "祭祀神坛",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sacrifical Altar'"
   },
   {
@@ -4588,7 +4588,7 @@
     "key": "Stronghold under the Earth",
     "original": "Stronghold under the Earth",
     "translation": "地下堡垒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Stronghold under the Earth'"
   },
   {
@@ -4596,7 +4596,7 @@
     "key": "Buried Citadel",
     "original": "Buried Citadel",
     "translation": "被掩埋的要塞",
-    "stage": 1,
+    "stage": 5,
     "context": "'Buried Citadel'"
   },
   {
@@ -4604,7 +4604,7 @@
     "key": "Tomb of %randomnoble%",
     "original": "Tomb of %randomnoble%",
     "translation": "%randomnoble%之墓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tomb of %randomnoble%'"
   },
   {
@@ -4612,7 +4612,7 @@
     "key": "Ancient Cemetery",
     "original": "Ancient Cemetery",
     "translation": "古代墓地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ancient Cemetery'"
   },
   {
@@ -4620,7 +4620,7 @@
     "key": "Thrall's Shelter",
     "original": "Thrall's Shelter",
     "translation": "战奴避难所",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Thrall's Shelter\""
   },
   {
@@ -4636,7 +4636,7 @@
     "key": "Darkwood Tomb",
     "original": "Darkwood Tomb",
     "translation": "暗木陵寝",
-    "stage": 1,
+    "stage": 5,
     "context": "'Darkwood Tomb'"
   },
   {
@@ -4652,7 +4652,7 @@
     "key": "Skewer's Hideout",
     "original": "Skewer's Hideout",
     "translation": "穿刺者藏身处",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Skewer's Hideout\""
   },
   {
@@ -4660,7 +4660,7 @@
     "key": "Makeshift Fur Huts",
     "original": "Makeshift Fur Huts",
     "translation": "临时毛皮营帐",
-    "stage": 1,
+    "stage": 5,
     "context": "'Makeshift Fur Huts'"
   },
   {
@@ -4668,7 +4668,7 @@
     "key": "Black Hands Rallyfield",
     "original": "Black Hands Rallyfield",
     "translation": "黑手部落集结地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Black Hands Rallyfield'"
   },
   {
@@ -4676,7 +4676,7 @@
     "key": "Elkshorn",
     "original": "Elkshorn",
     "translation": "麋鹿岬",
-    "stage": 1,
+    "stage": 5,
     "context": "'Elkshorn'"
   },
   {
@@ -4684,7 +4684,7 @@
     "key": "Hidden Graveyard",
     "original": "Hidden Graveyard",
     "translation": "隐藏的墓地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hidden Graveyard'"
   },
   {
@@ -4692,7 +4692,7 @@
     "key": "Grinding Knife Camp",
     "original": "Grinding Knife Camp",
     "translation": "锋刃营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grinding Knife Camp'"
   },
   {
@@ -4708,7 +4708,7 @@
     "key": "Death Rejecter's Coven",
     "original": "Death Rejecter's Coven",
     "translation": "逃避死亡者集会处",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Death Rejecter's Coven\""
   },
   {
@@ -4732,7 +4732,7 @@
     "key": "Field of Bones",
     "original": "Field of Bones",
     "translation": "白骨平原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Field of Bones'"
   },
   {
@@ -4748,7 +4748,7 @@
     "key": "Walmer Castle",
     "original": "Walmer Castle",
     "translation": "沃尔默堡垒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Walmer Castle'"
   },
   {
@@ -4756,7 +4756,7 @@
     "key": "Home of the Lost Throne",
     "original": "Home of the Lost Throne",
     "translation": "失落王座之城",
-    "stage": 1,
+    "stage": 5,
     "context": "'Home of the Lost Throne'"
   },
   {
@@ -4764,7 +4764,7 @@
     "key": "Full Moon's Covet",
     "original": "Full Moon's Covet",
     "translation": "贪婪之满月",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Full Moon's Covet\""
   },
   {
@@ -4772,7 +4772,7 @@
     "key": "Tribal Shacks",
     "original": "Tribal Shacks",
     "translation": "部落营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tribal Shacks'"
   },
   {
@@ -4780,7 +4780,7 @@
     "key": "Overturned Burial Ground",
     "original": "Overturned Burial Ground",
     "translation": "倾覆的埋骨之地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Overturned Burial Ground'"
   },
   {
@@ -4788,7 +4788,7 @@
     "key": "Northern Hideout",
     "original": "Northern Hideout",
     "translation": "北境藏匿处",
-    "stage": 1,
+    "stage": 5,
     "context": "'Northern Hideout'"
   },
   {
@@ -4796,7 +4796,7 @@
     "key": "Barbarian Hideaway",
     "original": "Barbarian Hideaway",
     "translation": "野蛮人藏匿处",
-    "stage": 1,
+    "stage": 5,
     "context": "'Barbarian Hideaway'"
   },
   {
@@ -4804,7 +4804,7 @@
     "key": "Gatekeeper's Rest",
     "original": "Gatekeeper's Rest",
     "translation": "守门人之墓",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Gatekeeper's Rest\""
   },
   {
@@ -4812,7 +4812,7 @@
     "key": "Grubbox Thum",
     "original": "Grubbox Thum",
     "translation": "古比伯斯索姆",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grubbox Thum'"
   },
   {
@@ -4820,7 +4820,7 @@
     "key": "Cemetery of the Poor",
     "original": "Cemetery of the Poor",
     "translation": "贫民墓地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cemetery of the Poor'"
   },
   {
@@ -4828,7 +4828,7 @@
     "key": "Sunken Stronghold",
     "original": "Sunken Stronghold",
     "translation": "沉沦的要塞",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sunken Stronghold'"
   },
   {
@@ -4868,7 +4868,7 @@
     "key": "Fragmented Stronghold",
     "original": "Fragmented Stronghold",
     "translation": "残破的堡垒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fragmented Stronghold'"
   },
   {
@@ -4876,7 +4876,7 @@
     "key": "Urug Wargash",
     "original": "Urug Wargash",
     "translation": "奥格沃加什",
-    "stage": 1,
+    "stage": 5,
     "context": "'Urug Wargash'"
   },
   {
@@ -4884,7 +4884,7 @@
     "key": "Desert Tents",
     "original": "Desert Tents",
     "translation": "沙漠帐篷",
-    "stage": 1,
+    "stage": 5,
     "context": "'Desert Tents'"
   },
   {
@@ -4892,7 +4892,7 @@
     "key": "Black Blood Coven",
     "original": "Black Blood Coven",
     "translation": "黑血集会处",
-    "stage": 1,
+    "stage": 5,
     "context": "'Black Blood Coven'"
   },
   {
@@ -4900,7 +4900,7 @@
     "key": "Sandwashed Ruins",
     "original": "Sandwashed Ruins",
     "translation": "沙化废墟",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sandwashed Ruins'"
   },
   {
@@ -4908,7 +4908,7 @@
     "key": "Thul Kazum",
     "original": "Thul Kazum",
     "translation": "索尔卡祖姆",
-    "stage": 1,
+    "stage": 5,
     "context": "'Thul Kazum'"
   },
   {
@@ -4916,7 +4916,7 @@
     "key": "Overflowing Grave",
     "original": "Overflowing Grave",
     "translation": "堆满尸骨的坟场",
-    "stage": 1,
+    "stage": 5,
     "context": "'Overflowing Grave'"
   },
   {
@@ -4932,7 +4932,7 @@
     "key": "Hidden Knife Camp",
     "original": "Hidden Knife Camp",
     "translation": "暗影之刃营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hidden Knife Camp'"
   },
   {
@@ -4940,7 +4940,7 @@
     "key": "Urogash Morat",
     "original": "Urogash Morat",
     "translation": "奥加什莫拉特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Urogash Morat'"
   },
   {
@@ -4948,7 +4948,7 @@
     "key": "Ocean of Bones",
     "original": "Ocean of Bones",
     "translation": "骸骨之海",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ocean of Bones'"
   },
   {
@@ -4956,7 +4956,7 @@
     "key": "Black Hounds Camp",
     "original": "Black Hounds Camp",
     "translation": "黑色猎犬营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Black Hounds Camp'"
   },
   {
@@ -4972,7 +4972,7 @@
     "key": "City of Graves",
     "original": "City of Graves",
     "translation": "坟墓之城",
-    "stage": 1,
+    "stage": 5,
     "context": "'City of Graves'"
   },
   {
@@ -4980,7 +4980,7 @@
     "key": "Abandoned Stronghold",
     "original": "Abandoned Stronghold",
     "translation": "被抛弃的堡垒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Abandoned Stronghold'"
   },
   {
@@ -5004,7 +5004,7 @@
     "key": "Langenthal",
     "original": "Langenthal",
     "translation": "长延原",
-    "stage": 1,
+    "stage": 5,
     "context": "'Langenthal'"
   },
   {
@@ -5020,7 +5020,7 @@
     "key": "Dagger Den",
     "original": "Dagger Den",
     "translation": "匕首窝点",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dagger Den'"
   },
   {
@@ -5028,7 +5028,7 @@
     "key": "Wallstein Citadel",
     "original": "Wallstein Citadel",
     "translation": "沃尔斯汀堡垒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wallstein Citadel'"
   },
   {
@@ -5036,7 +5036,7 @@
     "key": "Desolate Mausoleum",
     "original": "Desolate Mausoleum",
     "translation": "荒芜的陵墓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Desolate Mausoleum'"
   },
   {
@@ -5044,7 +5044,7 @@
     "key": "Flying Tents",
     "original": "Flying Tents",
     "translation": "飞行帐篷",
-    "stage": 1,
+    "stage": 5,
     "context": "'Flying Tents'"
   },
   {
@@ -5052,7 +5052,7 @@
     "key": "Circle of the Moonlight Army",
     "original": "Circle of the Moonlight Army",
     "translation": "月光军团之环",
-    "stage": 1,
+    "stage": 5,
     "context": "'Circle of the Moonlight Army'"
   },
   {
@@ -5060,7 +5060,7 @@
     "key": "Circle of Eternal Darkness",
     "original": "Circle of Eternal Darkness",
     "translation": "无尽黑暗之环",
-    "stage": 1,
+    "stage": 5,
     "context": "'Circle of Eternal Darkness'"
   },
   {
@@ -5076,7 +5076,7 @@
     "key": "Ancient Battle Site",
     "original": "Ancient Battle Site",
     "translation": "古战场遗址",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ancient Battle Site'"
   },
   {
@@ -5084,7 +5084,7 @@
     "key": "Bleached Bones Tomb",
     "original": "Bleached Bones Tomb",
     "translation": "苍白骸骨之墓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bleached Bones Tomb'"
   },
   {
@@ -5092,7 +5092,7 @@
     "key": "Tribal Vanguard",
     "original": "Tribal Vanguard",
     "translation": "部落先锋营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tribal Vanguard'"
   },
   {
@@ -5108,7 +5108,7 @@
     "key": "Glush Zugbu",
     "original": "Glush Zugbu",
     "translation": "格鲁什祖格布",
-    "stage": 1,
+    "stage": 5,
     "context": "'Glush Zugbu'"
   },
   {
@@ -5116,7 +5116,7 @@
     "key": "Black Fortress",
     "original": "Black Fortress",
     "translation": "黑色堡垒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Black Fortress'"
   },
   {
@@ -5132,7 +5132,7 @@
     "key": "Dark Charmer's Retreat",
     "original": "Dark Charmer's Retreat",
     "translation": "黑魔法师隐居地",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Dark Charmer's Retreat\""
   },
   {
@@ -5140,7 +5140,7 @@
     "key": "Bara Karagim",
     "original": "Bara Karagim",
     "translation": "巴拉卡拉吉姆",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bara Karagim'"
   },
   {
@@ -5148,7 +5148,7 @@
     "key": "Wanted Mens' Retreat",
     "original": "Wanted Mens' Retreat",
     "translation": "通缉犯退避所",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Wanted Mens' Retreat\""
   },
   {
@@ -5164,7 +5164,7 @@
     "key": "Throatcutters' Burrow",
     "original": "Throatcutters' Burrow",
     "translation": "割喉者藏身地",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Throatcutters' Burrow\""
   },
   {
@@ -5172,7 +5172,7 @@
     "key": "The Exiles' Hideaway",
     "original": "The Exiles' Hideaway",
     "translation": "流放者窝点",
-    "stage": 1,
+    "stage": 5,
     "context": "\"The Exiles' Hideaway\""
   },
   {
@@ -5180,7 +5180,7 @@
     "key": "Unholy Palace",
     "original": "Unholy Palace",
     "translation": "不洁宫殿",
-    "stage": 1,
+    "stage": 5,
     "context": "'Unholy Palace'"
   },
   {
@@ -5188,7 +5188,7 @@
     "key": "Wirdlok Zum",
     "original": "Wirdlok Zum",
     "translation": "维尔德洛克祖姆",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wirdlok Zum'"
   },
   {
@@ -5196,7 +5196,7 @@
     "key": "Wargasharak",
     "original": "Wargasharak",
     "translation": "沃加沙拉克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wargasharak'"
   },
   {
@@ -5204,7 +5204,7 @@
     "key": "Poacher's Retreat",
     "original": "Poacher's Retreat",
     "translation": "偷猎者隐居地",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Poacher's Retreat\""
   },
   {
@@ -5212,7 +5212,7 @@
     "key": "Excavated Heap of Bones",
     "original": "Excavated Heap of Bones",
     "translation": "挖开的骨头堆",
-    "stage": 1,
+    "stage": 5,
     "context": "'Excavated Heap of Bones'"
   },
   {
@@ -5220,7 +5220,7 @@
     "key": "Camp of the Burning Axe",
     "original": "Camp of the Burning Axe",
     "translation": "火斧营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Camp of the Burning Axe'"
   },
   {
@@ -5228,7 +5228,7 @@
     "key": "Forgotten Homestead",
     "original": "Forgotten Homestead",
     "translation": "被遗忘的住宅",
-    "stage": 1,
+    "stage": 5,
     "context": "'Forgotten Homestead'"
   },
   {
@@ -5236,7 +5236,7 @@
     "key": "Stirring Crypt",
     "original": "Stirring Crypt",
     "translation": "蠢动的墓穴",
-    "stage": 1,
+    "stage": 5,
     "context": "'Stirring Crypt'"
   },
   {
@@ -5252,7 +5252,7 @@
     "key": "Temple of the Unspeakable",
     "original": "Temple of the Unspeakable",
     "translation": "不可名状之神殿",
-    "stage": 1,
+    "stage": 5,
     "context": "'Temple of the Unspeakable'"
   },
   {
@@ -5260,7 +5260,7 @@
     "key": "Forefathers' Gathering",
     "original": "Forefathers' Gathering",
     "translation": "祖先聚会",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Forefathers' Gathering\""
   },
   {
@@ -5268,7 +5268,7 @@
     "key": "Wallstadt",
     "original": "Wallstadt",
     "translation": "坝郊",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wallstadt'"
   },
   {
@@ -5276,7 +5276,7 @@
     "key": "Wargash Sapat",
     "original": "Wargash Sapat",
     "translation": "沃加什萨帕特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wargash Sapat'"
   },
   {
@@ -5284,7 +5284,7 @@
     "key": "Nexex Kadox",
     "original": "Nexex Kadox",
     "translation": "尼西斯卡多斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nexex Kadox'"
   },
   {
@@ -5292,7 +5292,7 @@
     "key": "White Bones Menagerie",
     "original": "White Bones Menagerie",
     "translation": "白骨动物园",
-    "stage": 1,
+    "stage": 5,
     "context": "'White Bones Menagerie'"
   },
   {
@@ -5300,7 +5300,7 @@
     "key": "Labyrinth of the Dead",
     "original": "Labyrinth of the Dead",
     "translation": "亡者迷宫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Labyrinth of the Dead'"
   },
   {
@@ -5308,7 +5308,7 @@
     "key": "Crumbled Farmstead",
     "original": "Crumbled Farmstead",
     "translation": "坍塌的农庄",
-    "stage": 1,
+    "stage": 5,
     "context": "'Crumbled Farmstead'"
   },
   {
@@ -5324,7 +5324,7 @@
     "key": "Mossy Gravestones",
     "original": "Mossy Gravestones",
     "translation": "长满苔藓的墓碑",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mossy Gravestones'"
   },
   {
@@ -5332,7 +5332,7 @@
     "key": "Bloodwolves Court",
     "original": "Bloodwolves Court",
     "translation": "血狼府邸",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bloodwolves Court'"
   },
   {
@@ -5340,7 +5340,7 @@
     "key": "Ghoul's Crave",
     "original": "Ghoul's Crave",
     "translation": "食尸鬼渴望之地",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Ghoul's Crave\""
   },
   {
@@ -5356,7 +5356,7 @@
     "key": "Barbarian Outpost",
     "original": "Barbarian Outpost",
     "translation": "蛮族前哨站",
-    "stage": 1,
+    "stage": 5,
     "context": "'Barbarian Outpost'"
   },
   {
@@ -5364,7 +5364,7 @@
     "key": "Tilted Tombstones",
     "original": "Tilted Tombstones",
     "translation": "歪斜的墓碑",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tilted Tombstones'"
   },
   {
@@ -5372,7 +5372,7 @@
     "key": "Plunderers' Camp",
     "original": "Plunderers' Camp",
     "translation": "抢掠者营地",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Plunderers' Camp\""
   },
   {
@@ -5380,7 +5380,7 @@
     "key": "Lazanix",
     "original": "Lazanix",
     "translation": "拉伽尼斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Lazanix'"
   },
   {
@@ -5388,7 +5388,7 @@
     "key": "Old %randomname%'s Hut",
     "original": "Old %randomname%'s Hut",
     "translation": "老%randomname%的小屋",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Old %randomname%'s Hut\""
   },
   {
@@ -5396,7 +5396,7 @@
     "key": "Secluded Cemetery",
     "original": "Secluded Cemetery",
     "translation": "隐蔽墓地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Secluded Cemetery'"
   },
   {
@@ -5404,7 +5404,7 @@
     "key": "Karnstein",
     "original": "Karnstein",
     "translation": "铁灰岩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Karnstein'"
   },
   {
@@ -5412,7 +5412,7 @@
     "key": "House of the Abyss",
     "original": "House of the Abyss",
     "translation": "深渊府邸",
-    "stage": 1,
+    "stage": 5,
     "context": "'House of the Abyss'"
   },
   {
@@ -5420,7 +5420,7 @@
     "key": "Ancestral Remains",
     "original": "Ancestral Remains",
     "translation": "先祖的废墟",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ancestral Remains'"
   },
   {
@@ -5428,7 +5428,7 @@
     "key": "Sunken Tombstones",
     "original": "Sunken Tombstones",
     "translation": "下陷的墓碑",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sunken Tombstones'"
   },
   {
@@ -5436,7 +5436,7 @@
     "key": "Mortham Castle",
     "original": "Mortham Castle",
     "translation": "莫塔姆堡垒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mortham Castle'"
   },
   {
@@ -5444,7 +5444,7 @@
     "key": "Lost Mans Shelter",
     "original": "Lost Mans Shelter",
     "translation": "迷失之人的避难所",
-    "stage": 1,
+    "stage": 5,
     "context": "'Lost Mans Shelter'"
   },
   {
@@ -5452,7 +5452,7 @@
     "key": "Desecrated Temple",
     "original": "Desecrated Temple",
     "translation": "被亵渎的神殿",
-    "stage": 1,
+    "stage": 5,
     "context": "'Desecrated Temple'"
   },
   {
@@ -5460,7 +5460,7 @@
     "key": "Rotting Bones Rest",
     "original": "Rotting Bones Rest",
     "translation": "腐朽的骸骨埋葬地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rotting Bones Rest'"
   },
   {
@@ -5476,7 +5476,7 @@
     "key": "Raging Horde Camp",
     "original": "Raging Horde Camp",
     "translation": "怒号部落营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Raging Horde Camp'"
   },
   {
@@ -5484,7 +5484,7 @@
     "key": "Den of Unnamed Horrors",
     "original": "Den of Unnamed Horrors",
     "translation": "无名恐怖巢穴",
-    "stage": 1,
+    "stage": 5,
     "context": "'Den of Unnamed Horrors'"
   },
   {
@@ -5492,7 +5492,7 @@
     "key": "Plunderers Base",
     "original": "Plunderers Base",
     "translation": "抢掠者基地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Plunderers Base'"
   },
   {
@@ -5500,7 +5500,7 @@
     "key": "Forefather's Graves",
     "original": "Forefather's Graves",
     "translation": "祖先坟墓",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Forefather's Graves\""
   },
   {
@@ -5508,7 +5508,7 @@
     "key": "Halls of the Wicked",
     "original": "Halls of the Wicked",
     "translation": "恶徒大厅",
-    "stage": 1,
+    "stage": 5,
     "context": "'Halls of the Wicked'"
   },
   {
@@ -5516,7 +5516,7 @@
     "key": "Plunderer's Den",
     "original": "Plunderer's Den",
     "translation": "抢掠者窝点",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Plunderer's Den\""
   },
   {
@@ -5524,7 +5524,7 @@
     "key": "Skallebar Turum",
     "original": "Skallebar Turum",
     "translation": "斯卡列巴图鲁姆",
-    "stage": 1,
+    "stage": 5,
     "context": "'Skallebar Turum'"
   },
   {
@@ -5532,7 +5532,7 @@
     "key": "Dusty Walls",
     "original": "Dusty Walls",
     "translation": "满是灰尘的墙壁",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dusty Walls'"
   },
   {
@@ -5540,7 +5540,7 @@
     "key": "Bones' Rest",
     "original": "Bones' Rest",
     "translation": "骸骨安息之处",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Bones' Rest\""
   },
   {
@@ -5548,7 +5548,7 @@
     "key": "Reavers' Basecamp",
     "original": "Reavers' Basecamp",
     "translation": "掠夺者大本营",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Reavers' Basecamp\""
   },
   {
@@ -5564,7 +5564,7 @@
     "key": "The Whispering Fortress",
     "original": "The Whispering Fortress",
     "translation": "呢喃的要塞",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Whispering Fortress'"
   },
   {
@@ -5572,7 +5572,7 @@
     "key": "Za-Zaruk",
     "original": "Za-Zaruk",
     "translation": "扎扎鲁克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Za-Zaruk'"
   },
   {
@@ -5596,7 +5596,7 @@
     "key": "Ruins of Fieren",
     "original": "Ruins of Fieren",
     "translation": "菲伦的废墟",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ruins of Fieren'"
   },
   {
@@ -5604,7 +5604,7 @@
     "key": "Heidemark",
     "original": "Heidemark",
     "translation": "石楠野",
-    "stage": 1,
+    "stage": 5,
     "context": "'Heidemark'"
   },
   {
@@ -5612,7 +5612,7 @@
     "key": "The Bronze Nest",
     "original": "The Bronze Nest",
     "translation": "青铜窝巢",
-    "stage": 1,
+    "stage": 5,
     "context": "'The Bronze Nest'"
   },
   {
@@ -5620,7 +5620,7 @@
     "key": "Ashen Head Hideout",
     "original": "Ashen Head Hideout",
     "translation": "灰烬之颅藏身处",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ashen Head Hideout'"
   },
   {
@@ -5636,7 +5636,7 @@
     "key": "Palace under the Earth",
     "original": "Palace under the Earth",
     "translation": "地下宫殿",
-    "stage": 1,
+    "stage": 5,
     "context": "'Palace under the Earth'"
   },
   {
@@ -5644,7 +5644,7 @@
     "key": "Devoured Settlement",
     "original": "Devoured Settlement",
     "translation": "被吞噬的定居点",
-    "stage": 1,
+    "stage": 5,
     "context": "'Devoured Settlement'"
   },
   {
@@ -5652,7 +5652,7 @@
     "key": "Secret Chambers of Insanity",
     "original": "Secret Chambers of Insanity",
     "translation": "疯狂的秘密密室",
-    "stage": 1,
+    "stage": 5,
     "context": "'Secret Chambers of Insanity'"
   },
   {
@@ -5660,7 +5660,7 @@
     "key": "Woodcroft Tower",
     "original": "Woodcroft Tower",
     "translation": "槲木之塔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Woodcroft Tower'"
   },
   {
@@ -5668,7 +5668,7 @@
     "key": "Thousand Spears Camp",
     "original": "Thousand Spears Camp",
     "translation": "千矛营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Thousand Spears Camp'"
   },
   {
@@ -5676,7 +5676,7 @@
     "key": "Hill of Bones",
     "original": "Hill of Bones",
     "translation": "骸骨堆成的小山",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hill of Bones'"
   },
   {
@@ -5684,7 +5684,7 @@
     "key": "Ruined Hut",
     "original": "Ruined Hut",
     "translation": "毁坏的小屋",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ruined Hut'"
   },
   {
@@ -5692,7 +5692,7 @@
     "key": "Hunger's Home",
     "original": "Hunger's Home",
     "translation": "饥渴之屋",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Hunger's Home\""
   },
   {
@@ -5700,7 +5700,7 @@
     "key": "Sunken Hold of the Dead",
     "original": "Sunken Hold of the Dead",
     "translation": "沉沦的亡者之城",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sunken Hold of the Dead'"
   },
   {
@@ -5708,7 +5708,7 @@
     "key": "Tribal Hovels",
     "original": "Tribal Hovels",
     "translation": "部落营帐",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tribal Hovels'"
   },
   {
@@ -5716,7 +5716,7 @@
     "key": "Backstabbers Hideout",
     "original": "Backstabbers Hideout",
     "translation": "背刺者藏身处",
-    "stage": 1,
+    "stage": 5,
     "context": "'Backstabbers Hideout'"
   },
   {
@@ -5724,7 +5724,7 @@
     "key": "Crypt of the Elder",
     "original": "Crypt of the Elder",
     "translation": "长老之墓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Crypt of the Elder'"
   },
   {
@@ -5756,7 +5756,7 @@
     "key": "Watchtower",
     "original": "Watchtower",
     "translation": "哨塔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Watchtower'"
   },
   {
@@ -5780,7 +5780,7 @@
     "key": "Travelers Camp",
     "original": "Travelers Camp",
     "translation": "旅行者营地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Travelers Camp'"
   },
   {
@@ -5788,7 +5788,7 @@
     "key": "Pox Victims Graves",
     "original": "Pox Victims Graves",
     "translation": "天花受害者坟墓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Pox Victims Graves'"
   },
   {
@@ -5804,7 +5804,7 @@
     "key": "Turbagash",
     "original": "Turbagash",
     "translation": "托尔波盖什",
-    "stage": 1,
+    "stage": 5,
     "context": "'Turbagash'"
   },
   {
@@ -5812,7 +5812,7 @@
     "key": "Crumbled Fortifications",
     "original": "Crumbled Fortifications",
     "translation": "坍塌的防御工事",
-    "stage": 1,
+    "stage": 5,
     "context": "'Crumbled Fortifications'"
   },
   {
@@ -5828,7 +5828,7 @@
     "key": "Ruins of Orcbane Keep",
     "original": "Ruins of Orcbane Keep",
     "translation": "兽人之灾要塞的废墟",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ruins of Orcbane Keep'"
   },
   {
@@ -5844,7 +5844,7 @@
     "key": "Thunderclan Hideout",
     "original": "Thunderclan Hideout",
     "translation": "雷鸣部落藏匿处",
-    "stage": 1,
+    "stage": 5,
     "context": "'Thunderclan Hideout'"
   },
   {
@@ -5852,7 +5852,7 @@
     "key": "Ancient Graveyard",
     "original": "Ancient Graveyard",
     "translation": "古代墓园",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ancient Graveyard'"
   },
   {
@@ -5860,7 +5860,7 @@
     "key": "Catacomb of the Restless",
     "original": "Catacomb of the Restless",
     "translation": "不得安息者之墓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Catacomb of the Restless'"
   },
   {
@@ -5868,7 +5868,7 @@
     "key": "Bara Garash",
     "original": "Bara Garash",
     "translation": "巴拉盖拉什",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bara Garash'"
   },
   {
@@ -5876,7 +5876,7 @@
     "key": "Lost Palace",
     "original": "Lost Palace",
     "translation": "失落的宫殿",
-    "stage": 1,
+    "stage": 5,
     "context": "'Lost Palace'"
   },
   {
@@ -5884,7 +5884,7 @@
     "key": "Deathless Coven",
     "original": "Deathless Coven",
     "translation": "不死者集会处",
-    "stage": 1,
+    "stage": 5,
     "context": "'Deathless Coven'"
   },
   {
@@ -5892,7 +5892,7 @@
     "key": "Crumbling Ruins",
     "original": "Crumbling Ruins",
     "translation": "摇摇欲坠的废墟",
-    "stage": 1,
+    "stage": 5,
     "context": "'Crumbling Ruins'"
   },
   {
@@ -5900,7 +5900,7 @@
     "key": "Poison Brewer's Hideout",
     "original": "Poison Brewer's Hideout",
     "translation": "酿毒者藏身处",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Poison Brewer's Hideout\""
   },
   {
@@ -5908,7 +5908,7 @@
     "key": "Barbarian Fur Huts",
     "original": "Barbarian Fur Huts",
     "translation": "野蛮人毛皮营帐",
-    "stage": 1,
+    "stage": 5,
     "context": "'Barbarian Fur Huts'"
   },
   {
@@ -5916,7 +5916,7 @@
     "key": "Crimson Tents",
     "original": "Crimson Tents",
     "translation": "深红色帐篷",
-    "stage": 1,
+    "stage": 5,
     "context": "'Crimson Tents'"
   },
   {
@@ -5924,7 +5924,7 @@
     "key": "Ulhart",
     "original": "Ulhart",
     "translation": "始坚丘",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ulhart'"
   },
   {
@@ -5932,7 +5932,7 @@
     "key": "Barbarian War Camp",
     "original": "Barbarian War Camp",
     "translation": "野蛮人军营",
-    "stage": 1,
+    "stage": 5,
     "context": "'Barbarian War Camp'"
   },
   {
@@ -5948,7 +5948,7 @@
     "key": "Foothill Keep",
     "original": "Foothill Keep",
     "translation": "山脚要塞",
-    "stage": 1,
+    "stage": 5,
     "context": "'Foothill Keep'"
   },
   {
@@ -5956,7 +5956,7 @@
     "key": "Vacated Dwellings",
     "original": "Vacated Dwellings",
     "translation": "空荡荡的住宅",
-    "stage": 1,
+    "stage": 5,
     "context": "'Vacated Dwellings'"
   },
   {
@@ -5964,7 +5964,7 @@
     "key": "Obarakk",
     "original": "Obarakk",
     "translation": "奥巴拉克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Obarakk'"
   },
   {
@@ -5972,7 +5972,7 @@
     "key": "Skallehalden",
     "original": "Skallehalden",
     "translation": "斯卡厘海尔登",
-    "stage": 1,
+    "stage": 5,
     "context": "'Skallehalden'"
   },
   {
@@ -5980,7 +5980,7 @@
     "key": "Rallying Stone of the Elders",
     "original": "Rallying Stone of the Elders",
     "translation": "长老集合石",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rallying Stone of the Elders'"
   },
   {
@@ -5988,7 +5988,7 @@
     "key": "Shagol Vrak",
     "original": "Shagol Vrak",
     "translation": "沙贡维拉克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shagol Vrak'"
   },
   {
@@ -5996,7 +5996,7 @@
     "key": "Noxox",
     "original": "Noxox",
     "translation": "诺斯奥斯",
-    "stage": 1,
+    "stage": 5,
     "context": "'Noxox'"
   },
   {
@@ -6004,7 +6004,7 @@
     "key": "Cemetery of the Elder",
     "original": "Cemetery of the Elder",
     "translation": "长老墓地",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cemetery of the Elder'"
   },
   {
@@ -6012,7 +6012,7 @@
     "key": "Overgrown Hideout",
     "original": "Overgrown Hideout",
     "translation": "杂草丛生的藏身处",
-    "stage": 1,
+    "stage": 5,
     "context": "'Overgrown Hideout'"
   },
   {
@@ -6020,91 +6020,91 @@
     "key": "a5f013f57a2741ddaed265b5ed6ec454d16b291531243a29b4020f65aec8bb51",
     "original": "Backstabber's Hideout",
     "translation": "背刺者藏身处",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 629317903,
     "key": "ebc24d3412826784e43efae6602a09a038b8f8b9fedb8597f7c3c98b37f6481b",
     "original": "Bleached-Out Ruins",
     "translation": "褪色的废墟",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 629317904,
     "key": "f10b300c1215d49ba9359a3fa7bcb8b4487e988ab0f5181861cdbeecd9f05b65",
     "original": "Bloodguzzlers' Camp",
     "translation": "嗜血者营地",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 629317905,
     "key": "9106b501e215feba960d4a39c824a4dca8f4accff07535c1b906209fa0a690e2",
     "original": "Bloodguzzlers' Hideaway",
     "translation": "嗜血者藏身处",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 629317906,
     "key": "299d78cbbccee6685b695ccd763d83d0f4d8812eb171c1c12d34aa56b11c130c",
     "original": "Camp of a Thousand Arrows",
     "translation": "千箭营地",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 629317907,
     "key": "8ce6c7ac1d60d5bd7b8037cc4491bac83ad42ba7650a2d9401652b7a99d8557a",
     "original": "Castle of the Mumbling Prince",
     "translation": "呢喃王子之城",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 629317908,
     "key": "3f36d951feeb90339666c5cbfe1a10d485e949b2ca58f56fcf7f3a9094e35e7f",
     "original": "Crypt of the Old Rulers",
     "translation": "旧日统治者之墓穴",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 629317909,
     "key": "06359f7a3eb7c115d5690716d054869c55c5405f1827bc50864cac2c606d3693",
     "original": "Halls of the Undying",
     "translation": "不朽者大厅",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 629317910,
     "key": "34fec3d6ca0e89485e5e7b0d496139ad0e577ffa2267f6610f117639d5abf1c5",
     "original": "Long Lost Keep",
     "translation": "失落要塞",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 629317911,
     "key": "c1b266b89f3526b7105fe7545b91e1ec3396fc12c882637e1f830a51a2521d92",
     "original": "Palace Under the Earth",
     "translation": "地底宫殿",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 629317912,
     "key": "9484aee5cf53ea2378e4dcf833b7411ee20691826ce1f7299c25eea25a633cd0",
     "original": "Shelter Between Ruins",
     "translation": "废墟间的庇护所",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 629317913,
     "key": "a8387907ea24d1a0c77711075f0bcc8c9e50a41a0c30ddfe153c86b78a57d83b",
     "original": "Stronghold Under the Earth",
     "translation": "地底要塞",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 629317914,
     "key": "061cb8ae3f8eb03a5eda351dca02ab5e95972f41084b8f2ee401af73e47f0547",
     "original": "The Exiled Fort",
     "translation": "流亡堡垒",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 629317915,
@@ -6118,27 +6118,27 @@
     "key": "fbb916dc75eda2dc46f38982a9b1fcc9ca074860da219737df92941b0943feee",
     "original": "Walls Under the Sands",
     "translation": "沙中城",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 629317917,
     "key": "8238f27a2e51162ae14acc93bcb1bcab51f00d8e565206462c8417a424dc7f19",
     "original": "Worn-Down Fortress",
     "translation": "破败要塞",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 881658981,
     "key": "3611ad9f4ca95dc7a2a81685d30e4edbf57442c7cedab2d43c2cb8400bcadcd4",
     "original": "Bone Sprinkled Fields",
     "translation": "骸骨四散之地",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 993341497,
     "key": "8f1d43b55dfad405a2817c3f36d5b146592184d875831c9d19eda1f09a3fdbec",
     "original": "Orc Infested Cave",
     "translation": "兽人占据的洞穴",
-    "stage": 1
+    "stage": 5
   }
 ]

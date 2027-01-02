@@ -4,7 +4,7 @@
     "key": "Throw Smoke Pot",
     "original": "Throw Smoke Pot",
     "translation": "投掷发烟罐",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Throw Smoke Pot'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Extinguishes existing tile effects like Fire or Miasma",
     "original": "Extinguishes existing tile effects like Fire or Miasma",
     "translation": "清除现有的火焰或瘴气等地格效果",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Extinguishes existing tile effects like Fire or Miasma'"
   },
   {

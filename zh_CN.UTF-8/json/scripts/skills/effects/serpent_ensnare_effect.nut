@@ -12,7 +12,7 @@
     "key": "This character is entangled in a giant serpent. Each turn, the serpent threatens to crush them by gripping ever tighter, resulting in the loss of [color=",
     "original": "This character is entangled in a giant serpent. Each turn, the serpent threatens to crush them by gripping ever tighter, resulting in the loss of [color=",
     "translation": "该角色被一条大蛇缠住了。蛇身越收越紧，几乎要把他勒断。受害者每回合失去[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'This character is entangled in a giant serpent. Each turn, the serpent threatens to crush them by gripping ever tighter, resulting in the loss of [color=' + this.Const.UI.Color.NegativeValue + ']10[/color] hitpoints.'"
   },
   {

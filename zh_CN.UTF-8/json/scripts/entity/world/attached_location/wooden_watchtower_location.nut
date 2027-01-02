@@ -12,7 +12,7 @@
     "key": "A wooden watchtower with a small garrison on watch duty.",
     "original": "A wooden watchtower with a small garrison on watch duty.",
     "translation": "一座驻扎着值守驻军的木制岗楼。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A wooden watchtower with a small garrison on watch duty.'"
   }
 ]

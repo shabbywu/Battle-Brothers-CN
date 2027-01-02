@@ -4,6 +4,6 @@
     "key": "Sailing",
     "original": "Sailing",
     "translation": "航行",
-    "stage": 1
+    "stage": 5
   }
 ]

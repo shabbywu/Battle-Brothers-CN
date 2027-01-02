@@ -4,7 +4,7 @@
     "key": ": Waiting until others have moved!",
     "original": ": Waiting until others have moved!",
     "translation": ": 等待直到其他人移动！",
-    "stage": 1,
+    "stage": 5,
     "context": "\"* \" + _entity.getName() + \": Waiting until others have moved!\""
   }
 ]

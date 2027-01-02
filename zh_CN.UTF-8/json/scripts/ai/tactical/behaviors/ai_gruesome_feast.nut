@@ -4,7 +4,7 @@
     "key": ": Failed to execute path for Gruesome Feast - No path found!",
     "original": ": Failed to execute path for Gruesome Feast - No path found!",
     "translation": "：执行 阴森悚宴 路径失败 —  未找到路径。",
-    "stage": 1,
+    "stage": 5,
     "context": "\"* \" + _entity.getName() + \": Failed to execute path for Gruesome Feast - No path found!\""
   },
   {
@@ -12,7 +12,7 @@
     "key": ": Moving into range to use Gruesome Feast",
     "original": ": Moving into range to use Gruesome Feast",
     "translation": "：移动到范围内使用 阴森悚宴",
-    "stage": 1,
+    "stage": 5,
     "context": "\"* \" + _entity.getName() + \": Moving into range to use Gruesome Feast\""
   },
   {
@@ -20,7 +20,7 @@
     "key": ": Using Gruesome Feast!",
     "original": ": Using Gruesome Feast!",
     "translation": "：使用 阴森悚宴！",
-    "stage": 1,
+    "stage": 5,
     "context": "\"* \" + _entity.getName() + \": Using Gruesome Feast!\""
   },
   {
@@ -28,7 +28,7 @@
     "key": ": Waiting until others have moved!",
     "original": ": Waiting until others have moved!",
     "translation": ": 等待直到其他人移动！",
-    "stage": 1,
+    "stage": 5,
     "context": "\"* \" + _entity.getName() + \": Waiting until others have moved!\""
   }
 ]

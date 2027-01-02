@@ -12,7 +12,7 @@
     "key": "Is indestructible",
     "original": "Is indestructible",
     "translation": "坚不可摧",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Is indestructible'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Gilder's Embrace",
     "original": "Gilder's Embrace",
     "translation": "镀金者之拥",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = \"Gilder's Embrace\""
   },
   {
@@ -28,7 +28,7 @@
     "key": "An ornate metal shield with a bright gilded shine that reflects even the tiniest ray of light with the power of the sun itself.",
     "original": "An ornate metal shield with a bright gilded shine that reflects even the tiniest ray of light with the power of the sun itself.",
     "translation": "一面华丽的金属盾，镀金的盾面光辉耀目。哪怕只照上一缕微光，也能反射出烈日般的强光。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'An ornate metal shield with a bright gilded shine that reflects even the tiniest ray of light with the power of the sun itself.'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Everyone striking this shield receives the 'Dazed' effect",
     "original": "Everyone striking this shield receives the 'Dazed' effect",
     "translation": "凡是击中这面盾牌的人都会陷入“茫然”状态",
-    "stage": 1,
+    "stage": 5,
     "context": "text = \"Everyone striking this shield receives the 'Dazed' effect\""
   },
   {
@@ -44,7 +44,7 @@
     "key": "Maximum Fatigue [color=",
     "original": "Maximum Fatigue [color=",
     "translation": "疲劳值上限 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Maximum Fatigue [color=' + this.Const.UI.Color.NegativeValue + ']' + this.m.StaminaModifier + '[/color]'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Melee Defense [color=",
     "original": "Melee Defense [color=",
     "translation": "近战防御 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Melee Defense [color=' + this.Const.UI.Color.PositiveValue + ']+' + this.m.MeleeDefense + '[/color]'"
   }
 ]

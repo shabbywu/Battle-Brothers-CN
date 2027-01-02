@@ -4,7 +4,7 @@
     "key": "Serpent Bite",
     "original": "Serpent Bite",
     "translation": "大蛇咬击",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Serpent Bite'"
   },
   {

@@ -4,7 +4,7 @@
     "key": "You should probably get those feet looked at.",
     "original": "You should probably get those feet looked at.",
     "translation": "你真应该检查一下你的脚。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'You should probably get those feet looked at.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Saved some children from certain doom",
     "original": "Saved some children from certain doom",
     "translation": "救下一群险些丧命的孩子",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Monk.improveMood(1.0, 'Saved some children from certain doom')"
   },
   {
@@ -28,7 +28,7 @@
     "key": " gains [color=",
     "original": " gains [color=",
     "translation": " 获得了 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Traveller.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+' + resolve + '[/color] Resolve'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Good luck, I guess.",
     "original": "Good luck, I guess.",
     "translation": "祝你好运，我想。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Good luck, I guess.'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Glad that ",
     "original": "Glad that ",
     "translation": "很高兴",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(0.5, 'Glad that ' + _event.m.Traveller.getName() + ' saved children from certain doom')"
   },
   {
@@ -52,7 +52,7 @@
     "key": " saved children from certain doom",
     "original": " saved children from certain doom",
     "translation": "救了那些原本必死无疑的孩子",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(0.5, 'Glad that ' + _event.m.Traveller.getName() + ' saved children from certain doom')"
   },
   {
@@ -68,7 +68,7 @@
     "key": "[/color] Resolve",
     "original": "[/color] Resolve",
     "translation": "[/color] 决心",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Traveller.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+' + resolve + '[/color] Resolve'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "[img]gfx/ui/events/event_97.png[/img]%monk% the monk steps forward and brings the children to a huddle. They instantly respect the man, for he represents in part the very cause they wish to promote. He bends a knee.%SPEECH_ON%Was it the old gods who told ",
     "original": "[img]gfx/ui/events/event_97.png[/img]%monk% the monk steps forward and brings the children to a huddle. They instantly respect the man, for he represents in part the very cause they wish to promote. He bends a knee.%SPEECH_ON%Was it the old gods who told you to come out and do this?%SPEECH_OFF%The little leader nods.%SPEECH_ON%They spoke to me in my sleep.%SPEECH_OFF%The monk nods back, rubbing his chin and mulling it over. He pats the boy on his head.%SPEECH_ON%The old gods speak to me and I for them. Interpreting their message requires years of study, let me tell ya! Are you certain that it was you, little one, that was meant to carry this burden? Perhaps you were to be the messenger, no? See us, we're warriors. Fit, fighting men who can kill those who despise and demark the old gods. You are not yet like us, but you have a strong voice and the command of a true leader yet. I believe the old gods wanted to use you for your charisma, not your muscles.%SPEECH_OFF%The monk gives the boy a playful push. He smiles, realizing the truth of what the friar has to say. The little leader tells his party that they are to return home as the monk is assuredly right. Some men are thankful that these kids were talked out of going to a certain doom.",
     "translation": "[img]gfx/ui/events/event_97.png[/img]%monk% 僧侣走上前，把孩子们拉到一起。 他们立即尊重这个人，因为他在某种程度上代表了他们希望发扬的事业。 他屈膝。%SPEECH_ON%是旧神让你出来做这件事的吗？%SPEECH_OFF%小领袖点头。%SPEECH_ON%他们在我睡觉时对我说话。%SPEECH_OFF%僧侣也点了点头，摩挲着下巴沉思着。 他拍了拍男孩的头。%SPEECH_ON%旧神对我说话而我是他们的代言人。 解读他们的信息需要多年的研究，让我告诉你！ 你确定那就是你，小家伙，注定要担起这个重担吗？ 也许你是来送信的，不是吗？ 看看我们，我们是勇士。 我们身强力壮，能上阵杀死那些轻视和亵渎旧神的人。 你现在还不能像我们这样，但是你已经拥有强大的话语权和真正领袖的担当。 我相信旧神想运用你的魅力，而不是你的肌肉。%SPEECH_OFF%僧侣顽皮地推了一下男孩。 他笑了，意识到僧侣说的是实话。 小领袖告诉他的军队，他们要回家，因为僧侣肯定是对的。 一些队员感到很欣慰，因为总算劝住了这些一心去送死的孩子。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_97.png[/img]%monk% the monk steps forward and brings the children to a huddle. They instantly respect the man, for he represents in part the very cause they wish to promote. He bends a knee.%SPEECH_ON%Was it the old gods who told you to come out and do this?%SPEECH_OFF%The little leader nods.%SPEECH_ON%They spoke to me in my sleep.%SPEECH_OFF%The monk nods back, rubbing his chin and mulling it over. He pats the boy on his head.%SPEECH_ON%The old gods speak to me and I for them. Interpreting their message requires years of study, let me tell ya! Are you certain that it was you, little one, that was meant to carry this burden? Perhaps you were to be the messenger, no? See us, we're warriors. Fit, fighting men who can kill those who despise and demark the old gods. You are not yet like us, but you have a strong voice and the command of a true leader yet. I believe the old gods wanted to use you for your charisma, not your muscles.%SPEECH_OFF%The monk gives the boy a playful push. He smiles, realizing the truth of what the friar has to say. The little leader tells his party that they are to return home as the monk is assuredly right. Some men are thankful that these kids were talked out of going to a certain doom.\""
   },
   {
@@ -84,7 +84,7 @@
     "key": "[img]gfx/ui/events/event_97.png[/img]While on the path, you come across a small army of children. The oldest and biggest amongst them is probably fifteen at most with a tussled crop of orange hair and a spear for a weapon. He's leading the troop, a little",
     "original": "[img]gfx/ui/events/event_97.png[/img]While on the path, you come across a small army of children. The oldest and biggest amongst them is probably fifteen at most with a tussled crop of orange hair and a spear for a weapon. He's leading the troop, a little fighting force provincial to the path more than any town or city. As they cross paths with you, this little leader tips his head at you.%SPEECH_ON%Make way! We are on a righteous march and shan't be stopped!%SPEECH_OFF%Curious, you ask where it is they are off to. The kid answers as though incredulous you don't know.%SPEECH_ON%Well let me tell you, sellsword. We are heading north through the frozen wastes. Uncultured and uncivilized tribes need to hear of the old gods, either by the word or by the sword.%SPEECH_OFF%He lifts the spear. A rather chirpy 'warcry' is raised from the army. It appears some religious fervor has taken ahold of this wandering and harmless, and therefore suicidal, group.",
     "translation": "[img]gfx/ui/events/event_97.png[/img]在路上，你遇到一小群孩子。 其中最年长的和最强壮的至多十五岁，长着一堆蓬乱的橙色头发，拿着一支长矛当武器。 他率领着一支部队，一支更像是从路边而非哪个村镇拉起来的小队伍。 当他们在路上与你相遇时，这个小领袖抬头看向你。%SPEECH_ON%让路！我们正在进行正义的行军，不该被阻挡！%SPEECH_OFF%你很好奇，问他们要去哪里。 那孩子回答，好像不敢相信你竟然不知道似的。%SPEECH_ON%好吧，让我告诉你，佣兵。 我们正穿过冰冻的荒地向北行进。 无知的和未开化的部落需要了解旧神，要么用语言，要么用剑。%SPEECH_OFF%他举起长矛。队伍里响起一阵叽叽喳喳的“战吼”。 看来是某种宗教狂热控制了这群四处游荡、毫无战斗力的孩子，让他们踏上了送死之路。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_97.png[/img]While on the path, you come across a small army of children. The oldest and biggest amongst them is probably fifteen at most with a tussled crop of orange hair and a spear for a weapon. He's leading the troop, a little fighting force provincial to the path more than any town or city. As they cross paths with you, this little leader tips his head at you.%SPEECH_ON%Make way! We are on a righteous march and shan't be stopped!%SPEECH_OFF%Curious, you ask where it is they are off to. The kid answers as though incredulous you don't know.%SPEECH_ON%Well let me tell you, sellsword. We are heading north through the frozen wastes. Uncultured and uncivilized tribes need to hear of the old gods, either by the word or by the sword.%SPEECH_OFF%He lifts the spear. A rather chirpy 'warcry' is raised from the army. It appears some religious fervor has taken ahold of this wandering and harmless, and therefore suicidal, group.\""
   },
   {
@@ -92,7 +92,7 @@
     "key": "Was appalled by your order to rob children",
     "original": "Was appalled by your order to rob children",
     "translation": "对你下令抢劫儿童感到震惊",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.worsenMood(1.0, 'Was appalled by your order to rob children')"
   },
   {
@@ -100,7 +100,7 @@
     "key": "%walker%, you've travelled up there. Say something.",
     "original": "%walker%, you've travelled up there. Say something.",
     "translation": "%walker%，你曾经去过那里。说点什么吧。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"%walker%, you've travelled up there. Say something.\""
   },
   {
@@ -108,7 +108,7 @@
     "key": "You ought to go home to your parents, kids.",
     "original": "You ought to go home to your parents, kids.",
     "translation": "你们应该回家和父母团聚，孩子们。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'You ought to go home to your parents, kids.'"
   },
   {
@@ -116,7 +116,7 @@
     "key": "[img]gfx/ui/events/event_97.png[/img]You tell the kids to go home to their parents. The leader laughs and the others follow suit, like little 'uns easily impressed by their big brother. He shakes his head.%SPEECH_ON%Why do you think we've come this far? O",
     "original": "[img]gfx/ui/events/event_97.png[/img]You tell the kids to go home to their parents. The leader laughs and the others follow suit, like little 'uns easily impressed by their big brother. He shakes his head.%SPEECH_ON%Why do you think we've come this far? Our parents know right where we are, and they know where we are is truthfully right. The old gods need to be known throughout the land! Now, make way!%SPEECH_OFF%The kids press forth. A little banner flaps past you and there is much clinking and clanking of their little weapons, mostly bottles and sling shots and tableware.\n\n No doubt they are marching toward certain doom. Raiders and vagabonds are sure to prey upon them, like hawks upon lemmings, and slaves don't mind making ostensibly orphaned children 'disappear.' Were they to get further than those threats, the northern wastes will provide for them a frozen coffin to die in.",
     "translation": "[img]gfx/ui/events/event_97.png[/img]你告诉孩子们回家和父母团聚。 小领袖笑了，其他人也跟着笑，就像小朋友很容易被他们的大哥哥打动一样。他摇了摇头。%SPEECH_ON%你以为我们为什么能走到这么远？ 我们的父母知道我们在哪里，也知道我们来这里是对的。要让这片土地上的所有人都知道旧神！现在，把路让开！%SPEECH_OFF%孩子们向前挤去。 一面小旗帜从你身边飘过，他们的小武器叮当作响，主要是瓶子，弹弓和餐具。\n\n 毫无疑问他们在自取灭亡。 掠夺者和流浪汉会像鹰抓旅鼠那样猎捕他们，奴隶贩子也不介意让那些表面上是孤儿的孩子们“消失”。即便躲过这些威胁，北方荒原也会成为埋葬他们的冰棺。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_97.png[/img]You tell the kids to go home to their parents. The leader laughs and the others follow suit, like little 'uns easily impressed by their big brother. He shakes his head.%SPEECH_ON%Why do you think we've come this far? Our parents know right where we are, and they know where we are is truthfully right. The old gods need to be known throughout the land! Now, make way!%SPEECH_OFF%The kids press forth. A little banner flaps past you and there is much clinking and clanking of their little weapons, mostly bottles and sling shots and tableware.\n\n No doubt they are marching toward certain doom. Raiders and vagabonds are sure to prey upon them, like hawks upon lemmings, and slaves don't mind making ostensibly orphaned children 'disappear.' Were they to get further than those threats, the northern wastes will provide for them a frozen coffin to die in.\""
   },
   {
@@ -124,7 +124,7 @@
     "key": "Stupid kids.",
     "original": "Stupid kids.",
     "translation": "一群傻孩子。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Stupid kids.'"
   },
   {
@@ -132,7 +132,7 @@
     "key": "You gain ",
     "original": "You gain ",
     "translation": "你获得了",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain ' + this.Const.Strings.getArticle(item.getName()) + item.getName()"
   },
   {
@@ -140,7 +140,7 @@
     "key": "[img]gfx/ui/events/event_97.png[/img]You doubt that you can talk the fervor out of these kids, but if your pop's parenting is anything to go by you can probably beat it out of them. With a swift order, you have the company set upon the kids, knocking them",
     "original": "[img]gfx/ui/events/event_97.png[/img]You doubt that you can talk the fervor out of these kids, but if your pop's parenting is anything to go by you can probably beat it out of them. With a swift order, you have the company set upon the kids, knocking them around and taking their stuff. The little leader tries to spear a sellsword and gets cold cocked for his troubles.\n\n This isn't the prettiest of things to do and it'd look really bad if anyone saw the company beating up children, but this 'end' to their crusade is preferable to the nastier sorts that await them on the road.",
     "translation": "[img]gfx/ui/events/event_97.png[/img]你不相信你能说服这些孩子，但是如果你爸爸的教育方式可以作为参考的话，你大概能把他们这股狂热劲儿揍散。 你迅速下了命令，让同伴们袭击孩子们，把他们打倒在地，拿走他们的东西。 小领袖试图用长矛刺向佣兵，结果挨了一拳，当场昏了过去。\n\n 这不是最好的解决方法，如果有人看到战团打孩子，那真是太糟糕了，但是这样“结束”他们的十字军远征远比他们在路上再遇麻烦要好。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_97.png[/img]You doubt that you can talk the fervor out of these kids, but if your pop's parenting is anything to go by you can probably beat it out of them. With a swift order, you have the company set upon the kids, knocking them around and taking their stuff. The little leader tries to spear a sellsword and gets cold cocked for his troubles.\n\n This isn't the prettiest of things to do and it'd look really bad if anyone saw the company beating up children, but this 'end' to their crusade is preferable to the nastier sorts that await them on the road.\""
   },
   {
@@ -148,7 +148,7 @@
     "key": "Eat dirt, you little runts.",
     "original": "Eat dirt, you little runts.",
     "translation": "吃土吧，你们这帮小杂种。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Eat dirt, you little runts.'"
   },
   {
@@ -156,7 +156,7 @@
     "key": "%monk%, you speak for the old gods. What say you?",
     "original": "%monk%, you speak for the old gods. What say you?",
     "translation": "%monk%，你是旧神的代言人。你有什么想说的？",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = '%monk%, you speak for the old gods. What say you?'"
   },
   {

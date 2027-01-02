@@ -4,7 +4,7 @@
     "key": "]10[/color] hitpoints each turn",
     "original": "]10[/color] hitpoints each turn",
     "translation": "]10[/color] 点生命值",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Heals [color=' + this.Const.UI.Color.PositiveValue + ']10[/color] hitpoints each turn'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Further mutations will cause a longer period of sickness",
     "original": "Further mutations will cause a longer period of sickness",
     "translation": "下次喝下突变药剂会导致更长时间的疾病",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Further mutations will cause a longer period of sickness'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "110dee2cbab5141ab8afea65f032aa48be7f12b139a419cc2dfc06cd18f455b4",
     "original": "]10[/color] Hitpoints each turn",
     "translation": "]10[/color] 点生命值",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Heals [color=\" + this.Const.UI.Color.PositiveValue + \"]10[/color] Hitpoints each turn\""
   }
 ]

@@ -12,7 +12,7 @@
     "key": "Wardog",
     "original": "Wardog",
     "translation": "战犬",
-    "stage": 1,
+    "stage": 5,
     "context": "Name = 'Wardog'"
   }
 ]

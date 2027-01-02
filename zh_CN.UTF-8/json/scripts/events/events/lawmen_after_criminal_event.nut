@@ -4,7 +4,7 @@
     "key": "We'll not give him up.",
     "original": "We'll not give him up.",
     "translation": "我们不会把他交出去。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"We'll not give him up.\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "You spend [color=",
     "original": "You spend [color=",
     "translation": "你花了[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You spend [color=' + this.Const.UI.Color.NegativeEventValue + ']' + 1000 + '[/color] Crowns'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "You got a drawing of the man you're after? Let me take a look.",
     "original": "You got a drawing of the man you're after? Let me take a look.",
     "translation": "你有你要找的人的画像吗？ 让我看看。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"You got a drawing of the man you're after? Let me take a look.\""
   },
   {
@@ -36,7 +36,7 @@
     "key": "[/color] Crowns",
     "original": "[/color] Crowns",
     "translation": "[/color]克朗",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain [color=' + this.Const.UI.Color.PositiveEventValue + ']' + 100 + '[/color] Crowns'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "The company would only suffer if we fought over this. The man is yours.",
     "original": "The company would only suffer if we fought over this. The man is yours.",
     "translation": "如果我们为此事而斗争，战团就会遭殃。 这个人是你的。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'The company would only suffer if we fought over this. The man is yours.'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "You killed some of their men",
     "original": "You killed some of their men",
     "translation": "你杀了他们的一些人",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.NobleHouse.addPlayerRelation(this.Const.World.Assets.RelationAttacked, 'You killed some of their men')"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Surely this isn't something that can't be solved with a fat purse of crowns?",
     "original": "Surely this isn't something that can't be solved with a fat purse of crowns?",
     "translation": "你确定这是一件不能用钱解决的事吗？",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Surely this isn't something that can't be solved with a fat purse of crowns?\""
   },
   {
@@ -76,7 +76,7 @@
     "key": "Was protected by the company",
     "original": "Was protected by the company",
     "translation": "受到战团的保护",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Criminal.improveMood(2.0, 'Was protected by the company')"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Form up!",
     "original": "Form up!",
     "translation": "列阵！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Form up!'"
   },
   {
@@ -100,7 +100,7 @@
     "key": "You gain [color=",
     "original": "You gain [color=",
     "translation": "你获得了[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain [color=' + this.Const.UI.Color.PositiveEventValue + ']' + 100 + '[/color] Crowns'"
   },
   {
@@ -108,7 +108,7 @@
     "key": "You know who it is you're threatening? The %companyname%!",
     "original": "You know who it is you're threatening? The %companyname%!",
     "translation": "你知道你在威胁谁吗？是%companyname%！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"You know who it is you're threatening? The %companyname%!\""
   },
   {
@@ -116,7 +116,7 @@
     "key": "Charge!",
     "original": "Charge!",
     "translation": "冲锋！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Charge!'"
   },
   {
@@ -124,7 +124,7 @@
     "key": "What I don't do for you lot...",
     "original": "What I don't do for you lot...",
     "translation": "为了你们这帮家伙，我还有什么没干过的……",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"What I don't do for you lot...\""
   },
   {
@@ -140,7 +140,7 @@
     "key": "I can't put the whole company on the line for you.",
     "original": "I can't put the whole company on the line for you.",
     "translation": "我不能因为你而把整个团队置于危险中。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"I can't put the whole company on the line for you.\""
   },
   {
@@ -148,7 +148,7 @@
     "key": " has left the company",
     "original": " has left the company",
     "translation": "离开了战团",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Criminal.getName() + ' has left the company'"
   },
   {
@@ -172,7 +172,7 @@
     "key": "Don't challenge the %companyname%!",
     "original": "Don't challenge the %companyname%!",
     "translation": "不要试图挑战 %companyname%！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Don't challenge the %companyname%!\""
   },
   {
@@ -196,7 +196,7 @@
     "key": "sha256:285d6cc2afa8db542721945d5c3b4609f308b762fdbdc09887f5234de0adc2fd",
     "original": "Phew.",
     "translation": "万幸。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Phew.\""
   }
 ]

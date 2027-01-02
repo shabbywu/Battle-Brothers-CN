@@ -84,7 +84,7 @@
     "key": "# Showing inventory of ",
     "original": "# Showing inventory of ",
     "translation": "# 显示物品栏 · ",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logInfo('# Showing inventory of ' + this.getActor().getName())"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Neither item is equipped, unable to swap!",
     "original": "Neither item is equipped, unable to swap!",
     "translation": "无法交换，两物品均未装备！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logWarning('Neither item is equipped, unable to swap!')"
   },
   {

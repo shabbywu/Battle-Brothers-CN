@@ -4,7 +4,7 @@
     "key": "Krumburg",
     "original": "Krumburg",
     "translation": "表土堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seeburg','Kielburg','Otternburg','Blankenburg','Kampburg','Stohlburg','Wikburg','Krakenburg','Krumburg','Sandeburg','Meerburg','Aalburg','Dunenburg','Sturmburg','Weseburg','Gischtburg','Mowenburg','Beltburg','Sundburg','Salzburg','Blauburg','Sichelburg','Heringsburg','Schollburg'])"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Kielburg",
     "original": "Kielburg",
     "translation": "船骨堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seeburg','Kielburg','Otternburg','Blankenburg','Kampburg','Stohlburg','Wikburg','Krakenburg','Krumburg','Sandeburg','Meerburg','Aalburg','Dunenburg','Sturmburg','Weseburg','Gischtburg','Mowenburg','Beltburg','Sundburg','Salzburg','Blauburg','Sichelburg','Heringsburg','Schollburg'])"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Weseburg",
     "original": "Weseburg",
     "translation": "存在堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seeburg','Kielburg','Otternburg','Blankenburg','Kampburg','Stohlburg','Wikburg','Krakenburg','Krumburg','Sandeburg','Meerburg','Aalburg','Dunenburg','Sturmburg','Weseburg','Gischtburg','Mowenburg','Beltburg','Sundburg','Salzburg','Blauburg','Sichelburg','Heringsburg','Schollburg'])"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Sichelburg",
     "original": "Sichelburg",
     "translation": "镰刀城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seeburg','Kielburg','Otternburg','Blankenburg','Kampburg','Stohlburg','Wikburg','Krakenburg','Krumburg','Sandeburg','Meerburg','Aalburg','Dunenburg','Sturmburg','Weseburg','Gischtburg','Mowenburg','Beltburg','Sundburg','Salzburg','Blauburg','Sichelburg','Heringsburg','Schollburg'])"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Salzburg",
     "original": "Salzburg",
     "translation": "盐堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seeburg','Kielburg','Otternburg','Blankenburg','Kampburg','Stohlburg','Wikburg','Krakenburg','Krumburg','Sandeburg','Meerburg','Aalburg','Dunenburg','Sturmburg','Weseburg','Gischtburg','Mowenburg','Beltburg','Sundburg','Salzburg','Blauburg','Sichelburg','Heringsburg','Schollburg'])"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Stohlburg",
     "original": "Stohlburg",
     "translation": "树桩堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seeburg','Kielburg','Otternburg','Blankenburg','Kampburg','Stohlburg','Wikburg','Krakenburg','Krumburg','Sandeburg','Meerburg','Aalburg','Dunenburg','Sturmburg','Weseburg','Gischtburg','Mowenburg','Beltburg','Sundburg','Salzburg','Blauburg','Sichelburg','Heringsburg','Schollburg'])"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Dunenburg",
     "original": "Dunenburg",
     "translation": "沙丘堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seeburg','Kielburg','Otternburg','Blankenburg','Kampburg','Stohlburg','Wikburg','Krakenburg','Krumburg','Sandeburg','Meerburg','Aalburg','Dunenburg','Sturmburg','Weseburg','Gischtburg','Mowenburg','Beltburg','Sundburg','Salzburg','Blauburg','Sichelburg','Heringsburg','Schollburg'])"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Blauburg",
     "original": "Blauburg",
     "translation": "蓝堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seeburg','Kielburg','Otternburg','Blankenburg','Kampburg','Stohlburg','Wikburg','Krakenburg','Krumburg','Sandeburg','Meerburg','Aalburg','Dunenburg','Sturmburg','Weseburg','Gischtburg','Mowenburg','Beltburg','Sundburg','Salzburg','Blauburg','Sichelburg','Heringsburg','Schollburg'])"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Sandeburg",
     "original": "Sandeburg",
     "translation": "沙堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seeburg','Kielburg','Otternburg','Blankenburg','Kampburg','Stohlburg','Wikburg','Krakenburg','Krumburg','Sandeburg','Meerburg','Aalburg','Dunenburg','Sturmburg','Weseburg','Gischtburg','Mowenburg','Beltburg','Sundburg','Salzburg','Blauburg','Sichelburg','Heringsburg','Schollburg'])"
   },
   {
@@ -76,7 +76,7 @@
     "key": "Beltburg",
     "original": "Beltburg",
     "translation": "丘堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seeburg','Kielburg','Otternburg','Blankenburg','Kampburg','Stohlburg','Wikburg','Krakenburg','Krumburg','Sandeburg','Meerburg','Aalburg','Dunenburg','Sturmburg','Weseburg','Gischtburg','Mowenburg','Beltburg','Sundburg','Salzburg','Blauburg','Sichelburg','Heringsburg','Schollburg'])"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Wikburg",
     "original": "Wikburg",
     "translation": "维京堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seeburg','Kielburg','Otternburg','Blankenburg','Kampburg','Stohlburg','Wikburg','Krakenburg','Krumburg','Sandeburg','Meerburg','Aalburg','Dunenburg','Sturmburg','Weseburg','Gischtburg','Mowenburg','Beltburg','Sundburg','Salzburg','Blauburg','Sichelburg','Heringsburg','Schollburg'])"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Krakenburg",
     "original": "Krakenburg",
     "translation": "海妖堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seeburg','Kielburg','Otternburg','Blankenburg','Kampburg','Stohlburg','Wikburg','Krakenburg','Krumburg','Sandeburg','Meerburg','Aalburg','Dunenburg','Sturmburg','Weseburg','Gischtburg','Mowenburg','Beltburg','Sundburg','Salzburg','Blauburg','Sichelburg','Heringsburg','Schollburg'])"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Seeburg",
     "original": "Seeburg",
     "translation": "海堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seeburg','Kielburg','Otternburg','Blankenburg','Kampburg','Stohlburg','Wikburg','Krakenburg','Krumburg','Sandeburg','Meerburg','Aalburg','Dunenburg','Sturmburg','Weseburg','Gischtburg','Mowenburg','Beltburg','Sundburg','Salzburg','Blauburg','Sichelburg','Heringsburg','Schollburg'])"
   },
   {
@@ -116,7 +116,7 @@
     "key": "Meerburg",
     "original": "Meerburg",
     "translation": "洋堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seeburg','Kielburg','Otternburg','Blankenburg','Kampburg','Stohlburg','Wikburg','Krakenburg','Krumburg','Sandeburg','Meerburg','Aalburg','Dunenburg','Sturmburg','Weseburg','Gischtburg','Mowenburg','Beltburg','Sundburg','Salzburg','Blauburg','Sichelburg','Heringsburg','Schollburg'])"
   },
   {
@@ -124,7 +124,7 @@
     "key": "Gischtburg",
     "original": "Gischtburg",
     "translation": "涛堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seeburg','Kielburg','Otternburg','Blankenburg','Kampburg','Stohlburg','Wikburg','Krakenburg','Krumburg','Sandeburg','Meerburg','Aalburg','Dunenburg','Sturmburg','Weseburg','Gischtburg','Mowenburg','Beltburg','Sundburg','Salzburg','Blauburg','Sichelburg','Heringsburg','Schollburg'])"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Otternburg",
     "original": "Otternburg",
     "translation": "水獭堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seeburg','Kielburg','Otternburg','Blankenburg','Kampburg','Stohlburg','Wikburg','Krakenburg','Krumburg','Sandeburg','Meerburg','Aalburg','Dunenburg','Sturmburg','Weseburg','Gischtburg','Mowenburg','Beltburg','Sundburg','Salzburg','Blauburg','Sichelburg','Heringsburg','Schollburg'])"
   },
   {
@@ -140,7 +140,7 @@
     "key": "Sundburg",
     "original": "Sundburg",
     "translation": "航峡堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seeburg','Kielburg','Otternburg','Blankenburg','Kampburg','Stohlburg','Wikburg','Krakenburg','Krumburg','Sandeburg','Meerburg','Aalburg','Dunenburg','Sturmburg','Weseburg','Gischtburg','Mowenburg','Beltburg','Sundburg','Salzburg','Blauburg','Sichelburg','Heringsburg','Schollburg'])"
   },
   {
@@ -148,7 +148,7 @@
     "key": "Blankenburg",
     "original": "Blankenburg",
     "translation": "沧海堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seeburg','Kielburg','Otternburg','Blankenburg','Kampburg','Stohlburg','Wikburg','Krakenburg','Krumburg','Sandeburg','Meerburg','Aalburg','Dunenburg','Sturmburg','Weseburg','Gischtburg','Mowenburg','Beltburg','Sundburg','Salzburg','Blauburg','Sichelburg','Heringsburg','Schollburg'])"
   },
   {
@@ -156,7 +156,7 @@
     "key": "Heringsburg",
     "original": "Heringsburg",
     "translation": "鲱堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seeburg','Kielburg','Otternburg','Blankenburg','Kampburg','Stohlburg','Wikburg','Krakenburg','Krumburg','Sandeburg','Meerburg','Aalburg','Dunenburg','Sturmburg','Weseburg','Gischtburg','Mowenburg','Beltburg','Sundburg','Salzburg','Blauburg','Sichelburg','Heringsburg','Schollburg'])"
   },
   {
@@ -164,7 +164,7 @@
     "key": "Aalburg",
     "original": "Aalburg",
     "translation": "鳗鱼堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seeburg','Kielburg','Otternburg','Blankenburg','Kampburg','Stohlburg','Wikburg','Krakenburg','Krumburg','Sandeburg','Meerburg','Aalburg','Dunenburg','Sturmburg','Weseburg','Gischtburg','Mowenburg','Beltburg','Sundburg','Salzburg','Blauburg','Sichelburg','Heringsburg','Schollburg'])"
   },
   {
@@ -180,7 +180,7 @@
     "key": "Mowenburg",
     "original": "Mowenburg",
     "translation": "鸥堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seeburg','Kielburg','Otternburg','Blankenburg','Kampburg','Stohlburg','Wikburg','Krakenburg','Krumburg','Sandeburg','Meerburg','Aalburg','Dunenburg','Sturmburg','Weseburg','Gischtburg','Mowenburg','Beltburg','Sundburg','Salzburg','Blauburg','Sichelburg','Heringsburg','Schollburg'])"
   },
   {
@@ -188,7 +188,7 @@
     "key": "Schollburg",
     "original": "Schollburg",
     "translation": "浮冰堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seeburg','Kielburg','Otternburg','Blankenburg','Kampburg','Stohlburg','Wikburg','Krakenburg','Krumburg','Sandeburg','Meerburg','Aalburg','Dunenburg','Sturmburg','Weseburg','Gischtburg','Mowenburg','Beltburg','Sundburg','Salzburg','Blauburg','Sichelburg','Heringsburg','Schollburg'])"
   },
   {
@@ -196,7 +196,7 @@
     "key": "Kampburg",
     "original": "Kampburg",
     "translation": "营垒堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seeburg','Kielburg','Otternburg','Blankenburg','Kampburg','Stohlburg','Wikburg','Krakenburg','Krumburg','Sandeburg','Meerburg','Aalburg','Dunenburg','Sturmburg','Weseburg','Gischtburg','Mowenburg','Beltburg','Sundburg','Salzburg','Blauburg','Sichelburg','Heringsburg','Schollburg'])"
   },
   {
@@ -204,7 +204,7 @@
     "key": "Sturmburg",
     "original": "Sturmburg",
     "translation": "风暴堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seeburg','Kielburg','Otternburg','Blankenburg','Kampburg','Stohlburg','Wikburg','Krakenburg','Krumburg','Sandeburg','Meerburg','Aalburg','Dunenburg','Sturmburg','Weseburg','Gischtburg','Mowenburg','Beltburg','Sundburg','Salzburg','Blauburg','Sichelburg','Heringsburg','Schollburg'])"
   }
 ]

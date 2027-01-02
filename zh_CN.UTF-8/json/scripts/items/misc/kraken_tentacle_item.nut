@@ -4,7 +4,7 @@
     "key": "Severed Tentacle",
     "original": "Severed Tentacle",
     "translation": "断掉的触手",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Severed Tentacle'"
   },
   {

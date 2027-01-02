@@ -12,7 +12,7 @@
     "key": "If only he was this happy about mercenary work, too.",
     "original": "If only he was this happy about mercenary work, too.",
     "translation": "如果他对雇佣工作也感到如此高兴就好了。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'If only he was this happy about mercenary work, too.'"
   },
   {

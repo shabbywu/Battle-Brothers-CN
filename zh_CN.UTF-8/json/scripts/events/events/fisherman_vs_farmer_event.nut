@@ -4,7 +4,7 @@
     "key": "the Proud",
     "original": "the Proud",
     "translation": "·众人之傲",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Proud'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "the Fisherman",
     "original": "the Fisherman",
     "translation": "渔夫",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Fisherman'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "the Armwrestler",
     "original": "the Armwrestler",
     "translation": "掰手腕大师",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Armwrestler'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "the Strong",
     "original": "the Strong",
     "translation": "壮士",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Strong'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "the Farmhand",
     "original": "the Farmhand",
     "translation": "雇农",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Farmhand'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Fishes",
     "original": "Fishes",
     "translation": "鱼",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fishes'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "[img]gfx/ui/events/event_26.png[/img]%farmhand% and %fisherman% are having a bit of an arm-wrestling contest. It's all in good fun, having apparently been borne out of an argument on whether fishermen or farmers are more important or whose food is best, t",
     "original": "[img]gfx/ui/events/event_26.png[/img]%farmhand% and %fisherman% are having a bit of an arm-wrestling contest. It's all in good fun, having apparently been borne out of an argument on whether fishermen or farmers are more important or whose food is best, that which walks the land or that which swims the oceans. With a long, salty belch, and singing with praise for some long-lost whale, the fisherman puts the last of his strength into the bout and pins %farmhand%'s arm. Both men get up and clap one another on the shoulders.",
     "translation": "[img]gfx/ui/events/event_26.png[/img]%farmhand% 和 %fisherman% 正在进行一场扳手腕比赛。 这一切都是很有趣的，显然是由一场关于渔夫和农夫谁更重要，地上跑的和海里游的哪个更好吃的争论产生的。 渔夫打了一个带咸味的长嗝，并为一些失踪已久的鲸唱起了赞歌，他用尽最后一点力气，压倒了 %farmhand%的手臂。 两个人都站起来，拍拍彼此的肩膀。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_26.png[/img]%farmhand% and %fisherman% are having a bit of an arm-wrestling contest. It's all in good fun, having apparently been borne out of an argument on whether fishermen or farmers are more important or whose food is best, that which walks the land or that which swims the oceans. With a long, salty belch, and singing with praise for some long-lost whale, the fisherman puts the last of his strength into the bout and pins %farmhand%'s arm. Both men get up and clap one another on the shoulders.\""
   },
   {
@@ -60,7 +60,7 @@
     "key": "None of us are born a mercenary.",
     "original": "None of us are born a mercenary.",
     "translation": "我们中没有人天生就是雇佣兵。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'None of us are born a mercenary.'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Bonded with ",
     "original": "Bonded with ",
     "translation": "结交了",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Farmer.improveMood(1.0, 'Bonded with ' + _event.m.Fisherman.getName())"
   },
   {
@@ -84,7 +84,7 @@
     "key": "[img]gfx/ui/events/event_26.png[/img]%farmhand% and %fisherman% are having a bit of an arm-wrestling contest. It's all in good fun, having apparently been borne out of an argument on whether fishermen or farmers are more important or whose food is best or",
     "original": "[img]gfx/ui/events/event_26.png[/img]%farmhand% and %fisherman% are having a bit of an arm-wrestling contest. It's all in good fun, having apparently been borne out of an argument on whether fishermen or farmers are more important or whose food is best or some such thing. With a long retelling of the history of his fathers tilling the soils of the land, %farmhand% puts the last of his strength into pinning %fisherman%'s arm. Both men get up and clap one another on the shoulders.",
     "translation": "[img]gfx/ui/events/event_26.png[/img]%farmhand% 和 %fisherman% 正在进行一场扳手腕比赛。 这一切都是很有趣的，显然是由一场关于渔夫和农夫哪个更重要，谁的食物最好之类的争论产生的。 %farmhand% 长篇大论地讲起祖祖辈辈耕田的往事，用尽最后一点力气压倒了 %fisherman% 的手臂。 两个人都站起来，拍拍彼此的肩膀。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_26.png[/img]%farmhand% and %fisherman% are having a bit of an arm-wrestling contest. It's all in good fun, having apparently been borne out of an argument on whether fishermen or farmers are more important or whose food is best or some such thing. With a long retelling of the history of his fathers tilling the soils of the land, %farmhand% puts the last of his strength into pinning %fisherman%'s arm. Both men get up and clap one another on the shoulders.\""
   },
   {
@@ -92,7 +92,7 @@
     "key": " is now known as ",
     "original": " is now known as ",
     "translation": " 现在被称为 ",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Fisherman.getNameOnly() + ' is now known as ' + _event.m.Fisherman.getName()"
   },
   {
@@ -100,7 +100,7 @@
     "key": "Weeds",
     "original": "Weeds",
     "translation": "草",
-    "stage": 1,
+    "stage": 5,
     "context": "'Weeds'"
   }
 ]

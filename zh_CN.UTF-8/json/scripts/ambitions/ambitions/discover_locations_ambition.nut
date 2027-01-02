@@ -4,7 +4,7 @@
     "key": "Discover hidden locations by exploring the world",
     "original": "Discover hidden locations by exploring the world",
     "translation": "探索世界发现隐藏的地点",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.UIText = 'Discover hidden locations by exploring the world'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "We draw our own maps.",
     "original": "We draw our own maps.",
     "translation": "我们绘制自己的地图。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.SuccessButtonText = 'We draw our own maps.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Great explorers become men of legend. Going into the wild lands is a dangerous\nbusiness, but the tales we'll tell afterward will surely increase our renown.",
     "original": "Great explorers become men of legend. Going into the wild lands is a dangerous\nbusiness, but the tales we'll tell afterward will surely increase our renown.",
     "translation": "伟大的探险家会被记载为传奇。进入荒野是一项危险的事业，\n但我们随后将讲述的故事肯定会增加我们的名望。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.ButtonText = \"Great explorers become men of legend. Going into the wild lands is a dangerous\nbusiness, but the tales we'll tell afterward will surely increase our renown.\""
   },
   {
@@ -36,7 +36,7 @@
     "key": "Discover 8 hidden locations, like ruins or hostile camps, by going off on your own and exploring the world. Make sure to stock up on provisions before heading out!",
     "original": "Discover 8 hidden locations, like ruins or hostile camps, by going off on your own and exploring the world. Make sure to stock up on provisions before heading out!",
     "translation": "通过自己探索世界，发现8个隐藏的地点，如废墟或敌对营地。出发前一定要储备好食物！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.TooltipText = 'Discover 8 hidden locations, like ruins or hostile camps, by going off on your own and exploring the world. Make sure to stock up on provisions before heading out!'"
   }
 ]

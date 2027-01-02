@@ -28,7 +28,7 @@
     "key": "Broken Knee",
     "original": "Broken Knee",
     "translation": "膝盖骨折",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Broken Knee'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "]-40%[/color] Initiative",
     "original": "]-40%[/color] Initiative",
     "translation": "]-40%[/color]主动值",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + ']-40%[/color] Initiative'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "This character took something to the knee, and it never fully healed. Lunging forward or dodging can be painful, and it lacks any grace.",
     "original": "This character took something to the knee, and it never fully healed. Lunging forward or dodging can be painful, and it lacks any grace.",
     "translation": "这个角色的膝盖受到了创伤，无法完全康复。向前突进或躲闪都十分痛苦，动作也显得别扭。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'This character took something to the knee, and it never fully healed. Lunging forward or dodging can be painful, and it lacks any grace.'"
   }
 ]

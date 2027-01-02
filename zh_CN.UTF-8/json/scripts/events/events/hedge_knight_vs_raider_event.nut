@@ -4,7 +4,7 @@
     "key": "Bonded with ",
     "original": "Bonded with ",
     "translation": "结交了",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.HedgeKnight.improveMood(1.0, 'Bonded with ' + _event.m.Raider.getName())"
   },
   {
@@ -12,7 +12,7 @@
     "key": "This world favors the strong.",
     "original": "This world favors the strong.",
     "translation": "命运偏向于强者。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'This world favors the strong.'"
   },
   {

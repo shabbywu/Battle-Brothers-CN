@@ -20,7 +20,7 @@
     "key": "Stay hydrated!",
     "original": "Stay hydrated!",
     "translation": "记得多喝水！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Stay hydrated!'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "[img]gfx/ui/events/event_161.png[/img]{%heatbro% sags into the sands, one knee buckling, and as soon as it straightens back up the other buckles in turn. You look back just in time to watch as his eyes roll back in his head and he crumples. The company ru",
     "original": "[img]gfx/ui/events/event_161.png[/img]{%heatbro% sags into the sands, one knee buckling, and as soon as it straightens back up the other buckles in turn. You look back just in time to watch as his eyes roll back in his head and he crumples. The company rushes to his help, getting him water and shade. He hacks and thrashes back to life, but the withering heat has already done its damage.}",
     "translation": "[img]gfx/ui/events/event_161.png[/img]{%heatbro% 倒向沙地上，一只腿发软，刚挺直另一只腿就发软了。 你回头看他时正好看到他翻白眼瘫倒下去。 战团赶来帮他，给他喂水、遮阳。他一阵呛咳挣扎，总算缓过劲来，但是炎热已经造成了伤害。}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = '[img]gfx/ui/events/event_161.png[/img]{%heatbro% sags into the sands, one knee buckling, and as soon as it straightens back up the other buckles in turn. You look back just in time to watch as his eyes roll back in his head and he crumples. The company rushes to his help, getting him water and shade. He hacks and thrashes back to life, but the withering heat has already done its damage.}'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Experienced a heat stroke",
     "original": "Experienced a heat stroke",
     "translation": "中了暑",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.SomeGuy.worsenMood(1.0, 'Experienced a heat stroke')"
   }
 ]

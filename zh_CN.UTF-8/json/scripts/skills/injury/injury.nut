@@ -4,7 +4,7 @@
     "key": "Will not heal because you have no medical supplies",
     "original": "Will not heal because you have no medical supplies",
     "translation": "因缺乏医疗用品而不能痊愈",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Will not heal because you have no medical supplies'"
   },
   {
@@ -12,7 +12,7 @@
     "key": " days",
     "original": " days",
     "translation": "天",
-    "stage": 1,
+    "stage": 5,
     "context": "d = 'Will heal in ' + ht.Min + ' days'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Will take effect again only after the next battle due to the Iron Will effect",
     "original": "Will take effect again only after the next battle due to the Iron Will effect",
     "translation": "由于钢铁意志效果，下一场战斗结束后才会生效",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Will take effect again only after the next battle due to the Iron Will effect'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Will be gone in ",
     "original": "Will be gone in ",
     "translation": "消退需要",
-    "stage": 1,
+    "stage": 5,
     "context": "d = 'Will be gone in ' + ht.Min + ' days'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Will not heal because this character has taken an oath of sacrifice",
     "original": "Will not heal because this character has taken an oath of sacrifice",
     "translation": "因立下牺牲誓言而不会痊愈",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Will not heal because this character has taken an oath of sacrifice'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Will heal in ",
     "original": "Will heal in ",
     "translation": "痊愈需要",
-    "stage": 1,
+    "stage": 5,
     "context": "d = 'Will heal in ' + ht.Min + ' to ' + ht.Max + ' days'"
   },
   {

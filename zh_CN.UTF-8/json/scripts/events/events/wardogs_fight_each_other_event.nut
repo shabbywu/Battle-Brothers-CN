@@ -4,7 +4,7 @@
     "key": "Well?",
     "original": "Well?",
     "translation": "哦？",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Well?'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "[img]gfx/ui/events/event_27.png[/img]The battle over, you have %randombrother% take a look at the wardogs. They growl as he approaches, but that's all they got to muster for the fight has been kicked out of them. He reports on a few broken teeth and they ",
     "original": "[img]gfx/ui/events/event_27.png[/img]The battle over, you have %randombrother% take a look at the wardogs. They growl as he approaches, but that's all they got to muster for the fight has been kicked out of them. He reports on a few broken teeth and they each got a bit of a limp, but they ain't lame. In time, they'll be good as new for fighting. Hopefully, just not fighting one another...",
     "translation": "[img]gfx/ui/events/event_27.png[/img]战斗结束后，你让 %randombrother% 看看战犬。 当他走近时，它们咆哮着，但没有进一步动作，它们早已斗到精疲力尽。 他报告说，战犬断了几颗牙，走起路来都有点跛，不过腿没废。将养一阵，它们又能像从前一样战斗了。但愿下回别再互咬…",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_27.png[/img]The battle over, you have %randombrother% take a look at the wardogs. They growl as he approaches, but that's all they got to muster for the fight has been kicked out of them. He reports on a few broken teeth and they each got a bit of a limp, but they ain't lame. In time, they'll be good as new for fighting. Hopefully, just not fighting one another...\""
   },
   {
@@ -28,7 +28,7 @@
     "key": "A master of his craft, indeed.",
     "original": "A master of his craft, indeed.",
     "translation": "这个大师的确手艺高超。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'A master of his craft, indeed.'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "[img]gfx/ui/events/event_27.png[/img]You order %houndmaster% the houndmaster to do something. He nods and steps forward, calmly walking between the two fighting dogs. They bark and snap at each other, but both pause to eye the man coming in. One growls, b",
     "original": "[img]gfx/ui/events/event_27.png[/img]You order %houndmaster% the houndmaster to do something. He nods and steps forward, calmly walking between the two fighting dogs. They bark and snap at each other, but both pause to eye the man coming in. One growls, but does in fact sit down. The other backs up, its tail wagging furiously, but there's still fire in its eyes. The houndmaster crouches down and pets them both on the head. One mutt lowers itself, and the other follows suit.\n\n The man slowly brings the dogs together, practically touching noses, and then whispers to them both. Slowly, but surely, the bestial energy leaves the dogs and their softened dispositions seem more fit for watching children than fighting in a mercenary band. The houndmaster gets back up and the dogs happily follow him. He nods.%SPEECH_ON%Just a small row between dogs, heh.%SPEECH_OFF%He walks off while the rest of the company looks on slackjawed, as if they'd just watched some kind of procession of druidic sorcery.",
     "translation": "[img]gfx/ui/events/event_27.png[/img]你就命令驯犬师 %houndmaster% 设法阻止它们。 他点头，向前走去，平静地走在两只斗狗之间。 它们互相吠叫，互相攻击，但两狗都停下来看着进来的人。 一只在咆哮，但实际上慢慢坐下。 另一只后退了，它的尾巴拼命地摇着，眼里却仍有怒火。 那驯犬师蹲下来，摸摸狗头。 一条狗趴了下来，另一条也跟着趴下。\n\n 他慢慢地把两只狗拉在一起，让它们的鼻尖几乎碰到一起，然后对它们低语了几句。两条狗的凶性果然渐渐消退，看它们这副温顺模样，比起跟着战团厮杀，似乎更适合去照看孩子。驯犬师站了起来，狗很高兴地跟着他。他点头。%SPEECH_ON%哈哈，只是狗儿之间的小吵闹。%SPEECH_OFF%他说完就走了，而队伍里的其他人惊掉下巴地看着他，就像是看到一种德鲁伊魔法。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_27.png[/img]You order %houndmaster% the houndmaster to do something. He nods and steps forward, calmly walking between the two fighting dogs. They bark and snap at each other, but both pause to eye the man coming in. One growls, but does in fact sit down. The other backs up, its tail wagging furiously, but there's still fire in its eyes. The houndmaster crouches down and pets them both on the head. One mutt lowers itself, and the other follows suit.\n\n The man slowly brings the dogs together, practically touching noses, and then whispers to them both. Slowly, but surely, the bestial energy leaves the dogs and their softened dispositions seem more fit for watching children than fighting in a mercenary band. The houndmaster gets back up and the dogs happily follow him. He nods.%SPEECH_ON%Just a small row between dogs, heh.%SPEECH_OFF%He walks off while the rest of the company looks on slackjawed, as if they'd just watched some kind of procession of druidic sorcery.\""
   },
   {
@@ -44,7 +44,7 @@
     "key": "Let the hounds sort it out themselves.",
     "original": "Let the hounds sort it out themselves.",
     "translation": "让猎犬自己解决吧。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Let the hounds sort it out themselves.'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "[img]gfx/ui/events/event_37.png[/img]A series of barks followed by muted growling interrupts your work. You leave your tent to see that the two wardogs, %randomwardog1% and %randomwardog2% are fighting. They've locked their jaws onto the nape of each othe",
     "original": "[img]gfx/ui/events/event_37.png[/img]A series of barks followed by muted growling interrupts your work. You leave your tent to see that the two wardogs, %randomwardog1% and %randomwardog2% are fighting. They've locked their jaws onto the nape of each other's necks. A few brothers try to intervene, but every time they do the wardogs briefly separate and snap at the humans as if to say this fight is between them and them only.",
     "translation": "[img]gfx/ui/events/event_37.png[/img]一连串的狗吠声，接着是压抑的低吼，打断了你的工作。 你离开帐篷看见两条战犬，%randomwardog1% 和 %randomwardog2% 在打架。 它们死死咬住对方的后颈。 几个队友试图劝架，但每次当他们出手干预时，战犬就会暂时松口，扭头去咬劝架的人，好像在说这是它们之间的战斗，谁也不许插手。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_37.png[/img]A series of barks followed by muted growling interrupts your work. You leave your tent to see that the two wardogs, %randomwardog1% and %randomwardog2% are fighting. They've locked their jaws onto the nape of each other's necks. A few brothers try to intervene, but every time they do the wardogs briefly separate and snap at the humans as if to say this fight is between them and them only.\""
   },
   {
@@ -60,7 +60,7 @@
     "key": "[img]gfx/ui/events/event_37.png[/img]Unfortunately, both dogs passed away. They died with bloodied fur clenched in their jaws, each one sharing a sum of both victory and defeat. You have %randombrother% bury the bodies lest their smell attract even angrie",
     "original": "[img]gfx/ui/events/event_37.png[/img]Unfortunately, both dogs passed away. They died with bloodied fur clenched in their jaws, each one sharing a sum of both victory and defeat. You have %randombrother% bury the bodies lest their smell attract even angrier beasts.",
     "translation": "[img]gfx/ui/events/event_37.png[/img]不幸的是，两条狗都死了。 它们死的时候，嘴里还紧咬着血淋淋的皮毛，算是双双获胜，又双双落败。 你让 %randombrother% 埋葬它们的尸体，以免尸体的气味引来更凶暴的野兽。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = '[img]gfx/ui/events/event_37.png[/img]Unfortunately, both dogs passed away. They died with bloodied fur clenched in their jaws, each one sharing a sum of both victory and defeat. You have %randombrother% bury the bodies lest their smell attract even angrier beasts.'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Poor beasts.",
     "original": "Poor beasts.",
     "translation": "可怜的动物们。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Poor beasts.'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Poor beast.",
     "original": "Poor beast.",
     "translation": "可怜的动物。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Poor beast.'"
   },
   {
@@ -100,7 +100,7 @@
     "key": "They're ferocious beasts alright.",
     "original": "They're ferocious beasts alright.",
     "translation": "它们果然是凶猛的野兽。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"They're ferocious beasts alright.\""
   },
   {
@@ -108,7 +108,7 @@
     "key": "[img]gfx/ui/events/event_37.png[/img]You yell at %otherbrother% to separate the two wardogs. He takes up a long stick and lowers it into the furred and furious melee. The dogs yelp as the metal comes between them. One takes hold of the pole-handle and rip",
     "original": "[img]gfx/ui/events/event_37.png[/img]You yell at %otherbrother% to separate the two wardogs. He takes up a long stick and lowers it into the furred and furious melee. The dogs yelp as the metal comes between them. One takes hold of the pole-handle and rips it forward, dragging the brother into the fray. Man and beast blur together as all three fight for their own survival, each taking turns at fighting off the other. As the dust settles, you take stock of who or what is still standing.",
     "translation": "[img]gfx/ui/events/event_37.png[/img]你冲着 %otherbrother% 喊把那两条狗分开。 他拿起一根长棍子，捣进激烈的混战中，试图把它们分开。 金属的一端插到两条战犬中间时，它们大叫起来。 其中一只咬住了棍子一头，把它往前一扯，那个可怜的劝架队友被拖进了战场。 一人两犬打得难分难解，各自为了活命轮番抵挡另外两个。等尘埃落定，你上前看看还有谁，或者还有什么东西站着。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = '[img]gfx/ui/events/event_37.png[/img]You yell at %otherbrother% to separate the two wardogs. He takes up a long stick and lowers it into the furred and furious melee. The dogs yelp as the metal comes between them. One takes hold of the pole-handle and rips it forward, dragging the brother into the fray. Man and beast blur together as all three fight for their own survival, each taking turns at fighting off the other. As the dust settles, you take stock of who or what is still standing.'"
   },
   {
@@ -116,7 +116,7 @@
     "key": "%houndmaster%, you are a houndmaster, handle this!",
     "original": "%houndmaster%, you are a houndmaster, handle this!",
     "translation": "%houndmaster%，你是驯犬师，快管管它们！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = '%houndmaster%, you are a houndmaster, handle this!'"
   },
   {
@@ -124,7 +124,7 @@
     "key": "[img]gfx/ui/events/event_37.png[/img]You elect to stand back and let nature take its course. Once the dust settles, you step forward to see how everything shook out.",
     "original": "[img]gfx/ui/events/event_37.png[/img]You elect to stand back and let nature take its course. Once the dust settles, you step forward to see how everything shook out.",
     "translation": "[img]gfx/ui/events/event_37.png[/img]你选择后退一步不去干预它，顺其自然。 等尘埃落定，你走上前去看看结果如何。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = '[img]gfx/ui/events/event_37.png[/img]You elect to stand back and let nature take its course. Once the dust settles, you step forward to see how everything shook out.'"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Someone separate the hounds!",
     "original": "Someone separate the hounds!",
     "translation": "谁上去把猎犬分开！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Someone separate the hounds!'"
   },
   {
@@ -148,7 +148,7 @@
     "key": "[img]gfx/ui/events/event_37.png[/img]One wardog limps off from the melee, leaving behind a dead mutt. That the winner did not even eat or try to eat the loser shows all you need to know about these animals' namesake. You have %randombrother% take care of ",
     "original": "[img]gfx/ui/events/event_37.png[/img]One wardog limps off from the melee, leaving behind a dead mutt. That the winner did not even eat or try to eat the loser shows all you need to know about these animals' namesake. You have %randombrother% take care of the survivor while a few other brothers bury the body of the departed.",
     "translation": "[img]gfx/ui/events/event_37.png[/img]一只战犬一瘸一拐地从混战中逃离，留下一只死狗。 赢的那条连吃掉败者的意思都没有。光凭这一点，你就明白它们为何叫战犬了。 你让 %randombrother% 照顾活下来的狗，而其他几个兄弟埋葬死狗的尸体。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_37.png[/img]One wardog limps off from the melee, leaving behind a dead mutt. That the winner did not even eat or try to eat the loser shows all you need to know about these animals' namesake. You have %randombrother% take care of the survivor while a few other brothers bury the body of the departed.\""
   },
   {
@@ -156,7 +156,7 @@
     "key": "Such is their nature.",
     "original": "Such is their nature.",
     "translation": "本性使然。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Such is their nature.'"
   }
 ]

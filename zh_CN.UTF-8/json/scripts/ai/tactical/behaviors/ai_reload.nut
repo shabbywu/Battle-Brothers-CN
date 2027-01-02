@@ -4,7 +4,7 @@
     "key": ": Reloading!",
     "original": ": Reloading!",
     "translation": "：重新装填！",
-    "stage": 1,
+    "stage": 5,
     "context": "\"* \" + _entity.getName() + \": Reloading!\""
   }
 ]

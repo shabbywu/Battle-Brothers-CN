@@ -12,7 +12,7 @@
     "key": "Bonded with ",
     "original": "Bonded with ",
     "translation": "结交了",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Poacher.improveMood(1.0, 'Bonded with ' + _event.m.Thief.getName())"
   },
   {
@@ -28,7 +28,7 @@
     "key": "sha256:cd5592e5e3140daa2f3fe0541c004877a65933bc07d69dbec8e3a441e7877c90",
     "original": "Right.",
     "translation": "对的。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Right.\""
   }
 ]

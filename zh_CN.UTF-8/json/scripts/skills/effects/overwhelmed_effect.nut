@@ -20,7 +20,7 @@
     "key": "This character has been overwhelmed with a flurry of attacks to defend against, leaving few openings to effectively attack for himself.",
     "original": "This character has been overwhelmed with a flurry of attacks to defend against, leaving few openings to effectively attack for himself.",
     "translation": "该角色被一连串攻击压制，难以抽身，攻击效率下降。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'This character has been overwhelmed with a flurry of attacks to defend against, leaving few openings to effectively attack for himself.'"
   },
   {
@@ -36,7 +36,7 @@
     "key": " resists being overwhelmed thanks to his unnatural physiology",
     "original": " resists being overwhelmed thanks to his unnatural physiology",
     "translation": "靠他的后天生理机能抵抗了压制",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(this.getContainer().getActor()) + ' resists being overwhelmed thanks to his unnatural physiology')"
   },
   {

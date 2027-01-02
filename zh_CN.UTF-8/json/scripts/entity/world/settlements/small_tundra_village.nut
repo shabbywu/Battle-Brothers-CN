@@ -4,7 +4,7 @@
     "key": "Tonder",
     "original": "Tonder",
     "translation": "火种乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Ravestad",
     "original": "Ravestad",
     "translation": "狂澜乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Birkeland",
     "original": "Birkeland",
     "translation": "桦木坪",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Sommerstad",
     "original": "Sommerstad",
     "translation": "如夏镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Kallesheim",
     "original": "Kallesheim",
     "translation": "颅骨乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Varde",
     "original": "Varde",
     "translation": "岩镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Torvastad",
     "original": "Torvastad",
     "translation": "泥炭镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Bramming",
     "original": "Bramming",
     "translation": "踏雪地",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Norre",
     "original": "Norre",
     "translation": "硬土地",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -76,7 +76,7 @@
     "key": "Grimstad",
     "original": "Grimstad",
     "translation": "草芜镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Jerstal",
     "original": "Jerstal",
     "translation": "钢铁乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Kalk",
     "original": "Kalk",
     "translation": "石灰地",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -100,7 +100,7 @@
     "key": "Bullarsby",
     "original": "Bullarsby",
     "translation": "鼎沸湾",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Hellevad",
     "original": "Hellevad",
     "translation": "平岩渡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -116,7 +116,7 @@
     "key": "pelts",
     "original": "pelts",
     "translation": "皮毛",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.ProduceString = 'pelts'"
   },
   {
@@ -124,7 +124,7 @@
     "key": "Norheim",
     "original": "Norheim",
     "translation": "北地乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Hammar",
     "original": "Hammar",
     "translation": "锤头地",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -140,7 +140,7 @@
     "key": "Kravlund",
     "original": "Kravlund",
     "translation": "衣食地",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -148,7 +148,7 @@
     "key": "Vistadt",
     "original": "Vistadt",
     "translation": "智识乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -156,7 +156,7 @@
     "key": "Alsliv",
     "original": "Alsliv",
     "translation": "雪封地",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -164,7 +164,7 @@
     "key": "Olbing",
     "original": "Olbing",
     "translation": "蜜酒乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -172,7 +172,7 @@
     "key": "Bola",
     "original": "Bola",
     "translation": "筑巢地",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -180,7 +180,7 @@
     "key": "Skjold",
     "original": "Skjold",
     "translation": "盾橹地",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -188,7 +188,7 @@
     "key": "Heimstad",
     "original": "Heimstad",
     "translation": "如家镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -204,7 +204,7 @@
     "key": "Asenstad",
     "original": "Asenstad",
     "translation": "诸神镇",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -212,7 +212,7 @@
     "key": "Gunnheim",
     "original": "Gunnheim",
     "translation": "战士乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -220,7 +220,7 @@
     "key": "Halheim",
     "original": "Halheim",
     "translation": "战獒乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -228,7 +228,7 @@
     "key": "Helvik",
     "original": "Helvik",
     "translation": "湾没地",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -236,7 +236,7 @@
     "key": "Horn",
     "original": "Horn",
     "translation": "角鸣地",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -244,7 +244,7 @@
     "key": "Undheim",
     "original": "Undheim",
     "translation": "洼地乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -252,7 +252,7 @@
     "key": "Hornheim",
     "original": "Hornheim",
     "translation": "角鸣乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -260,7 +260,7 @@
     "key": "Tangvall",
     "original": "Tangvall",
     "translation": "雪藻坪",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -268,7 +268,7 @@
     "key": "Eidsvik",
     "original": "Eidsvik",
     "translation": "峡湾乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -276,7 +276,7 @@
     "key": "Lydersholm",
     "original": "Lydersholm",
     "translation": "庇雪漫",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -292,7 +292,7 @@
     "key": "Lonneberg",
     "original": "Lonneberg",
     "translation": "富饶丘",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -300,7 +300,7 @@
     "key": "Gerheim",
     "original": "Gerheim",
     "translation": "战矛乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -308,7 +308,7 @@
     "key": "Hejsager",
     "original": "Hejsager",
     "translation": "呼矛乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   },
   {
@@ -324,7 +324,7 @@
     "key": "Ogna",
     "original": "Ogna",
     "translation": "火炉乡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonder','Lydersholm','Kravlund','Bola','Ravestad','Alsliv','Hellevad','Heimstad','Hornheim','Jerstal','Hejsager','Kalk','Sommerstad','Horn','Bramming','Varde','Norre','Vistadt','Olbing','Grimstad','Birkeland','Donnerstad','Tangvall','Helvik','Ogna','Norheim','Undheim','Torvastad','Skjold','Eidsvik','Halheim','Gerheim','Asenstad','Gunnheim','Hammar','Bullarsby','Lonneberg','Kallesheim'])"
   }
 ]

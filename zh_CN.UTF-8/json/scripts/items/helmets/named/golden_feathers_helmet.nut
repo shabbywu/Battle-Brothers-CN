@@ -4,7 +4,7 @@
     "key": "Feathered Helm",
     "original": "Feathered Helm",
     "translation": "羽饰盔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Feathered Helm'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Helm with Coif",
     "original": "Helm with Coif",
     "translation": "衬链盔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Helm with Coif'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "A sturdy alloy helmet of foreign design, combined with a full mail coif for excellent protection.",
     "original": "A sturdy alloy helmet of foreign design, combined with a full mail coif for excellent protection.",
     "translation": "一顶外来款式的结实合金盔，加装了链甲头肩巾，防护力极佳。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A sturdy alloy helmet of foreign design, combined with a full mail coif for excellent protection.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Headpiece",
     "original": "Headpiece",
     "translation": "头冠",
-    "stage": 1,
+    "stage": 5,
     "context": "'Headpiece'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Shimmering Helmet",
     "original": "Shimmering Helmet",
     "translation": "熠光盔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shimmering Helmet'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Golden Skullcap",
     "original": "Golden Skullcap",
     "translation": "金颅",
-    "stage": 1,
+    "stage": 5,
     "context": "'Golden Skullcap'"
   }
 ]

@@ -11,6 +11,6 @@
     "key": "Destroying",
     "original": "Destroying",
     "translation": "摧毁中",
-    "stage": 1
+    "stage": 5
   }
 ]

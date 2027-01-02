@@ -28,7 +28,7 @@
     "key": "Deep Face Cut",
     "original": "Deep Face Cut",
     "translation": "脸部深切口",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Deep Face Cut'"
   },
   {

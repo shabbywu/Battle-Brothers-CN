@@ -4,7 +4,7 @@
     "key": " hurls a corpse",
     "original": " hurls a corpse",
     "translation": "投掷一具尸体",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Const.UI.getColorizedEntityName(user) + \" hurls a corpse\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "A Fleshy Corpse",
     "original": "A Fleshy Corpse",
     "translation": "一具腐尸",
-    "stage": 1,
+    "stage": 5,
     "context": "corpse.CorpseName = \"A Fleshy Corpse\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "Corpse Hurl",
     "original": "Corpse Hurl",
     "translation": "抛掷尸体",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = \"Corpse Hurl\""
   },
   {
@@ -28,7 +28,7 @@
     "key": "Crushed",
     "original": "Crushed",
     "translation": "被压碎",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.KilledString = \"Crushed\""
   }
 ]

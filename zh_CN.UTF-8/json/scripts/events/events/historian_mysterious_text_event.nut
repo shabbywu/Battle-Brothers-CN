@@ -4,7 +4,7 @@
     "key": "Alright, go on ahead and read.",
     "original": "Alright, go on ahead and read.",
     "translation": "好吧，继续读吧。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Alright, go on ahead and read.'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "[img]gfx/ui/events/event_15.png[/img]As you make camp outside the temple, %historian% the historian enters your tent.%SPEECH_ON%Sir, I think you might be interested in this.%SPEECH_OFF%He's got the scrolls from the chapel in his arms and unravels a few of",
     "original": "[img]gfx/ui/events/event_15.png[/img]As you make camp outside the temple, %historian% the historian enters your tent.%SPEECH_ON%Sir, I think you might be interested in this.%SPEECH_OFF%He's got the scrolls from the chapel in his arms and unravels a few of them across your desk. There you see the historian's sloppy scribblings. His notes are in a language you can't read, but you can easily follow the arrows he's drawn over the pages to connect segments together. He then unfurls another scroll, a fresh one, with all the translations.%SPEECH_ON%These are old training manuals. They speak of techniques I never knew existed. Shall I disperse them amongst the men?%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_15.png[/img]你在神殿外宿营时，历史学家 %historian% 走进了你的帐篷。%SPEECH_ON%先生，我觉得你可能会对这个感兴趣。%SPEECH_OFF%他把从教堂里找到的卷轴夹在胳膊里，然后将一些展开在你的办公桌上。 在那些卷轴上面你看到了历史学家潦草的字迹。 他的笔记是用一种你看不懂的语言写的，但是你可以轻松地通过他在文章里划的箭头将不同的段落联系在一起。 接着他展开了另一个卷轴，一个崭新的，对所有内容进行了翻译的卷轴。%SPEECH_ON%这些是古老的训练手册。 上面记载了一些我闻所未闻的技法。要我把这些手册发给弟兄们传阅吗？%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_15.png[/img]As you make camp outside the temple, %historian% the historian enters your tent.%SPEECH_ON%Sir, I think you might be interested in this.%SPEECH_OFF%He's got the scrolls from the chapel in his arms and unravels a few of them across your desk. There you see the historian's sloppy scribblings. His notes are in a language you can't read, but you can easily follow the arrows he's drawn over the pages to connect segments together. He then unfurls another scroll, a fresh one, with all the translations.%SPEECH_ON%These are old training manuals. They speak of techniques I never knew existed. Shall I disperse them amongst the men?%SPEECH_OFF%\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "Just read it and tell me what it says already.",
     "original": "Just read it and tell me what it says already.",
     "translation": "读一下，然后告诉我上面写了什么。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Just read it and tell me what it says already.'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "If you're so scared to read, perhaps it is best we don't.",
     "original": "If you're so scared to read, perhaps it is best we don't.",
     "translation": "如果你对阅读它如此恐惧的话，那我们最好不要继续下去了。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"If you're so scared to read, perhaps it is best we don't.\""
   },
   {
@@ -44,7 +44,7 @@
     "key": "[img]gfx/ui/events/event_15.png[/img]%historian% picks up the scroll and begins to read. The language is at both familiar and yet primordially ancient. It tickles the ear like the scratch of vipers over sand and by no means any less threatening. When he's",
     "original": "[img]gfx/ui/events/event_15.png[/img]%historian% picks up the scroll and begins to read. The language is at both familiar and yet primordially ancient. It tickles the ear like the scratch of vipers over sand and by no means any less threatening. When he's finished, the historian looks up.%SPEECH_ON%Feel anything?%SPEECH_OFF%Suddenly a dark, yet soft hand wraps around the man from behind, curving down toward his loins.%SPEECH_ON%Oh, humans. We did not think you would survive this long, and indeed it has been long since our services were called upon.%SPEECH_OFF%Lithe, hip-swaying creatures slip so lightly into the tent as though they were hardly more than the wind itself. Outside, you can hear the murmur of the rest of the company being overcome by the seductive beings. One walks toward you, her shape flashing between all the women of your life, testing your response, and when your heart warms it settles on a young lady that once broke your heart. The succubus falls atop you.%SPEECH_ON%Don't mind me, human, this is for you. Relax.%SPEECH_OFF%You let the pleasures wash over you.\n\n Immeasurable hours later you awake with your trousers down and %historian% in the corner rubbing his head.%SPEECH_ON%They were so wonderful, but the scroll's gone. I think it burned up after I said the words. Oh by the old gods do I wish I remember what they said!%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_15.png[/img]%historian% 拿起了卷轴并开始朗读起来。 这种语言听起来既让人熟悉又感觉非常的古老。 它听起来让人耳朵发痒，就像毒蛇在沙子上摩擦，而且有一种无法言说的恐惧感。 当他结束时，历史学家抬头看去。%SPEECH_ON%感觉到什么了吗？%SPEECH_OFF%突然，一只漆黑的，柔软的手从他身后环绕住他，并且弯曲着伸向他的腰部。%SPEECH_ON%噢，人类。我们还以为你们存活不了这么久，自从上一次有人召唤我们效劳以来，已经过去了如此漫长的时间。%SPEECH_OFF%轻柔的，飘忽不定的生物悄然滑进帐篷里，好像它们就是风本身一样。 在帐篷外，你听见战团的其他人被这些生物诱惑所发出的呢喃低语。 一个生物朝你走来，她的外形在你这一生所见过的所有女性中不断变化，并且测试着你的反应，在你心中一动的时候，她便定格成一个曾经让你心碎的年轻姑娘。魅魔扑到你身上。%SPEECH_ON%别在意我，人类，这是给你的奖励。放轻松。%SPEECH_OFF%你放任愉悦感充斥着你的身体。\n\n 不知道多久之后，你醒了过来，发现下半身没有穿着裤子，而 %historian% 在角落里揉着他的头。%SPEECH_ON%这真是太神奇了，但是卷轴却消失了。 我认为它在我念出上面写着的内容之后就焚毁了。 噢，旧神啊，我要是还记得那些咒语该多好！%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_15.png[/img]%historian% picks up the scroll and begins to read. The language is at both familiar and yet primordially ancient. It tickles the ear like the scratch of vipers over sand and by no means any less threatening. When he's finished, the historian looks up.%SPEECH_ON%Feel anything?%SPEECH_OFF%Suddenly a dark, yet soft hand wraps around the man from behind, curving down toward his loins.%SPEECH_ON%Oh, humans. We did not think you would survive this long, and indeed it has been long since our services were called upon.%SPEECH_OFF%Lithe, hip-swaying creatures slip so lightly into the tent as though they were hardly more than the wind itself. Outside, you can hear the murmur of the rest of the company being overcome by the seductive beings. One walks toward you, her shape flashing between all the women of your life, testing your response, and when your heart warms it settles on a young lady that once broke your heart. The succubus falls atop you.%SPEECH_ON%Don't mind me, human, this is for you. Relax.%SPEECH_OFF%You let the pleasures wash over you.\n\n Immeasurable hours later you awake with your trousers down and %historian% in the corner rubbing his head.%SPEECH_ON%They were so wonderful, but the scroll's gone. I think it burned up after I said the words. Oh by the old gods do I wish I remember what they said!%SPEECH_OFF%\""
   },
   {
@@ -84,7 +84,7 @@
     "key": "]+1[/color] Ranged Defense",
     "original": "]+1[/color] Ranged Defense",
     "translation": "]+1[/color] 远程防御",
-    "stage": 1,
+    "stage": 5,
     "context": "text = bro.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+1[/color] Ranged Defense'"
   },
   {
@@ -100,7 +100,7 @@
     "key": " gains [color=",
     "original": " gains [color=",
     "translation": " 获得了 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = bro.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+1[/color] Ranged Defense'"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Had a pleasurable supernatural experience",
     "original": "Had a pleasurable supernatural experience",
     "translation": "有一次愉快的超自然体验",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(1.0, 'Had a pleasurable supernatural experience')"
   },
   {
@@ -116,7 +116,7 @@
     "key": "sha256:784e478d5f769e491aa63b4f344409bea8570cb991dd9ee3f8300851664dd864",
     "original": "Incredible.",
     "translation": "难以置信。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Incredible.\""
   }
 ]

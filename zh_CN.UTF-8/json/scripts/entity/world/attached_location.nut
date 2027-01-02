@@ -4,7 +4,7 @@
     "key": "Once part of the nearby settlement, these are now burned down and abandoned ruins.",
     "original": "Once part of the nearby settlement, these are now burned down and abandoned ruins.",
     "translation": "附近定居点的一部分，已经烧成废墟，遭人弃用。",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'Once part of the nearby settlement, these are now burned down and abandoned ruins.';"
   },
   {

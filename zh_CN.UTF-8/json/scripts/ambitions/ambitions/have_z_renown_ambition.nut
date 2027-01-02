@@ -4,7 +4,7 @@
     "key": "Your look on the worldmap has been updated",
     "original": "Your look on the worldmap has been updated",
     "translation": "你在世界地图上的形象已经更新了",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Your look on the worldmap has been updated'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Become known as 'Invincible' (8,000 renown) and leave your mark in history. You can increase your renown by completing contracts and winning battles.",
     "original": "Become known as 'Invincible' (8,000 renown) and leave your mark in history. You can increase your renown by completing contracts and winning battles.",
     "translation": "以“举世无双”（8000名望）闻名，在历史上留下你的印记。你可以通过完成合同和赢得战斗来提高自己的名望。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.TooltipText = \"Become known as 'Invincible' (8,000 renown) and leave your mark in history. You can increase your renown by completing contracts and winning battles.\""
   },
   {
@@ -36,7 +36,7 @@
     "key": "The %companyname%'s name shall live on forever!",
     "original": "The %companyname%'s name shall live on forever!",
     "translation": "%companyname%的名字将永垂不朽！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.SuccessButtonText = \"The %companyname%'s name shall live on forever!\""
   },
   {
@@ -44,7 +44,7 @@
     "key": "Reach 'Invincible' renown",
     "original": "Reach 'Invincible' renown",
     "translation": "名望达到“举世无双”",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.UIText = \"Reach 'Invincible' renown\""
   }
 ]

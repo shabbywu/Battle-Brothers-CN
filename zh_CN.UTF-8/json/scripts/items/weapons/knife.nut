@@ -12,7 +12,7 @@
     "key": "A short knife, not made for combat.",
     "original": "A short knife, not made for combat.",
     "translation": "一把并非为战斗打造的短刀。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A short knife, not made for combat.'"
   },
   {

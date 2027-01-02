@@ -4,7 +4,7 @@
     "key": "Supply Caravan",
     "original": "Supply Caravan",
     "translation": "补给车队",
-    "stage": 1,
+    "stage": 5,
     "context": "_faction.spawnEntity(this.m.Start.getTile(), 'Supply Caravan', False, this.Const.World.Spawn.NobleCaravan, r * 100)"
   },
   {
@@ -12,7 +12,7 @@
     "key": "A caravan with armed escorts transporting provisions, supplies and equipment between settlements.",
     "original": "A caravan with armed escorts transporting provisions, supplies and equipment between settlements.",
     "translation": "一支有武装护卫的商队，在定居点间运送给养、物资和装备。",
-    "stage": 1,
+    "stage": 5,
     "context": "party.setDescription('A caravan with armed escorts transporting provisions, supplies and equipment between settlements.')"
   }
 ]

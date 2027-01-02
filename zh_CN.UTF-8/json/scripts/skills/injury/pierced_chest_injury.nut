@@ -12,7 +12,7 @@
     "key": "Pierced Chest",
     "original": "Pierced Chest",
     "translation": "胸部穿孔",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Pierced Chest'"
   },
   {

@@ -11,6 +11,6 @@
     "key": "Converting",
     "original": "Converting",
     "translation": "转化中",
-    "stage": 1
+    "stage": 5
   }
 ]

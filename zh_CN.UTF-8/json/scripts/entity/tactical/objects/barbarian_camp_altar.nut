@@ -4,7 +4,7 @@
     "key": "A sacrifical stone altar.",
     "original": "A sacrifical stone altar.",
     "translation": "一座用于献祭的石坛。",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'A sacrifical stone altar.';"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Altar",
     "original": "Altar",
     "translation": "祭坛",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'Altar';"
   }
 ]

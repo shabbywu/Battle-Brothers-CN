@@ -4,7 +4,7 @@
     "key": "Very well, get them in shape to carry real armor.",
     "original": "Very well, get them in shape to carry real armor.",
     "translation": "非常好，让他们有体力穿上真正的盔甲。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Very well, get them in shape to carry real armor.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": " gains [color=",
     "original": " gains [color=",
     "translation": " 获得了 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = bro.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+' + meleeSkill + '[/color] Melee Skill'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "No, they need to keep what little strength they have for battle.",
     "original": "No, they need to keep what little strength they have for battle.",
     "translation": "不，他们需要保留他们仅有的一点力量用来战斗。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'No, they need to keep what little strength they have for battle.'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "[/color] Melee Defense",
     "original": "[/color] Melee Defense",
     "translation": "[/color] 近战防御",
-    "stage": 1,
+    "stage": 5,
     "context": "text = bro.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+' + meleeDefense + '[/color] Melee Defense'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "[/color] Initiative",
     "original": "[/color] Initiative",
     "translation": "[/color]主动值",
-    "stage": 1,
+    "stage": 5,
     "context": "text = bro.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+' + initiative + '[/color] Initiative'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "We'll do that again, tomorrow!",
     "original": "We'll do that again, tomorrow!",
     "translation": "我们还会那样做的，明天！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"We'll do that again, tomorrow!\""
   },
   {
@@ -76,7 +76,7 @@
     "key": "[img]gfx/ui/events/event_10.png[/img]The men take practiced shots downrange, the arrows peppering all around their targets, a scant few lucky ones going where they should. %oldguard% spends the rest of the day exhaustingly having the men shoot and shoot a",
     "original": "[img]gfx/ui/events/event_10.png[/img]The men take practiced shots downrange, the arrows peppering all around their targets, a scant few lucky ones going where they should. %oldguard% spends the rest of the day exhaustingly having the men shoot and shoot and shoot until luck is squeezed out of the equation altogether.",
     "translation": "[img]gfx/ui/events/event_10.png[/img]这些人在练习射击靶子，箭在他们的目标周围乱射，少数几支幸运的箭射到了该中的地方。%oldguard% 用这天剩下的时间让队员们一箭接一箭地练得精疲力竭，直练到射中目标再也不用靠运气为止。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = '[img]gfx/ui/events/event_10.png[/img]The men take practiced shots downrange, the arrows peppering all around their targets, a scant few lucky ones going where they should. %oldguard% spends the rest of the day exhaustingly having the men shoot and shoot and shoot until luck is squeezed out of the equation altogether.'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "%oldguard% shows little mercy and has the men running again and again in the days to come. After all, he says, it's for their own damn good.",
     "original": "%oldguard% shows little mercy and has the men running again and again in the days to come. After all, he says, it's for their own damn good.",
     "translation": "%oldguard% 毫不留情，让这些人在未来的日子里一次又一次奔跑。 毕竟，他说，这是为了他们自己。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"%oldguard% shows little mercy and has the men running again and again in the days to come. After all, he says, it's for their own damn good.\""
   },
   {
@@ -92,7 +92,7 @@
     "key": "Very well, see if you can teach them to fight man against man.",
     "original": "Very well, see if you can teach them to fight man against man.",
     "translation": "非常好，让我看看你如何教他们格斗。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Very well, see if you can teach them to fight man against man.'"
   },
   {
@@ -100,7 +100,7 @@
     "key": "Has drilled the new recruits",
     "original": "Has drilled the new recruits",
     "translation": "已经训练了新兵",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Teacher.improveMood(0.5, 'Has drilled the new recruits')"
   },
   {
@@ -108,7 +108,7 @@
     "key": " suffers light wounds",
     "original": " suffers light wounds",
     "translation": "受到了轻微伤",
-    "stage": 1,
+    "stage": 5,
     "context": "text = bro.getName() + ' suffers light wounds'"
   },
   {
@@ -116,7 +116,7 @@
     "key": "Well done.",
     "original": "Well done.",
     "translation": "很出色。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Well done.'"
   },
   {
@@ -124,7 +124,7 @@
     "key": "Let's see if you lot can hit anything.",
     "original": "Let's see if you lot can hit anything.",
     "translation": "让我看看你们这帮家伙能射中什么。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Let's see if you lot can hit anything.\""
   },
   {
@@ -140,7 +140,7 @@
     "key": "[/color] Melee Skill",
     "original": "[/color] Melee Skill",
     "translation": "[/color] 近战技能",
-    "stage": 1,
+    "stage": 5,
     "context": "text = bro.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+' + meleeSkill + '[/color] Melee Skill'"
   },
   {
@@ -156,7 +156,7 @@
     "key": "Show me what you can do!",
     "original": "Show me what you can do!",
     "translation": "拿出你的真本事！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Show me what you can do!'"
   },
   {
@@ -164,7 +164,7 @@
     "key": "[/color] Ranged Skill",
     "original": "[/color] Ranged Skill",
     "translation": "[/color] 远程技能",
-    "stage": 1,
+    "stage": 5,
     "context": "text = bro.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+' + rangedSkill + '[/color] Ranged Skill'"
   },
   {
@@ -172,7 +172,7 @@
     "key": "[img]gfx/ui/events/event_05.png[/img]%oldguard% looses a sharp whistle, gathering the new recruits around him. He looks around, grinning, then nods.%SPEECH_ON%Alright ye limpdick teatsucking noodlearm goatfarkers, we're going on a march!%SPEECH_OFF%The ve",
     "original": "[img]gfx/ui/events/event_05.png[/img]%oldguard% looses a sharp whistle, gathering the new recruits around him. He looks around, grinning, then nods.%SPEECH_ON%Alright ye limpdick teatsucking noodlearm goatfarkers, we're going on a march!%SPEECH_OFF%The veteran spends the rest of the day ruthlessly running the recruits as far as he can until the last one drops from exhaustion.%SPEECH_ON%Breathe, little babe, breathe! Take it all in. There's plenty to go around for the rest of us, don't feel bad! Swallow it like yer mother should've swallowed you. Now, I've shot stains that ran faster than the lot of ye, so I'll be seeing y'all again tomorrow on good, proper time. That'd be before the sun rises, shitsticks.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_05.png[/img]%oldguard% 吹响尖锐的口哨，把新兵召集在他周围。 他环顾四周，咧嘴一笑，然后点了点头。%SPEECH_ON%好了，你们这群软蛋、奶娃子、细胳膊、操羊的，开拔行军了！%SPEECH_OFF%老兵把剩下的时间都花在无情地驱赶新兵上，直到最后一个人累趴下。%SPEECH_ON%呼吸，小宝贝，呼吸！使劲吸！空气多得是，够我们剩下的人用，别不好意思！大口咽下去，就像你娘当初就该把你咽下去一样。老子射在地上的那摊玩意儿流得都比你们跑得快！明天全给我准时来报到，日出之前，听见没，狗屎们！%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]%oldguard% looses a sharp whistle, gathering the new recruits around him. He looks around, grinning, then nods.%SPEECH_ON%Alright ye limpdick teatsucking noodlearm goatfarkers, we're going on a march!%SPEECH_OFF%The veteran spends the rest of the day ruthlessly running the recruits as far as he can until the last one drops from exhaustion.%SPEECH_ON%Breathe, little babe, breathe! Take it all in. There's plenty to go around for the rest of us, don't feel bad! Swallow it like yer mother should've swallowed you. Now, I've shot stains that ran faster than the lot of ye, so I'll be seeing y'all again tomorrow on good, proper time. That'd be before the sun rises, shitsticks.%SPEECH_OFF%\""
   },
   {
@@ -180,7 +180,7 @@
     "key": "[img]gfx/ui/events/event_05.png[/img]You step out of your tent to survey the men. A great many of them are freshly hired grunts, nervously buddying up with one another or trying their hand at some of the weapons. %oldguard% comes to your side.%SPEECH_ON%I",
     "original": "[img]gfx/ui/events/event_05.png[/img]You step out of your tent to survey the men. A great many of them are freshly hired grunts, nervously buddying up with one another or trying their hand at some of the weapons. %oldguard% comes to your side.%SPEECH_ON%I know what yer thinking. Yer thinking you'd just hired a bunch of meat for a thresher. How about I whip these boys into shape so they don't eat an orcish blade their first go in the field?%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_05.png[/img]你走出帐篷去观察那些人。 他们中的许多人是新雇来的菜鸟，紧张不安地尝试结交新朋友或上手试试武器。%oldguard% 来到你身边。%SPEECH_ON%我知道你在想什么。 你在想，自己刚雇了一堆等着塞进打谷机的肉。要不我来好好操练操练这帮小子，省得他们头一回上阵就挨兽人的刀？%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]You step out of your tent to survey the men. A great many of them are freshly hired grunts, nervously buddying up with one another or trying their hand at some of the weapons. %oldguard% comes to your side.%SPEECH_ON%I know what yer thinking. Yer thinking you'd just hired a bunch of meat for a thresher. How about I whip these boys into shape so they don't eat an orcish blade their first go in the field?%SPEECH_OFF%\""
   },
   {
@@ -196,7 +196,7 @@
     "key": "Very well, see that they can put bow and arrow to use.",
     "original": "Very well, see that they can put bow and arrow to use.",
     "translation": "非常好，让我看到他们能使用弓箭。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Very well, see that they can put bow and arrow to use.'"
   },
   {
@@ -204,7 +204,7 @@
     "key": "[img]gfx/ui/events/event_05.png[/img] %oldguard% musters the men together and begins handing them training bows.%SPEECH_ON%Now these ain't made for killing unless ye got an axe to grind with a newborn babe, which I'm sure of y'all do, but for now we'll ju",
     "original": "[img]gfx/ui/events/event_05.png[/img] %oldguard% musters the men together and begins handing them training bows.%SPEECH_ON%Now these ain't made for killing unless ye got an axe to grind with a newborn babe, which I'm sure of y'all do, but for now we'll just use them to practice.\n\nHere's how this contraption works. Oh, ye already know? Yer not a bunch of fools? Well go ahead, then, show me what ye sharpshooters got.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_05.png[/img]%oldguard%集合众人并开始分发训练用的弓箭。%SPEECH_ON%这些弓杀不了人，除非你们跟刚出生的娃娃有仇。我敢说你们个个都有，不过眼下咱们只拿它练习。\n\n这个东西是怎么工作的，哦，你们已经知道了？你们不是一群傻子？好了，那就来展示一下你们的神射手本领吧。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img] %oldguard% musters the men together and begins handing them training bows.%SPEECH_ON%Now these ain't made for killing unless ye got an axe to grind with a newborn babe, which I'm sure of y'all do, but for now we'll just use them to practice.\n\nHere's how this contraption works. Oh, ye already know? Yer not a bunch of fools? Well go ahead, then, show me what ye sharpshooters got.%SPEECH_OFF%\""
   }
 ]

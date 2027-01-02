@@ -12,7 +12,7 @@
     "key": "Orcs",
     "original": "Orcs",
     "translation": "兽人",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getFaction().spawnEntity(this.m.Start.getTile(), 'Orcs', False, this.Const.World.Spawn.OrcRaiders, this.Math.rand(70, 130) * this.getScaledDifficultyMult())"
   }
 ]

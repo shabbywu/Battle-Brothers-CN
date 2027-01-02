@@ -12,7 +12,7 @@
     "key": " resists being hexed thanks to his unnatural physiology",
     "original": " resists being hexed thanks to his unnatural physiology",
     "translation": "靠他的后天生理机能抵抗了诅咒",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(target) + ' resists being hexed thanks to his unnatural physiology')"
   },
   {

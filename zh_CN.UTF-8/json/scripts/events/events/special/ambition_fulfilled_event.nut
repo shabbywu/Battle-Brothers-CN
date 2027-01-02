@@ -4,7 +4,7 @@
     "key": "An Ambition Fulfilled",
     "original": "An Ambition Fulfilled",
     "translation": "一项野心目标达成",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Title = 'An Ambition Fulfilled'"
   },
   {
@@ -12,7 +12,7 @@
     "key": " Fulfilled",
     "original": " Fulfilled",
     "translation": "已完成",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Title = active.getOathName() + ' Fulfilled'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "You went above and beyond in fulfilling the Oath",
     "original": "You went above and beyond in fulfilling the Oath",
     "translation": "你在履行誓言方面做得非常出色。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You went above and beyond in fulfilling the Oath'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Gained confidence in your leadership",
     "original": "Gained confidence in your leadership",
     "translation": "越发相信你的领导能力",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(this.Const.MoodChange.AmbitionFulfilled, 'Gained confidence in your leadership')"
   }
 ]

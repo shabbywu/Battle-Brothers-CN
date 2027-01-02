@@ -4,7 +4,7 @@
     "key": "Ravensblack",
     "original": "Ravensblack",
     "translation": "乌鸦黑",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ravensblack'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "the Defiant",
     "original": "the Defiant",
     "translation": "反抗者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Defiant'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "the Terrible",
     "original": "the Terrible",
     "translation": "可怖者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Terrible'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Any raider that survived so far will have some expertise in fighting.",
     "original": "Any raider that survived so far will have some expertise in fighting.",
     "translation": "但凡活下来的掠袭者都会有一些战斗方面的专长。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.BackgroundDescription = 'Any raider that survived so far will have some expertise in fighting.'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "the Raider",
     "original": "the Raider",
     "translation": "掠袭者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Raider'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "the Pillager",
     "original": "the Pillager",
     "translation": "劫掠者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Pillager'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "the Crow",
     "original": "the Crow",
     "translation": "乌鸦",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Crow'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "the Menace",
     "original": "the Menace",
     "translation": "威胁者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Menace'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "the Marauder",
     "original": "the Marauder",
     "translation": "掳掠者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Marauder'"
   },
   {
@@ -100,7 +100,7 @@
     "key": "Fourfingers",
     "original": "Fourfingers",
     "translation": "四指",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fourfingers'"
   },
   {
@@ -116,7 +116,7 @@
     "key": "the Bandit",
     "original": "the Bandit",
     "translation": "强盗",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Bandit'"
   }
 ]

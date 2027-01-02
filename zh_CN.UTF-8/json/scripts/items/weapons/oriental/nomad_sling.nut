@@ -4,7 +4,7 @@
     "key": "A leather sling on a metal-reinforced staff, used to hurl stones at the enemy. With stones abundant everywhere, it will never run out of ammunition.",
     "original": "A leather sling on a metal-reinforced staff, used to hurl stones at the enemy. With stones abundant everywhere, it will never run out of ammunition.",
     "translation": "一条系在金属加固长棍上，用于向敌人投掷石块的皮制投石索。鉴于石头遍地都是，永远都不会缺弹药。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A leather sling on a metal-reinforced staff, used to hurl stones at the enemy. With stones abundant everywhere, it will never run out of ammunition.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Nomad Sling",
     "original": "Nomad Sling",
     "translation": "游牧投石杖",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Nomad Sling'"
   }
 ]

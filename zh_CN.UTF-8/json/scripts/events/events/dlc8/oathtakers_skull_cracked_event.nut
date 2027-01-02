@@ -4,7 +4,7 @@
     "key": "I should have been an undertaker.",
     "original": "I should have been an undertaker.",
     "translation": "我当初真该去做个入殓师。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'I should have been an undertaker.'"
   },
   {
@@ -12,7 +12,7 @@
     "key": " is now Determined",
     "original": " is now Determined",
     "translation": "现在变得坚定了。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Oathtaker.getName() + ' is now Determined'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Nice save.",
     "original": "Nice save.",
     "translation": "好一招补救。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Nice save.'"
   },
   {
@@ -36,7 +36,7 @@
     "key": " gains [color=",
     "original": " gains [color=",
     "translation": " 获得了 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Oathtaker.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+' + resolveBoost + '[/color] Resolve'"
   },
   {
@@ -44,7 +44,7 @@
     "key": " gains Deathwish",
     "original": " gains Deathwish",
     "translation": "获得了视死如归。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = bro.getName() + ' gains Deathwish'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Had his faith in Young Anselm redoubled",
     "original": "Had his faith in Young Anselm redoubled",
     "translation": "对小安瑟姆的信仰愈发坚定",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Oathtaker.improveMood(1.0, 'Had his faith in Young Anselm redoubled')"
   },
   {
@@ -60,7 +60,7 @@
     "key": "]+1[/color] Resolve",
     "original": "]+1[/color] Resolve",
     "translation": "]+1[/color] 决心",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Oathtaker.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+1[/color] Resolve'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "[/color] Resolve",
     "original": "[/color] Resolve",
     "translation": "[/color] 决心",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Oathtaker.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+' + resolveBoost + '[/color] Resolve'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Convinced he hasn't upheld the oaths as well as he should",
     "original": "Convinced he hasn't upheld the oaths as well as he should",
     "translation": "深信自己恪守誓言还不够尽心",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.worsenMood(0.25, \"Convinced he hasn't upheld the oaths as well as he should\")"
   },
   {
@@ -100,7 +100,7 @@
     "key": "Fix it.",
     "original": "Fix it.",
     "translation": "修理它。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Fix it.'"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Was compelled to redouble his efforts following the oaths",
     "original": "Was compelled to redouble his efforts following the oaths",
     "translation": "下定决心加倍努力践行誓言",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(0.75, 'Was compelled to redouble his efforts following the oaths')"
   },
   {

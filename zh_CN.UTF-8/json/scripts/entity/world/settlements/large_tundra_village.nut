@@ -4,7 +4,7 @@
     "key": "Ratarsted",
     "original": "Ratarsted",
     "translation": "安居城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tondersted','Jarlsted','Lydersted','Bolasted','Ravested','Hellested','Hornsted','Hejsted','Sommersted','Brammingsted','Vardested','Norrested','Grimsted','Ognasted','Eidsted','Gersted','Asested','Gunnsted','Hammarsted','Einarsted','Skallested','Halfdansted','Ratarsted','Lugnisted','Leifsted','Lorrested'])"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Bolasted",
     "original": "Bolasted",
     "translation": "巢城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tondersted','Jarlsted','Lydersted','Bolasted','Ravested','Hellested','Hornsted','Hejsted','Sommersted','Brammingsted','Vardested','Norrested','Grimsted','Ognasted','Eidsted','Gersted','Asested','Gunnsted','Hammarsted','Einarsted','Skallested','Halfdansted','Ratarsted','Lugnisted','Leifsted','Lorrested'])"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Hammarsted",
     "original": "Hammarsted",
     "translation": "锤头城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tondersted','Jarlsted','Lydersted','Bolasted','Ravested','Hellested','Hornsted','Hejsted','Sommersted','Brammingsted','Vardested','Norrested','Grimsted','Ognasted','Eidsted','Gersted','Asested','Gunnsted','Hammarsted','Einarsted','Skallested','Halfdansted','Ratarsted','Lugnisted','Leifsted','Lorrested'])"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Brammingsted",
     "original": "Brammingsted",
     "translation": "踏雪城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tondersted','Jarlsted','Lydersted','Bolasted','Ravested','Hellested','Hornsted','Hejsted','Sommersted','Brammingsted','Vardested','Norrested','Grimsted','Ognasted','Eidsted','Gersted','Asested','Gunnsted','Hammarsted','Einarsted','Skallested','Halfdansted','Ratarsted','Lugnisted','Leifsted','Lorrested'])"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Jarlsted",
     "original": "Jarlsted",
     "translation": "雅尔城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tondersted','Jarlsted','Lydersted','Bolasted','Ravested','Hellested','Hornsted','Hejsted','Sommersted','Brammingsted','Vardested','Norrested','Grimsted','Ognasted','Eidsted','Gersted','Asested','Gunnsted','Hammarsted','Einarsted','Skallested','Halfdansted','Ratarsted','Lugnisted','Leifsted','Lorrested'])"
   },
   {
@@ -52,7 +52,7 @@
     "key": "A large city and trading hub surrounded by barren tundra",
     "original": "A large city and trading hub surrounded by barren tundra",
     "translation": "一座被荒芜苔原包围的大城市兼贸易中心",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.UIDescription = 'A large city and trading hub surrounded by barren tundra'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Vardested",
     "original": "Vardested",
     "translation": "岩城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tondersted','Jarlsted','Lydersted','Bolasted','Ravested','Hellested','Hornsted','Hejsted','Sommersted','Brammingsted','Vardested','Norrested','Grimsted','Ognasted','Eidsted','Gersted','Asested','Gunnsted','Hammarsted','Einarsted','Skallested','Halfdansted','Ratarsted','Lugnisted','Leifsted','Lorrested'])"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Eidsted",
     "original": "Eidsted",
     "translation": "峡城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tondersted','Jarlsted','Lydersted','Bolasted','Ravested','Hellested','Hornsted','Hejsted','Sommersted','Brammingsted','Vardested','Norrested','Grimsted','Ognasted','Eidsted','Gersted','Asested','Gunnsted','Hammarsted','Einarsted','Skallested','Halfdansted','Ratarsted','Lugnisted','Leifsted','Lorrested'])"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Sommersted",
     "original": "Sommersted",
     "translation": "如夏城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tondersted','Jarlsted','Lydersted','Bolasted','Ravested','Hellested','Hornsted','Hejsted','Sommersted','Brammingsted','Vardested','Norrested','Grimsted','Ognasted','Eidsted','Gersted','Asested','Gunnsted','Hammarsted','Einarsted','Skallested','Halfdansted','Ratarsted','Lugnisted','Leifsted','Lorrested'])"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Surrounded by barren tundra, this large city has lasted as an important trading hub and home to thinkers and fine arts.",
     "original": "Surrounded by barren tundra, this large city has lasted as an important trading hub and home to thinkers and fine arts.",
     "translation": "这座被荒芜苔原包围的大型城市，不仅长期都是重要的贸易枢纽，还是思想家、艺术家的家园。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Surrounded by barren tundra, this large city has lasted as an important trading hub and home to thinkers and fine arts.'"
   },
   {
@@ -100,7 +100,7 @@
     "key": "Grimsted",
     "original": "Grimsted",
     "translation": "草芜城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tondersted','Jarlsted','Lydersted','Bolasted','Ravested','Hellested','Hornsted','Hejsted','Sommersted','Brammingsted','Vardested','Norrested','Grimsted','Ognasted','Eidsted','Gersted','Asested','Gunnsted','Hammarsted','Einarsted','Skallested','Halfdansted','Ratarsted','Lugnisted','Leifsted','Lorrested'])"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Lydersted",
     "original": "Lydersted",
     "translation": "庇雪城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tondersted','Jarlsted','Lydersted','Bolasted','Ravested','Hellested','Hornsted','Hejsted','Sommersted','Brammingsted','Vardested','Norrested','Grimsted','Ognasted','Eidsted','Gersted','Asested','Gunnsted','Hammarsted','Einarsted','Skallested','Halfdansted','Ratarsted','Lugnisted','Leifsted','Lorrested'])"
   },
   {
@@ -124,7 +124,7 @@
     "key": "Hellested",
     "original": "Hellested",
     "translation": "平岩城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tondersted','Jarlsted','Lydersted','Bolasted','Ravested','Hellested','Hornsted','Hejsted','Sommersted','Brammingsted','Vardested','Norrested','Grimsted','Ognasted','Eidsted','Gersted','Asested','Gunnsted','Hammarsted','Einarsted','Skallested','Halfdansted','Ratarsted','Lugnisted','Leifsted','Lorrested'])"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Norrested",
     "original": "Norrested",
     "translation": "硬地城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tondersted','Jarlsted','Lydersted','Bolasted','Ravested','Hellested','Hornsted','Hejsted','Sommersted','Brammingsted','Vardested','Norrested','Grimsted','Ognasted','Eidsted','Gersted','Asested','Gunnsted','Hammarsted','Einarsted','Skallested','Halfdansted','Ratarsted','Lugnisted','Leifsted','Lorrested'])"
   },
   {
@@ -140,7 +140,7 @@
     "key": "Ognasted",
     "original": "Ognasted",
     "translation": "火炉城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tondersted','Jarlsted','Lydersted','Bolasted','Ravested','Hellested','Hornsted','Hejsted','Sommersted','Brammingsted','Vardested','Norrested','Grimsted','Ognasted','Eidsted','Gersted','Asested','Gunnsted','Hammarsted','Einarsted','Skallested','Halfdansted','Ratarsted','Lugnisted','Leifsted','Lorrested'])"
   },
   {
@@ -164,7 +164,7 @@
     "key": "Gersted",
     "original": "Gersted",
     "translation": "霜城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tondersted','Jarlsted','Lydersted','Bolasted','Ravested','Hellested','Hornsted','Hejsted','Sommersted','Brammingsted','Vardested','Norrested','Grimsted','Ognasted','Eidsted','Gersted','Asested','Gunnsted','Hammarsted','Einarsted','Skallested','Halfdansted','Ratarsted','Lugnisted','Leifsted','Lorrested'])"
   },
   {
@@ -180,7 +180,7 @@
     "key": "Hejsted",
     "original": "Hejsted",
     "translation": "丘城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tondersted','Jarlsted','Lydersted','Bolasted','Ravested','Hellested','Hornsted','Hejsted','Sommersted','Brammingsted','Vardested','Norrested','Grimsted','Ognasted','Eidsted','Gersted','Asested','Gunnsted','Hammarsted','Einarsted','Skallested','Halfdansted','Ratarsted','Lugnisted','Leifsted','Lorrested'])"
   },
   {
@@ -188,7 +188,7 @@
     "key": "Tondersted",
     "original": "Tondersted",
     "translation": "火种城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tondersted','Jarlsted','Lydersted','Bolasted','Ravested','Hellested','Hornsted','Hejsted','Sommersted','Brammingsted','Vardested','Norrested','Grimsted','Ognasted','Eidsted','Gersted','Asested','Gunnsted','Hammarsted','Einarsted','Skallested','Halfdansted','Ratarsted','Lugnisted','Leifsted','Lorrested'])"
   },
   {
@@ -196,7 +196,7 @@
     "key": "Halfdansted",
     "original": "Halfdansted",
     "translation": "先王城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tondersted','Jarlsted','Lydersted','Bolasted','Ravested','Hellested','Hornsted','Hejsted','Sommersted','Brammingsted','Vardested','Norrested','Grimsted','Ognasted','Eidsted','Gersted','Asested','Gunnsted','Hammarsted','Einarsted','Skallested','Halfdansted','Ratarsted','Lugnisted','Leifsted','Lorrested'])"
   },
   {
@@ -204,7 +204,7 @@
     "key": "Asested",
     "original": "Asested",
     "translation": "诸神城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tondersted','Jarlsted','Lydersted','Bolasted','Ravested','Hellested','Hornsted','Hejsted','Sommersted','Brammingsted','Vardested','Norrested','Grimsted','Ognasted','Eidsted','Gersted','Asested','Gunnsted','Hammarsted','Einarsted','Skallested','Halfdansted','Ratarsted','Lugnisted','Leifsted','Lorrested'])"
   },
   {
@@ -212,7 +212,7 @@
     "key": "Lorrested",
     "original": "Lorrested",
     "translation": "力量城",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tondersted','Jarlsted','Lydersted','Bolasted','Ravested','Hellested','Hornsted','Hejsted','Sommersted','Brammingsted','Vardested','Norrested','Grimsted','Ognasted','Eidsted','Gersted','Asested','Gunnsted','Hammarsted','Einarsted','Skallested','Halfdansted','Ratarsted','Lugnisted','Leifsted','Lorrested'])"
   },
   {

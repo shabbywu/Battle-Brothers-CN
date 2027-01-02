@@ -4,7 +4,7 @@
     "key": "Suffered an injury",
     "original": "Suffered an injury",
     "translation": "身负一处创伤",
-    "stage": 1,
+    "stage": 5,
     "context": "this.worsenMood(this.Const.MoodChange.Injury, 'Suffered an injury')"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Acts in ",
     "original": "Acts in ",
     "translation": "将在",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Acts in ' + turnsToGo + turnsToGo > 1 ? ' turns' : ' turn'"
   },
   {
@@ -28,7 +28,7 @@
     "key": " died in battle",
     "original": " died in battle",
     "translation": "在战斗中丧生",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.worsenMood(this.Const.MoodChange.BrotherDied, this.getName() + ' died in battle')"
   },
   {
@@ -36,7 +36,7 @@
     "key": "[/b] damage",
     "original": "[/b] damage",
     "translation": "[/b]点伤害",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.logEx(this.Const.UI.getColorizedEntityName(this) + \"'s armor is hit for [b]\" + this.Math.floor(_hitInfo.DamageArmor) + '[/b] damage')"
   },
   {
@@ -44,7 +44,7 @@
     "key": " has died",
     "original": " has died",
     "translation": "死了",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.logEx(this.Const.UI.getColorizedEntityName(this) + ' has died')"
   },
   {
@@ -52,7 +52,7 @@
     "key": " has rallied",
     "original": " has rallied",
     "translation": "振作了起来",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(this) + ' has rallied')"
   },
   {
@@ -60,7 +60,7 @@
     "key": " is struck down",
     "original": " is struck down",
     "translation": "被击倒了",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.logEx(this.Const.UI.getColorizedEntityName(this) + ' is struck down')"
   },
   {
@@ -76,7 +76,7 @@
     "key": " turns",
     "original": " turns",
     "translation": "回合后行动",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Acts in ' + turnsToGo + turnsToGo > 1 ? ' turns' : ' turn'"
   },
   {
@@ -84,7 +84,7 @@
     "key": " has died.",
     "original": " has died.",
     "translation": "死了。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logDebug(this.getName() + ' has died.')"
   },
   {
@@ -92,7 +92,7 @@
     "key": "]Not currently in sight[/color]",
     "original": "]Not currently in sight[/color]",
     "translation": "]目前不在视野范围内[/color]",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + ']Not currently in sight[/color]'"
   },
   {
@@ -108,7 +108,7 @@
     "key": " has struck down ",
     "original": " has struck down ",
     "translation": "击倒了",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.logEx(this.Const.UI.getColorizedEntityName(_killer) + ' has struck down ' + this.Const.UI.getColorizedEntityName(this))"
   },
   {
@@ -116,7 +116,7 @@
     "key": " has retreated from battle",
     "original": " has retreated from battle",
     "translation": "撤出了战斗",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(this) + ' has retreated from battle')"
   },
   {
@@ -124,7 +124,7 @@
     "key": " has nine lives!",
     "original": " has nine lives!",
     "translation": "是九命猫！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.logEx(this.Const.UI.getColorizedEntityName(this) + ' has nine lives!')"
   },
   {
@@ -132,7 +132,7 @@
     "key": "[/b] damage and suffers ",
     "original": "[/b] damage and suffers ",
     "translation": "[/b]点伤害，身受",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.logEx(this.Const.UI.getColorizedEntityName(this) + \"'s \" + this.Const.Strings.BodyPartName[_hitInfo.BodyPart] + ' is hit for [b]' + this.Math.floor(damage) + '[/b] damage and suffers ' + injury.getNameOnly() + '!')"
   },
   {
@@ -148,7 +148,7 @@
     "key": "Hidden Opponent",
     "original": "Hidden Opponent",
     "translation": "隐藏对手",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Hidden Opponent'"
   },
   {
@@ -156,7 +156,7 @@
     "key": "Acting right now!",
     "original": "Acting right now!",
     "translation": "正在行动！",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Acting right now!'"
   },
   {
@@ -172,7 +172,7 @@
     "key": " is unconscious.",
     "original": " is unconscious.",
     "translation": "失去意识。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logDebug(this.getName() + ' is unconscious.')"
   },
   {
@@ -196,7 +196,7 @@
     "key": " discovered!",
     "original": " discovered!",
     "translation": "出现了！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(this) + ' discovered!')"
   },
   {
@@ -204,7 +204,7 @@
     "key": "Turn started for ",
     "original": "Turn started for ",
     "translation": "角色回合开始：",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logDebug('Turn started for ' + this.getName())"
   },
   {
@@ -244,7 +244,7 @@
     "key": " turn",
     "original": " turn",
     "translation": "回合后行动",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Acts in ' + turnsToGo + turnsToGo > 1 ? ' turns' : ' turn'"
   }
 ]

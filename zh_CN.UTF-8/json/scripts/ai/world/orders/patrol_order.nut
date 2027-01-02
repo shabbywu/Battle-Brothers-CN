@@ -4,6 +4,6 @@
     "key": "Patrolling",
     "original": "Patrolling",
     "translation": "巡逻中",
-    "stage": 1
+    "stage": 5
   }
 ]

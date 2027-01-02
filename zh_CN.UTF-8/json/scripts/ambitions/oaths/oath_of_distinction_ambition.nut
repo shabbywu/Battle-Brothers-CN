@@ -4,7 +4,7 @@
     "key": " times (",
     "original": " times (",
     "translation": " 次(",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'You gain extra Renown if one of your men levels up ' + this.getBonusObjectiveGoal() + ' times (' + this.getBonusObjectiveProgress() + '/' + this.getBonusObjectiveGoal() + ').';"
   },
   {
@@ -20,7 +20,7 @@
     "key": "{For Young Anselm! | As Oathtakers! | And death to the Oathbringers!}",
     "original": "{For Young Anselm! | As Oathtakers! | And death to the Oathbringers!}",
     "translation": "{为了小安瑟姆！ | 执誓者万岁！ | 给渡誓者以死亡！}",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.SuccessButtonText = '{For Young Anselm! | As Oathtakers! | And death to the Oathbringers!}'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Young Anselm frequently pursued solitude, sometimes even on the battlefield. \"Prove yourself worthy in such a manner that not even the old gods may claim their eyes have erred in what glories they have seen.\"",
     "original": "Young Anselm frequently pursued solitude, sometimes even on the battlefield. \"Prove yourself worthy in such a manner that not even the old gods may claim their eyes have erred in what glories they have seen.\"",
     "translation": "即便是在战场上，小安瑟姆也时常寻求独处。“所谓证明自己，就是取得上至旧神都不会觉得看走眼了的荣耀。”",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.TooltipText = 'Young Anselm frequently pursued solitude, sometimes even on the battlefield. \"Prove yourself worthy in such a manner that not even the old gods may claim their eyes have erred in what glories they have seen.\"'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "You gain extra Renown if one of your men levels up ",
     "original": "You gain extra Renown if one of your men levels up ",
     "translation": "额外名望：让你的一位战团成员升级",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'You gain extra Renown if one of your men levels up ' + this.getBonusObjectiveGoal() + ' times (' + this.getBonusObjectiveProgress() + '/' + this.getBonusObjectiveGoal() + ').';"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Your men gain no experience for allied kills.",
     "original": "Your men gain no experience for allied kills.",
     "translation": "你的人不会从队友的击杀中获得经验。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.OathBurdenText = 'Your men gain no experience for allied kills.'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "Truly distinguished are those who can follow Young Anselm's teachings.\nLet us take an Oath of Distinction and prove ourselves worthy to walk in his path!",
     "original": "Truly distinguished are those who can follow Young Anselm's teachings.\nLet us take an Oath of Distinction and prove ourselves worthy to walk in his path!",
     "translation": "能够遵循小安瑟姆教诲的人才称得上是杰出。\n让我们立下超群誓言，证明我们有资格走他的路！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.ButtonText = \"Truly distinguished are those who can follow Young Anselm's teachings.\nLet us take an Oath of Distinction and prove ourselves worthy to walk in his path!\""
   },
   {
@@ -84,7 +84,7 @@
     "key": "[img]gfx/ui/events/event_180.png[/img]{Many swordmasters practice solitude. The thought is that they are not fighting the men in front of them, they are fighting for the spaces in between. While you cannot possibly understand the small nuances which diffe",
     "original": "[img]gfx/ui/events/event_180.png[/img]{Many swordmasters practice solitude. The thought is that they are not fighting the men in front of them, they are fighting for the spaces in between. While you cannot possibly understand the small nuances which differentiate a swordmaster from a would be sellsword hacking at air, you realize the kernel of truth in the axiom. Oathtakers, though honorable and diligent, are still at heart brutally courageous and absurdly overconfident. The Oath of Distinction followed the swordmaster's art in spirit, and the Oathtaker's in mind. Standing out on their own, each man sought to prove himself to his own accord and prove himself worthy of others' praise. And if any unbiased laity happened to be watching, then it'd be damn impossible to say the %companyname% did not distinguish itself as a fine outfit.\n\nBut distinction be damned. We can't be glory hogging for all our days! Onto the next Oath!}",
     "translation": "[img]gfx/ui/events/event_180.png[/img]{许多剑术大师都行独处之道。他们战斗时，争的并非如何击倒面前的对手，而是如何掌控双方之间的空间。或许你并不理解剑术大师和佣兵挥剑时的个中差别，但是其中的核心理念不言自明。执誓者，固然追求荣誉，勤勤恳恳，却执于蛮勇，刚愎自用。超群誓言取剑术大师技艺之神，怀执誓者之志。对任何人都是一样，只有独立证明过自己，面对别人的称赞才能问心无愧。以后要是碰巧有普通信徒看到我们，只要他没有什么偏见，他就绝对不能否认，%companyname%是一支身手不凡的队伍。\n\n但还是让什么超群见鬼去吧。我们总不能一辈子都把荣耀独占了！让我们立下新的誓言！}",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.SuccessText = \"[img]gfx/ui/events/event_180.png[/img]{Many swordmasters practice solitude. The thought is that they are not fighting the men in front of them, they are fighting for the spaces in between. While you cannot possibly understand the small nuances which differentiate a swordmaster from a would be sellsword hacking at air, you realize the kernel of truth in the axiom. Oathtakers, though honorable and diligent, are still at heart brutally courageous and absurdly overconfident. The Oath of Distinction followed the swordmaster's art in spirit, and the Oathtaker's in mind. Standing out on their own, each man sought to prove himself to his own accord and prove himself worthy of others' praise. And if any unbiased laity happened to be watching, then it'd be damn impossible to say the %companyname% did not distinguish itself as a fine outfit.\n\nBut distinction be damned. We can't be glory hogging for all our days! Onto the next Oath!}\""
   },
   {

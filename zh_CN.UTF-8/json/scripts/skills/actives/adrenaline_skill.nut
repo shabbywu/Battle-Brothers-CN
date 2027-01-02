@@ -4,7 +4,7 @@
     "key": "Feel the adrenaline rushing through your veins as you seize the opportunity to act faster than your opponent.",
     "original": "Feel the adrenaline rushing through your veins as you seize the opportunity to act faster than your opponent.",
     "translation": "感受血管里奔涌的肾上腺素，抓住机会抢先对手行动。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Feel the adrenaline rushing through your veins as you seize the opportunity to act faster than your opponent.'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Puts this character first in next round's turn order",
     "original": "Puts this character first in next round's turn order",
     "translation": "让这个角色在下一轮中第一个行动",
-    "stage": 1,
+    "stage": 5,
     "context": "text = \"Puts this character first in next round's turn order\""
   },
   {

@@ -20,7 +20,7 @@
     "key": "Enjoyed being in a forest",
     "original": "Enjoyed being in a forest",
     "translation": "喜欢在森林里",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Forestlover.improveMood(1.0, 'Enjoyed being in a forest')"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Good for him.",
     "original": "Good for him.",
     "translation": "为他感到高兴。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Good for him.'"
   }
 ]

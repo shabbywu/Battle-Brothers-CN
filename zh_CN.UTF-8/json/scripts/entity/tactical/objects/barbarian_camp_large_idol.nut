@@ -4,7 +4,7 @@
     "key": "Wooden Idol",
     "original": "Wooden Idol",
     "translation": "木制神像",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'Wooden Idol';"
   },
   {
@@ -12,7 +12,7 @@
     "key": "A barbarian idol carved from wood.",
     "original": "A barbarian idol carved from wood.",
     "translation": "一座野蛮人木刻神像。",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'A barbarian idol carved from wood.';"
   }
 ]

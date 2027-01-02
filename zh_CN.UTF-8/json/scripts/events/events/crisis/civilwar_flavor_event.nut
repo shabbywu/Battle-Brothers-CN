@@ -20,7 +20,7 @@
     "key": "Such is war.",
     "original": "Such is war.",
     "translation": "这就是战争。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Such is war.'"
   }
 ]

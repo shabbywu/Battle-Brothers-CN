@@ -4,7 +4,7 @@
     "key": "This location has fortifications",
     "original": "This location has fortifications",
     "translation": "地点设有防御工事",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'This location has fortifications'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "This location is ",
     "original": "This location is ",
     "translation": "地点位于",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'This location is ' + this.Const.Strings.TerrainAlternative[this.getTile().Type]"
   }
 ]

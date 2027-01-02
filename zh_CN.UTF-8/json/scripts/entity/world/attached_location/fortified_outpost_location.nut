@@ -12,7 +12,7 @@
     "key": "Large barracks housing a host of professional soldiers.",
     "original": "Large barracks housing a host of professional soldiers.",
     "translation": "居住着大量正规军的大型兵营。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Large barracks housing a host of professional soldiers.'"
   }
 ]

@@ -12,7 +12,7 @@
     "key": "You'd think a shepherd would have no place in the company of sellsword and, eventually, %name% agreed. He left the %companyname% not long after you and last you heard he was back to tending his sheep. While most men left the company in poor spirits, %name",
     "original": "You'd think a shepherd would have no place in the company of sellsword and, eventually, %name% agreed. He left the %companyname% not long after you and last you heard he was back to tending his sheep. While most men left the company in poor spirits, %name%'s injuries did not bring down his docile lifestyle of staring at fluffy white critters about as dangerous as a bad dream.",
     "translation": "你认为一个牧羊人在雇佣军的队伍中会格格不入，而最终%name%也认同了这一点。你离开%companyname%后不久，他也走了，据你最后听到的消息，他又回到了放羊的生活中。虽然大多数人在离开战团时情绪低落，但%name%身上的伤却没妨碍他安稳度日，整天看着一群白绒绒的小家伙，顶多跟一场噩梦一样危险。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.BadEnding = \"You'd think a shepherd would have no place in the company of sellsword and, eventually, %name% agreed. He left the %companyname% not long after you and last you heard he was back to tending his sheep. While most men left the company in poor spirits, %name%'s injuries did not bring down his docile lifestyle of staring at fluffy white critters about as dangerous as a bad dream.\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "Hoofmind",
     "original": "Hoofmind",
     "translation": "蹄心",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hoofmind'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "the Goatman",
     "original": "the Goatman",
     "translation": "山羊人",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Goatman'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "the Shepherd",
     "original": "the Shepherd",
     "translation": "牧羊人",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Shepherd'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "the Humble",
     "original": "the Humble",
     "translation": "谦卑者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Humble'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "the Peaceful",
     "original": "the Peaceful",
     "translation": "平和者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Peaceful'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "the Sheep",
     "original": "the Sheep",
     "translation": "羊",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Sheep'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "It was unusual that a shepherd such as %name% ever found his way into a company of sellswords, but he did prove himself an able warrior. With injuries mounting, he eventually retired, returning to a meadow, staff in hand, and herding sheep until his final",
     "original": "It was unusual that a shepherd such as %name% ever found his way into a company of sellswords, but he did prove himself an able warrior. With injuries mounting, he eventually retired, returning to a meadow, staff in hand, and herding sheep until his final, peaceful days.",
     "translation": "像%name%这样加入佣兵战团的牧羊人是十分不寻常的，但他证明了自己是一个出色的战士。随着伤病不断增多，他最终选择退役，拄着手杖回到牧场放羊，直到最后的平静日子。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.GoodEnding = 'It was unusual that a shepherd such as %name% ever found his way into a company of sellswords, but he did prove himself an able warrior. With injuries mounting, he eventually retired, returning to a meadow, staff in hand, and herding sheep until his final, peaceful days.'"
   }
 ]

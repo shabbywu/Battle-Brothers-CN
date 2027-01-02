@@ -4,7 +4,7 @@
     "key": "%monk% the monk! Can you find a peaceful resolution?",
     "original": "%monk% the monk! Can you find a peaceful resolution?",
     "translation": "%monk% 僧侣！ 你能找到一个和平的解决办法吗？",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = '%monk% the monk! Can you find a peaceful resolution?'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "May the strongest man win.",
     "original": "May the strongest man win.",
     "translation": "愿最强者获胜。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'May the strongest man win.'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "[/color] Melee Skill",
     "original": "[/color] Melee Skill",
     "translation": "[/color] 近战技能",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.HedgeKnight2.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+' + v + '[/color] Melee Skill'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "This is getting out of hand. Everyone, stop them!",
     "original": "This is getting out of hand. Everyone, stop them!",
     "translation": "这可就有点过头了。 大家一起上，拉开他们！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'This is getting out of hand. Everyone, stop them!'"
   },
   {
@@ -52,7 +52,7 @@
     "key": " gains [color=",
     "original": " gains [color=",
     "translation": " 获得了 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Monk.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+2[/color] Resolve'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "A death in battle for %hedgeknight1%, at least.",
     "original": "A death in battle for %hedgeknight1%, at least.",
     "translation": "至少 %hedgeknight1% 也算是战死的。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'A death in battle for %hedgeknight1%, at least.'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Thank the gods.",
     "original": "Thank the gods.",
     "translation": "感谢诸神。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Thank the gods.'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "[img]gfx/ui/events/event_35.png[/img]You find %hedgeknight1% with a great sword in hand and %hedgeknight2% is twirling a giant axe around like a child would a stick. Most of the men have cleared out. %nonhedgeknight% explains that the two {have unfinished",
     "original": "[img]gfx/ui/events/event_35.png[/img]You find %hedgeknight1% with a great sword in hand and %hedgeknight2% is twirling a giant axe around like a child would a stick. Most of the men have cleared out. %nonhedgeknight% explains that the two {have unfinished business from a jousting tournament | met before on the battlefield, on opposite sides, and now look to continue a battle long past | seek to end a dispute between them by the old tradition of mortal combat}. Another brother steps forward, begging that the hedge knights put their differences aside, but %hedgeknight2% throws him out of the way. Golems of might and terror that they are, perhaps it is wise to seek an end to this confrontation?",
     "translation": "[img]gfx/ui/events/event_35.png[/img]只见 %hedgeknight1% 紧紧握着一把大剑，%hedgeknight2% 如小孩耍木棍般舞着一柄巨斧。 其他队友都躲在一旁不敢上前。%nonhedgeknight% 解释说他俩 {之前在一场马上骑枪比武中结了梁子 | 之前在战场上交过手，现在还想再分个高下 | 想按旧俗以一场生死决斗了结恩怨}。 一位兄弟站了出来，恳求他俩放下隔阂，却被 %hedgeknight2% 一把推开。 这两个家伙简直是力大无穷的恐怖魔像，或许还是想办法制止这场对峙为妙？",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = '[img]gfx/ui/events/event_35.png[/img]You find %hedgeknight1% with a great sword in hand and %hedgeknight2% is twirling a giant axe around like a child would a stick. Most of the men have cleared out. %nonhedgeknight% explains that the two {have unfinished business from a jousting tournament | met before on the battlefield, on opposite sides, and now look to continue a battle long past | seek to end a dispute between them by the old tradition of mortal combat}. Another brother steps forward, begging that the hedge knights put their differences aside, but %hedgeknight2% throws him out of the way. Golems of might and terror that they are, perhaps it is wise to seek an end to this confrontation?'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "[img]gfx/ui/events/event_35.png[/img]%nonhedgeknight% calls out to you, asking you to stop the fight. The two hedge knights look over, each breath heaving their massive chests. You throw a dismissive hand. The knights nod and charge one another. The clash",
     "original": "[img]gfx/ui/events/event_35.png[/img]%nonhedgeknight% calls out to you, asking you to stop the fight. The two hedge knights look over, each breath heaving their massive chests. You throw a dismissive hand. The knights nod and charge one another. The clash is loud, metal-shattering, bone-crunching. Growls follow every attempt to kill, so sonorous become the weapon swings. The sword catches the shaft of the giant axe and the two blades snap against one another. The hedge knights exchange cruel stares over the crossing, then quickly disarm and pull daggers, stabbing each other repeatedly as they fall to the ground. Neither man seems the least bit bothered by the wounds. They give up on the pitiful daggers and turn to using their own mitts, punching each other so fiercely you see teeth scattering amongst the bloodsprays.\n\nAgain, the company looks to you for guidance as it is becoming readily obvious that these men seek to fight to a finish.",
     "translation": "[img]gfx/ui/events/event_35.png[/img]%nonhedgeknight% 请求你阻止这场争斗。 两个流浪骑士把视线转向你，壮硕的胸膛上下起伏。 你满不在乎地挥了挥手。 他们微微点头，随后向对方发起猛冲。 金铁相交，碰撞声不绝于耳。 两人咆哮着试图杀死对方，声音之洪亮已经隐隐盖过了兵刃的破空声。 这把剑切住了巨大斧头的柄，两刃相互咬合。 他们恶狠狠地对视一眼，不约而同地丢开兵器，掏出匕首，一下又一下地猛扎对方，直至一同摔倒在地。 看来哪怕是遍体鳞伤也不足以让这两头人形怪物停止争斗。 武器很快又从匕首换成了自己的拳头，鲜血与碎齿四下飞溅。\n\n队员们再次向你投来求助的眼神，显然，若不出手干预，这场争斗必定会以一位流浪骑士的死亡收场。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = '[img]gfx/ui/events/event_35.png[/img]%nonhedgeknight% calls out to you, asking you to stop the fight. The two hedge knights look over, each breath heaving their massive chests. You throw a dismissive hand. The knights nod and charge one another. The clash is loud, metal-shattering, bone-crunching. Growls follow every attempt to kill, so sonorous become the weapon swings. The sword catches the shaft of the giant axe and the two blades snap against one another. The hedge knights exchange cruel stares over the crossing, then quickly disarm and pull daggers, stabbing each other repeatedly as they fall to the ground. Neither man seems the least bit bothered by the wounds. They give up on the pitiful daggers and turn to using their own mitts, punching each other so fiercely you see teeth scattering amongst the bloodsprays.\n\nAgain, the company looks to you for guidance as it is becoming readily obvious that these men seek to fight to a finish.'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Killed in a duel by ",
     "original": "Killed in a duel by ",
     "translation": "在决斗中死于 ",
-    "stage": 1,
+    "stage": 5,
     "context": "KilledBy = 'Killed in a duel by ' + _event.m.HedgeKnight1.getName()"
   },
   {
@@ -100,7 +100,7 @@
     "key": " suffers light wounds",
     "original": " suffers light wounds",
     "translation": "受到了轻微伤",
-    "stage": 1,
+    "stage": 5,
     "context": "text = bro.getName() + ' suffers light wounds'"
   },
   {
@@ -116,7 +116,7 @@
     "key": "A death in battle for %hedgeknight2%, at least.",
     "original": "A death in battle for %hedgeknight2%, at least.",
     "translation": "至少 %hedgeknight2% 也算是战死的。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'A death in battle for %hedgeknight2%, at least.'"
   },
   {
@@ -124,7 +124,7 @@
     "key": "A thousand crowns to both of you to stop this madness now!",
     "original": "A thousand crowns to both of you to stop this madness now!",
     "translation": "每人一千克朗，现在就给我停手！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'A thousand crowns to both of you to stop this madness now!'"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Concerned about you bribing men to stop their fight",
     "original": "Concerned about you bribing men to stop their fight",
     "translation": "担心你花钱收买打架的两人，让他们停手",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.worsenMood(1.0, 'Concerned about you bribing men to stop their fight')"
   },
   {
@@ -140,7 +140,7 @@
     "key": "[img]gfx/ui/events/event_05.png[/img]The monk nods, stepping forward and calmly walking between the two men. His hands are raised, the fingers trailing to and fro as they mimic the shapes of old religious rites. He speaks of the gods and how they judge me",
     "original": "[img]gfx/ui/events/event_05.png[/img]The monk nods, stepping forward and calmly walking between the two men. His hands are raised, the fingers trailing to and fro as they mimic the shapes of old religious rites. He speaks of the gods and how they judge men for what they are and what they do. He says that some gods might find this battle favorable, but that most would not. Most of all, though, the monk says that if they truly wish to fight, then there is plenty of room for that after they die. However, if they kill one another, the loser is given great prestige in the afterlife, and the winner will not, for this violence serves no purpose than to give the victor pride. Surprisingly, this oddity in religious rules calms the men down. The monk invites them to talk more and they do so, the three walking off, hands gesticulating, backs arching in bellowing laughter. As for the rest of the company, they just seem happy nobody got killed.",
     "translation": "[img]gfx/ui/events/event_05.png[/img]僧侣点头，冷静地走上前拦在两人之间。 他抬起手，摆出各种古老的宗教手势。 他开始讲述诸神如何根据人的本性和行为来评判世人。 有些神也许会认可这场争斗，但绝非大多数神。 更重要的是，僧侣说，如果他们真的想战斗，两人大可死后在冥间尽情比武。 可要是现在自相残杀，败者死后将享有崇高的威望，胜者却享受不到，因为这种暴力除了满足胜者的虚荣心外毫无用处。 令人惊讶的是，这些奇怪的宗教规矩似乎使两人冷静了下来。 僧侣邀请两人进一步细谈，他们三个并排走着，拱着背，挥着手，谈笑风生。 至于其他队员们，他们也挺高兴没闹出人命。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = '[img]gfx/ui/events/event_05.png[/img]The monk nods, stepping forward and calmly walking between the two men. His hands are raised, the fingers trailing to and fro as they mimic the shapes of old religious rites. He speaks of the gods and how they judge men for what they are and what they do. He says that some gods might find this battle favorable, but that most would not. Most of all, though, the monk says that if they truly wish to fight, then there is plenty of room for that after they die. However, if they kill one another, the loser is given great prestige in the afterlife, and the winner will not, for this violence serves no purpose than to give the victor pride. Surprisingly, this oddity in religious rules calms the men down. The monk invites them to talk more and they do so, the three walking off, hands gesticulating, backs arching in bellowing laughter. As for the rest of the company, they just seem happy nobody got killed.'"
   },
   {
@@ -148,7 +148,7 @@
     "key": "Show me to them.",
     "original": "Show me to them.",
     "translation": "我去看看他们。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Show me to them.'"
   },
   {
@@ -156,7 +156,7 @@
     "key": "[/color] Melee Defense",
     "original": "[/color] Melee Defense",
     "translation": "[/color] 近战防御",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.HedgeKnight2.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+' + v + '[/color] Melee Defense'"
   },
   {
@@ -164,7 +164,7 @@
     "key": "[img]gfx/ui/events/event_05.png[/img]%nonhedgeknight% sprints into your tent, nearly taking out one of the stakes and bringing the whole thing down. Sweat flies off his face and onto your maps. You look at the man with a stare that demands a good answer f",
     "original": "[img]gfx/ui/events/event_05.png[/img]%nonhedgeknight% sprints into your tent, nearly taking out one of the stakes and bringing the whole thing down. Sweat flies off his face and onto your maps. You look at the man with a stare that demands a good answer for what he's doing. He explains that the hedge knights %hedgeknight1% and %hedgeknight2% are getting into it. They've both picked up weapons and look about ready to kill each other. Having the two largest men in the company do battle probably isn't best for the health of... well, everyone. You quickly rush to the scene.",
     "translation": "[img]gfx/ui/events/event_05.png[/img]%nonhedgeknight% 急着投胎似的冲进你的大帐，在固定桩上绊了一跤，险些把整个帐篷都扯倒。 豆大的汗珠不住地从他脸上滴下，打湿了你的地图。 你盯着他，让他解释一下这整的是哪一出。 他忙说 %hedgeknight1% 和 %hedgeknight2% 那俩流浪骑士闹起来了。 两人都抄着家伙，看架势多半是要玩命。 让队里块头最大的两个家伙打上一场对你甚至是对整个战团而言可都不是件…好事。 你连忙赶去现场。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]%nonhedgeknight% sprints into your tent, nearly taking out one of the stakes and bringing the whole thing down. Sweat flies off his face and onto your maps. You look at the man with a stare that demands a good answer for what he's doing. He explains that the hedge knights %hedgeknight1% and %hedgeknight2% are getting into it. They've both picked up weapons and look about ready to kill each other. Having the two largest men in the company do battle probably isn't best for the health of... well, everyone. You quickly rush to the scene.\""
   },
   {
@@ -172,7 +172,7 @@
     "key": "]+2[/color] Resolve",
     "original": "]+2[/color] Resolve",
     "translation": "]+2[/color] 决心",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Monk.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+2[/color] Resolve'"
   },
   {
@@ -180,7 +180,7 @@
     "key": "]2000[/color] Crowns",
     "original": "]2000[/color] Crowns",
     "translation": "]2000[/color]克朗",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You lose [color=' + this.Const.UI.Color.NegativeEventValue + ']2000[/color] Crowns'"
   },
   {
@@ -188,7 +188,7 @@
     "key": "Angry about you bribing men to stop their fight",
     "original": "Angry about you bribing men to stop their fight",
     "translation": "因你花钱收买打架的两人让他们停手而生气",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.worsenMood(2.0, 'Angry about you bribing men to stop their fight')"
   },
   {
@@ -196,7 +196,7 @@
     "key": " has died",
     "original": " has died",
     "translation": "死了",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.HedgeKnight1.getName() + ' has died'"
   },
   {
@@ -204,7 +204,7 @@
     "key": "[img]gfx/ui/events/event_35.png[/img]The two hedge knights stand there, eyes only on their opponent and with no regard to your words, each breath heaving their massive chests. A short moment and they charge one another. The clash is loud, metal-shattering",
     "original": "[img]gfx/ui/events/event_35.png[/img]The two hedge knights stand there, eyes only on their opponent and with no regard to your words, each breath heaving their massive chests. A short moment and they charge one another. The clash is loud, metal-shattering, bone-crunching. Growls follow every attempt to kill, so sonorous become the weapon swings. The sword catches the shaft of the giant axe and the two blades snap against one another. The hedge knights exchange cruel stares over the crossing, then quickly disarm and pull daggers, stabbing each other repeatedly as they fall to the ground. Neither man seems the least bit bothered by the wounds. They give up on the pitiful daggers and turn to using their own mitts, punching each other so fiercely you see teeth scattering amongst the bloodsprays.\n\nThe company looks to you for guidance as it is becoming readily obvious that these men seek to fight to a finish.",
     "translation": "[img]gfx/ui/events/event_35.png[/img]两个流浪骑士对你的劝阻充耳不闻，只是死死盯着对方，壮硕的胸膛上下起伏。 少顷，他们向对方发起猛冲。 金铁相交，碰撞声不绝于耳。 两人咆哮着试图杀死对方，声音之洪亮已经隐隐盖过了兵刃的破空声。 这把剑切住了巨大斧头的柄，两刃相互咬合。 他们恶狠狠地对视一眼，不约而同地丢开兵器，掏出匕首，一下又一下地猛扎对方，直至一同摔倒在地。 看来哪怕是遍体鳞伤也不足以让这两头人形怪物停止争斗。 武器很快又从匕首换成了自己的拳头，鲜血与碎齿四下飞溅。\n\n队员们向你投来求助的眼神，显然，若不出手干预，这场争斗必定会以一位流浪骑士的死亡收场。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = '[img]gfx/ui/events/event_35.png[/img]The two hedge knights stand there, eyes only on their opponent and with no regard to your words, each breath heaving their massive chests. A short moment and they charge one another. The clash is loud, metal-shattering, bone-crunching. Growls follow every attempt to kill, so sonorous become the weapon swings. The sword catches the shaft of the giant axe and the two blades snap against one another. The hedge knights exchange cruel stares over the crossing, then quickly disarm and pull daggers, stabbing each other repeatedly as they fall to the ground. Neither man seems the least bit bothered by the wounds. They give up on the pitiful daggers and turn to using their own mitts, punching each other so fiercely you see teeth scattering amongst the bloodsprays.\n\nThe company looks to you for guidance as it is becoming readily obvious that these men seek to fight to a finish.'"
   },
   {
@@ -212,7 +212,7 @@
     "key": "[img]gfx/ui/events/event_35.png[/img]You set yourself down on a stump and watch the rest of the fight. The men roll around on the ground, smashing each other in the face with punches that would kill a horse. Eventually, %hedgeknight1% squats on %hedgeknig",
     "original": "[img]gfx/ui/events/event_35.png[/img]You set yourself down on a stump and watch the rest of the fight. The men roll around on the ground, smashing each other in the face with punches that would kill a horse. Eventually, %hedgeknight1% squats on %hedgeknight2%'s shoulders. Seeing a rock nearby, %hedgeknight1% grabs it and cracks it over his opponent's skull. A bit of flesh is sheared off, revealing a slop of red and white beneath. The rock is brought down again. The brain pan splinters, shards of bone rupturing into fragments. %hedgeknight2% goes a bit limp, showing only a modicum of fight left in him. %hedgeknight1% punches his fist into the brainbox and rips out the namesake in one big gush of crimson. You gag at the sight, and a few men turn and vomit.\n\n%hedgeknight1% gets to his feet and throws his trophy into the tall grass. He wipes his forehead and says only one word.%SPEECH_ON%Finished.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_35.png[/img]你找了一截树桩坐下观赏这场战斗。 两人在地上滚来滚去，用足以打死一匹马的力道猛击对方的脸。 最终，%hedgeknight1% 压在 %hedgeknight2%的肩膀上。 %hedgeknight1% 见旁边有块大石头，便一把拿过来砸在对手的头上。 血肉模糊，隐隐露出了一些红白之物。 石头再次砸了下来。 头盖骨砸成碎片，%hedgeknight2% 只剩一丝反抗的力气。%hedgeknight1% 将拳头捣进头骨并在喷涌的鲜血中掏出了对手的脑子。 你捂住了嘴，有几个队员直接转过身吐了一地。\n\n%hedgeknight1% 摇摇晃晃地起身，把手里的战利品扔进高草丛。 擦了擦满头满脸的血，只说了一个词。%SPEECH_ON%完事。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_35.png[/img]You set yourself down on a stump and watch the rest of the fight. The men roll around on the ground, smashing each other in the face with punches that would kill a horse. Eventually, %hedgeknight1% squats on %hedgeknight2%'s shoulders. Seeing a rock nearby, %hedgeknight1% grabs it and cracks it over his opponent's skull. A bit of flesh is sheared off, revealing a slop of red and white beneath. The rock is brought down again. The brain pan splinters, shards of bone rupturing into fragments. %hedgeknight2% goes a bit limp, showing only a modicum of fight left in him. %hedgeknight1% punches his fist into the brainbox and rips out the namesake in one big gush of crimson. You gag at the sight, and a few men turn and vomit.\n\n%hedgeknight1% gets to his feet and throws his trophy into the tall grass. He wipes his forehead and says only one word.%SPEECH_ON%Finished.%SPEECH_OFF%\""
   },
   {
@@ -220,7 +220,7 @@
     "key": "Listen to me, save yourselves for the battlefield!",
     "original": "Listen to me, save yourselves for the battlefield!",
     "translation": "听我说，想打人别在这打，等上了战场有的是人给你们打！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Listen to me, save yourselves for the battlefield!'"
   },
   {
@@ -228,7 +228,7 @@
     "key": "Finally, it's over.",
     "original": "Finally, it's over.",
     "translation": "终于结束了。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Finally, it's over.\""
   },
   {
@@ -236,7 +236,7 @@
     "key": "Let's see who is strongest in battle.",
     "original": "Let's see who is strongest in battle.",
     "translation": "让我们看看谁在战斗中最强。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Let's see who is strongest in battle.\""
   },
   {
@@ -244,7 +244,7 @@
     "key": "This better last.",
     "original": "This better last.",
     "translation": "但愿他们能一直相安无事。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'This better last.'"
   },
   {
@@ -252,7 +252,7 @@
     "key": "You lose [color=",
     "original": "You lose [color=",
     "translation": "你失去了[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You lose [color=' + this.Const.UI.Color.NegativeEventValue + ']2000[/color] Crowns'"
   },
   {
@@ -268,7 +268,7 @@
     "key": "[img]gfx/ui/events/event_35.png[/img]Having seen enough, you order the men to intervene. They hesitate, but you quickly remind them of their contractual duties. The men grab great tarps of leather and blankets and some pots and pans and a few carry bucket",
     "original": "[img]gfx/ui/events/event_35.png[/img]Having seen enough, you order the men to intervene. They hesitate, but you quickly remind them of their contractual duties. The men grab great tarps of leather and blankets and some pots and pans and a few carry buckets. Their strategy is sound: buckets are slammed over the heads of the hedge knights, blinding them just long enough to throw everything else over them. As a man would wrestle a bull, the men tangle with the hedge knights, occasionally being thrown into the air, and one brother eats a kick to the face, suffering a black-gapped smile for his troubles. Another is swallowed up in the mass of blankets, being smashed in between the growling hedge knights like an amorphous blob of anger.\n\nEventually, the two men cool down and the battle is over. They begrudgingly make peace, lest you have the rest of your men pick up real weapons to end the scuffle. The rest of the company recovers, picking themselves up as though a great tornado had just torn through the camp. You take account of the injuries and begin distributing aid.",
     "translation": "[img]gfx/ui/events/event_35.png[/img]你看够了，忙叫队员们去中止这场战斗。 队员们犹豫了，但你搬出雇佣合同上的条款劝服了他们。 他们拿来了大块的皮革和毯子还有各种锅碗瓢盆，几个人提着水桶。这计划很管用，先把水桶扣在两个流浪骑士头上，趁他们看不见，再把其他东西全扔上去。 但接下来的情况就像斗牛一样，男人们和流浪骑士们纠缠在一起，有人被掀翻到空中、有人脸上挨了一脚，笑起来豁了牙。 甚至还有倒霉蛋被两个骑士夹在中间暴揍。\n\n终于，两位当事人消了气，给这场混乱画上了句号。 两人勉强言和，免得你让其他弟兄抄起真家伙来平息争斗。 鼻青脸肿的队员们缓缓地爬起来，像是刚被台风刮过一般。 你连忙清点受伤的人数并为他们做紧急处理。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = '[img]gfx/ui/events/event_35.png[/img]Having seen enough, you order the men to intervene. They hesitate, but you quickly remind them of their contractual duties. The men grab great tarps of leather and blankets and some pots and pans and a few carry buckets. Their strategy is sound: buckets are slammed over the heads of the hedge knights, blinding them just long enough to throw everything else over them. As a man would wrestle a bull, the men tangle with the hedge knights, occasionally being thrown into the air, and one brother eats a kick to the face, suffering a black-gapped smile for his troubles. Another is swallowed up in the mass of blankets, being smashed in between the growling hedge knights like an amorphous blob of anger.\n\nEventually, the two men cool down and the battle is over. They begrudgingly make peace, lest you have the rest of your men pick up real weapons to end the scuffle. The rest of the company recovers, picking themselves up as though a great tornado had just torn through the camp. You take account of the injuries and begin distributing aid.'"
   },
   {
@@ -276,7 +276,7 @@
     "key": "%monk% the monk, can you find a peaceful resolution?",
     "original": "%monk% the monk, can you find a peaceful resolution?",
     "translation": "%monk% 僧侣，你能找到一个和平的解决办法吗？",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = '%monk% the monk, can you find a peaceful resolution?'"
   }
 ]

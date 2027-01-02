@@ -4,7 +4,7 @@
     "key": "Mysterious Jug",
     "original": "Mysterious Jug",
     "translation": "神秘水罐",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Mysterious Jug'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Grants a perk point",
     "original": "Grants a perk point",
     "translation": "授予一点特技点数",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Grants a perk point'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Right-click or drag onto the currently selected character in order to drink. This item will be consumed in the process.",
     "original": "Right-click or drag onto the currently selected character in order to drink. This item will be consumed in the process.",
     "translation": "右键单击或拖动到当前选定的角色上进行饮用。此物品会在使用过程中消耗掉。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Right-click or drag onto the currently selected character in order to drink. This item will be consumed in the process.'"
   }
 ]

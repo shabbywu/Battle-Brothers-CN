@@ -4,7 +4,7 @@
     "key": "Overindulgence may lead to sickness",
     "original": "Overindulgence may lead to sickness",
     "translation": "过度使用可能导致疾病",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Overindulgence may lead to sickness'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "A drink to numb the pain and get the juices flowing. Expect a major burning sensation in your throat. Drink responsibly. Lasts for the next battle.",
     "original": "A drink to numb the pain and get the juices flowing. Expect a major burning sensation in your throat. Drink responsibly. Lasts for the next battle.",
     "translation": "这种饮品能麻痹痛觉，让人精神振奋。喝下去时，嗓子眼儿会像火烧一样。请谨慎服用。效果持续整个下一场战斗。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A drink to numb the pain and get the juices flowing. Expect a major burning sensation in your throat. Drink responsibly. Lasts for the next battle.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Right-click or drag onto the currently selected character in order to drink. This item will be consumed in the process.",
     "original": "Right-click or drag onto the currently selected character in order to drink. This item will be consumed in the process.",
     "translation": "右键单击或拖动到当前选定的角色上进行饮用。此物品会在使用过程中消耗掉。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Right-click or drag onto the currently selected character in order to drink. This item will be consumed in the process.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Not affected by non-permanent injuries, new or old",
     "original": "Not affected by non-permanent injuries, new or old",
     "translation": "不受非永久性创伤的影响，无论新旧",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Not affected by non-permanent injuries, new or old'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Iron Will Potion",
     "original": "Iron Will Potion",
     "translation": "钢铁意志药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Iron Will Potion'"
   }
 ]

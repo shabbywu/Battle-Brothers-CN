@@ -4,7 +4,7 @@
     "key": " suffers light wounds",
     "original": " suffers light wounds",
     "translation": "受到了轻微伤",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Dude.getName() + \" suffers light wounds\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "Along the way...",
     "original": "Along the way...",
     "translation": "在途中……",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Title = \"Along the way...\""
   },
   {
@@ -28,7 +28,7 @@
     "key": "It's only a weapon, you fools.",
     "original": "It's only a weapon, you fools.",
     "translation": "那就是把武器罢了，蠢蛋们。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"It's only a weapon, you fools.\""
   },
   {
@@ -36,7 +36,7 @@
     "key": "Was ensorcelled by the Grand Diviner's Flail",
     "original": "Was ensorcelled by the Grand Diviner's Flail",
     "translation": "被大先知的链枷蛊惑",
-    "stage": 1
+    "stage": 5
   },
   {
     "ID": 629143982,

@@ -4,7 +4,7 @@
     "key": "Goblin Hunters",
     "original": "Goblin Hunters",
     "translation": "地精猎人",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getFaction().spawnEntity(settlement.getTile(), 'Goblin Hunters', False, this.Const.World.Spawn.GoblinRoamers, this.Math.min(settlement.getResources(), this.Math.rand(50, 100)) * this.getReputationToDifficultyLightMult())"
   },
   {

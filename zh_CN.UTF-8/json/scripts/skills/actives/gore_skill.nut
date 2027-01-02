@@ -4,7 +4,7 @@
     "key": "Gore",
     "original": "Gore",
     "translation": "顶伤",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Gore'"
   },
   {
@@ -12,7 +12,7 @@
     "key": " gores",
     "original": " gores",
     "translation": "用角顶了过去",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(_entity) + ' gores')"
   },
   {

@@ -4,7 +4,7 @@
     "key": "Discover all legendary locations in the world",
     "original": "Discover all legendary locations in the world",
     "translation": "发现世界上所有传奇地点",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.UIText = 'Discover all legendary locations in the world'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Discover all legendary treasures that exist in the world by going off on your own and exploring the wilds. Make sure to stock up on provisions before heading out!",
     "original": "Discover all legendary treasures that exist in the world by going off on your own and exploring the wilds. Make sure to stock up on provisions before heading out!",
     "translation": "通过自己探索荒野，发现世界上所有传奇宝藏。出发前记得储备好食物！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.TooltipText = 'Discover all legendary treasures that exist in the world by going off on your own and exploring the wilds. Make sure to stock up on provisions before heading out!'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "We draw our own maps.",
     "original": "We draw our own maps.",
     "translation": "我们绘制自己的地图。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.SuccessButtonText = 'We draw our own maps.'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Places of legend dot the world, hiding wonderous secrets within.\nLet's not rest until we've found every last one of them!",
     "original": "Places of legend dot the world, hiding wonderous secrets within.\nLet's not rest until we've found every last one of them!",
     "translation": "世界各地的传说地点，隐藏着奇妙的秘密。\n不找到每一个我们绝不罢休！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.ButtonText = \"Places of legend dot the world, hiding wonderous secrets within.\nLet's not rest until we've found every last one of them!\""
   }
 ]

@@ -4,7 +4,7 @@
     "key": "Trading Caravan",
     "original": "Trading Caravan",
     "translation": "贸易商队",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Trading Caravan'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "You found %name% being thrown out of a pub and at first glance was little more than a drunken miscreant. But you watched as he fought off three would-be muggers. They managed to take his boots in the end, sure, but they couldn't truly defeat his spirit. I",
     "original": "You found %name% being thrown out of a pub and at first glance was little more than a drunken miscreant. But you watched as he fought off three would-be muggers. They managed to take his boots in the end, sure, but they couldn't truly defeat his spirit. Impressed, you took him on as a caravan hand.",
     "translation": "你撞见%name%被人扔出酒馆，乍看就是个喝醉的混账。可接着你亲眼见他以一敌三，打退了几个想抢劫他的家伙。没错，那些人最后还是抢走了他的靴子，可没能挫掉他的锐气。你很欣赏他，就雇他当了商队帮工。",
-    "stage": 1,
+    "stage": 5,
     "context": "bros[1].getBackground().m.RawDescription = \"You found %name% being thrown out of a pub and at first glance was little more than a drunken miscreant. But you watched as he fought off three would-be muggers. They managed to take his boots in the end, sure, but they couldn't truly defeat his spirit. Impressed, you took him on as a caravan hand.\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "Encountered another caravan slaughtered by greenskins",
     "original": "Encountered another caravan slaughtered by greenskins",
     "translation": "遇见另一支惨遭绿皮屠戮的商队",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.worsenMood(0.5, 'Encountered another caravan slaughtered by greenskins')"
   },
   {

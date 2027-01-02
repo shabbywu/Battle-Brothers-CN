@@ -4,7 +4,7 @@
     "key": "Buckler",
     "original": "Buckler",
     "translation": "小圆盾",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Buckler'"
   },
   {

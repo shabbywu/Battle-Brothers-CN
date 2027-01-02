@@ -124,7 +124,7 @@
     "key": "Failed to destroy a caravan without letting anyone escape",
     "original": "Failed to destroy a caravan without letting anyone escape",
     "translation": "摧毁车队时遗漏了一些活口",
-    "stage": 1,
+    "stage": 5,
     "context": "this.World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation(this.Const.World.Assets.RelationNobleContractFail, 'Failed to destroy a caravan without letting anyone escape')"
   },
   {
@@ -140,7 +140,7 @@
     "key": "Raid Caravan",
     "original": "Raid Caravan",
     "translation": "劫掠车队",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Raid Caravan'"
   },
   {
@@ -212,7 +212,7 @@
     "key": "Raid the caravan going from %start% to %dest%",
     "original": "Raid the caravan going from %start% to %dest%",
     "translation": "劫掠从%start%前往%dest%的车队",
-    "stage": 1,
+    "stage": 5,
     "context": "'Raid the caravan going from %start% to %dest%'"
   },
   {
@@ -244,7 +244,7 @@
     "key": "Caravan",
     "original": "Caravan",
     "translation": "车队",
-    "stage": 1,
+    "stage": 5,
     "context": "enemyFaction.spawnEntity(best_start.getTile(), 'Caravan', False, this.Const.World.Spawn.NobleCaravan, 100 * this.Contract.getDifficultyMult() * this.Contract.getScaledDifficultyMult())"
   },
   {
@@ -324,7 +324,7 @@
     "key": "Failed to destroy a caravan",
     "original": "Failed to destroy a caravan",
     "translation": "没能摧毁车队",
-    "stage": 1,
+    "stage": 5,
     "context": "this.World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation(this.Const.World.Assets.RelationNobleContractFail, 'Failed to destroy a caravan')"
   },
   {
@@ -420,7 +420,7 @@
     "key": "Destroyed a caravan",
     "original": "Destroyed a caravan",
     "translation": "摧毁了一支车队",
-    "stage": 1,
+    "stage": 5,
     "context": "this.World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation(this.Const.World.Assets.RelationNobleContractSuccess, 'Destroyed a caravan')"
   },
   {

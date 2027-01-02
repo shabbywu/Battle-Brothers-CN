@@ -4,7 +4,7 @@
     "key": ": Moving tail.",
     "original": ": Moving tail.",
     "translation": "：移动尾巴.",
-    "stage": 1,
+    "stage": 5,
     "context": "\"* \" + _entity.getName() + \": Moving tail.\""
   }
 ]

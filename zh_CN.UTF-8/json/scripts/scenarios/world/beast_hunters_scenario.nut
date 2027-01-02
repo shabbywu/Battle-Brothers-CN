@@ -4,7 +4,7 @@
     "key": "%name% saved you in the brigand's ambush that destroyed your band of slayers. He does not hang this fact over you, for you have saved him many a times yourself. The man suffers no emotion that does not bid him well in this world, and that alone makes him ",
     "original": "%name% saved you in the brigand's ambush that destroyed your band of slayers. He does not hang this fact over you, for you have saved him many a times yourself. The man suffers no emotion that does not bid him well in this world, and that alone makes him a sound slayer.",
     "translation": "强盗设伏，几乎把你的野兽杀手小队一网打尽，是%name%救了你的命。他从不拿这件事压你，毕竟你也救过他许多回。凡是无助于在这世上活下去的情绪，他一概摒弃。光凭这一点，他就是个称职的野兽杀手。",
-    "stage": 1,
+    "stage": 5,
     "context": "bros[0].getBackground().m.RawDescription = \"%name% saved you in the brigand's ambush that destroyed your band of slayers. He does not hang this fact over you, for you have saved him many a times yourself. The man suffers no emotion that does not bid him well in this world, and that alone makes him a sound slayer.\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "Lost most of the company in a betrayal",
     "original": "Lost most of the company in a betrayal",
     "translation": "在一次背叛中失去了大部分的战团同伴",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.worsenMood(2.5, 'Lost most of the company in a betrayal')"
   },
   {
@@ -20,7 +20,7 @@
     "key": "A young lad from the city, %name% got his start in beast slaying by rooting out the warrens of 'vicious rabbits', as he puts it. You're not sure how true that is, but regardless he has proven himself on the field of battle more times than you can count.",
     "original": "A young lad from the city, %name% got his start in beast slaying by rooting out the warrens of 'vicious rabbits', as he puts it. You're not sure how true that is, but regardless he has proven himself on the field of battle more times than you can count.",
     "translation": "%name%是个城里来的小伙子。照他自己的说法，他猎杀野兽的第一桩功绩，是端掉了几窝“恶兔”。这话有几分真你说不准，不过他在战场上证明过自己多少回，你早就数不清了。",
-    "stage": 1,
+    "stage": 5,
     "context": "bros[1].getBackground().m.RawDescription = \"A young lad from the city, %name% got his start in beast slaying by rooting out the warrens of 'vicious rabbits', as he puts it. You're not sure how true that is, but regardless he has proven himself on the field of battle more times than you can count.\""
   },
   {
@@ -36,7 +36,7 @@
     "key": "Has slain a dangerous witch",
     "original": "Has slain a dangerous witch",
     "translation": "杀死了一个危险的女巫",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(1.0, 'Has slain a dangerous witch')"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Grizzled vets are a rarity in beast slaying, and %name% sure ain't one. Instead, he's an intelligent man who started his foray into monster hunting by reading books instead of training the sword. Still a good enough warrior at heart, it is his study and p",
     "original": "Grizzled vets are a rarity in beast slaying, and %name% sure ain't one. Instead, he's an intelligent man who started his foray into monster hunting by reading books instead of training the sword. Still a good enough warrior at heart, it is his study and preparation that gives him the edge in battle.",
     "translation": "野兽杀手里，身经百战、两鬓斑白的老手并不多见，%name%当然也算不上。他是个聪明人，刚入行时先捧起了书本，连剑都还没开始练。论身手他倒也不赖，不过真正让他在战斗中占得先机的，还是平日的钻研和事前的准备。",
-    "stage": 1,
+    "stage": 5,
     "context": "bros[2].getBackground().m.RawDescription = \"Grizzled vets are a rarity in beast slaying, and %name% sure ain't one. Instead, he's an intelligent man who started his foray into monster hunting by reading books instead of training the sword. Still a good enough warrior at heart, it is his study and preparation that gives him the edge in battle.\""
   }
 ]

@@ -12,7 +12,7 @@
     "key": "Maximum Fatigue [color=",
     "original": "Maximum Fatigue [color=",
     "translation": "疲劳值上限 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Maximum Fatigue [color=' + this.Const.UI.Color.NegativeValue + ']' + this.m.StaminaModifier + '[/color]'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Worn in Accessory Slot",
     "original": "Worn in Accessory Slot",
     "translation": "穿戴在配饰栏中",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Worn in Accessory Slot'"
   }
 ]

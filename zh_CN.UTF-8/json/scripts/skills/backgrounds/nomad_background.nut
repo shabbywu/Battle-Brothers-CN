@@ -4,7 +4,7 @@
     "key": "the Hawk",
     "original": "the Hawk",
     "translation": "鹰",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Hawk'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "the Scorpion",
     "original": "the Scorpion",
     "translation": "蝎子",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Scorpion'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "the Wanderer",
     "original": "the Wanderer",
     "translation": "流浪者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Wanderer'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Redsands",
     "original": "Redsands",
     "translation": "红沙",
-    "stage": 1,
+    "stage": 5,
     "context": "'Redsands'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "the Free",
     "original": "the Free",
     "translation": "自由者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Free'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "the Serpent",
     "original": "the Serpent",
     "translation": "大蛇",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Serpent'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "the Desert Scourge",
     "original": "the Desert Scourge",
     "translation": "沙漠之灾",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Desert Scourge'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "the Waylayer",
     "original": "the Waylayer",
     "translation": "拦路者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Waylayer'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "the Hyena",
     "original": "the Hyena",
     "translation": "鬣狗",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Hyena'"
   },
   {
@@ -100,7 +100,7 @@
     "key": "You learned that %name% the nomad departed the company with the hope of finding new plains to roam. Apparently, he got the idea in his head that he would travel far to the north and land cozily with the barbarians there. To his credit, the barbarians and ",
     "original": "You learned that %name% the nomad departed the company with the hope of finding new plains to roam. Apparently, he got the idea in his head that he would travel far to the north and land cozily with the barbarians there. To his credit, the barbarians and nomads share a similar lifestyle, culture, language, religion, laws, struggles, conflicts, and general appearances aside. The nomad was butchered almost instantly upon entrance to a barbarian encampment and his remains eaten in a warrior ritual.",
     "translation": "你获悉游牧民%name%离开了战团，希望能在新的平原上漫游。显然，他萌生了远行至北方并与那里的野蛮人和平共处的念头。平心而论，撇开文化、语言、宗教、法律、各自的难处、种种纷争和长相不谈，野蛮人和游牧民的生活方式确实挺像。这位游牧民在进入野蛮人的营地后几乎立即被屠杀，他的遗体在一场战士仪式中被吃掉。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.BadEnding = 'You learned that %name% the nomad departed the company with the hope of finding new plains to roam. Apparently, he got the idea in his head that he would travel far to the north and land cozily with the barbarians there. To his credit, the barbarians and nomads share a similar lifestyle, culture, language, religion, laws, struggles, conflicts, and general appearances aside. The nomad was butchered almost instantly upon entrance to a barbarian encampment and his remains eaten in a warrior ritual.'"
   },
   {
@@ -124,7 +124,7 @@
     "key": "the Desert Raider",
     "original": "the Desert Raider",
     "translation": "沙漠掠袭者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Desert Raider'"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Son of the Desert",
     "original": "Son of the Desert",
     "translation": "沙漠之子",
-    "stage": 1,
+    "stage": 5,
     "context": "'Son of the Desert'"
   },
   {
@@ -140,7 +140,7 @@
     "key": "the Nomad",
     "original": "the Nomad",
     "translation": "游牧民",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Nomad'"
   }
 ]

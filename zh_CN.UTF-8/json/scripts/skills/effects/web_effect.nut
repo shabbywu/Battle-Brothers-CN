@@ -28,7 +28,7 @@
     "key": "]-50%[/color] Initiative",
     "original": "]-50%[/color] Initiative",
     "translation": "]-50%[/color]主动值",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + ']-50%[/color] Initiative'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "A large and sticky web holds this character in place and hampers their ability to defend themself and to put real force behind any blows. To break free, the web will have to be cut.",
     "original": "A large and sticky web holds this character in place and hampers their ability to defend themself and to put real force behind any blows. To break free, the web will have to be cut.",
     "translation": "一张又大又粘的蛛网将这个角色固定在了原地，限制了他自我保护和全力攻击的能力。只有割开蛛网才能挣脱。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A large and sticky web holds this character in place and hampers their ability to defend themself and to put real force behind any blows. To break free, the web will have to be cut.'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "]Twice as much damage received by a Webknecht's attack will ignore armor[/color]",
     "original": "]Twice as much damage received by a Webknecht's attack will ignore armor[/color]",
     "translation": "]蛛魔对此角色造成的穿甲伤害翻倍[/color]",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + \"]Twice as much damage received by a Webknecht's attack will ignore armor[/color]\""
   },
   {
@@ -60,7 +60,7 @@
     "key": "Trapped in Web",
     "original": "Trapped in Web",
     "translation": "蛛网缠身",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Trapped in Web'"
   }
 ]

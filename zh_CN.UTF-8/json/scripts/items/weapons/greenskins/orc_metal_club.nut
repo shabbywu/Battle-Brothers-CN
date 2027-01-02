@@ -4,7 +4,7 @@
     "key": "Mace, One-Handed",
     "original": "Mace, One-Handed",
     "translation": "骨朵, 单手持",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Categories = 'Mace, One-Handed'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Cudgel",
     "original": "Cudgel",
     "translation": "重棒",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Cudgel'"
   }
 ]

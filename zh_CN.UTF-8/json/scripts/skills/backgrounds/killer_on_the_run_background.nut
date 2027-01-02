@@ -4,7 +4,7 @@
     "key": "Always a risk taker, you accepted %name% into the %companyname%'s ranks despite him being a killer on the run. It worked in your favor as he proved himself an able and brave sellsword. As far as you know, he is still with the company, thoroughly enjoying ",
     "original": "Always a risk taker, you accepted %name% into the %companyname%'s ranks despite him being a killer on the run. It worked in your favor as he proved himself an able and brave sellsword. As far as you know, he is still with the company, thoroughly enjoying every 'business' opportunity it affords him.",
     "translation": "你总爱冒险，即便%name%是个在逃杀人犯，你也让他加入了%companyname%的行列。如你所愿，他的确是个勇敢能干的佣兵。据你所知，他仍在战团里，充分享受着每个“干活儿”的机会。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.GoodEnding = \"Always a risk taker, you accepted %name% into the %companyname%'s ranks despite him being a killer on the run. It worked in your favor as he proved himself an able and brave sellsword. As far as you know, he is still with the company, thoroughly enjoying every 'business' opportunity it affords him.\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "Backblade",
     "original": "Backblade",
     "translation": "背藏刀",
-    "stage": 1,
+    "stage": 5,
     "context": "'Backblade'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "While many doubted the risk of hiring a killer on the run such as %name%, the man did prove himself a very capable sellsword. Unfortunately, an old life never trails far behind and bounty hunters kidnapped him in the night. You can find his skeleton squat",
     "original": "While many doubted the risk of hiring a killer on the run such as %name%, the man did prove himself a very capable sellsword. Unfortunately, an old life never trails far behind and bounty hunters kidnapped him in the night. You can find his skeleton squatting in a gibbet fifty feet in the air.",
     "translation": "很多人对雇佣%name%这样的在逃杀人犯有所顾虑，但事实证明，他确实是个出色的佣兵。不幸的是，躲得过初一躲不过十五，赏金猎人们趁着夜色绑走了他。如今你还能看见他的骸骨，蜷在离地五十英尺高的示众铁笼里。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.BadEnding = 'While many doubted the risk of hiring a killer on the run such as %name%, the man did prove himself a very capable sellsword. Unfortunately, an old life never trails far behind and bounty hunters kidnapped him in the night. You can find his skeleton squatting in a gibbet fifty feet in the air.'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Throatslash",
     "original": "Throatslash",
     "translation": "割喉",
-    "stage": 1,
+    "stage": 5,
     "context": "'Throatslash'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Darkhearted",
     "original": "Darkhearted",
     "translation": "黑心者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Darkhearted'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "the Wanted",
     "original": "the Wanted",
     "translation": "通缉犯",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Wanted'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "the Murderer",
     "original": "the Murderer",
     "translation": "杀人犯",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Murderer'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "{%fullname% has a face that no one desires - one fit for a wanted poster. | With blood on his hands, %name% resembles a man recently described to you by bounty hunters. | %name% looks about ready to join any outfit - or disappear into its ranks. | Upon me",
     "original": "{%fullname% has a face that no one desires - one fit for a wanted poster. | With blood on his hands, %name% resembles a man recently described to you by bounty hunters. | %name% looks about ready to join any outfit - or disappear into its ranks. | Upon meeting people, %name% stammers out his name as if reluctant to part with it.} {Recognizing %name% is no hard feat: this man is a known-murderer, the blood of both his cuckolding wife and her lover on his hands. | His eyes are dark and shifting. There is a crime behind them, but also a sense of humanity, as if he knows he has done wrong and is looking to make amends. | Mud stands up to his legs. He's been running for a long time. His hands tremble, too, for his legs run from what his hands have done. | They say he killed his newborn daughter, having always wanted a son instead. | Some believe he struck down a man in self-defense. | Being blackmailed with scandalous information, it's hard to blame the man for what he has done.} {Even if he has done wrong, a party of killers could use a man such as he. But can the man be trusted? | %name%'s eyes skirt from yours. When you ask how he is with a weapon, he mumbles about only having to hit 'the man' once. | A man of %name%'s physique could be useful, but how much can you depend upon a man whose former life was one of being on the run? | The man chamfers on his fingernails like a beaver would a tree. He's jumpy, but maybe that's a good thing in this world. | Mercenary bands are just the thing for a man like him.}",
     "translation": "{%fullname%有张没有人想要的脸 —— 通缉令上的脸。 | 手上沾着鲜血的%name%很像赏金猎人跟你说的那个人。 | %name%看来什么队伍都肯加入——或者说，混进队伍里销声匿迹。 | %name%介绍自己的时候结结巴巴的，就怕说出去再也收不回来了。}{认出%name%并不难。这人是众所周知的杀人犯，手上沾满了出轨妻子和她情人的鲜血。 | 他双眼阴沉，目光游移。那双眼睛背后藏着一桩罪行，但也透露出一丝人性，好像他知道自己做错了事，并正在试图弥补过失。 | 他的腿上结满了泥巴。他已经跑了很久。他的手也在颤抖，毕竟这双腿之所以拼命地跑，全是为了逃避那双手犯下的罪行。 | 人们说他杀死了自己的新生女儿，他一直想要个儿子。 | 有人认为他是出于自卫才击倒了一个人。 | 既然有人拿他的丑闻来勒索他，你很难把他的所作所为怪到他头上。}{就算他犯过错，一帮靠杀人吃饭的人也用得着他这样的家伙。但他值得信任吗？ | %name%躲开你的目光。你问他武器使得怎么样，他咕哝着说，收拾“那个人”时他只用了一下。 | %name%壮实的体格肯定能派上用场，但你指望得上一个习惯了逃跑的人吗？ | 这个人像海狸啃树一样啃着他的指甲。他很神经质，但在这个世界上这也许是件好事。 | 战团正适合他这样的人。}",
-    "stage": 1,
+    "stage": 5,
     "context": "return \"{%fullname% has a face that no one desires - one fit for a wanted poster. | With blood on his hands, %name% resembles a man recently described to you by bounty hunters. | %name% looks about ready to join any outfit - or disappear into its ranks. | Upon meeting people, %name% stammers out his name as if reluctant to part with it.} {Recognizing %name% is no hard feat: this man is a known-murderer, the blood of both his cuckolding wife and her lover on his hands. | His eyes are dark and shifting. There is a crime behind them, but also a sense of humanity, as if he knows he has done wrong and is looking to make amends. | Mud stands up to his legs. He's been running for a long time. His hands tremble, too, for his legs run from what his hands have done. | They say he killed his newborn daughter, having always wanted a son instead. | Some believe he struck down a man in self-defense. | Being blackmailed with scandalous information, it's hard to blame the man for what he has done.} {Even if he has done wrong, a party of killers could use a man such as he. But can the man be trusted? | %name%'s eyes skirt from yours. When you ask how he is with a weapon, he mumbles about only having to hit 'the man' once. | A man of %name%'s physique could be useful, but how much can you depend upon a man whose former life was one of being on the run? | The man chamfers on his fingernails like a beaver would a tree. He's jumpy, but maybe that's a good thing in this world. | Mercenary bands are just the thing for a man like him.}\";"
   },
   {

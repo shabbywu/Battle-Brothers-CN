@@ -4,7 +4,7 @@
     "key": "]6[/color] hitpoints each turn in combat",
     "original": "]6[/color] hitpoints each turn in combat",
     "translation": "]6[/color]点生命值，直到战斗结束",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'This character will continue to lose [color=' + this.Const.UI.Color.NegativeValue + ']6[/color] hitpoints each turn in combat'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "This character will continue to lose [color=",
     "original": "This character will continue to lose [color=",
     "translation": "每个回合，这个角色将失去 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'This character will continue to lose [color=' + this.Const.UI.Color.NegativeValue + ']6[/color] hitpoints each turn in combat'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "dabc42279184af90fe2faad8a0bf796763fe4b4ffea5a4b9e0c9a72780e68856",
     "original": "]6[/color] Hitpoints each turn in combat",
     "translation": "]6[/color]点生命值，直到战斗结束",
-    "stage": 1,
+    "stage": 5,
     "context": "\"This character will continue to lose [color=\" + this.Const.UI.Color.NegativeValue + \"]6[/color] Hitpoints each turn in combat\""
   }
 ]

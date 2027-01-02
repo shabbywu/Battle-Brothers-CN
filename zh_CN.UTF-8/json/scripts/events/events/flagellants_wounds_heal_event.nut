@@ -12,7 +12,7 @@
     "key": " gains [color=",
     "original": " gains [color=",
     "translation": " 获得了 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Flagellant.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+' + hitpoints + '[/color] Hitpoints'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "So time does heal all wounds, then.",
     "original": "So time does heal all wounds, then.",
     "translation": "所以时间会治愈所有的创伤，就这样。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'So time does heal all wounds, then.'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "[/color] Hitpoints",
     "original": "[/color] Hitpoints",
     "translation": "[/color] 生命值",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Flagellant.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+' + hitpoints + '[/color] Hitpoints'"
   }
 ]

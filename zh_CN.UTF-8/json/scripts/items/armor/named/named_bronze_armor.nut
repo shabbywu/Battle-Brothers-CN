@@ -4,7 +4,7 @@
     "key": "Tribal Plate",
     "original": "Tribal Plate",
     "translation": "部落板甲",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tribal Plate'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Tainted Bulwark",
     "original": "Tainted Bulwark",
     "translation": "脏污壁垒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tainted Bulwark'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "This armor is composed of a strange alloy, and well crafted for barbarian standards. A truly rare and remarkable piece.",
     "original": "This armor is composed of a strange alloy, and well crafted for barbarian standards. A truly rare and remarkable piece.",
     "translation": "这件盔甲由一种奇异的合金打造，以野蛮人的标准来看，做工称得上精良。真是件难得一见的杰作。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'This armor is composed of a strange alloy, and well crafted for barbarian standards. A truly rare and remarkable piece.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Alloy Plate Armor",
     "original": "Alloy Plate Armor",
     "translation": "合金板甲",
-    "stage": 1,
+    "stage": 5,
     "context": "'Alloy Plate Armor'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Tarnished Harness",
     "original": "Tarnished Harness",
     "translation": "哑光甲",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tarnished Harness'"
   }
 ]

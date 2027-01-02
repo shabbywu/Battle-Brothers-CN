@@ -4,7 +4,7 @@
     "key": "Kampfeste",
     "original": "Kampfeste",
     "translation": "营垒要塞",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seefeste','Kleifeste','Otterfeste','Blankenfeste','Kampfeste','Stohlfeste','Krakenfeste','Sandfeste','Aalfeste','Sturmfeste','Wesefeste','Dunenfeste','Seemarkfeste','Seelandfeste','Regenfeste','Segelfeste','Kranichfeste','Schwalbenfeste','Dunstfeste','Windfeste','Reedfeste'])"
   },
   {
@@ -20,7 +20,7 @@
     "key": "This massive citadel guards a warport and the surrounding trade routes",
     "original": "This massive citadel guards a warport and the surrounding trade routes",
     "translation": "这座巨大的城堡守卫着一个军港和周围的贸易路线",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.UIDescription = 'This massive citadel guards a warport and the surrounding trade routes'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Blankenfeste",
     "original": "Blankenfeste",
     "translation": "沧海要塞",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seefeste','Kleifeste','Otterfeste','Blankenfeste','Kampfeste','Stohlfeste','Krakenfeste','Sandfeste','Aalfeste','Sturmfeste','Wesefeste','Dunenfeste','Seemarkfeste','Seelandfeste','Regenfeste','Segelfeste','Kranichfeste','Schwalbenfeste','Dunstfeste','Windfeste','Reedfeste'])"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Wesefeste",
     "original": "Wesefeste",
     "translation": "存在要塞",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seefeste','Kleifeste','Otterfeste','Blankenfeste','Kampfeste','Stohlfeste','Krakenfeste','Sandfeste','Aalfeste','Sturmfeste','Wesefeste','Dunenfeste','Seemarkfeste','Seelandfeste','Regenfeste','Segelfeste','Kranichfeste','Schwalbenfeste','Dunstfeste','Windfeste','Reedfeste'])"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Stohlfeste",
     "original": "Stohlfeste",
     "translation": "树桩要塞",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seefeste','Kleifeste','Otterfeste','Blankenfeste','Kampfeste','Stohlfeste','Krakenfeste','Sandfeste','Aalfeste','Sturmfeste','Wesefeste','Dunenfeste','Seemarkfeste','Seelandfeste','Regenfeste','Segelfeste','Kranichfeste','Schwalbenfeste','Dunstfeste','Windfeste','Reedfeste'])"
   },
   {
@@ -100,7 +100,7 @@
     "key": "Seelandfeste",
     "original": "Seelandfeste",
     "translation": "海岸要塞",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seefeste','Kleifeste','Otterfeste','Blankenfeste','Kampfeste','Stohlfeste','Krakenfeste','Sandfeste','Aalfeste','Sturmfeste','Wesefeste','Dunenfeste','Seemarkfeste','Seelandfeste','Regenfeste','Segelfeste','Kranichfeste','Schwalbenfeste','Dunstfeste','Windfeste','Reedfeste'])"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Seemarkfeste",
     "original": "Seemarkfeste",
     "translation": "海之边境要塞",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seefeste','Kleifeste','Otterfeste','Blankenfeste','Kampfeste','Stohlfeste','Krakenfeste','Sandfeste','Aalfeste','Sturmfeste','Wesefeste','Dunenfeste','Seemarkfeste','Seelandfeste','Regenfeste','Segelfeste','Kranichfeste','Schwalbenfeste','Dunstfeste','Windfeste','Reedfeste'])"
   },
   {
@@ -124,7 +124,7 @@
     "key": "Krakenfeste",
     "original": "Krakenfeste",
     "translation": "海妖要塞",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seefeste','Kleifeste','Otterfeste','Blankenfeste','Kampfeste','Stohlfeste','Krakenfeste','Sandfeste','Aalfeste','Sturmfeste','Wesefeste','Dunenfeste','Seemarkfeste','Seelandfeste','Regenfeste','Segelfeste','Kranichfeste','Schwalbenfeste','Dunstfeste','Windfeste','Reedfeste'])"
   },
   {
@@ -172,7 +172,7 @@
     "key": "Dunenfeste",
     "original": "Dunenfeste",
     "translation": "沙丘要塞",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Seefeste','Kleifeste','Otterfeste','Blankenfeste','Kampfeste','Stohlfeste','Krakenfeste','Sandfeste','Aalfeste','Sturmfeste','Wesefeste','Dunenfeste','Seemarkfeste','Seelandfeste','Regenfeste','Segelfeste','Kranichfeste','Schwalbenfeste','Dunstfeste','Windfeste','Reedfeste'])"
   },
   {

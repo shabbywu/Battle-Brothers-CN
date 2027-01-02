@@ -4,7 +4,7 @@
     "key": "The wilds are teeming with hidden treasures that others are not bold enough to claim.\nThis is our chance, so let us head out there and find three legendary places!",
     "original": "The wilds are teeming with hidden treasures that others are not bold enough to claim.\nThis is our chance, so let us head out there and find three legendary places!",
     "translation": "荒野中隐藏有很多其他人不敢取得的宝藏。\n这是我们的机会，让我们出发，寻找三个传奇地点！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.ButtonText = 'The wilds are teeming with hidden treasures that others are not bold enough to claim.\nThis is our chance, so let us head out there and find three legendary places!'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Discover legendary locations by exploring the world",
     "original": "Discover legendary locations by exploring the world",
     "translation": "探索世界发现传奇地点",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.UIText = 'Discover legendary locations by exploring the world'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Discover 3 legendary locations by going off on your own and exploring the world. Make sure to stock up on provisions before heading out!",
     "original": "Discover 3 legendary locations by going off on your own and exploring the world. Make sure to stock up on provisions before heading out!",
     "translation": "通过自己探索世界，发现3个传奇地点。出发前一定要储备好食物！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.TooltipText = 'Discover 3 legendary locations by going off on your own and exploring the world. Make sure to stock up on provisions before heading out!'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "We draw our own maps.",
     "original": "We draw our own maps.",
     "translation": "我们绘制自己的地图。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.SuccessButtonText = 'We draw our own maps.'"
   },
   {

@@ -4,7 +4,7 @@
     "key": "Nimble like a cat! This character is able to partially evade or deflect attacks at the last moment, turning them into glancing hits. The lighter the armor, the more you benefit.",
     "original": "Nimble like a cat! This character is able to partially evade or deflect attacks at the last moment, turning them into glancing hits. The lighter the armor, the more you benefit.",
     "translation": "像猫一样轻灵！这名角色能在最后时刻部分躲闪或偏转攻击，从而避免受到直击。盔甲和头盔越轻，收益就越大。",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'Nimble like a cat! This character is able to partially evade or deflect attacks at the last moment, turning them into glancing hits. The lighter the armor, the more you benefit.';"
   },
   {
@@ -28,7 +28,7 @@
     "key": "]This character's body and head armor are too heavy as to gain any benefit from being nimble[/color]",
     "original": "]This character's body and head armor are too heavy as to gain any benefit from being nimble[/color]",
     "translation": "]这名角色的身体和头部盔甲太重，无法从轻灵中获得任何好处[/color]",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + \"]This character's body and head armor are too heavy as to gain any benefit from being nimble[/color]\""
   }
 ]

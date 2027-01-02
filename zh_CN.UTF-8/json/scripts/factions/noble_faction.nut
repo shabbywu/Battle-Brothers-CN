@@ -4,7 +4,7 @@
     "key": "Changed sides in the war",
     "original": "Changed sides in the war",
     "translation": "在战争中改变了立场",
-    "stage": 1,
+    "stage": 5,
     "context": "civilian.addPlayerRelationEx(30.0 - civilian.getPlayerRelation(), 'Changed sides in the war')"
   },
   {
@@ -12,7 +12,7 @@
     "key": "von ",
     "original": "von ",
     "translation": "·冯·",
-    "stage": 1,
+    "stage": 5,
     "context": "character.setTitle('von ' + this.m.Name)"
   },
   {

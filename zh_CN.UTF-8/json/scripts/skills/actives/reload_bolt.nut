@@ -36,7 +36,7 @@
     "key": "]Can not be used because this character is engaged in melee[/color]",
     "original": "]Can not be used because this character is engaged in melee[/color]",
     "translation": "]角色陷入近战，无法使用[/color]",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + ']Can not be used because this character is engaged in melee[/color]'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Ready another bolt to be fired. Can not be used while engaged in melee.",
     "original": "Ready another bolt to be fired. Can not be used while engaged in melee.",
     "translation": "准备好另一发弩矢以随时发射。无法在陷入近战时使用。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Ready another bolt to be fired. Can not be used while engaged in melee.'"
   }
 ]

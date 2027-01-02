@@ -4,7 +4,7 @@
     "key": ": Retreated!",
     "original": ": Retreated!",
     "translation": ": 撤退！",
-    "stage": 1,
+    "stage": 5,
     "context": "\"* \" + this.getAgent().getActor().getName() + \": Retreated!\""
   },
   {
@@ -12,7 +12,7 @@
     "key": ": Retreating.",
     "original": ": Retreating.",
     "translation": ": 撤退中。",
-    "stage": 1,
+    "stage": 5,
     "context": "\"* \" + this.getAgent().getActor().getName() + \": Retreating.\""
   }
 ]

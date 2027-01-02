@@ -4,7 +4,7 @@
     "key": "We shall earn the trust of a noble house and become their ally. Surely they will\nshare the fruits of their well-stocked armories with good friends.",
     "original": "We shall earn the trust of a noble house and become their ally. Surely they will\nshare the fruits of their well-stocked armories with good friends.",
     "translation": "我们应赢得一个贵族家族的信任，成为他们的盟友。\n他们当然会愿意和好朋友分享军械库里的宝贝。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.ButtonText = 'We shall earn the trust of a noble house and become their ally. Surely they will\nshare the fruits of their well-stocked armories with good friends.'"
   },
   {

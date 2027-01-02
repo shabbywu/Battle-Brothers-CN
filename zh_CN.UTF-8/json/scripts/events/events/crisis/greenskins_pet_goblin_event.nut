@@ -4,7 +4,7 @@
     "key": "Why would you keep a goblin chained up here?",
     "original": "Why would you keep a goblin chained up here?",
     "translation": "你为什么在这里拴着一个地精？",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Why would you keep a goblin chained up here?'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "We've got no time for crazies.",
     "original": "We've got no time for crazies.",
     "translation": "我们没空理睬疯子。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"We've got no time for crazies.\""
   },
   {
@@ -28,7 +28,7 @@
     "key": "Who chains up a friend?",
     "original": "Who chains up a friend?",
     "translation": "谁会拴住一个朋友呢？",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Who chains up a friend?'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "[img]gfx/ui/events/event_25.png[/img]You take a step forward. The old man springs off his chair and spits.%SPEECH_ON%Sonsabitches, I warned ye! I warned ye good and clear!%SPEECH_OFF%He lifts the crossbow and shoots it from the hip. The shot sails over yo",
     "original": "[img]gfx/ui/events/event_25.png[/img]You take a step forward. The old man springs off his chair and spits.%SPEECH_ON%Sonsabitches, I warned ye! I warned ye good and clear!%SPEECH_OFF%He lifts the crossbow and shoots it from the hip. The shot sails over your shoulder and shoots clear through %hurtbro%'s arm. The sellsword looks down, a feather of a shot teetering from one end of the hole, a bloodied shaft wiggling from the other. He takes a seat.%SPEECH_ON%Well fark me.%SPEECH_OFF%%randombrother% screams and rushes ahead. As the old man tries to reload, the mercenary kicks the crossbow away and throws the shooter to the ground. You tell the sellsword to keep the man alive. While the man spits and kicks, you calmly walk up to the porch and open the door to his hut. As the door swings wide, the chain shoots across the floorboards and goes taut. A dark shape takes to the corner, scuttling up its walls trying to go further than its shackles will allow. You take a torch and wave it into the darkness. There you see the prisoner. The old man shouts from the porch.%SPEECH_ON%You leave us alone! Go on now, you leave us alone!%SPEECH_OFF%There, shrinking away from your torch, is a goblin.",
     "translation": "[img]gfx/ui/events/event_25.png[/img]你向前迈了一步。老人从椅子上一跃而起，吐了一口唾沫。%SPEECH_ON%混蛋，我警告过你们！我把话说得清清楚楚！%SPEECH_OFF%他端起弩，从腰间射了一箭。弩矢飞过你的肩膀，射穿了 %hurtbro% 的手臂。佣兵往下看，一根弩矢的羽毛从伤口的一端摇摇欲坠，一根血淋淋的箭杆从另一端抖动着。他坐了下来。%SPEECH_ON%我操。%SPEECH_OFF%%randombrother% 尖叫着向前冲。当老人试图重新上弦装填时，雇佣兵把弩踢开，把射手掀翻在地。你告诉佣兵留他一命。当那个人又啐又踢的时候，你平静地走到门廊，打开他小屋的门。当门猛然敞开，铁链刷地划过地板，骤然绷紧。一个黑暗的身影缩进角落，沿着墙壁往高处乱爬，拼命想挣出镣铐允许的范围。你拿起火把，朝黑暗中挥去。在那里，你看清了被囚禁的家伙。老人在门廊里大喊。%SPEECH_ON%你别来烦我们！现在就走，别管我们！%SPEECH_OFF%在那里，躲避着火把火光的，是个地精。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_25.png[/img]You take a step forward. The old man springs off his chair and spits.%SPEECH_ON%Sonsabitches, I warned ye! I warned ye good and clear!%SPEECH_OFF%He lifts the crossbow and shoots it from the hip. The shot sails over your shoulder and shoots clear through %hurtbro%'s arm. The sellsword looks down, a feather of a shot teetering from one end of the hole, a bloodied shaft wiggling from the other. He takes a seat.%SPEECH_ON%Well fark me.%SPEECH_OFF%%randombrother% screams and rushes ahead. As the old man tries to reload, the mercenary kicks the crossbow away and throws the shooter to the ground. You tell the sellsword to keep the man alive. While the man spits and kicks, you calmly walk up to the porch and open the door to his hut. As the door swings wide, the chain shoots across the floorboards and goes taut. A dark shape takes to the corner, scuttling up its walls trying to go further than its shackles will allow. You take a torch and wave it into the darkness. There you see the prisoner. The old man shouts from the porch.%SPEECH_ON%You leave us alone! Go on now, you leave us alone!%SPEECH_OFF%There, shrinking away from your torch, is a goblin.\""
   },
   {
@@ -60,7 +60,7 @@
     "key": "Better to kill that thing now.",
     "original": "Better to kill that thing now.",
     "translation": "最好现在杀了它。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Better to kill that thing now.'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "[img]gfx/ui/events/event_25.png[/img]While walking through the forest, you come into a clearing where a small little hut sits. There are bear traps hanging from its walls, squirrel pelts from the eaves, and the windows are dressed with wet leaves in their",
     "original": "[img]gfx/ui/events/event_25.png[/img]While walking through the forest, you come into a clearing where a small little hut sits. There are bear traps hanging from its walls, squirrel pelts from the eaves, and the windows are dressed with wet leaves in their corners. An old man is on the porch, rocking in his chair. He has a crossbow aimed at you.%SPEECH_ON%This is my property.%SPEECH_OFF%There's a chain running from the arm of his chair to a hatch on the bottom of the cabin door. It moves slightly to the man's speaking and he turns and butts the crossbow against the door.%SPEECH_ON%Hush, you! Now you, man with the sword, and all yer friends, get going. Another the step the wrong way, which would be my way, and I'll put a bolt up yer arse.%SPEECH_OFF%%randombrother% eases up to your side.%SPEECH_ON%What should we do, sir?%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_25.png[/img]当你穿过森林时，你来到一片空地上，那里有一间小茅屋。 墙上挂着捕熊器，屋檐上挂着松鼠皮，窗户的角落里挂满了湿漉漉的树叶。 一位老人坐在门廊上的椅子上摇来摇去。 他拿着一把弩瞄准你。%SPEECH_ON%这是我的财产。%SPEECH_OFF%有一条链子从他的椅子扶手一直延伸到木屋门底的小活门。 它随着那个人的谈话轻微地移动了一下，那个人转过身，用那把弩顶着门。%SPEECH_ON%你给我安静！现在你，拿着剑的人，和你所有的朋友，走吧。 再走错一步，也就是再往我这边走一步，我就一箭射穿你的屁股。%SPEECH_OFF%%randombrother% 悄悄来到你身边。%SPEECH_ON%我们该怎么办，先生？%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_25.png[/img]While walking through the forest, you come into a clearing where a small little hut sits. There are bear traps hanging from its walls, squirrel pelts from the eaves, and the windows are dressed with wet leaves in their corners. An old man is on the porch, rocking in his chair. He has a crossbow aimed at you.%SPEECH_ON%This is my property.%SPEECH_OFF%There's a chain running from the arm of his chair to a hatch on the bottom of the cabin door. It moves slightly to the man's speaking and he turns and butts the crossbow against the door.%SPEECH_ON%Hush, you! Now you, man with the sword, and all yer friends, get going. Another the step the wrong way, which would be my way, and I'll put a bolt up yer arse.%SPEECH_OFF%%randombrother% eases up to your side.%SPEECH_ON%What should we do, sir?%SPEECH_OFF%\""
   },
   {
@@ -76,7 +76,7 @@
     "key": "That goblin will only get free and report to its true friends!",
     "original": "That goblin will only get free and report to its true friends!",
     "translation": "这个地精一旦获得自由，就会向他真正的朋友报信！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'That goblin will only get free and report to its true friends!'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "[img]gfx/ui/events/event_25.png[/img]You retreat from the cabin and crouch before the old man. He wriggles and begs.%SPEECH_ON%Please, don't kill 'im!%SPEECH_OFF%The man has gone mad and you tell him as much. He sobs into the porch floorboards, his breath",
     "original": "[img]gfx/ui/events/event_25.png[/img]You retreat from the cabin and crouch before the old man. He wriggles and begs.%SPEECH_ON%Please, don't kill 'im!%SPEECH_OFF%The man has gone mad and you tell him as much. He sobs into the porch floorboards, his breath powdering sawdust into the air. Finally, he eases his breathing and calms down.%SPEECH_ON%Yer right. I'm not all there in the head. I found the goblin in a trap a few days ago and took him in, healed him. I've no company in these parts. It gets lonely, you understand.%SPEECH_OFF%You take and reload the crossbow and then offer it to the old man.%SPEECH_ON%Can you do it?%SPEECH_OFF%The old man stares at the crossbow. He blinks a number of times and nods. Your sellswords let him up. He takes the crossbow and steps into the cabin. His aim is shaky and he's muttering apologies under his breath. The goblin is curled into a ball, shielding itself with its sickly hands.%SPEECH_ON%I'm so sorry. So very sorry.%SPEECH_OFF%The old man readies the crossbow's release, slides his finger over the trigger, and then puts the bolt beneath his chin and fires. He buckles to the floor, the shot twanging as it slams into the ceiling, scant blood dripping off its feathers. You shake your head and step into the cabin and kill the goblin off yourself. Finished, you tell the men to search the hut and take what they can.",
     "translation": "[img]gfx/ui/events/event_25.png[/img]你从木屋里撤退，蹲在老人面前。 他挣扎着乞求着。%SPEECH_ON%求你，不要杀了他！%SPEECH_OFF%那人疯了，你直截了当地告诉他这一点。 他对着门廊的地板抽泣着，呼出的气把木屑吹向空中。 最后，他放松呼吸，平静下来。%SPEECH_ON%你们是对的。我脑子不太清醒。 几天前我在一个陷阱里找到了那个地精，把他带回家，治好了他。 在这些地方我没有同伴。 很孤独，你懂的。%SPEECH_OFF%你捡起弩，重新装上弩矢，然后把它交给老人。%SPEECH_ON%你能做到吗？%SPEECH_OFF%老人凝视着那把弩。 他眨了几下眼睛，点了点头。 你的佣兵们放开他。 他拿着弩走进小屋。 他的瞄准并不坚定，嘴里还嘟囔着道歉的话。 地精蜷成一团，用它那病态的手保护着自己。%SPEECH_ON%我对不起你。非常抱歉。%SPEECH_OFF%老人做好发射的准备，手指搭上扳机，却突然将弩矢抵在自己下巴底下，扣动扳机。他瘫倒在地，弩矢铮的一声钉进天花板，稀稀落落的鲜血从羽毛上滴落下来。 你摇摇头，走进小屋，亲手杀死了地精。 完事后，你告诉队员们去搜查那间小屋，尽他们所能把东西拿走。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_25.png[/img]You retreat from the cabin and crouch before the old man. He wriggles and begs.%SPEECH_ON%Please, don't kill 'im!%SPEECH_OFF%The man has gone mad and you tell him as much. He sobs into the porch floorboards, his breath powdering sawdust into the air. Finally, he eases his breathing and calms down.%SPEECH_ON%Yer right. I'm not all there in the head. I found the goblin in a trap a few days ago and took him in, healed him. I've no company in these parts. It gets lonely, you understand.%SPEECH_OFF%You take and reload the crossbow and then offer it to the old man.%SPEECH_ON%Can you do it?%SPEECH_OFF%The old man stares at the crossbow. He blinks a number of times and nods. Your sellswords let him up. He takes the crossbow and steps into the cabin. His aim is shaky and he's muttering apologies under his breath. The goblin is curled into a ball, shielding itself with its sickly hands.%SPEECH_ON%I'm so sorry. So very sorry.%SPEECH_OFF%The old man readies the crossbow's release, slides his finger over the trigger, and then puts the bolt beneath his chin and fires. He buckles to the floor, the shot twanging as it slams into the ceiling, scant blood dripping off its feathers. You shake your head and step into the cabin and kill the goblin off yourself. Finished, you tell the men to search the hut and take what they can.\""
   },
   {
@@ -92,7 +92,7 @@
     "key": "[img]gfx/ui/events/event_25.png[/img]Keeping the goblin in sight at all times, you ask the man why he has a greenskin tied up in his cabin. The hermit cries into the floorboards.%SPEECH_ON%He's a friend! My only friend!%SPEECH_OFF%",
     "original": "[img]gfx/ui/events/event_25.png[/img]Keeping the goblin in sight at all times, you ask the man why he has a greenskin tied up in his cabin. The hermit cries into the floorboards.%SPEECH_ON%He's a friend! My only friend!%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_25.png[/img]一直盯着地精，你问他为什么把一个绿皮绑在他的小屋里。 隐士对着地板哭泣。%SPEECH_ON%他是一个朋友！我惟一的朋友！%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_25.png[/img]Keeping the goblin in sight at all times, you ask the man why he has a greenskin tied up in his cabin. The hermit cries into the floorboards.%SPEECH_ON%He's a friend! My only friend!%SPEECH_OFF%\""
   },
   {
@@ -100,7 +100,7 @@
     "key": "You've gone mad, hermit. Mad!",
     "original": "You've gone mad, hermit. Mad!",
     "translation": "你一定是疯了，隐士。疯了！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"You've gone mad, hermit. Mad!\""
   },
   {
@@ -108,7 +108,7 @@
     "key": "Rest in peace, hermit.",
     "original": "Rest in peace, hermit.",
     "translation": "安息吧，隐士。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Rest in peace, hermit.'"
   },
   {
@@ -116,7 +116,7 @@
     "key": "[img]gfx/ui/events/event_25.png[/img]You take a step forward. The old man springs off his chair and spits.%SPEECH_ON%Sonuvabitch.%SPEECH_OFF%He lifts the crossbow and shoots it from the hip. The shot goes wide and into the trees where it clacks and clatte",
     "original": "[img]gfx/ui/events/event_25.png[/img]You take a step forward. The old man springs off his chair and spits.%SPEECH_ON%Sonuvabitch.%SPEECH_OFF%He lifts the crossbow and shoots it from the hip. The shot goes wide and into the trees where it clacks and clatters off branches and shrubs. %randombrother% rushes the porch and tackles the man to the ground.%SPEECH_ON%Get your whoremongering hands off me you, you, you whoremonger!%SPEECH_OFF%While the man spits and kicks, you calmly walk up to the porch and open the door to his hut. The chain shoots across the floorboards and goes taut. A dark shape takes to the corner, scuttling up its walls trying to get further than its shackles will allow. You take a torch and wave it into the darkness. There you see the prisoner. The old man shouts from the porch.%SPEECH_ON%You leave us alone! Go on now, you leave us alone!%SPEECH_OFF%There, shrinking away from your torch, is a goblin.",
     "translation": "[img]gfx/ui/events/event_25.png[/img]你向前迈了一步。老人从椅子上一跃而起，吐了一口唾沫。%SPEECH_ON%混蛋。%SPEECH_OFF%他端起弩，从腰间射了一箭。弩矢偏得老远，飞进了树林，敲打着树枝和灌木噼啪作响。%randombrother% 冲上门廊，把那男人扑倒在地。%SPEECH_ON%把你那嫖客的脏手拿开，你、你、你这嫖客！%SPEECH_OFF%当那个人又啐又踢的时候，你平静地走上门廊，打开他小屋的门。铁链刷地划过地板，骤然绷紧。一个黑暗的身影缩进角落，沿着墙壁往高处乱爬，拼命想挣出镣铐允许的范围。你拿起火把，朝黑暗中挥去。在那里，你看清了被囚禁的家伙。老人在门廊里大喊。%SPEECH_ON%你别来烦我们！现在就走，别管我们！%SPEECH_OFF%在那里，躲避着火把火光的，是个地精。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = '[img]gfx/ui/events/event_25.png[/img]You take a step forward. The old man springs off his chair and spits.%SPEECH_ON%Sonuvabitch.%SPEECH_OFF%He lifts the crossbow and shoots it from the hip. The shot goes wide and into the trees where it clacks and clatters off branches and shrubs. %randombrother% rushes the porch and tackles the man to the ground.%SPEECH_ON%Get your whoremongering hands off me you, you, you whoremonger!%SPEECH_OFF%While the man spits and kicks, you calmly walk up to the porch and open the door to his hut. The chain shoots across the floorboards and goes taut. A dark shape takes to the corner, scuttling up its walls trying to get further than its shackles will allow. You take a torch and wave it into the darkness. There you see the prisoner. The old man shouts from the porch.%SPEECH_ON%You leave us alone! Go on now, you leave us alone!%SPEECH_OFF%There, shrinking away from your torch, is a goblin.'"
   },
   {
@@ -132,7 +132,7 @@
     "key": "What a madman.",
     "original": "What a madman.",
     "translation": "真是个疯子。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'What a madman.'"
   },
   {
@@ -148,7 +148,7 @@
     "key": "You gain ",
     "original": "You gain ",
     "translation": "你获得了",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain ' + this.Const.Strings.getArticle(item.getName()) + item.getName()"
   },
   {
@@ -156,7 +156,7 @@
     "key": "Have a nice day. ",
     "original": "Have a nice day. ",
     "translation": "祝你过得愉快。 ",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Have a nice day. '"
   },
   {
@@ -180,7 +180,7 @@
     "key": "[img]gfx/ui/events/event_25.png[/img]You've no reason to further transgress upon this old man's day, and so you tell the company to give him and his hut a wide berth. The elder eyes you suspiciously every step of the way.%SPEECH_ON%Mmhmm, y'all have a goo",
     "original": "[img]gfx/ui/events/event_25.png[/img]You've no reason to further transgress upon this old man's day, and so you tell the company to give him and his hut a wide berth. The elder eyes you suspiciously every step of the way.%SPEECH_ON%Mmhmm, y'all have a good day now.%SPEECH_OFF%You nod and respond.%SPEECH_ON%Yeah, you too.%SPEECH_OFF%The chain moves again and is met with another hushing. Who knows what the hell was going on here, but the company has places to be.",
     "translation": "[img]gfx/ui/events/event_25.png[/img]你没有理由再冒犯这位老人，所以你让大家离他和他的小屋远点。 老人用怀疑的目光看着你前进的每一步。%SPEECH_ON%嗯哼，祝你们今天过得愉快。%SPEECH_OFF%你点头回应。%SPEECH_ON%好的，你也一样。%SPEECH_OFF%链条又动了一下，随即又传来一声“嘘”。 谁知道这到底是怎么回事，但战团有它自己的任务。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_25.png[/img]You've no reason to further transgress upon this old man's day, and so you tell the company to give him and his hut a wide berth. The elder eyes you suspiciously every step of the way.%SPEECH_ON%Mmhmm, y'all have a good day now.%SPEECH_OFF%You nod and respond.%SPEECH_ON%Yeah, you too.%SPEECH_OFF%The chain moves again and is met with another hushing. Who knows what the hell was going on here, but the company has places to be.\""
   },
   {
@@ -188,7 +188,7 @@
     "key": "Take it easy.",
     "original": "Take it easy.",
     "translation": "别紧张。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Take it easy.'"
   },
   {
@@ -196,7 +196,7 @@
     "key": "Let's take a closer look.",
     "original": "Let's take a closer look.",
     "translation": "让我们走近点看看。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Let's take a closer look.\""
   },
   {
@@ -204,7 +204,7 @@
     "key": "sha256:2b42eb2d1982ee5b3aa7aae6234890879a0ea65904d00a99fe8d29ef2e5ec018",
     "original": "Goddammit.",
     "translation": "该死。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Goddammit.\""
   }
 ]

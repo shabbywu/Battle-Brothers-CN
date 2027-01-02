@@ -20,7 +20,7 @@
     "key": "Your Renown will increase, which means higher pay for contracts and potentially unlocking new types of contracts.",
     "original": "Your Renown will increase, which means higher pay for contracts and potentially unlocking new types of contracts.",
     "translation": "你的名望会提高，这意味着更高的合同报酬和解锁新合同的可能。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Your Renown will increase, which means higher pay for contracts and potentially unlocking new types of contracts.'"
   }
 ]

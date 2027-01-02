@@ -4,7 +4,7 @@
     "key": "Ghastly Touch",
     "original": "Ghastly Touch",
     "translation": "恐怖之触",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Ghastly Touch'"
   },
   {

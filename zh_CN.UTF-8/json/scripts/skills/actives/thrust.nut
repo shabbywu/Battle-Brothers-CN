@@ -20,7 +20,7 @@
     "key": "A well placed thrust attack that is hard to avoid or block.",
     "original": "A well placed thrust attack that is hard to avoid or block.",
     "translation": "一记难以躲开或格挡的巧妙刺击。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A well placed thrust attack that is hard to avoid or block.'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "2aef3a9937a9e7cce7762c8b0b5024aa22e8845bd24b3c6c71d828b663c3e530",
     "original": "%[/color] chance to hit",
     "translation": "%[/color] 的命中率加成",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Has [color=\" + this.Const.UI.Color.PositiveValue + \"]+\" + this.getHitChanceModifier() + \"%[/color] chance to hit\""
   }
 ]

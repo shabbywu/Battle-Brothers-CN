@@ -4,7 +4,7 @@
     "key": " transcends death!",
     "original": " transcends death!",
     "translation": "超越死亡！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(this) + ' transcends death!')"
   }
 ]

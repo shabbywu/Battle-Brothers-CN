@@ -20,7 +20,7 @@
     "key": "Be on your guard.",
     "original": "Be on your guard.",
     "translation": "小心点。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Be on your guard.'"
   }
 ]

@@ -4,7 +4,7 @@
     "key": "Converted Crusader",
     "original": "Converted Crusader",
     "translation": "转信的十字军",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Converted Crusader'"
   }
 ]

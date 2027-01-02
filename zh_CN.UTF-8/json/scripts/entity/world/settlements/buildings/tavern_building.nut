@@ -4,7 +4,7 @@
     "key": "\n\n[color=#bcad8c]\"",
     "original": "\n\n[color=#bcad8c]\"",
     "translation": "\n\n[color=#bcad8c]\"",
-    "stage": 1,
+    "stage": 5,
     "context": "'\n\n[color=#bcad8c]\"'"
   },
   {
@@ -12,7 +12,7 @@
     "key": " is now drunk.",
     "original": " is now drunk.",
     "translation": " 喝醉了。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = b.getName() + ' is now drunk.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "The patrons raise their cups to you, but it seems there is nothing more to be learned by talking to them tonight.",
     "original": "The patrons raise their cups to you, but it seems there is nothing more to be learned by talking to them tonight.",
     "translation": "客人对你举起杯，今晚似乎没有更多与你分享的话题了。",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'The patrons raise their cups to you, but it seems there is nothing more to be learned by talking to them tonight.';"
   },
   {
@@ -28,7 +28,7 @@
     "key": "The patrons talk about this and that.",
     "original": "The patrons talk about this and that.",
     "translation": "客人们谈天说地。",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'The patrons talk about this and that.';"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Tavern",
     "original": "Tavern",
     "translation": "酒馆",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Tavern'"
   },
   {

@@ -4,7 +4,7 @@
     "key": "contract activated: ",
     "original": "contract activated: ",
     "translation": "合同已激活：",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logInfo('contract activated: ' + _contract.getName() + ' (id: ' + _contract.getID() + ')')"
   },
   {
@@ -12,7 +12,7 @@
     "key": " (id: ",
     "original": " (id: ",
     "translation": " (id: ",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logInfo('showing contract: ' + _c.getName() + ' (id: ' + _c.getID() + ')')"
   },
   {
@@ -20,7 +20,7 @@
     "key": "contract removed: ",
     "original": "contract removed: ",
     "translation": "合同已解除：",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logInfo('contract removed: ' + this.m.Open[i].getID())"
   },
   {
@@ -28,7 +28,7 @@
     "key": "showing contract: ",
     "original": "showing contract: ",
     "translation": "正显示合同：",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logInfo('showing contract: ' + _c.getName() + ' (id: ' + _c.getID() + ')')"
   },
   {
@@ -36,7 +36,7 @@
     "key": "contract added: ",
     "original": "contract added: ",
     "translation": "添加合同：",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logDebug('contract added: ' + _contract.getName())"
   }
 ]

@@ -4,7 +4,7 @@
     "key": "Cleaver, One-Handed",
     "original": "Cleaver, One-Handed",
     "translation": "砍刀，单手持",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Categories = 'Cleaver, One-Handed'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Head Chopper",
     "original": "Head Chopper",
     "translation": "剁头刀",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Head Chopper'"
   },
   {

@@ -4,7 +4,7 @@
     "key": "Armor",
     "original": "Armor",
     "translation": "头甲",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Armor'"
   }
 ]

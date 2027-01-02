@@ -4,7 +4,7 @@
     "key": "The shimmering green scales of a Lindwurm are among the most reputable trophies a beast hunter can bring home from his adventures.",
     "original": "The shimmering green scales of a Lindwurm are among the most reputable trophies a beast hunter can bring home from his adventures.",
     "translation": "林德蠕龙的闪光绿鳞最能为野兽猎人打响名气。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'The shimmering green scales of a Lindwurm are among the most reputable trophies a beast hunter can bring home from his adventures.'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Lindwurm Scales",
     "original": "Lindwurm Scales",
     "translation": "林德蠕龙鳞片",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Lindwurm Scales'"
   }
 ]

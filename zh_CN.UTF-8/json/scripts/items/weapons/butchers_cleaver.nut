@@ -4,7 +4,7 @@
     "key": "Cleaver, One-Handed",
     "original": "Cleaver, One-Handed",
     "translation": "砍刀，单手持",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Categories = 'Cleaver, One-Handed'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "A tool with a thick rectangular blade used for hacking through meat and bone.",
     "original": "A tool with a thick rectangular blade used for hacking through meat and bone.",
     "translation": "一把用来剁肉劈骨的厚重矩形工具刀。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A tool with a thick rectangular blade used for hacking through meat and bone.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Butcher's Cleaver",
     "original": "Butcher's Cleaver",
     "translation": "切肉刀",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = \"Butcher's Cleaver\""
   }
 ]

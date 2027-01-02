@@ -12,7 +12,7 @@
     "key": "Broken Ribs",
     "original": "Broken Ribs",
     "translation": "肋骨骨折",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Broken Ribs'"
   },
   {

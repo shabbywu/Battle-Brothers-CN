@@ -4,7 +4,7 @@
     "key": "A tough leather hat that provides decent protection against scratches.",
     "original": "A tough leather hat that provides decent protection against scratches.",
     "translation": "一顶能有效预防擦伤的结实皮帽。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A tough leather hat that provides decent protection against scratches.'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Witchhunter's Hat",
     "original": "Witchhunter's Hat",
     "translation": "女巫猎人帽",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = \"Witchhunter's Hat\""
   }
 ]

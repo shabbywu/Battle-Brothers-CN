@@ -4,7 +4,7 @@
     "key": "Censer Strike",
     "original": "Censer Strike",
     "translation": "提炉打击",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = \"Censer Strike\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "Has [color=",
     "original": "Has [color=",
     "translation": "武器施展不便，对近身敌人有 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Has [color=\" + this.Const.UI.Color.NegativeValue + \"]-15%[/color] chance to hit targets directly adjacent because the weapon is too unwieldy\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "Has a range of [color=",
     "original": "Has a range of [color=",
     "translation": "攻击范围为 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Has a range of [color=\" + this.Const.UI.Color.PositiveValue + \"]2\" + \"[/color] tiles\""
   },
   {
@@ -28,7 +28,7 @@
     "key": "Ignores the bonus to Melee Defense granted by shields",
     "original": "Ignores the bonus to Melee Defense granted by shields",
     "translation": "忽略盾牌提供的近战防御加成。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = \"Ignores the bonus to Melee Defense granted by shields\""
   },
   {
@@ -36,7 +36,7 @@
     "key": "Leaves a cloud of miasma on target tiles",
     "original": "Leaves a cloud of miasma on target tiles",
     "translation": "在目标格子上留下一片瘴气云雾。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = \"Leaves a cloud of miasma on target tiles\""
   },
   {
@@ -44,7 +44,7 @@
     "key": "Miasma lingers here, harmful to any living being",
     "original": "Miasma lingers here, harmful to any living being",
     "translation": "瘴气弥漫此处，毒害所有活物",
-    "stage": 1,
+    "stage": 5,
     "context": "Tooltip = \"Miasma lingers here, harmful to any living being\""
   },
   {
@@ -52,7 +52,7 @@
     "key": "Pounded to death",
     "original": "Pounded to death",
     "translation": "砸击致死",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.KilledString = \"Pounded to death\""
   },
   {
@@ -60,7 +60,7 @@
     "key": "Strike a target with a weaponized censer and leave a harmful miasma in the attack's wake. Somewhat unpredictable, but able to strike at a distance of 2 tiles and over or around shield cover with a bit of luck and skill.",
     "original": "Strike a target with a weaponized censer and leave a harmful miasma in the attack's wake. Somewhat unpredictable, but able to strike at a distance of 2 tiles and over or around shield cover with a bit of luck and skill.",
     "translation": "用改作武器的提炉击打目标，沿途留下有害的瘴气。招数有些难以捉摸，但凭着一点运气和技巧，既能打到2格外的目标，也能越过或绕开盾牌的掩护。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = \"Strike a target with a weaponized censer and leave a harmful miasma in the attack's wake. Somewhat unpredictable, but able to strike at a distance of 2 tiles and over or around shield cover with a bit of luck and skill.\""
   },
   {
@@ -68,7 +68,7 @@
     "key": "[/color] tiles",
     "original": "[/color] tiles",
     "translation": "[/color] 格远",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Has a range of [color=\" + this.Const.UI.Color.PositiveValue + \"]2\" + \"[/color] tiles\""
   },
   {
@@ -76,7 +76,7 @@
     "key": "]-15%[/color] chance to hit targets directly adjacent because the weapon is too unwieldy",
     "original": "]-15%[/color] chance to hit targets directly adjacent because the weapon is too unwieldy",
     "translation": "]-15%[/color] 命中惩罚",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Has [color=\" + this.Const.UI.Color.NegativeValue + \"]-15%[/color] chance to hit targets directly adjacent because the weapon is too unwieldy\""
   }
 ]

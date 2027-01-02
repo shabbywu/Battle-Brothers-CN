@@ -4,7 +4,7 @@
     "key": "Destroy locations controlled by goblins",
     "original": "Destroy locations controlled by goblins",
     "translation": "摧毁地精营地",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.UIText = 'Destroy locations controlled by goblins'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Victory!",
     "original": "Victory!",
     "translation": "胜利！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.SuccessButtonText = 'Victory!'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "You'll be awarded a unique accessory that makes the wearer immune to being rooted.",
     "original": "You'll be awarded a unique accessory that makes the wearer immune to being rooted.",
     "translation": "你将获得一件独特配饰，它能使佩戴者免疫定身。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.RewardTooltip = \"You'll be awarded a unique accessory that makes the wearer immune to being rooted.\""
   },
   {
@@ -44,7 +44,7 @@
     "key": "Only the most daring take on goblins in larger numbers. We shall burn some\nof their fetid camps to the ground, and word of it will travel!",
     "original": "Only the most daring take on goblins in larger numbers. We shall burn some\nof their fetid camps to the ground, and word of it will travel!",
     "translation": "只有最勇敢的人才敢对抗大规模的地精。\n我们要把他们的一些臭气熏天的营地夷为平地，让消息传出去！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.ButtonText = 'Only the most daring take on goblins in larger numbers. We shall burn some\nof their fetid camps to the ground, and word of it will travel!'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Destroy four locations controlled by goblins to prove the company's prowess, whether as part of a contract or by heading out on your own. You'll also need space enough in your inventory for a new item.",
     "original": "Destroy four locations controlled by goblins to prove the company's prowess, whether as part of a contract or by heading out on your own. You'll also need space enough in your inventory for a new item.",
     "translation": "摧毁四个地精营地来证明战团的实力，通过合同或自己寻找均可。你还需要在仓库中留出存放一件新物品的空间。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.TooltipText = \"Destroy four locations controlled by goblins to prove the company's prowess, whether as part of a contract or by heading out on your own. You'll also need space enough in your inventory for a new item.\""
   }
 ]

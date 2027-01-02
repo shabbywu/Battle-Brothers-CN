@@ -4,7 +4,7 @@
     "key": "Ruins of ",
     "original": "Ruins of ",
     "translation": "毁坏的",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Ruins of ' + this.getName()"
   },
   {
@@ -20,7 +20,7 @@
     "key": "goods",
     "original": "goods",
     "translation": "商品",
-    "stage": 1,
+    "stage": 5,
     "context": "ProduceString = 'goods'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Only ruins are left of what was once a flourishing town.",
     "original": "Only ruins are left of what was once a flourishing town.",
     "translation": "曾经繁荣的城市只剩一片废墟。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Only ruins are left of what was once a flourishing town.'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Only ruins are left of what was once a formidable castle.",
     "original": "Only ruins are left of what was once a formidable castle.",
     "translation": "曾经令人生畏的城堡只剩一片废墟。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Only ruins are left of what was once a formidable castle.'"
   }
 ]

@@ -4,7 +4,7 @@
     "key": "Build me a bow of legends!",
     "original": "Build me a bow of legends!",
     "translation": "给我做一把传奇的弓！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Build me a bow of legends!'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "[img]gfx/ui/events/event_05.png[/img]Is this thing a wild experiment? The wood cricks and cracks when bent, the string frizzes and goes wiry every time you draw it back, and you swear you saw a termite poking its head out of the shaft. Every tested arrow ",
     "original": "[img]gfx/ui/events/event_05.png[/img]Is this thing a wild experiment? The wood cricks and cracks when bent, the string frizzes and goes wiry every time you draw it back, and you swear you saw a termite poking its head out of the shaft. Every tested arrow goes haywire, skirting this way or that, anywhere but its supposed target.\n\nYou ease the bowyer's pain by blaming yourself for how inaccurate the weapon is, but %otherguy1% and %otherguy2% both give it a try and come to even worse results. The bowyer eventually shuffles off, cradling his construction in his arms before tossing it onto the stockpile of weapons where you'd wish it'd look just like any other bow, but its obscene ugliness makes it stick out like a hot coal on a haystack. Surely no man will be accidentally wielding that thing!",
     "translation": "[img]gfx/ui/events/event_05.png[/img]这是一个疯狂的实验吗？ 木头一弯就咔咔作响，每次拉弓，弓弦都起毛发硬，你发誓你看到一只白蚁从弓身里探出头来。 试射的箭支支乱飞，忽左忽右，偏偏就是不往靶子上去。\n\n为了安慰弓匠，你说射不准都怪自己，但是 %otherguy1% 和 %otherguy2% 都试过了，得出了更糟的结果。 弓匠最终拖着脚走开了，他怀里抱着自己的弓，然后把它扔进了武器库，在那里你会希望它看起来和其他弓一样，但它丑陋的样子让它像干草堆上的热煤一样突出。 当然没有人会误拿这把弓上阵！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]Is this thing a wild experiment? The wood cricks and cracks when bent, the string frizzes and goes wiry every time you draw it back, and you swear you saw a termite poking its head out of the shaft. Every tested arrow goes haywire, skirting this way or that, anywhere but its supposed target.\n\nYou ease the bowyer's pain by blaming yourself for how inaccurate the weapon is, but %otherguy1% and %otherguy2% both give it a try and come to even worse results. The bowyer eventually shuffles off, cradling his construction in his arms before tossing it onto the stockpile of weapons where you'd wish it'd look just like any other bow, but its obscene ugliness makes it stick out like a hot coal on a haystack. Surely no man will be accidentally wielding that thing!\""
   },
   {
@@ -28,7 +28,7 @@
     "key": "Was denied a request",
     "original": "Was denied a request",
     "translation": "请求被拒绝",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Bowyer.worsenMood(2.0, 'Was denied a request')"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Created a masterwork",
     "original": "Created a masterwork",
     "translation": "制作了一件杰作",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Bowyer.improveMood(2.0, 'Created a masterwork')"
   },
   {
@@ -44,7 +44,7 @@
     "key": "[img]gfx/ui/events/event_05.png[/img]You tell the bowyer that the %companyname% has no resources to spare. The man grinds his teeth, and apparently whatever words he had to say, for he says nothing and turns on his heels and stomps off. In the distance yo",
     "original": "[img]gfx/ui/events/event_05.png[/img]You tell the bowyer that the %companyname% has no resources to spare. The man grinds his teeth, and apparently whatever words he had to say, for he says nothing and turns on his heels and stomps off. In the distance you finally hear what kindness he had in store for you - a litany of swearing and cursing and eventually moaning disappointment.",
     "translation": "[img]gfx/ui/events/event_05.png[/img]你告诉弓匠，%companyname% 没有多余的资源。 那人咬牙切齿，显然把想说的话也一并嚼碎咽下去了。他一言不发，转身跺着脚走掉了。 在远处，你终于听到了他为你准备的善意－一连串的咒骂和诅咒，最后是失望的低语。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = '[img]gfx/ui/events/event_05.png[/img]You tell the bowyer that the %companyname% has no resources to spare. The man grinds his teeth, and apparently whatever words he had to say, for he says nothing and turns on his heels and stomps off. In the distance you finally hear what kindness he had in store for you - a litany of swearing and cursing and eventually moaning disappointment.'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Pull yourself together.",
     "original": "Pull yourself together.",
     "translation": "振作起来。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Pull yourself together.'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Failed in creating a masterwork",
     "original": "Failed in creating a masterwork",
     "translation": "制作杰作失败",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Bowyer.worsenMood(1.0, 'Failed in creating a masterwork')"
   },
   {
@@ -68,7 +68,7 @@
     "key": "We don't have time for this.",
     "original": "We don't have time for this.",
     "translation": "我们没有时间做这个。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"We don't have time for this.\""
   },
   {
@@ -76,7 +76,7 @@
     "key": "[img]gfx/ui/events/event_05.png[/img]%bowyer% the bowyer comes to you with a bit of request: he wishes to build a weapon for the ages. Apparently, the man has been attempting to build a bow of legendary qualities for many years, but now that he has been o",
     "original": "[img]gfx/ui/events/event_05.png[/img]%bowyer% the bowyer comes to you with a bit of request: he wishes to build a weapon for the ages. Apparently, the man has been attempting to build a bow of legendary qualities for many years, but now that he has been on the road he's picked up a few things to fill in his gaps of knowledge. Truly, he believes he can get it right this time. All he needs is a few resources to help procure the elements needed to construct it. A sum of 500 crowns is what he humbly requests, and the quality wood you carry.",
     "translation": "[img]gfx/ui/events/event_05.png[/img]%bowyer% 这个弓匠带着小小的请求走到你面前：他希望打造一件传世兵器。 显然，这个人多年来一直试图造出一把传奇好弓，如今在旅途中又学了些本事，补上了先前的不足。 说真的，他相信这次他能做好。 他所需要的只是一些资源来帮助他获得制作弓所需要的材料。 他恳请你拨给他五百克朗，外加队里带着的上等木料。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]%bowyer% the bowyer comes to you with a bit of request: he wishes to build a weapon for the ages. Apparently, the man has been attempting to build a bow of legendary qualities for many years, but now that he has been on the road he's picked up a few things to fill in his gaps of knowledge. Truly, he believes he can get it right this time. All he needs is a few resources to help procure the elements needed to construct it. A sum of 500 crowns is what he humbly requests, and the quality wood you carry.\""
   },
   {
@@ -84,7 +84,7 @@
     "key": "You gain ",
     "original": "You gain ",
     "translation": "你获得了",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain ' + item.getName()"
   },
   {
@@ -92,7 +92,7 @@
     "key": "[img]gfx/ui/events/event_05.png[/img]{The bow isn't quite legendary, but it is quite good. It's light in the grip, easily spun from side to side with the air whistling as it whirls. You test the draw. A strong man will be required to wield it that is for ",
     "original": "[img]gfx/ui/events/event_05.png[/img]{The bow isn't quite legendary, but it is quite good. It's light in the grip, easily spun from side to side with the air whistling as it whirls. You test the draw. A strong man will be required to wield it that is for sure. When you loose an arrow, the shaft travels unbelievably straight and the shot almost seems to aim itself. A brilliant weapon if you ever saw one! | The bow was constructed with a mix of woods whose names you do not know. Colors of this tree and that spiral through the curve of the weapon, looking arboreally damascened. Testing the draw, the string proves itself mighty. You're no marksman, but when you loose an arrow it almost seems to guide itself to its target. A terrific weapon, if for no other reason it made you look better than you really are. You congratulate the bowyer.}",
     "translation": "[img]gfx/ui/events/event_05.png[/img]{这把弓不是很有传奇色彩，但是很不错。 它握起来很轻，随手一抡就能从一边转到另一边，带起呼啸的风声。 你测试弓弦。 需要一个强壮的人来驾驭它，这是肯定的。 当你射出一支箭时，箭飞得直得令人难以置信，而箭几乎是自动瞄准的。 这是你见过的最厉害的武器！ | 弓是用你不知道名字的木头混合而成的。 各色木纹沿着弓背的曲线交织盘旋，宛如木头镶出的花纹。 测试弓弦，就能证明它的威力。 你不是神射手，但当你射出一支箭时，它似乎能自动指向目标。 光是能让你显得箭术高超这一点，就足以称得上是一把好弓了。 你向弓匠表示祝贺。}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]{The bow isn't quite legendary, but it is quite good. It's light in the grip, easily spun from side to side with the air whistling as it whirls. You test the draw. A strong man will be required to wield it that is for sure. When you loose an arrow, the shaft travels unbelievably straight and the shot almost seems to aim itself. A brilliant weapon if you ever saw one! | The bow was constructed with a mix of woods whose names you do not know. Colors of this tree and that spiral through the curve of the weapon, looking arboreally damascened. Testing the draw, the string proves itself mighty. You're no marksman, but when you loose an arrow it almost seems to guide itself to its target. A terrific weapon, if for no other reason it made you look better than you really are. You congratulate the bowyer.}\""
   },
   {
@@ -100,7 +100,7 @@
     "key": "A masterwork!",
     "original": "A masterwork!",
     "translation": "一件大师级的作品！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'A masterwork!'"
   },
   {
@@ -108,7 +108,7 @@
     "key": "I see now why you're no longer working as a bowyer.",
     "original": "I see now why you're no longer working as a bowyer.",
     "translation": "我现在明白你为什么不再干弓匠这个工作了。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"I see now why you're no longer working as a bowyer.\""
   },
   {
@@ -124,7 +124,7 @@
     "key": "'s ",
     "original": "'s ",
     "translation": "的",
-    "stage": 1,
+    "stage": 5,
     "context": "item.m.Name = _event.m.Bowyer.getNameOnly() + \"'s \" + item.m.Name"
   },
   {
@@ -132,7 +132,7 @@
     "key": "]500[/color] Crowns",
     "original": "]500[/color] Crowns",
     "translation": "]500[/color]克朗",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You spend [color=' + this.Const.UI.Color.NegativeEventValue + ']500[/color] Crowns'"
   },
   {
@@ -140,7 +140,7 @@
     "key": "You spend [color=",
     "original": "You spend [color=",
     "translation": "你花了[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You spend [color=' + this.Const.UI.Color.NegativeEventValue + ']500[/color] Crowns'"
   }
 ]

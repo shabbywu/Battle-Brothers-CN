@@ -12,7 +12,7 @@
     "key": "A piercing attack has punctured the side, injured muscle tissue and grazed the ribs. Although no vital organs have been hit, it's still painful to just breathe.",
     "original": "A piercing attack has punctured the side, injured muscle tissue and grazed the ribs. Although no vital organs have been hit, it's still painful to just breathe.",
     "translation": "体侧被刺穿，伤及肌肉，还擦到了肋骨。尽管重要器官没有被击中，但仅仅是呼吸就十分痛苦。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = \"A piercing attack has punctured the side, injured muscle tissue and grazed the ribs. Although no vital organs have been hit, it's still painful to just breathe.\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "Pierced Side",
     "original": "Pierced Side",
     "translation": "体侧穿孔",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Pierced Side'"
   }
 ]

@@ -324,7 +324,7 @@
     "key": "df0c57d2e4b9afa7500af79bf1b04b42c335400457a277c5151c01b3c3905d90",
     "original": "A Fleshy Corpse",
     "translation": "一具腐尸",
-    "stage": 1,
+    "stage": 5,
     "context": "corpse.CorpseName = \"A Fleshy Corpse\""
   },
   {
@@ -332,7 +332,7 @@
     "key": "a8752bb5c9deb95f1ef2fc2a769ef7220d7e683082c784cb9b0c142cf0e7b564",
     "original": "Dense smoke covers the area, allowing anyone inside to move freely and ignore zones of control, and granting protection from ranged attacks",
     "translation": "浓烟笼罩着这片区域，允许其中的人无视控制区域自由移动，并提供对远程攻击的保护",
-    "stage": 1,
+    "stage": 5,
     "context": "Tooltip = \"Dense smoke covers the area, allowing anyone inside to move freely and ignore zones of control, and granting protection from ranged attacks\""
   },
   {
@@ -340,7 +340,7 @@
     "key": "343c0d5fdc6288d159c727f855c79b74b2793c90fca3b6a1a1ff6cf54f65941f",
     "original": "Fire rages here, melting armor and flesh alike",
     "translation": "火焰在这里肆虐，熔化盔甲和血肉",
-    "stage": 1,
+    "stage": 5,
     "context": "Tooltip = \"Fire rages here, melting armor and flesh alike\""
   },
   {
@@ -348,7 +348,7 @@
     "key": "4fb1591a31ada1d10cd2bae2283f0beb12c996e619a7aa93616f1b200f530b3e",
     "original": "Miasma lingers here, harmful to any living being",
     "translation": "瘴气弥漫此处，毒害所有活物",
-    "stage": 1,
+    "stage": 5,
     "context": "Tooltip = \"Miasma lingers here, harmful to any living being\""
   },
   {

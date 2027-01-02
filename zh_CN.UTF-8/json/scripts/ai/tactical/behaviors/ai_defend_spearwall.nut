@@ -4,7 +4,7 @@
     "key": ": Using Spearwall!",
     "original": ": Using Spearwall!",
     "translation": "：使用 矛墙！",
-    "stage": 1,
+    "stage": 5,
     "context": "\"* \" + _entity.getName() + \": Using Spearwall!\""
   }
 ]

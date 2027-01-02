@@ -4,7 +4,7 @@
     "key": "[img]gfx/ui/events/event_95.png[/img]You shake your head.%SPEECH_ON%No. What we'll be doing is fighting back and then some. I aim to hire sellswords to fit a company of making, and if your swordhands want to earn a steady keep, you two can be the first.%S",
     "original": "[img]gfx/ui/events/event_95.png[/img]You shake your head.%SPEECH_ON%No. What we'll be doing is fighting back and then some. I aim to hire sellswords to fit a company of making, and if your swordhands want to earn a steady keep, you two can be the first.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_95.png[/img]你摇了摇头。%SPEECH_ON%不。我们要还手，还要加倍奉还。我打算招些佣兵组建战团。要是你们俩想靠这身剑术挣份稳定的薪饷，就来当头两个吧。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_95.png[/img]You shake your head.%SPEECH_ON%No. What we'll be doing is fighting back and then some. I aim to hire sellswords to fit a company of making, and if your swordhands want to earn a steady keep, you two can be the first.%SPEECH_OFF%\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "The Trading Caravan",
     "original": "The Trading Caravan",
     "translation": "贸易车队",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Title = 'The Trading Caravan'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Onwards, now, we have wares to sell!",
     "original": "Onwards, now, we have wares to sell!",
     "translation": "前进，我们还有货物要卖！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Onwards, now, we have wares to sell!'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "[img]gfx/ui/events/event_95.png[/img]You shake your head.%SPEECH_ON%We're hardly making a profit as is. I can't spare the coin to hire any more guards. Not unless we find a new profitable trade route, that is. And I aim to do just that!%SPEECH_OFF%",
     "original": "[img]gfx/ui/events/event_95.png[/img]You shake your head.%SPEECH_ON%We're hardly making a profit as is. I can't spare the coin to hire any more guards. Not unless we find a new profitable trade route, that is. And I aim to do just that!%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_95.png[/img]你摇了摇头。%SPEECH_ON%我们现在几乎没有盈利。 我可挤不出钱再雇护卫了。除非我们能找到一条赚钱的新商路。我正有此意！%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_95.png[/img]You shake your head.%SPEECH_ON%We're hardly making a profit as is. I can't spare the coin to hire any more guards. Not unless we find a new profitable trade route, that is. And I aim to do just that!%SPEECH_OFF%\""
   },
   {
@@ -52,7 +52,7 @@
     "key": "Ah, we'll be fine.",
     "original": "Ah, we'll be fine.",
     "translation": "唉，我们会没事的。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Ah, we'll be fine.\""
   }
 ]

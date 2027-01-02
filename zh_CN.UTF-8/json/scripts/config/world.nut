@@ -4,7 +4,7 @@
     "key": "Bridge Brush undefined!",
     "original": "Bridge Brush undefined!",
     "translation": "未定义桥梁笔刷！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logWarning('Bridge Brush undefined!')"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Crossing Brush undefined!",
     "original": "Crossing Brush undefined!",
     "translation": "未定义河滩笔刷！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logWarning('Crossing Brush undefined!')"
   },
   {
@@ -20,7 +20,7 @@
     "key": "undefined river brush",
     "original": "undefined river brush",
     "translation": "未定义的河流笔刷",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'undefined river brush';"
   },
   {
@@ -28,7 +28,7 @@
     "key": "undefined crossing brush",
     "original": "undefined crossing brush",
     "translation": "未定义的河滩笔刷",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'undefined crossing brush';"
   },
   {
@@ -36,7 +36,7 @@
     "key": "River Brush undefined!",
     "original": "River Brush undefined!",
     "translation": "未定义河流笔刷！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logWarning('River Brush undefined!')"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Shore Brush undefined!",
     "original": "Shore Brush undefined!",
     "translation": "未定义海岸笔刷！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logWarning('Shore Brush undefined!')"
   },
   {
@@ -52,7 +52,7 @@
     "key": "undefined shore brush",
     "original": "undefined shore brush",
     "translation": "未定义的海岸笔刷",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'undefined shore brush';"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Road Brush undefined (",
     "original": "Road Brush undefined (",
     "translation": "未定义道路笔刷 (",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logWarning('Road Brush undefined (' + _d + ')!')"
   },
   {
@@ -68,7 +68,7 @@
     "key": "undefined road brush",
     "original": "undefined road brush",
     "translation": "未定义的道路笔刷",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'undefined road brush';"
   },
   {
@@ -76,7 +76,7 @@
     "key": "undefined bridge brush",
     "original": "undefined bridge brush",
     "translation": "未定义的桥梁笔刷",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'undefined bridge brush';"
   },
   {
@@ -84,7 +84,7 @@
     "key": "94adacf18ff70225928d36c1c97356e8207c46eab83265725053a4d6d9262c4d",
     "original": "Shore Brush undefined (",
     "translation": "未定义的海岸笔刷 (",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Shore Brush undefined (\" + _d + \")!\""
   }
 ]

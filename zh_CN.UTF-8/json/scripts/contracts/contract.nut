@@ -28,7 +28,7 @@
     "key": "[color=#30ac2a]",
     "original": "[color=#30ac2a]",
     "translation": "[color=#30ac2a]",
-    "stage": 1,
+    "stage": 5,
     "context": "return '[color=#30ac2a]' + _str + '[/color]';"
   },
   {
@@ -100,7 +100,7 @@
     "key": "A rough and tough band of brigands out to hunt for food.",
     "original": "A rough and tough band of brigands out to hunt for food.",
     "translation": "一伙外出觅食的粗野强盗。",
-    "stage": 1,
+    "stage": 5,
     "context": "party.setDescription('A rough and tough band of brigands out to hunt for food.')"
   },
   {
@@ -156,7 +156,7 @@
     "key": "\n\n[color=#bcad8c]\"",
     "original": "\n\n[color=#bcad8c]\"",
     "translation": "\n\n[color=#bcad8c]\"",
-    "stage": 1,
+    "stage": 5,
     "context": "'\n\n[color=#bcad8c]\"'"
   }
 ]

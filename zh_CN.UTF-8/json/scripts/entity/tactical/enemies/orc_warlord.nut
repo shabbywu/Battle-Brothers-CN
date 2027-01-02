@@ -4,7 +4,7 @@
     "key": "An Orc Warlord",
     "original": "An Orc Warlord",
     "translation": "一个兽人军阀",
-    "stage": 1,
+    "stage": 5,
     "context": "corpse.CorpseName = 'An Orc Warlord'"
   },
   {

@@ -12,7 +12,7 @@
     "key": "Burns away existing tile effects like Smoke or Miasma",
     "original": "Burns away existing tile effects like Smoke or Miasma",
     "translation": "烧除现有的烟雾或瘴气等地格效果",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Burns away existing tile effects like Smoke or Miasma'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Fire rages here, melting armor and flesh alike",
     "original": "Fire rages here, melting armor and flesh alike",
     "translation": "火焰在这里肆虐，熔化盔甲和血肉",
-    "stage": 1,
+    "stage": 5,
     "context": "Tooltip = 'Fire rages here, melting armor and flesh alike'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Throw Fire Pot",
     "original": "Throw Fire Pot",
     "translation": "投掷火油罐",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Throw Fire Pot'"
   }
 ]

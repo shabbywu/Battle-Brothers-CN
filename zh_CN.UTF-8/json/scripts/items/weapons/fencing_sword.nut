@@ -4,7 +4,7 @@
     "key": "A light and elegant blade, favoring a swift and mobile fighting style.",
     "original": "A light and elegant blade, favoring a swift and mobile fighting style.",
     "translation": "一把适合灵巧战斗风格的优雅轻刃。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A light and elegant blade, favoring a swift and mobile fighting style.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Sword, One-Handed",
     "original": "Sword, One-Handed",
     "translation": "剑，单手持",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Categories = 'Sword, One-Handed'"
   }
 ]

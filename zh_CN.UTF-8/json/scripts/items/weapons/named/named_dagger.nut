@@ -4,7 +4,7 @@
     "key": "A short and hardened dagger, masterfully crafted with a pointed blade for piercing through the smallest gaps in armor.",
     "original": "A short and hardened dagger, masterfully crafted with a pointed blade for piercing through the smallest gaps in armor.",
     "translation": "一把经过硬化的短匕首，它精心打造的锋利尖刃可以刺入盔甲上最细小的缝隙。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A short and hardened dagger, masterfully crafted with a pointed blade for piercing through the smallest gaps in armor.'"
   },
   {

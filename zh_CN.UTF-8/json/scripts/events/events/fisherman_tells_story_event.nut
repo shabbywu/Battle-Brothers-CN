@@ -12,7 +12,7 @@
     "key": "Felt entertained",
     "original": "Felt entertained",
     "translation": "感到愉快",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(1.0, 'Felt entertained')"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Sounds fishy to me.",
     "original": "Sounds fishy to me.",
     "translation": "听起来很可疑。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Sounds fishy to me.'"
   },
   {

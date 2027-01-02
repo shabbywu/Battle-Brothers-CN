@@ -12,7 +12,7 @@
     "key": "Lindwurm's Hoard",
     "original": "Lindwurm's Hoard",
     "translation": "蠕龙珍宝",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = \"Lindwurm's Hoard\""
   }
 ]

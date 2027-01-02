@@ -4,7 +4,7 @@
     "key": "Attempted to drop item, but no tile specified!",
     "original": "Attempted to drop item, but no tile specified!",
     "translation": "试图丢弃物品，但并未指定位置！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logWarning('Attempted to drop item, but no tile specified!')"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Worth [img]gfx/ui/tooltips/money.png[/img][b]",
     "original": "Worth [img]gfx/ui/tooltips/money.png[/img][b]",
     "translation": "价值[img]gfx/ui/tooltips/money.png[/img][b]",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'Worth [img]gfx/ui/tooltips/money.png[/img][b]' + this.getValue() + '[/b]';"
   },
   {

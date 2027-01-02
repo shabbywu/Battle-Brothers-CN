@@ -4,7 +4,7 @@
     "key": " unleashes a flurry of blows around it",
     "original": " unleashes a flurry of blows around it",
     "translation": "朝它周围胡乱地挥击。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Const.UI.getColorizedEntityName(user) + \" unleashes a flurry of blows around it\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "Battered to death",
     "original": "Battered to death",
     "translation": "被殴打致死",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.KilledString = \"Battered to death\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "Flurry",
     "original": "Flurry",
     "translation": "乱舞",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = \"Flurry\""
   }
 ]

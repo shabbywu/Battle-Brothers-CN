@@ -12,7 +12,7 @@
     "key": "Militia Barracks",
     "original": "Militia Barracks",
     "translation": "民兵兵营",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Militia Barracks'"
   }
 ]

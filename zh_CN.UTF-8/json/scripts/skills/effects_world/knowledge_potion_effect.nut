@@ -20,7 +20,7 @@
     "key": "Enhanced Learning",
     "original": "Enhanced Learning",
     "translation": "强化学习",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Enhanced Learning'"
   }
 ]

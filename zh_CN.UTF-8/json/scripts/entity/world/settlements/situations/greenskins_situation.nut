@@ -4,7 +4,7 @@
     "key": "Here, take a look at what's left of my hand! Can hardly use it anymore on account of it having no fingers since that run-in with greenskins a while ago. Now I hear they are back, marauding around %settlement% right as we speak.",
     "original": "Here, take a look at what's left of my hand! Can hardly use it anymore on account of it having no fingers since that run-in with greenskins a while ago. Now I hear they are back, marauding around %settlement% right as we speak.",
     "translation": "来，瞧瞧我这只手还剩下什么！前阵子碰上绿皮，手指全没了，这只手也算废了。听说它们又回来了，咱们说话这会儿，它们就在%settlement%附近劫掠呢。",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Here, take a look at what's left of my hand! Can hardly use it anymore on account of it having no fingers since that run-in with greenskins a while ago. Now I hear they are back, marauding around %settlement% right as we speak.\""
   },
   {
@@ -12,7 +12,7 @@
     "key": " no longer has ",
     "original": " no longer has ",
     "translation": "不再有",
-    "stage": 1,
+    "stage": 5,
     "context": "return _s + ' no longer has ' + this.m.Name;"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Greenskins are terrorizing the surrounding lands, and many lives have been lost as orcs or goblins continue to raid outlying farms and raze caravans. Supplies are beginning to run low and people become desperate.",
     "original": "Greenskins are terrorizing the surrounding lands, and many lives have been lost as orcs or goblins continue to raid outlying farms and raze caravans. Supplies are beginning to run low and people become desperate.",
     "translation": "绿皮在周边地区肆虐。兽人和地精不断袭击偏远的农场，摧毁过往商队，已经害死了许多人。补给日渐短缺，民众陷入绝望。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Greenskins are terrorizing the surrounding lands, and many lives have been lost as orcs or goblins continue to raid outlying farms and raze caravans. Supplies are beginning to run low and people become desperate.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "I heard rumors that vile greenskins are marauding around %settlement%! Is it true? I hope they don't make their way over here...",
     "original": "I heard rumors that vile greenskins are marauding around %settlement%! Is it true? I hope they don't make their way over here...",
     "translation": "我听说卑鄙的绿皮在 %settlement% 到处劫掠！是真的吗？我希望他们不要过来…",
-    "stage": 1,
+    "stage": 5,
     "context": "\"I heard rumors that vile greenskins are marauding around %settlement%! Is it true? I hope they don't make their way over here...\""
   },
   {
@@ -36,7 +36,7 @@
     "key": "Marauding Greenskins",
     "original": "Marauding Greenskins",
     "translation": "绿皮劫掠",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Marauding Greenskins'"
   },
   {
@@ -52,7 +52,7 @@
     "key": " now has ",
     "original": " now has ",
     "translation": "现在有",
-    "stage": 1,
+    "stage": 5,
     "context": "return _s + ' now has ' + this.m.Name;"
   }
 ]

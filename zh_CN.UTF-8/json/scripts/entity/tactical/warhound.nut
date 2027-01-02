@@ -12,7 +12,7 @@
     "key": "Warhound",
     "original": "Warhound",
     "translation": "战獒",
-    "stage": 1,
+    "stage": 5,
     "context": "Name = 'Warhound'"
   }
 ]

@@ -4,7 +4,7 @@
     "key": " impales the area in front of it",
     "original": " impales the area in front of it",
     "translation": "刺穿其前方区域。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Const.UI.getColorizedEntityName(user) + \" impales the area in front of it\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "Impaled",
     "original": "Impaled",
     "translation": "被刺穿",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.KilledString = \"Impaled\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "Spike",
     "original": "Spike",
     "translation": "长刺",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = \"Spike\""
   }
 ]

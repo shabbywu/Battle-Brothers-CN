@@ -12,7 +12,7 @@
     "key": "[img]gfx/ui/events/event_171.png[/img]{You come across a man wandering the desert with a family of younger men by his side. He welcomes you to a campfire and asks if you'd like to hear tales of the desert and of the south in general.}",
     "original": "[img]gfx/ui/events/event_171.png[/img]{You come across a man wandering the desert with a family of younger men by his side. He welcomes you to a campfire and asks if you'd like to hear tales of the desert and of the south in general.}",
     "translation": "[img]gfx/ui/events/event_171.png[/img]{你遇到一位在沙漠中漫游的男子，身旁跟着家中几位年轻人。 他欢迎你坐在篝火边并问你是否想听听沙漠和南方的故事。}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_171.png[/img]{You come across a man wandering the desert with a family of younger men by his side. He welcomes you to a campfire and asks if you'd like to hear tales of the desert and of the south in general.}\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "May your path be ever gilded.",
     "original": "May your path be ever gilded.",
     "translation": "愿你的道路永远被镀上金光。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'May your path be ever gilded.'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Happy to join you at the campfire.",
     "original": "Happy to join you at the campfire.",
     "translation": "很高兴和你们一起烤火。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Happy to join you at the campfire.'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "No, keep your distance.",
     "original": "No, keep your distance.",
     "translation": "不，你离远点。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'No, keep your distance.'"
   }
 ]

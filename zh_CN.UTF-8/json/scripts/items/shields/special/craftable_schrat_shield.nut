@@ -4,7 +4,7 @@
     "key": "Regenerates itself by [color=",
     "original": "Regenerates itself by [color=",
     "translation": "每回合回复自身 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Regenerates itself by [color=' + this.Const.UI.Color.PositiveValue + ']20[/color] points of durability each turn.'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "]20[/color] points of durability each turn.",
     "original": "]20[/color] points of durability each turn.",
     "translation": "]20[/color] 点耐久。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Regenerates itself by [color=' + this.Const.UI.Color.PositiveValue + ']20[/color] points of durability each turn.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Living Tree Shield",
     "original": "Living Tree Shield",
     "translation": "树人之盾",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Living Tree Shield'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "This shield carved out of the remains of a living tree slowly regrows if it sustains any damage. At a glance, it almost looks as if its grotesque face is still moving.",
     "original": "This shield carved out of the remains of a living tree slowly regrows if it sustains any damage. At a glance, it almost looks as if its grotesque face is still moving.",
     "translation": "这面盾牌用一棵活树的遗骸加工而成，受损后会慢慢自行修复。乍看之下，那张怪脸似乎依然会动。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'This shield carved out of the remains of a living tree slowly regrows if it sustains any damage. At a glance, it almost looks as if its grotesque face is still moving.'"
   }
 ]

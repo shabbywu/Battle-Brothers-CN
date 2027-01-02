@@ -4,7 +4,7 @@
     "key": "[/b] damage and suffers ",
     "original": "[/b] damage and suffers ",
     "translation": "[/b]点伤害，身受",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.logEx(this.Const.UI.getColorizedEntityName(this) + \"'s \" + this.Const.Strings.BodyPartName[_hitInfo.BodyPart] + ' is hit for [b]' + this.Math.floor(damage) + '[/b] damage and suffers ' + injury.getNameOnly() + '!')"
   },
   {
@@ -12,7 +12,7 @@
     "key": "[/b] damage",
     "original": "[/b] damage",
     "translation": "[/b]点伤害",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.logEx(this.Const.UI.getColorizedEntityName(this) + \"'s \" + this.Const.Strings.BodyPartName[_hitInfo.BodyPart] + ' is hit for [b]' + this.Math.floor(damage) + '[/b] damage')"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Suffered an injury",
     "original": "Suffered an injury",
     "translation": "身负一处创伤",
-    "stage": 1,
+    "stage": 5,
     "context": "this.worsenMood(this.Const.MoodChange.Injury, 'Suffered an injury')"
   },
   {
@@ -36,7 +36,7 @@
     "key": "'s ",
     "original": "'s ",
     "translation": "的",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.logEx(this.Const.UI.getColorizedEntityName(this) + \"'s \" + this.Const.Strings.BodyPartName[_hitInfo.BodyPart] + ' is hit for [b]' + this.Math.floor(damage) + '[/b] damage and suffers ' + injury.getNameOnly() + '!')"
   },
   {
@@ -44,7 +44,7 @@
     "key": " is hit for [b]",
     "original": " is hit for [b]",
     "translation": "被击中，受到 [b]",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.logEx(this.Const.UI.getColorizedEntityName(this) + \"'s \" + this.Const.Strings.BodyPartName[_hitInfo.BodyPart] + ' is hit for [b]' + this.Math.floor(damage) + '[/b] damage')"
   },
   {
@@ -52,7 +52,7 @@
     "key": "'s natural armor is hit for [b]",
     "original": "'s natural armor is hit for [b]",
     "translation": "的天然护甲被击中，受到[b]",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.logEx(this.Const.UI.getColorizedEntityName(this) + \"'s natural armor is hit for [b]\" + this.Math.floor(_hitInfo.DamageArmor) + '[/b] damage')"
   }
 ]

@@ -60,7 +60,7 @@
     "key": "]Can not be used because this character is engaged in melee[/color]",
     "original": "]Can not be used because this character is engaged in melee[/color]",
     "translation": "]角色陷入近战，无法使用[/color]",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + ']Can not be used because this character is engaged in melee[/color]'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "Hurl an axe at a target. Can not be used while engaged in melee.",
     "original": "Hurl an axe at a target. Can not be used while engaged in melee.",
     "translation": "向目标投掷投斧。无法在陷入近战时使用。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Hurl an axe at a target. Can not be used while engaged in melee.'"
   }
 ]

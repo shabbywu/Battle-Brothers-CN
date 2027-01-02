@@ -20,7 +20,7 @@
     "key": "A short bow made from composite layers for additional drawing power.",
     "original": "A short bow made from composite layers for additional drawing power.",
     "translation": "一张为提升拉力用多层复合原料制成的短弓。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A short bow made from composite layers for additional drawing power.'"
   }
 ]

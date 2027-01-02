@@ -4,7 +4,7 @@
     "key": "Bulky Faceguard",
     "original": "Bulky Faceguard",
     "translation": "粗大护面",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bulky Faceguard'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "This helmet must have belonged to a distinct warrior of the barbarians. Its size and design appear alien to all southern folks.",
     "original": "This helmet must have belonged to a distinct warrior of the barbarians. Its size and design appear alien to all southern folks.",
     "translation": "这顶头盔想必曾属于一位出众的野蛮人战士。南方人很少见到如此尺寸和样式的头盔。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'This helmet must have belonged to a distinct warrior of the barbarians. Its size and design appear alien to all southern folks.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Bladed Headguard",
     "original": "Bladed Headguard",
     "translation": "护头刃",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bladed Headguard'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Closed Helmet",
     "original": "Closed Helmet",
     "translation": "闭面盔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Closed Helmet'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Spiked Headpiece",
     "original": "Spiked Headpiece",
     "translation": "尖刺盔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Spiked Headpiece'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Pit Fighter Helmet",
     "original": "Pit Fighter Helmet",
     "translation": "斗士盔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Pit Fighter Helmet'"
   }
 ]

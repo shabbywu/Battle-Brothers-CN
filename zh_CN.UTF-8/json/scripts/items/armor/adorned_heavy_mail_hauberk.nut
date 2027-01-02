@@ -12,7 +12,7 @@
     "key": "Adorned Heavy Mail Hauberk",
     "original": "Adorned Heavy Mail Hauberk",
     "translation": "圣饰重链铠",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Adorned Heavy Mail Hauberk'"
   }
 ]

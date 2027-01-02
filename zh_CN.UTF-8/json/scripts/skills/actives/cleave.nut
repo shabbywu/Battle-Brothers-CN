@@ -12,7 +12,7 @@
     "key": "Inflicts additional stacking [color=",
     "original": "Inflicts additional stacking [color=",
     "translation": "每回合额外造成可叠加的 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Inflicts additional stacking [color=' + this.Const.UI.Color.DamageValue + ']' + dmg + '[/color] bleeding damage per turn, for 2 turns'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "[/color] bleeding damage per turn, for 2 turns",
     "original": "[/color] bleeding damage per turn, for 2 turns",
     "translation": "[/color] 点流血伤害，持续 2 回合",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Inflicts additional stacking [color=' + this.Const.UI.Color.DamageValue + ']' + dmg + '[/color] bleeding damage per turn, for 2 turns'"
   },
   {

@@ -4,7 +4,7 @@
     "key": "A flat full-metal helmet with noseguard.",
     "original": "A flat full-metal helmet with noseguard.",
     "translation": "一顶带有护鼻的平顶全金属头盔。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A flat full-metal helmet with noseguard.'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Flat Top Helmet",
     "original": "Flat Top Helmet",
     "translation": "平顶盔",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Flat Top Helmet'"
   }
 ]

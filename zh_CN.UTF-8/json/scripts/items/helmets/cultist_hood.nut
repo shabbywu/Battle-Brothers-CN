@@ -12,7 +12,7 @@
     "key": "A rough spun cloth bag with two holes in it.",
     "original": "A rough spun cloth bag with two holes in it.",
     "translation": "一件开有两个洞的粗纺布袋。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A rough spun cloth bag with two holes in it.'"
   }
 ]

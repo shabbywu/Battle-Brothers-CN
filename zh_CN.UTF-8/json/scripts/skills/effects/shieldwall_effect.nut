@@ -4,7 +4,7 @@
     "key": " For forming a sturdy shieldwall with allies nearby, the defense is increased further.",
     "original": " For forming a sturdy shieldwall with allies nearby, the defense is increased further.",
     "translation": "与附近的盟友形成了坚固的盾墙，防御得到了进一步提升。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = this.getDescription() + bonus > 0 ? ' For forming a sturdy shieldwall with allies nearby, the defense is increased further.' : ''"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Having raised the shield to a protective stance, this character gains increased defense.",
     "original": "Having raised the shield to a protective stance, this character gains increased defense.",
     "translation": "该角色举盾摆出防御架势，防御能力随之提高。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Having raised the shield to a protective stance, this character gains increased defense.'"
   },
   {

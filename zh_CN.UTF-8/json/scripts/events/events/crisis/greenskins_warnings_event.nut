@@ -12,7 +12,7 @@
     "key": "That's concerning...",
     "original": "That's concerning...",
     "translation": "这可不是什么好兆头…",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"That's concerning...\""
   },
   {

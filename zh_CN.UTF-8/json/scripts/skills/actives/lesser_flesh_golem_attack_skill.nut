@@ -4,7 +4,7 @@
     "key": "Smack",
     "original": "Smack",
     "translation": "拍击",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = \"Smack\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "Smacked",
     "original": "Smacked",
     "translation": "被拍扁",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.KilledString = \"Smacked\""
   }
 ]

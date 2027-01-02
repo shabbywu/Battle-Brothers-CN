@@ -12,7 +12,7 @@
     "key": "Visions",
     "original": "Visions",
     "translation": "预知幻视",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Visions'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Further mutations will cause a longer period of sickness",
     "original": "Further mutations will cause a longer period of sickness",
     "translation": "下次喝下突变药剂会导致更长时间的疾病",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Further mutations will cause a longer period of sickness'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "]+20%[/color] Experience Gain",
     "original": "]+20%[/color] Experience Gain",
     "translation": "]+20%[/color] 经验获取",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.PositiveValue + ']+20%[/color] Experience Gain'"
   }
 ]

@@ -12,7 +12,7 @@
     "key": "Cleaver, One-Handed",
     "original": "Cleaver, One-Handed",
     "translation": "砍刀，单手持",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Categories = 'Cleaver, One-Handed'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "A large, sharpened metal blade designed to deal devastating blows.",
     "original": "A large, sharpened metal blade designed to deal devastating blows.",
     "translation": "一把用来造成毁灭性打击的大型锋利金属刀。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A large, sharpened metal blade designed to deal devastating blows.'"
   }
 ]

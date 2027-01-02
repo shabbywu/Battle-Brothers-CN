@@ -12,7 +12,7 @@
     "key": "Bronze Statue",
     "original": "Bronze Statue",
     "translation": "铜像",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'Bronze Statue';"
   }
 ]

@@ -4,7 +4,7 @@
     "key": "Bush",
     "original": "Bush",
     "translation": "灌木丛",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'Bush';"
   },
   {

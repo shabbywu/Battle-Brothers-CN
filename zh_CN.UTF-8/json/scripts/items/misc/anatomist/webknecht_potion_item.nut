@@ -4,7 +4,7 @@
     "key": "Mutates the body, causing sickness",
     "original": "Mutates the body, causing sickness",
     "translation": "会让使用者的身体发生突变并导致疾病",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Mutates the body, causing sickness'"
   },
   {

@@ -12,7 +12,7 @@
     "key": "Brigands",
     "original": "Brigands",
     "translation": "强盗",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getFaction().spawnEntity(settlement.getTile(), 'Brigands', False, this.Const.World.Spawn.BanditRaiders, this.Math.rand(75, 120) * this.getReputationToDifficultyLightMult() * mult)"
   }
 ]

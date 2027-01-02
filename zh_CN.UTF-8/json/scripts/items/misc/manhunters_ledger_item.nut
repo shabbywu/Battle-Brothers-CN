@@ -12,7 +12,7 @@
     "key": " Manhunters in the company",
     "original": " Manhunters in the company",
     "translation": "名猎奴者在役",
-    "stage": 1,
+    "stage": 5,
     "context": "text = nonIndebted + ' Manhunters in the company'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "There are too few Indebted in the company! The Manhunters will become dissatisfied if this continues!",
     "original": "There are too few Indebted in the company! The Manhunters will become dissatisfied if this continues!",
     "translation": "战团里的负债者太少了！如果情况继续下去，猎奴者会感到不满！",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'There are too few Indebted in the company! The Manhunters will become dissatisfied if this continues!'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Company Ledger",
     "original": "Company Ledger",
     "translation": "战团账簿",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Company Ledger'"
   },
   {
@@ -44,7 +44,7 @@
     "key": " Indebted in the company",
     "original": " Indebted in the company",
     "translation": "名负债者在役",
-    "stage": 1,
+    "stage": 5,
     "context": "text = indebted + ' Indebted in the company'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "A ledger detailing the members and contract terms of the company.",
     "original": "A ledger detailing the members and contract terms of the company.",
     "translation": "一本详细记录了战团成员和合同条款的账簿。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A ledger detailing the members and contract terms of the company.'"
   }
 ]

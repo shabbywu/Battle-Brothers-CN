@@ -20,7 +20,7 @@
     "key": "Everyone can earn salvation by working off their debt to the Gilder.",
     "original": "Everyone can earn salvation by working off their debt to the Gilder.",
     "translation": "人人都能靠劳作偿清欠镀金者的债，获得救赎。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Everyone can earn salvation by working off their debt to the Gilder.'"
   }
 ]

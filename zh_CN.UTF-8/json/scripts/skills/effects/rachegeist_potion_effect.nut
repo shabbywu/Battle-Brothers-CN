@@ -12,7 +12,7 @@
     "key": "Receives only [color=",
     "original": "Receives only [color=",
     "translation": "受到的伤害降低到[color=",
-    "stage": 2,
+    "stage": 5,
     "context": "text = 'Receives only [color=' + this.Const.UI.Color.PositiveValue + ']75%[/color] of any damage if hitpoints are below [color=' + this.Const.UI.Color.NegativeValue + ']50%[/color]'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Further mutations will cause a longer period of sickness",
     "original": "Further mutations will cause a longer period of sickness",
     "translation": "下次喝下突变药剂会导致更长时间的疾病",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Further mutations will cause a longer period of sickness'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "]+25%[/color] Damage if hitpoints are below [color=",
     "original": "]+25%[/color] Damage if hitpoints are below [color=",
     "translation": "]+25%[/color]伤害，前提是生命值低于[color=",
-    "stage": 2,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.PositiveValue + ']+25%[/color] Damage if hitpoints are below [color=' + this.Const.UI.Color.NegativeValue + ']50%[/color]'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Ghastly Aura",
     "original": "Ghastly Aura",
     "translation": "恐怖光环",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Ghastly Aura'"
   }
 ]

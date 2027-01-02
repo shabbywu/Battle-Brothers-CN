@@ -12,7 +12,7 @@
     "key": "Cypress",
     "original": "Cypress",
     "translation": "柏树",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'Cypress';"
   }
 ]

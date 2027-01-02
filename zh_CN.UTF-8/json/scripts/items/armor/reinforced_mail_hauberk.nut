@@ -4,7 +4,7 @@
     "key": "Reinforced Mail Hauberk",
     "original": "Reinforced Mail Hauberk",
     "translation": "强化链铠",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Reinforced Mail Hauberk'"
   },
   {

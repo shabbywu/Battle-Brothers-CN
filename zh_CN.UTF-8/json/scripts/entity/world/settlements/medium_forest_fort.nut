@@ -4,7 +4,7 @@
     "key": "Dusterburg",
     "original": "Dusterburg",
     "translation": "暗林堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Holzburg','Tannburg','Waldburg','Hainburg','Dunkelburg','Finsterburg','Eichburg','Waidburg','Fahrnburg','Moosburg','Forstburg','Eulenburg','Fuchsburg','Dusterburg','Dornburg','Grunburg','Buchenburg','Haselburg','Breitenburg','Nesselburg','Wurzelburg','Bieberburg','Katzenburg','Wolfsburg','Natternburg','Findelsburg'])"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Forstburg",
     "original": "Forstburg",
     "translation": "林区堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Holzburg','Tannburg','Waldburg','Hainburg','Dunkelburg','Finsterburg','Eichburg','Waidburg','Fahrnburg','Moosburg','Forstburg','Eulenburg','Fuchsburg','Dusterburg','Dornburg','Grunburg','Buchenburg','Haselburg','Breitenburg','Nesselburg','Wurzelburg','Bieberburg','Katzenburg','Wolfsburg','Natternburg','Findelsburg'])"
   },
   {
@@ -20,7 +20,7 @@
     "key": "This mighty stone keep surrounded by forest acts as a base of operations in the area.",
     "original": "This mighty stone keep surrounded by forest acts as a base of operations in the area.",
     "translation": "这座被森林环绕的巨石城堡是该地区的一个军事基地。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'This mighty stone keep surrounded by forest acts as a base of operations in the area.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Finsterburg",
     "original": "Finsterburg",
     "translation": "幽林堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Holzburg','Tannburg','Waldburg','Hainburg','Dunkelburg','Finsterburg','Eichburg','Waidburg','Fahrnburg','Moosburg','Forstburg','Eulenburg','Fuchsburg','Dusterburg','Dornburg','Grunburg','Buchenburg','Haselburg','Breitenburg','Nesselburg','Wurzelburg','Bieberburg','Katzenburg','Wolfsburg','Natternburg','Findelsburg'])"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Natternburg",
     "original": "Natternburg",
     "translation": "蝰蛇堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Holzburg','Tannburg','Waldburg','Hainburg','Dunkelburg','Finsterburg','Eichburg','Waidburg','Fahrnburg','Moosburg','Forstburg','Eulenburg','Fuchsburg','Dusterburg','Dornburg','Grunburg','Buchenburg','Haselburg','Breitenburg','Nesselburg','Wurzelburg','Bieberburg','Katzenburg','Wolfsburg','Natternburg','Findelsburg'])"
   },
   {
@@ -44,7 +44,7 @@
     "key": "A mighty stone keep surrounded by woods.",
     "original": "A mighty stone keep surrounded by woods.",
     "translation": "这座巨大的石头城堡被森林所包围。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.UIDescription = 'A mighty stone keep surrounded by woods.'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Wolfsburg",
     "original": "Wolfsburg",
     "translation": "狼堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Holzburg','Tannburg','Waldburg','Hainburg','Dunkelburg','Finsterburg','Eichburg','Waidburg','Fahrnburg','Moosburg','Forstburg','Eulenburg','Fuchsburg','Dusterburg','Dornburg','Grunburg','Buchenburg','Haselburg','Breitenburg','Nesselburg','Wurzelburg','Bieberburg','Katzenburg','Wolfsburg','Natternburg','Findelsburg'])"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Holzburg",
     "original": "Holzburg",
     "translation": "材木堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Holzburg','Tannburg','Waldburg','Hainburg','Dunkelburg','Finsterburg','Eichburg','Waidburg','Fahrnburg','Moosburg','Forstburg','Eulenburg','Fuchsburg','Dusterburg','Dornburg','Grunburg','Buchenburg','Haselburg','Breitenburg','Nesselburg','Wurzelburg','Bieberburg','Katzenburg','Wolfsburg','Natternburg','Findelsburg'])"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Breitenburg",
     "original": "Breitenburg",
     "translation": "阔堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Holzburg','Tannburg','Waldburg','Hainburg','Dunkelburg','Finsterburg','Eichburg','Waidburg','Fahrnburg','Moosburg','Forstburg','Eulenburg','Fuchsburg','Dusterburg','Dornburg','Grunburg','Buchenburg','Haselburg','Breitenburg','Nesselburg','Wurzelburg','Bieberburg','Katzenburg','Wolfsburg','Natternburg','Findelsburg'])"
   },
   {
@@ -76,7 +76,7 @@
     "key": "Fuchsburg",
     "original": "Fuchsburg",
     "translation": "狐堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Holzburg','Tannburg','Waldburg','Hainburg','Dunkelburg','Finsterburg','Eichburg','Waidburg','Fahrnburg','Moosburg','Forstburg','Eulenburg','Fuchsburg','Dusterburg','Dornburg','Grunburg','Buchenburg','Haselburg','Breitenburg','Nesselburg','Wurzelburg','Bieberburg','Katzenburg','Wolfsburg','Natternburg','Findelsburg'])"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Waldburg",
     "original": "Waldburg",
     "translation": "密林堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Holzburg','Tannburg','Waldburg','Hainburg','Dunkelburg','Finsterburg','Eichburg','Waidburg','Fahrnburg','Moosburg','Forstburg','Eulenburg','Fuchsburg','Dusterburg','Dornburg','Grunburg','Buchenburg','Haselburg','Breitenburg','Nesselburg','Wurzelburg','Bieberburg','Katzenburg','Wolfsburg','Natternburg','Findelsburg'])"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Moosburg",
     "original": "Moosburg",
     "translation": "覆苔堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Holzburg','Tannburg','Waldburg','Hainburg','Dunkelburg','Finsterburg','Eichburg','Waidburg','Fahrnburg','Moosburg','Forstburg','Eulenburg','Fuchsburg','Dusterburg','Dornburg','Grunburg','Buchenburg','Haselburg','Breitenburg','Nesselburg','Wurzelburg','Bieberburg','Katzenburg','Wolfsburg','Natternburg','Findelsburg'])"
   },
   {
@@ -100,7 +100,7 @@
     "key": "Nesselburg",
     "original": "Nesselburg",
     "translation": "荨麻堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Holzburg','Tannburg','Waldburg','Hainburg','Dunkelburg','Finsterburg','Eichburg','Waidburg','Fahrnburg','Moosburg','Forstburg','Eulenburg','Fuchsburg','Dusterburg','Dornburg','Grunburg','Buchenburg','Haselburg','Breitenburg','Nesselburg','Wurzelburg','Bieberburg','Katzenburg','Wolfsburg','Natternburg','Findelsburg'])"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Grunburg",
     "original": "Grunburg",
     "translation": "绿堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Holzburg','Tannburg','Waldburg','Hainburg','Dunkelburg','Finsterburg','Eichburg','Waidburg','Fahrnburg','Moosburg','Forstburg','Eulenburg','Fuchsburg','Dusterburg','Dornburg','Grunburg','Buchenburg','Haselburg','Breitenburg','Nesselburg','Wurzelburg','Bieberburg','Katzenburg','Wolfsburg','Natternburg','Findelsburg'])"
   },
   {
@@ -116,7 +116,7 @@
     "key": "Haselburg",
     "original": "Haselburg",
     "translation": "榛子堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Holzburg','Tannburg','Waldburg','Hainburg','Dunkelburg','Finsterburg','Eichburg','Waidburg','Fahrnburg','Moosburg','Forstburg','Eulenburg','Fuchsburg','Dusterburg','Dornburg','Grunburg','Buchenburg','Haselburg','Breitenburg','Nesselburg','Wurzelburg','Bieberburg','Katzenburg','Wolfsburg','Natternburg','Findelsburg'])"
   },
   {
@@ -124,7 +124,7 @@
     "key": "Katzenburg",
     "original": "Katzenburg",
     "translation": "雌猫堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Holzburg','Tannburg','Waldburg','Hainburg','Dunkelburg','Finsterburg','Eichburg','Waidburg','Fahrnburg','Moosburg','Forstburg','Eulenburg','Fuchsburg','Dusterburg','Dornburg','Grunburg','Buchenburg','Haselburg','Breitenburg','Nesselburg','Wurzelburg','Bieberburg','Katzenburg','Wolfsburg','Natternburg','Findelsburg'])"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Dunkelburg",
     "original": "Dunkelburg",
     "translation": "林翳堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Holzburg','Tannburg','Waldburg','Hainburg','Dunkelburg','Finsterburg','Eichburg','Waidburg','Fahrnburg','Moosburg','Forstburg','Eulenburg','Fuchsburg','Dusterburg','Dornburg','Grunburg','Buchenburg','Haselburg','Breitenburg','Nesselburg','Wurzelburg','Bieberburg','Katzenburg','Wolfsburg','Natternburg','Findelsburg'])"
   },
   {
@@ -140,7 +140,7 @@
     "key": "Tannburg",
     "original": "Tannburg",
     "translation": "杉林堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Holzburg','Tannburg','Waldburg','Hainburg','Dunkelburg','Finsterburg','Eichburg','Waidburg','Fahrnburg','Moosburg','Forstburg','Eulenburg','Fuchsburg','Dusterburg','Dornburg','Grunburg','Buchenburg','Haselburg','Breitenburg','Nesselburg','Wurzelburg','Bieberburg','Katzenburg','Wolfsburg','Natternburg','Findelsburg'])"
   },
   {
@@ -148,7 +148,7 @@
     "key": "Bieberburg",
     "original": "Bieberburg",
     "translation": "狸堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Holzburg','Tannburg','Waldburg','Hainburg','Dunkelburg','Finsterburg','Eichburg','Waidburg','Fahrnburg','Moosburg','Forstburg','Eulenburg','Fuchsburg','Dusterburg','Dornburg','Grunburg','Buchenburg','Haselburg','Breitenburg','Nesselburg','Wurzelburg','Bieberburg','Katzenburg','Wolfsburg','Natternburg','Findelsburg'])"
   },
   {
@@ -156,7 +156,7 @@
     "key": "Eichburg",
     "original": "Eichburg",
     "translation": "橡树堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Holzburg','Tannburg','Waldburg','Hainburg','Dunkelburg','Finsterburg','Eichburg','Waidburg','Fahrnburg','Moosburg','Forstburg','Eulenburg','Fuchsburg','Dusterburg','Dornburg','Grunburg','Buchenburg','Haselburg','Breitenburg','Nesselburg','Wurzelburg','Bieberburg','Katzenburg','Wolfsburg','Natternburg','Findelsburg'])"
   },
   {
@@ -164,7 +164,7 @@
     "key": "Fahrnburg",
     "original": "Fahrnburg",
     "translation": "车运堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Holzburg','Tannburg','Waldburg','Hainburg','Dunkelburg','Finsterburg','Eichburg','Waidburg','Fahrnburg','Moosburg','Forstburg','Eulenburg','Fuchsburg','Dusterburg','Dornburg','Grunburg','Buchenburg','Haselburg','Breitenburg','Nesselburg','Wurzelburg','Bieberburg','Katzenburg','Wolfsburg','Natternburg','Findelsburg'])"
   },
   {
@@ -172,7 +172,7 @@
     "key": "Dornburg",
     "original": "Dornburg",
     "translation": "荆棘堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Holzburg','Tannburg','Waldburg','Hainburg','Dunkelburg','Finsterburg','Eichburg','Waidburg','Fahrnburg','Moosburg','Forstburg','Eulenburg','Fuchsburg','Dusterburg','Dornburg','Grunburg','Buchenburg','Haselburg','Breitenburg','Nesselburg','Wurzelburg','Bieberburg','Katzenburg','Wolfsburg','Natternburg','Findelsburg'])"
   },
   {
@@ -180,7 +180,7 @@
     "key": "Eulenburg",
     "original": "Eulenburg",
     "translation": "枭鹰堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Holzburg','Tannburg','Waldburg','Hainburg','Dunkelburg','Finsterburg','Eichburg','Waidburg','Fahrnburg','Moosburg','Forstburg','Eulenburg','Fuchsburg','Dusterburg','Dornburg','Grunburg','Buchenburg','Haselburg','Breitenburg','Nesselburg','Wurzelburg','Bieberburg','Katzenburg','Wolfsburg','Natternburg','Findelsburg'])"
   },
   {
@@ -188,7 +188,7 @@
     "key": "Waidburg",
     "original": "Waidburg",
     "translation": "菘蓝堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Holzburg','Tannburg','Waldburg','Hainburg','Dunkelburg','Finsterburg','Eichburg','Waidburg','Fahrnburg','Moosburg','Forstburg','Eulenburg','Fuchsburg','Dusterburg','Dornburg','Grunburg','Buchenburg','Haselburg','Breitenburg','Nesselburg','Wurzelburg','Bieberburg','Katzenburg','Wolfsburg','Natternburg','Findelsburg'])"
   },
   {
@@ -196,7 +196,7 @@
     "key": "Hainburg",
     "original": "Hainburg",
     "translation": "树丛堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Holzburg','Tannburg','Waldburg','Hainburg','Dunkelburg','Finsterburg','Eichburg','Waidburg','Fahrnburg','Moosburg','Forstburg','Eulenburg','Fuchsburg','Dusterburg','Dornburg','Grunburg','Buchenburg','Haselburg','Breitenburg','Nesselburg','Wurzelburg','Bieberburg','Katzenburg','Wolfsburg','Natternburg','Findelsburg'])"
   },
   {
@@ -204,7 +204,7 @@
     "key": "Buchenburg",
     "original": "Buchenburg",
     "translation": "录堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Holzburg','Tannburg','Waldburg','Hainburg','Dunkelburg','Finsterburg','Eichburg','Waidburg','Fahrnburg','Moosburg','Forstburg','Eulenburg','Fuchsburg','Dusterburg','Dornburg','Grunburg','Buchenburg','Haselburg','Breitenburg','Nesselburg','Wurzelburg','Bieberburg','Katzenburg','Wolfsburg','Natternburg','Findelsburg'])"
   },
   {
@@ -212,7 +212,7 @@
     "key": "Wurzelburg",
     "original": "Wurzelburg",
     "translation": "树根堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Holzburg','Tannburg','Waldburg','Hainburg','Dunkelburg','Finsterburg','Eichburg','Waidburg','Fahrnburg','Moosburg','Forstburg','Eulenburg','Fuchsburg','Dusterburg','Dornburg','Grunburg','Buchenburg','Haselburg','Breitenburg','Nesselburg','Wurzelburg','Bieberburg','Katzenburg','Wolfsburg','Natternburg','Findelsburg'])"
   },
   {
@@ -220,7 +220,7 @@
     "key": "Findelsburg",
     "original": "Findelsburg",
     "translation": "铁匠堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Holzburg','Tannburg','Waldburg','Hainburg','Dunkelburg','Finsterburg','Eichburg','Waidburg','Fahrnburg','Moosburg','Forstburg','Eulenburg','Fuchsburg','Dusterburg','Dornburg','Grunburg','Buchenburg','Haselburg','Breitenburg','Nesselburg','Wurzelburg','Bieberburg','Katzenburg','Wolfsburg','Natternburg','Findelsburg'])"
   }
 ]

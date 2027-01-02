@@ -4,7 +4,7 @@
     "key": "Beast of Beasts",
     "original": "Beast of Beasts",
     "translation": "万兽之王",
-    "stage": 1,
+    "stage": 5,
     "context": "this.setName('Beast of Beasts')"
   }
 ]

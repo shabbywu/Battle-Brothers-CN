@@ -12,7 +12,7 @@
     "key": "We need a battle standard so that we're recognized from afar!\nHaving one be made is costly, so we shall gather 2,000 crowns for this.",
     "original": "We need a battle standard so that we're recognized from afar!\nHaving one be made is costly, so we shall gather 2,000 crowns for this.",
     "translation": "我们需要一面战旗，让人一眼就能从远处认出我们！\n做一面战旗可不便宜，咱们得为此凑齐2000克朗。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.ButtonText = \"We need a battle standard so that we're recognized from afar!\nHaving one be made is costly, so we shall gather 2,000 crowns for this.\""
   },
   {
@@ -28,7 +28,7 @@
     "key": "]1,000[/color] Crowns",
     "original": "]1,000[/color] Crowns",
     "translation": "]1,000[/color]克朗",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You spend [color=' + this.Const.UI.Color.NegativeEventValue + ']1,000[/color] Crowns'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "You'll be awarded a unique item that grants anyone near the wearer additional resolve.",
     "original": "You'll be awarded a unique item that grants anyone near the wearer additional resolve.",
     "translation": "你将获得一件独特物品，它能授予执旗者附近所有人额外决心。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.RewardTooltip = \"You'll be awarded a unique item that grants anyone near the wearer additional resolve.\""
   },
   {
@@ -44,7 +44,7 @@
     "key": "You spend [color=",
     "original": "You spend [color=",
     "translation": "你花了[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You spend [color=' + this.Const.UI.Color.NegativeEventValue + ']1,000[/color] Crowns'"
   },
   {

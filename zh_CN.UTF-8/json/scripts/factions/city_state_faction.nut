@@ -4,7 +4,7 @@
     "key": "of ",
     "original": "of ",
     "translation": " ·",
-    "stage": 1,
+    "stage": 5,
     "context": "character.setTitle('of ' + this.m.Name)"
   }
 ]

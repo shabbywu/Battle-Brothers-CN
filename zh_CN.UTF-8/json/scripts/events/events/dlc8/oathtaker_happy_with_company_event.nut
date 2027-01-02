@@ -12,7 +12,7 @@
     "key": " gains [color=",
     "original": " gains [color=",
     "translation": " 获得了 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Oathtaker.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+2[/color] Resolve'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "]+2[/color] Resolve",
     "original": "]+2[/color] Resolve",
     "translation": "]+2[/color] 决心",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Oathtaker.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+2[/color] Resolve'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Is happy about the company's moral compass",
     "original": "Is happy about the company's moral compass",
     "translation": "对战团的道德方针感到高兴。",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Oathtaker.improveMood(1.0, \"Is happy about the company's moral compass\")"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Glad someone appreciates it.",
     "original": "Glad someone appreciates it.",
     "translation": "很高兴有人欣赏。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Glad someone appreciates it.'"
   }
 ]

@@ -4,7 +4,7 @@
     "key": "Direwolf Mail Armor",
     "original": "Direwolf Mail Armor",
     "translation": "恐狼链甲",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Direwolf Mail Armor'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "A skillfully crafted mail shirt with the pelt of a giant wolf ontop. Donning the skin of a beast like this can turn one into an imposing figure.",
     "original": "A skillfully crafted mail shirt with the pelt of a giant wolf ontop. Donning the skin of a beast like this can turn one into an imposing figure.",
     "translation": "一件覆有巨狼毛皮的精巧链甲衫。有这种兽皮加身可谓威风凛凛。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A skillfully crafted mail shirt with the pelt of a giant wolf ontop. Donning the skin of a beast like this can turn one into an imposing figure.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Reduces the Resolve of any opponent engaged in melee by [color=",
     "original": "Reduces the Resolve of any opponent engaged in melee by [color=",
     "translation": "与穿戴者近战缠斗的所有敌人的决心 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Reduces the Resolve of any opponent engaged in melee by [color=' + this.Const.UI.Color.NegativeValue + ']-5[/color]'"
   }
 ]

@@ -12,7 +12,7 @@
     "key": "Fighting",
     "original": "Fighting",
     "translation": "正在交战",
-    "stage": 1,
+    "stage": 5,
     "context": "this.setOrders('Fighting')"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Hired by ",
     "original": "Hired by ",
     "translation": "受雇于",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Hired by ' + f.getName()"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Unknown troops",
     "original": "Unknown troops",
     "translation": "未知部队",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Unknown troops'"
   },
   {

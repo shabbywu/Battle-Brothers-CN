@@ -4,7 +4,7 @@
     "key": "Provisions. A cured chunk of venison preserved by salt. Fine food for a travelling sellsword.",
     "original": "Provisions. A cured chunk of venison preserved by salt. Fine food for a travelling sellsword.",
     "translation": "食物。用盐腌制的大块鹿肉。佣兵旅途中的美味。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'Provisions. A cured chunk of venison preserved by salt. Fine food for a travelling sellsword.'"
   },
   {

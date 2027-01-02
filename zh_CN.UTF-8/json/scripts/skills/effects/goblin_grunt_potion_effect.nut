@@ -12,7 +12,7 @@
     "key": "Further mutations will cause a longer period of sickness",
     "original": "Further mutations will cause a longer period of sickness",
     "translation": "下次喝下突变药剂会导致更长时间的疾病",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Further mutations will cause a longer period of sickness'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Reactive Leg Muscles",
     "original": "Reactive Leg Muscles",
     "translation": "活化腿部肌肉",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Reactive Leg Muscles'"
   }
 ]

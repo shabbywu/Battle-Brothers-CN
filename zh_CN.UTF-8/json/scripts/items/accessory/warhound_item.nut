@@ -4,7 +4,7 @@
     "key": "A strong and loyal northern hound bred for war. Can be unleashed in battle for scouting, tracking or running down routing enemies.",
     "original": "A strong and loyal northern hound bred for war. Can be unleashed in battle for scouting, tracking or running down routing enemies.",
     "translation": "一条为战争而生，强壮而忠诚的北方战獒。可在战斗中释放，用以侦查、追踪或猎杀逃跑的敌人。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A strong and loyal northern hound bred for war. Can be unleashed in battle for scouting, tracking or running down routing enemies.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Unleash your warhound and send him charging into the enemy. Needs a free tile adjacent.",
     "original": "Unleash your warhound and send him charging into the enemy. Needs a free tile adjacent.",
     "translation": "释放你的战獒，让其冲向敌人。需要一个空着的相邻格子。",
-    "stage": 1,
+    "stage": 5,
     "context": "unleash.m.Description = 'Unleash your warhound and send him charging into the enemy. Needs a free tile adjacent.'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "The collar of a warhound that has been unleashed onto the battlefield.",
     "original": "The collar of a warhound that has been unleashed onto the battlefield.",
     "translation": "一条项圈，拴着的战獒被放到了战场上。",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'The collar of a warhound that has been unleashed onto the battlefield.';"
   },
   {
@@ -44,7 +44,7 @@
     "key": " the Warhound",
     "original": " the Warhound",
     "translation": "·战獒",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = this.Const.Strings.WardogNames[this.Math.rand(0, this.Const.Strings.WardogNames.len() - 1)] + ' the Warhound'"
   }
 ]

@@ -12,7 +12,7 @@
     "key": "Severely injured ",
     "original": "Severely injured ",
     "translation": "失手将",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Archer.worsenMood(2.0, 'Severely injured ' + _event.m.Clown.getName() + ' by accident')"
   },
   {
@@ -20,7 +20,7 @@
     "key": " gains [color=",
     "original": " gains [color=",
     "translation": " 获得了 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Clown.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+1[/color] Resolve'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Was denied a request",
     "original": "Was denied a request",
     "translation": "被驳回了请求",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Clown.worsenMood(1.0, 'Was denied a request')"
   },
   {
@@ -36,7 +36,7 @@
     "key": " by accident",
     "original": " by accident",
     "translation": "射成重伤",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Archer.worsenMood(2.0, 'Severely injured ' + _event.m.Clown.getName() + ' by accident')"
   },
   {
@@ -44,7 +44,7 @@
     "key": "]+1[/color] Ranged Skill",
     "original": "]+1[/color] Ranged Skill",
     "translation": "]+1[/color] 远程技能",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Archer.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+1[/color] Ranged Skill'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "]+1[/color] Resolve",
     "original": "]+1[/color] Resolve",
     "translation": "]+1[/color] 决心",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Clown.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+1[/color] Resolve'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "[img]gfx/ui/events/event_10.png[/img]You mull the situation over. The brothers look to you, expecting a stoppage, but instead you take a seat amongst them. This spurs a brief cheer from the crowd which quickly quiets to hushed whispers as %clown% and %arc",
     "original": "[img]gfx/ui/events/event_10.png[/img]You mull the situation over. The brothers look to you, expecting a stoppage, but instead you take a seat amongst them. This spurs a brief cheer from the crowd which quickly quiets to hushed whispers as %clown% and %archer% get ready.%SPEECH_ON%Make sure to hit the apple!%SPEECH_OFF%One brother shouts. Laughter ripples through the group.%SPEECH_ON%From that distance %clown_short%'s nose kinda looks like an apple to me.%SPEECH_OFF%More laughter, but it is ever nervous as the stunt is about to unfold.",
     "translation": "[img]gfx/ui/events/event_10.png[/img]你仔细考虑了一下形势。 队员们望着你，以为你会制止，但你却坐在他们中间。 人群中爆发出一阵短暂的欢呼声，但很快就静了下来，低声耳语起来，因为 %clown% 和 %archer% 已经准备就绪了。%SPEECH_ON%可一定要射中苹果啊！%SPEECH_OFF%一个兄弟喊道。笑声在人群中荡漾。%SPEECH_ON%从那么远的距离看，%clown_short%的鼻子都有点像苹果。%SPEECH_OFF%笑声更响了，却始终透着一丝紧张，因为表演即将开始。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_10.png[/img]You mull the situation over. The brothers look to you, expecting a stoppage, but instead you take a seat amongst them. This spurs a brief cheer from the crowd which quickly quiets to hushed whispers as %clown% and %archer% get ready.%SPEECH_ON%Make sure to hit the apple!%SPEECH_OFF%One brother shouts. Laughter ripples through the group.%SPEECH_ON%From that distance %clown_short%'s nose kinda looks like an apple to me.%SPEECH_OFF%More laughter, but it is ever nervous as the stunt is about to unfold.\""
   },
   {
@@ -68,7 +68,7 @@
     "key": "Felt for ",
     "original": "Felt for ",
     "translation": "同情 ",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.worsenMood(1.0, 'Felt for ' + _event.m.Clown.getName())"
   },
   {
@@ -76,7 +76,7 @@
     "key": "It's for their own good.",
     "original": "It's for their own good.",
     "translation": "这是为他们自己好。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"It's for their own good.\""
   },
   {
@@ -84,7 +84,7 @@
     "key": "Displayed his archery skills",
     "original": "Displayed his archery skills",
     "translation": "展现了射箭的身手",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Archer.improveMood(1, 'Displayed his archery skills')"
   },
   {
@@ -92,7 +92,7 @@
     "key": "[img]gfx/ui/events/event_05.png[/img]Something of a commotion draws you from your tent. Men are sitting on a few stumps or on the ground, eagerly watching something in the distance. With squinting eyes, you spot %clown% and %archer% doing something odd. A",
     "original": "[img]gfx/ui/events/event_05.png[/img]Something of a commotion draws you from your tent. Men are sitting on a few stumps or on the ground, eagerly watching something in the distance. With squinting eyes, you spot %clown% and %archer% doing something odd. An apple rests on one man's head, while the other is walking away - a bow in hand.\n\nYou ask %otherguy% what is going on and he explains that the two men are going to try some sort of stunt or trick that involves shooting a piece of fruit off a man's head. Shocked, you exclaim that's not safe at all, to which the brother grins and explains that is the point.",
     "translation": "[img]gfx/ui/events/event_05.png[/img]一阵骚动把你从帐篷里吸引出来。 人们坐在几根树桩上或地上，急切地望着远处的什么东西。 眯着眼睛，你看到 %clown% 和 %archer% 正在做一些奇怪的事情。 一个苹果放在一个人的头上，另一个人拿着弓走开了。\n\n你问 %otherguy% 这是怎么回事，他解释说，这两个人要尝试一项绝活，把人头顶的水果射下来。 震惊之余，你惊呼这根本不安全，那个队员笑着解释说，这才是重点。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]Something of a commotion draws you from your tent. Men are sitting on a few stumps or on the ground, eagerly watching something in the distance. With squinting eyes, you spot %clown% and %archer% doing something odd. An apple rests on one man's head, while the other is walking away - a bow in hand.\n\nYou ask %otherguy% what is going on and he explains that the two men are going to try some sort of stunt or trick that involves shooting a piece of fruit off a man's head. Shocked, you exclaim that's not safe at all, to which the brother grins and explains that is the point.\""
   },
   {
@@ -100,7 +100,7 @@
     "key": "Nailed it.",
     "original": "Nailed it.",
     "translation": "搞定了。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Nailed it.'"
   },
   {
@@ -108,7 +108,7 @@
     "key": "[img]gfx/ui/events/event_10.png[/img]%archer% angles his shoulders to %clown% and draws his bow, the silhouette of the man but a crescent of wood, string, and arm. You can't see %clown%'s face, but you assume his eyes are closed. The shot is released. It ",
     "original": "[img]gfx/ui/events/event_10.png[/img]%archer% angles his shoulders to %clown% and draws his bow, the silhouette of the man but a crescent of wood, string, and arm. You can't see %clown%'s face, but you assume his eyes are closed. The shot is released. It zips. It disappears. %clown% rocks backward, clutching his face. This isn't looking good. The man screams. The crowd oohs. %archer% slowly lowers his bow and looks at it as though it is at fault.\n\n Eventually, %clown% is carried past you, a shaft of an arrow sticking out of his head. Another brother lingers behind, quietly eating an apple in the wake of the chaos.",
     "translation": "[img]gfx/ui/events/event_10.png[/img]%archer% 把肩膀对着 %clown% 拉起他的弓，可以看到他的轮廓是一个由弓身、弓弦和手臂组成的月牙形。 你看不到 %clown%的脸，但你认为他是闭着眼睛的。 他射击了。 箭呼啸而过。然后就看不到了。%clown% 向后摇晃着，捂着脸。 这看起来不太好。 那人惨叫起来。众人惊呼。%archer% 慢慢地放下他的弓，看着它，好像它有毛病似的。\n\n 最后，人们抬着 %clown% 从你身边经过，他头上还插着一支箭。 另一个兄弟在后面徘徊，在混乱中安静地吃着苹果。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_10.png[/img]%archer% angles his shoulders to %clown% and draws his bow, the silhouette of the man but a crescent of wood, string, and arm. You can't see %clown%'s face, but you assume his eyes are closed. The shot is released. It zips. It disappears. %clown% rocks backward, clutching his face. This isn't looking good. The man screams. The crowd oohs. %archer% slowly lowers his bow and looks at it as though it is at fault.\n\n Eventually, %clown% is carried past you, a shaft of an arrow sticking out of his head. Another brother lingers behind, quietly eating an apple in the wake of the chaos.\""
   },
   {
@@ -116,7 +116,7 @@
     "key": "You shake your head 'no' as you walk out into the field and step between the two men.%SPEECH_ON%If y'all wanted to play tricks, you should've joined a circus. Now get back to work before someone gets seriously hurt.%SPEECH_OFF%A wave of disappointment was",
     "original": "You shake your head 'no' as you walk out into the field and step between the two men.%SPEECH_ON%If y'all wanted to play tricks, you should've joined a circus. Now get back to work before someone gets seriously hurt.%SPEECH_OFF%A wave of disappointment washes over the men. A few even boo and give you a thumbs down or other, rowdier, gestures.",
     "translation": "你摇头说“不”，然后走到那两个人中间。%SPEECH_ON%如果你们都想耍把戏，应该去参加马戏团。 在有人受重伤之前马上回去工作。%SPEECH_OFF%一股失望的情绪席卷了这些人。 有些人甚至冲你喝倒彩，倒竖大拇指，或是做出更粗俗的手势。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"You shake your head 'no' as you walk out into the field and step between the two men.%SPEECH_ON%If y'all wanted to play tricks, you should've joined a circus. Now get back to work before someone gets seriously hurt.%SPEECH_OFF%A wave of disappointment washes over the men. A few even boo and give you a thumbs down or other, rowdier, gestures.\""
   },
   {
@@ -124,7 +124,7 @@
     "key": "Ohh!",
     "original": "Ohh!",
     "translation": "噢！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Ohh!'"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Well... this should be interesting.",
     "original": "Well... this should be interesting.",
     "translation": "好吧…也许这会很有趣。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Well... this should be interesting.'"
   },
   {
@@ -140,7 +140,7 @@
     "key": "That's going to leave a mark...",
     "original": "That's going to leave a mark...",
     "translation": "这会留下个伤疤…",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"That's going to leave a mark...\""
   },
   {
@@ -148,7 +148,7 @@
     "key": "Didn't get the entertainment he had hoped for",
     "original": "Didn't get the entertainment he had hoped for",
     "translation": "没找成乐子",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.worsenMood(1.0, \"Didn't get the entertainment he had hoped for\")"
   },
   {
@@ -156,7 +156,7 @@
     "key": "Stop at once!",
     "original": "Stop at once!",
     "translation": "马上停下！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Stop at once!'"
   },
   {
@@ -164,7 +164,7 @@
     "key": "Took part in a show",
     "original": "Took part in a show",
     "translation": "参加了一场表演",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Clown.improveMood(1.0, 'Took part in a show')"
   },
   {
@@ -172,7 +172,7 @@
     "key": "Felt entertained",
     "original": "Felt entertained",
     "translation": "感到愉快",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(1.0, 'Felt entertained')"
   },
   {
@@ -188,7 +188,7 @@
     "key": "[img]gfx/ui/events/event_10.png[/img]The men cheer as you give an affirming nod. You take a seat amongst them as %archer% and %clown% get ready, the former nocking an arrow while the latter balances an apple atop his head. When the fruit is good and stead",
     "original": "[img]gfx/ui/events/event_10.png[/img]The men cheer as you give an affirming nod. You take a seat amongst them as %archer% and %clown% get ready, the former nocking an arrow while the latter balances an apple atop his head. When the fruit is good and steady, the archer draws back his bow, forming but a silhouette of man, wood, and string, a crescent of determination as he aims downfield. The men are exchanging bets on whether or not he misses. You want to look away, but the spectacle truly is too much.\n\n A great gasp follows the arrow's release, as though some ominous event long foretold had finally happened. Men reel back in their seats, wincing and gritting their teeth. The apple is shot off %clown%'s head, fruit and arrow spinning away. After a brief silence, the men erupt in cheers. %clown% takes a bow, while %archer% slackens his draw and looks a bit relieved.",
     "translation": "[img]gfx/ui/events/event_10.png[/img]当你点头表示肯定时，人们欢呼起来。 你坐在他们中间，%archer% 和 %clown% 也做好了准备，前者把箭搭上弓弦，而后者把苹果在头上放平。 当水果摆稳后，弓箭手拉开弓，朝远处瞄准。人、弓身和弓弦融成一道新月般的剪影，透着一股决绝。 这些人在打赌他是否会失手。 你想把目光移开，但场面实在太壮观了。\n\n 箭一离弦，队员们齐齐倒吸一口凉气，仿佛某种长久以来预言的不祥之兆终于发生了。 众人坐着往后一仰，皱着眉头，咬紧牙关。 苹果被从 %clown%的脑袋上打落了，果实和箭旋转着飞走了。 短暂的沉默之后，人们爆发出欢呼声。%clown% 鞠了一躬，而 %archer% 松了弓弦，看起来长舒一口气。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_10.png[/img]The men cheer as you give an affirming nod. You take a seat amongst them as %archer% and %clown% get ready, the former nocking an arrow while the latter balances an apple atop his head. When the fruit is good and steady, the archer draws back his bow, forming but a silhouette of man, wood, and string, a crescent of determination as he aims downfield. The men are exchanging bets on whether or not he misses. You want to look away, but the spectacle truly is too much.\n\n A great gasp follows the arrow's release, as though some ominous event long foretold had finally happened. Men reel back in their seats, wincing and gritting their teeth. The apple is shot off %clown%'s head, fruit and arrow spinning away. After a brief silence, the men erupt in cheers. %clown% takes a bow, while %archer% slackens his draw and looks a bit relieved.\""
   }
 ]

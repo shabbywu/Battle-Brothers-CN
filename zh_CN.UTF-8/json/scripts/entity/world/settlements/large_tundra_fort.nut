@@ -4,7 +4,7 @@
     "key": "Lydersborg",
     "original": "Lydersborg",
     "translation": "庇雪堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderborg','Hornborg','Grimborg','Helleborg','Kalkborg','Lydersborg','Homsborg','Sommersborg','Brammingborg','Vardeborg','Norreborg','Birkeborg','Donnersborg','Tangborg','Helvikborg','Torvaborg','Skjoldborg','Eidsvikborg','Halsborg','Gerborg','Gunnborg','Asenborg','Hammarborg','Skagaborg','Selasborg','Haellborg','Kampaborg','Gufarsborg','Husnarborg','Reistarborg','Geirborg'])"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Sommersborg",
     "original": "Sommersborg",
     "translation": "如夏堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderborg','Hornborg','Grimborg','Helleborg','Kalkborg','Lydersborg','Homsborg','Sommersborg','Brammingborg','Vardeborg','Norreborg','Birkeborg','Donnersborg','Tangborg','Helvikborg','Torvaborg','Skjoldborg','Eidsvikborg','Halsborg','Gerborg','Gunnborg','Asenborg','Hammarborg','Skagaborg','Selasborg','Haellborg','Kampaborg','Gufarsborg','Husnarborg','Reistarborg','Geirborg'])"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Haellborg",
     "original": "Haellborg",
     "translation": "鞋跟堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderborg','Hornborg','Grimborg','Helleborg','Kalkborg','Lydersborg','Homsborg','Sommersborg','Brammingborg','Vardeborg','Norreborg','Birkeborg','Donnersborg','Tangborg','Helvikborg','Torvaborg','Skjoldborg','Eidsvikborg','Halsborg','Gerborg','Gunnborg','Asenborg','Hammarborg','Skagaborg','Selasborg','Haellborg','Kampaborg','Gufarsborg','Husnarborg','Reistarborg','Geirborg'])"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Helvikborg",
     "original": "Helvikborg",
     "translation": "湾没堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderborg','Hornborg','Grimborg','Helleborg','Kalkborg','Lydersborg','Homsborg','Sommersborg','Brammingborg','Vardeborg','Norreborg','Birkeborg','Donnersborg','Tangborg','Helvikborg','Torvaborg','Skjoldborg','Eidsvikborg','Halsborg','Gerborg','Gunnborg','Asenborg','Hammarborg','Skagaborg','Selasborg','Haellborg','Kampaborg','Gufarsborg','Husnarborg','Reistarborg','Geirborg'])"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Helleborg",
     "original": "Helleborg",
     "translation": "平岩堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderborg','Hornborg','Grimborg','Helleborg','Kalkborg','Lydersborg','Homsborg','Sommersborg','Brammingborg','Vardeborg','Norreborg','Birkeborg','Donnersborg','Tangborg','Helvikborg','Torvaborg','Skjoldborg','Eidsvikborg','Halsborg','Gerborg','Gunnborg','Asenborg','Hammarborg','Skagaborg','Selasborg','Haellborg','Kampaborg','Gufarsborg','Husnarborg','Reistarborg','Geirborg'])"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Vardeborg",
     "original": "Vardeborg",
     "translation": "岩堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderborg','Hornborg','Grimborg','Helleborg','Kalkborg','Lydersborg','Homsborg','Sommersborg','Brammingborg','Vardeborg','Norreborg','Birkeborg','Donnersborg','Tangborg','Helvikborg','Torvaborg','Skjoldborg','Eidsvikborg','Halsborg','Gerborg','Gunnborg','Asenborg','Hammarborg','Skagaborg','Selasborg','Haellborg','Kampaborg','Gufarsborg','Husnarborg','Reistarborg','Geirborg'])"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Skjoldborg",
     "original": "Skjoldborg",
     "translation": "盾橹堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderborg','Hornborg','Grimborg','Helleborg','Kalkborg','Lydersborg','Homsborg','Sommersborg','Brammingborg','Vardeborg','Norreborg','Birkeborg','Donnersborg','Tangborg','Helvikborg','Torvaborg','Skjoldborg','Eidsvikborg','Halsborg','Gerborg','Gunnborg','Asenborg','Hammarborg','Skagaborg','Selasborg','Haellborg','Kampaborg','Gufarsborg','Husnarborg','Reistarborg','Geirborg'])"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Reistarborg",
     "original": "Reistarborg",
     "translation": "回响堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderborg','Hornborg','Grimborg','Helleborg','Kalkborg','Lydersborg','Homsborg','Sommersborg','Brammingborg','Vardeborg','Norreborg','Birkeborg','Donnersborg','Tangborg','Helvikborg','Torvaborg','Skjoldborg','Eidsvikborg','Halsborg','Gerborg','Gunnborg','Asenborg','Hammarborg','Skagaborg','Selasborg','Haellborg','Kampaborg','Gufarsborg','Husnarborg','Reistarborg','Geirborg'])"
   },
   {
@@ -76,7 +76,7 @@
     "key": "A large citadel towering high over the surrounding tundra",
     "original": "A large citadel towering high over the surrounding tundra",
     "translation": "高高耸立在周围苔原上的大城堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.UIDescription = 'A large citadel towering high over the surrounding tundra'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Brammingborg",
     "original": "Brammingborg",
     "translation": "踏雪堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderborg','Hornborg','Grimborg','Helleborg','Kalkborg','Lydersborg','Homsborg','Sommersborg','Brammingborg','Vardeborg','Norreborg','Birkeborg','Donnersborg','Tangborg','Helvikborg','Torvaborg','Skjoldborg','Eidsvikborg','Halsborg','Gerborg','Gunnborg','Asenborg','Hammarborg','Skagaborg','Selasborg','Haellborg','Kampaborg','Gufarsborg','Husnarborg','Reistarborg','Geirborg'])"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Tangborg",
     "original": "Tangborg",
     "translation": "雪藻堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderborg','Hornborg','Grimborg','Helleborg','Kalkborg','Lydersborg','Homsborg','Sommersborg','Brammingborg','Vardeborg','Norreborg','Birkeborg','Donnersborg','Tangborg','Helvikborg','Torvaborg','Skjoldborg','Eidsvikborg','Halsborg','Gerborg','Gunnborg','Asenborg','Hammarborg','Skagaborg','Selasborg','Haellborg','Kampaborg','Gufarsborg','Husnarborg','Reistarborg','Geirborg'])"
   },
   {
@@ -100,7 +100,7 @@
     "key": "Gunnborg",
     "original": "Gunnborg",
     "translation": "战堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderborg','Hornborg','Grimborg','Helleborg','Kalkborg','Lydersborg','Homsborg','Sommersborg','Brammingborg','Vardeborg','Norreborg','Birkeborg','Donnersborg','Tangborg','Helvikborg','Torvaborg','Skjoldborg','Eidsvikborg','Halsborg','Gerborg','Gunnborg','Asenborg','Hammarborg','Skagaborg','Selasborg','Haellborg','Kampaborg','Gufarsborg','Husnarborg','Reistarborg','Geirborg'])"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Asenborg",
     "original": "Asenborg",
     "translation": "诸神堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderborg','Hornborg','Grimborg','Helleborg','Kalkborg','Lydersborg','Homsborg','Sommersborg','Brammingborg','Vardeborg','Norreborg','Birkeborg','Donnersborg','Tangborg','Helvikborg','Torvaborg','Skjoldborg','Eidsvikborg','Halsborg','Gerborg','Gunnborg','Asenborg','Hammarborg','Skagaborg','Selasborg','Haellborg','Kampaborg','Gufarsborg','Husnarborg','Reistarborg','Geirborg'])"
   },
   {
@@ -116,7 +116,7 @@
     "key": "A large citadel towering high over the surrounding tundra and securing the large and open region. Many come here to resupply, make repairs and rest until venturing on.",
     "original": "A large citadel towering high over the surrounding tundra and securing the large and open region. Many come here to resupply, make repairs and rest until venturing on.",
     "translation": "这座大城堡高踞苔原之上，护卫着周围开阔辽远的土地。许多人会在此补给、修理装备，歇够了再上路。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A large citadel towering high over the surrounding tundra and securing the large and open region. Many come here to resupply, make repairs and rest until venturing on.'"
   },
   {
@@ -124,7 +124,7 @@
     "key": "Homsborg",
     "original": "Homsborg",
     "translation": "鱼子堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderborg','Hornborg','Grimborg','Helleborg','Kalkborg','Lydersborg','Homsborg','Sommersborg','Brammingborg','Vardeborg','Norreborg','Birkeborg','Donnersborg','Tangborg','Helvikborg','Torvaborg','Skjoldborg','Eidsvikborg','Halsborg','Gerborg','Gunnborg','Asenborg','Hammarborg','Skagaborg','Selasborg','Haellborg','Kampaborg','Gufarsborg','Husnarborg','Reistarborg','Geirborg'])"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Selasborg",
     "original": "Selasborg",
     "translation": "航行堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderborg','Hornborg','Grimborg','Helleborg','Kalkborg','Lydersborg','Homsborg','Sommersborg','Brammingborg','Vardeborg','Norreborg','Birkeborg','Donnersborg','Tangborg','Helvikborg','Torvaborg','Skjoldborg','Eidsvikborg','Halsborg','Gerborg','Gunnborg','Asenborg','Hammarborg','Skagaborg','Selasborg','Haellborg','Kampaborg','Gufarsborg','Husnarborg','Reistarborg','Geirborg'])"
   },
   {
@@ -140,7 +140,7 @@
     "key": "Hornborg",
     "original": "Hornborg",
     "translation": "兽角堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderborg','Hornborg','Grimborg','Helleborg','Kalkborg','Lydersborg','Homsborg','Sommersborg','Brammingborg','Vardeborg','Norreborg','Birkeborg','Donnersborg','Tangborg','Helvikborg','Torvaborg','Skjoldborg','Eidsvikborg','Halsborg','Gerborg','Gunnborg','Asenborg','Hammarborg','Skagaborg','Selasborg','Haellborg','Kampaborg','Gufarsborg','Husnarborg','Reistarborg','Geirborg'])"
   },
   {
@@ -148,7 +148,7 @@
     "key": "Grimborg",
     "original": "Grimborg",
     "translation": "草芜堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderborg','Hornborg','Grimborg','Helleborg','Kalkborg','Lydersborg','Homsborg','Sommersborg','Brammingborg','Vardeborg','Norreborg','Birkeborg','Donnersborg','Tangborg','Helvikborg','Torvaborg','Skjoldborg','Eidsvikborg','Halsborg','Gerborg','Gunnborg','Asenborg','Hammarborg','Skagaborg','Selasborg','Haellborg','Kampaborg','Gufarsborg','Husnarborg','Reistarborg','Geirborg'])"
   },
   {
@@ -156,7 +156,7 @@
     "key": "Gerborg",
     "original": "Gerborg",
     "translation": "霜堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderborg','Hornborg','Grimborg','Helleborg','Kalkborg','Lydersborg','Homsborg','Sommersborg','Brammingborg','Vardeborg','Norreborg','Birkeborg','Donnersborg','Tangborg','Helvikborg','Torvaborg','Skjoldborg','Eidsvikborg','Halsborg','Gerborg','Gunnborg','Asenborg','Hammarborg','Skagaborg','Selasborg','Haellborg','Kampaborg','Gufarsborg','Husnarborg','Reistarborg','Geirborg'])"
   },
   {
@@ -172,7 +172,7 @@
     "key": "Torvaborg",
     "original": "Torvaborg",
     "translation": "泥炭堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderborg','Hornborg','Grimborg','Helleborg','Kalkborg','Lydersborg','Homsborg','Sommersborg','Brammingborg','Vardeborg','Norreborg','Birkeborg','Donnersborg','Tangborg','Helvikborg','Torvaborg','Skjoldborg','Eidsvikborg','Halsborg','Gerborg','Gunnborg','Asenborg','Hammarborg','Skagaborg','Selasborg','Haellborg','Kampaborg','Gufarsborg','Husnarborg','Reistarborg','Geirborg'])"
   },
   {
@@ -180,7 +180,7 @@
     "key": "Hammarborg",
     "original": "Hammarborg",
     "translation": "锤头堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderborg','Hornborg','Grimborg','Helleborg','Kalkborg','Lydersborg','Homsborg','Sommersborg','Brammingborg','Vardeborg','Norreborg','Birkeborg','Donnersborg','Tangborg','Helvikborg','Torvaborg','Skjoldborg','Eidsvikborg','Halsborg','Gerborg','Gunnborg','Asenborg','Hammarborg','Skagaborg','Selasborg','Haellborg','Kampaborg','Gufarsborg','Husnarborg','Reistarborg','Geirborg'])"
   },
   {
@@ -188,7 +188,7 @@
     "key": "Tonderborg",
     "original": "Tonderborg",
     "translation": "火种堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderborg','Hornborg','Grimborg','Helleborg','Kalkborg','Lydersborg','Homsborg','Sommersborg','Brammingborg','Vardeborg','Norreborg','Birkeborg','Donnersborg','Tangborg','Helvikborg','Torvaborg','Skjoldborg','Eidsvikborg','Halsborg','Gerborg','Gunnborg','Asenborg','Hammarborg','Skagaborg','Selasborg','Haellborg','Kampaborg','Gufarsborg','Husnarborg','Reistarborg','Geirborg'])"
   },
   {
@@ -196,7 +196,7 @@
     "key": "Skagaborg",
     "original": "Skagaborg",
     "translation": "突堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderborg','Hornborg','Grimborg','Helleborg','Kalkborg','Lydersborg','Homsborg','Sommersborg','Brammingborg','Vardeborg','Norreborg','Birkeborg','Donnersborg','Tangborg','Helvikborg','Torvaborg','Skjoldborg','Eidsvikborg','Halsborg','Gerborg','Gunnborg','Asenborg','Hammarborg','Skagaborg','Selasborg','Haellborg','Kampaborg','Gufarsborg','Husnarborg','Reistarborg','Geirborg'])"
   },
   {
@@ -204,7 +204,7 @@
     "key": "Norreborg",
     "original": "Norreborg",
     "translation": "硬地堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderborg','Hornborg','Grimborg','Helleborg','Kalkborg','Lydersborg','Homsborg','Sommersborg','Brammingborg','Vardeborg','Norreborg','Birkeborg','Donnersborg','Tangborg','Helvikborg','Torvaborg','Skjoldborg','Eidsvikborg','Halsborg','Gerborg','Gunnborg','Asenborg','Hammarborg','Skagaborg','Selasborg','Haellborg','Kampaborg','Gufarsborg','Husnarborg','Reistarborg','Geirborg'])"
   },
   {
@@ -212,7 +212,7 @@
     "key": "Gufarsborg",
     "original": "Gufarsborg",
     "translation": "炉堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderborg','Hornborg','Grimborg','Helleborg','Kalkborg','Lydersborg','Homsborg','Sommersborg','Brammingborg','Vardeborg','Norreborg','Birkeborg','Donnersborg','Tangborg','Helvikborg','Torvaborg','Skjoldborg','Eidsvikborg','Halsborg','Gerborg','Gunnborg','Asenborg','Hammarborg','Skagaborg','Selasborg','Haellborg','Kampaborg','Gufarsborg','Husnarborg','Reistarborg','Geirborg'])"
   },
   {
@@ -220,7 +220,7 @@
     "key": "Kalkborg",
     "original": "Kalkborg",
     "translation": "石灰堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderborg','Hornborg','Grimborg','Helleborg','Kalkborg','Lydersborg','Homsborg','Sommersborg','Brammingborg','Vardeborg','Norreborg','Birkeborg','Donnersborg','Tangborg','Helvikborg','Torvaborg','Skjoldborg','Eidsvikborg','Halsborg','Gerborg','Gunnborg','Asenborg','Hammarborg','Skagaborg','Selasborg','Haellborg','Kampaborg','Gufarsborg','Husnarborg','Reistarborg','Geirborg'])"
   },
   {
@@ -228,7 +228,7 @@
     "key": "Husnarborg",
     "original": "Husnarborg",
     "translation": "革堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderborg','Hornborg','Grimborg','Helleborg','Kalkborg','Lydersborg','Homsborg','Sommersborg','Brammingborg','Vardeborg','Norreborg','Birkeborg','Donnersborg','Tangborg','Helvikborg','Torvaborg','Skjoldborg','Eidsvikborg','Halsborg','Gerborg','Gunnborg','Asenborg','Hammarborg','Skagaborg','Selasborg','Haellborg','Kampaborg','Gufarsborg','Husnarborg','Reistarborg','Geirborg'])"
   },
   {
@@ -236,7 +236,7 @@
     "key": "Geirborg",
     "original": "Geirborg",
     "translation": "矛堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderborg','Hornborg','Grimborg','Helleborg','Kalkborg','Lydersborg','Homsborg','Sommersborg','Brammingborg','Vardeborg','Norreborg','Birkeborg','Donnersborg','Tangborg','Helvikborg','Torvaborg','Skjoldborg','Eidsvikborg','Halsborg','Gerborg','Gunnborg','Asenborg','Hammarborg','Skagaborg','Selasborg','Haellborg','Kampaborg','Gufarsborg','Husnarborg','Reistarborg','Geirborg'])"
   },
   {
@@ -244,7 +244,7 @@
     "key": "Halsborg",
     "original": "Halsborg",
     "translation": "战獒堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderborg','Hornborg','Grimborg','Helleborg','Kalkborg','Lydersborg','Homsborg','Sommersborg','Brammingborg','Vardeborg','Norreborg','Birkeborg','Donnersborg','Tangborg','Helvikborg','Torvaborg','Skjoldborg','Eidsvikborg','Halsborg','Gerborg','Gunnborg','Asenborg','Hammarborg','Skagaborg','Selasborg','Haellborg','Kampaborg','Gufarsborg','Husnarborg','Reistarborg','Geirborg'])"
   },
   {
@@ -252,7 +252,7 @@
     "key": "Eidsvikborg",
     "original": "Eidsvikborg",
     "translation": "峡湾堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderborg','Hornborg','Grimborg','Helleborg','Kalkborg','Lydersborg','Homsborg','Sommersborg','Brammingborg','Vardeborg','Norreborg','Birkeborg','Donnersborg','Tangborg','Helvikborg','Torvaborg','Skjoldborg','Eidsvikborg','Halsborg','Gerborg','Gunnborg','Asenborg','Hammarborg','Skagaborg','Selasborg','Haellborg','Kampaborg','Gufarsborg','Husnarborg','Reistarborg','Geirborg'])"
   },
   {
@@ -260,7 +260,7 @@
     "key": "Birkeborg",
     "original": "Birkeborg",
     "translation": "桦木堡",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getRandomName(['Tonderborg','Hornborg','Grimborg','Helleborg','Kalkborg','Lydersborg','Homsborg','Sommersborg','Brammingborg','Vardeborg','Norreborg','Birkeborg','Donnersborg','Tangborg','Helvikborg','Torvaborg','Skjoldborg','Eidsvikborg','Halsborg','Gerborg','Gunnborg','Asenborg','Hammarborg','Skagaborg','Selasborg','Haellborg','Kampaborg','Gufarsborg','Husnarborg','Reistarborg','Geirborg'])"
   }
 ]

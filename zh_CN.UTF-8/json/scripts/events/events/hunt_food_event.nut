@@ -4,7 +4,7 @@
     "key": "Has hunted successfully",
     "original": "Has hunted successfully",
     "translation": "成功狩猎",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Hunter.improveMood(0.5, 'Has hunted successfully')"
   },
   {
@@ -28,7 +28,7 @@
     "key": "You gain Venison",
     "original": "You gain Venison",
     "translation": "你获得了鹿肉",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain Venison'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Good eats.",
     "original": "Good eats.",
     "translation": "好吃。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Good eats.'"
   }
 ]

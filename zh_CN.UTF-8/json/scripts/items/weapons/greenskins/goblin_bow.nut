@@ -20,7 +20,7 @@
     "key": "A very light short bow used by Goblins.",
     "original": "A very light short bow used by Goblins.",
     "translation": "一张地精使用的轻型短弓。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A very light short bow used by Goblins.'"
   }
 ]

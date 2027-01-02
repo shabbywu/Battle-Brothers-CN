@@ -212,7 +212,7 @@
     "key": "Crowns well earned.",
     "original": "Crowns well earned.",
     "translation": "来之不易。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Crowns well earned.'"
   },
   {
@@ -244,7 +244,7 @@
     "key": " in the %direction%",
     "original": " in the %direction%",
     "translation": "，此地在出发地的%direction%方向",
-    "stage": 2,
+    "stage": 5,
     "context": "'Escort %envoy% %envoy_title% to ' + this.Contract.m.Destination.getName() + ' in the %direction%'"
   },
   {

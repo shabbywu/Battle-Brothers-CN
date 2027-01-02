@@ -4,7 +4,7 @@
     "key": "Enhanced Bravery",
     "original": "Enhanced Bravery",
     "translation": "强化勇气",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Enhanced Bravery'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "]+20[/color] Resolve",
     "original": "]+20[/color] Resolve",
     "translation": "]+20[/color] 决心",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.PositiveValue + ']+20[/color] Resolve'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Will be gone after 1 more battle",
     "original": "Will be gone after 1 more battle",
     "translation": "会在 1 场战斗之后消退",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Will be gone after 1 more battle'"
   },
   {

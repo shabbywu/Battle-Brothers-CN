@@ -20,7 +20,7 @@
     "key": "]10%[/color] of the Resolve of the character holding this standard as a bonus, up to a maximum of the standard bearer's Resolve.",
     "original": "]10%[/color] of the Resolve of the character holding this standard as a bonus, up to a maximum of the standard bearer's Resolve.",
     "translation": "]10%[/color] 作为加成，最高加成至与掌旗者决心等同。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Allies at a range of 4 tiles or less receive [color=' + this.Const.UI.Color.PositiveValue + \"]10%[/color] of the Resolve of the character holding this standard as a bonus, up to a maximum of the standard bearer's Resolve.\""
   },
   {
@@ -28,7 +28,7 @@
     "key": "Allies at a range of 4 tiles or less receive [color=",
     "original": "Allies at a range of 4 tiles or less receive [color=",
     "translation": "4格内的盟友获得掌旗者决心的 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Allies at a range of 4 tiles or less receive [color=' + this.Const.UI.Color.PositiveValue + \"]10%[/color] of the Resolve of the character holding this standard as a bonus, up to a maximum of the standard bearer's Resolve.\""
   },
   {

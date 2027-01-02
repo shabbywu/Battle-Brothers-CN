@@ -12,7 +12,7 @@
     "key": "Rondel Dagger",
     "original": "Rondel Dagger",
     "translation": "圆盘匕首",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Rondel Dagger'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "A long, quadrangular spike designed to pierce through weakpoints in armor.",
     "original": "A long, quadrangular spike designed to pierce through weakpoints in armor.",
     "translation": "一把细长的四棱尖匕首，用来刺入盔甲上的弱点。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A long, quadrangular spike designed to pierce through weakpoints in armor.'"
   }
 ]

@@ -4,7 +4,7 @@
     "key": ": Using Shieldwall!",
     "original": ": Using Shieldwall!",
     "translation": "：使用 盾墙！",
-    "stage": 1,
+    "stage": 5,
     "context": "\"* \" + _entity.getName() + \": Using Shieldwall!\""
   }
 ]

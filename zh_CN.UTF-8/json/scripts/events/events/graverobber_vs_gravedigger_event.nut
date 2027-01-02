@@ -4,7 +4,7 @@
     "key": "Got in a brawl with ",
     "original": "Got in a brawl with ",
     "translation": "与他斗殴的是",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Graverobber.worsenMood(0.5, 'Got in a brawl with ' + _event.m.Gravedigger.getName())"
   },
   {
@@ -20,7 +20,7 @@
     "key": " suffers light wounds",
     "original": " suffers light wounds",
     "translation": "受到了轻微伤",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Gravedigger.getName() + ' suffers light wounds'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Just don't fall into the grave.",
     "original": "Just don't fall into the grave.",
     "translation": "别掉进坟墓里就行。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Just don't fall into the grave.\""
   },
   {

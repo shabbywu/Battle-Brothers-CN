@@ -4,7 +4,7 @@
     "key": "941796166cd6443f75c1630f4e313045cb3994eeae577b720cc7adccef9f2f3e",
     "original": "Diviner's Fury",
     "translation": "大先知之怒",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = \"Diviner's Fury\""
   }
 ]

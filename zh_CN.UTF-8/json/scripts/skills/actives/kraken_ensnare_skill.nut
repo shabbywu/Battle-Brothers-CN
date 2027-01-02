@@ -4,7 +4,7 @@
     "key": "Ensnare",
     "original": "Ensnare",
     "translation": "诱捕",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Ensnare'"
   }
 ]

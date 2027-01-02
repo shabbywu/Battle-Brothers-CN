@@ -4,7 +4,7 @@
     "key": "We'll see.",
     "original": "We'll see.",
     "translation": "我们拭目以待。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"We'll see.\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "You're on your own in this world.",
     "original": "You're on your own in this world.",
     "translation": "在这个世界上，你只能自食其力。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"You're on your own in this world.\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "You found %name% frozen half to death in the north. He claims he was a King's Guard once, but looking at him now you see but a cripple.",
     "original": "You found %name% frozen half to death in the north. He claims he was a King's Guard once, but looking at him now you see but a cripple.",
     "translation": "你在北方发现了冻得半死的%name%。 他声称他曾是国王的护卫，但现在看来，他只是个瘸子。",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Dude.getBackground().m.RawDescription = \"You found %name% frozen half to death in the north. He claims he was a King's Guard once, but looking at him now you see but a cripple.\""
   },
   {
@@ -28,7 +28,7 @@
     "key": "It's already over for you.",
     "original": "It's already over for you.",
     "translation": "你已经没救了。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"It's already over for you.\""
   },
   {
@@ -44,7 +44,7 @@
     "key": "%terrainImage%{The snowy wastes are home to not much of anything, so to find a man half-naked in its frigid geography is rather unusual. That he is actually alive even more so. You crouch beside him. His eyes are hollow and rime frosts make blinking them ",
     "original": "%terrainImage%{The snowy wastes are home to not much of anything, so to find a man half-naked in its frigid geography is rather unusual. That he is actually alive even more so. You crouch beside him. His eyes are hollow and rime frosts make blinking them a struggle. His lips are jagged and purple. His nose a deep red bordering on black. You ask if he can speak. He nods.%SPEECH_ON%Barbarians. Took. Me.%SPEECH_OFF%You ask where his kidnappers are. He shrugs and continues his cold cadence.%SPEECH_ON%They. Got. Bored. And. Left.%SPEECH_OFF%It does seem in tune with the primitives to up and leave a prisoner in the ice. He explains that he was once a sturdy swordfighter. A smile squeezes  through the pain.%SPEECH_ON%A. King's. Guard. In. The. Kingless. Land. Things. Could. Be. Worse?%SPEECH_OFF%}",
     "translation": "%terrainImage%{在这片白雪皑皑的荒原上什么东西也没有，所以在这片严寒的土地上发现一个半裸的人是很不寻常的。 他甚至还活着。 你蹲在他旁边。 他的眼睛是空洞的，寒霜使他眨眼睛变成一种挣扎。 他的嘴唇褶皱着，冻成了紫色。 他的鼻子是深红色的，近乎黑色。 你问他是否会说话。他点头。%SPEECH_ON%野蛮人。抓了。我。%SPEECH_OFF%你询问绑架他的人在哪里。 他耸耸肩，继续冻得一字一顿地说。%SPEECH_ON%他们。觉得。烦了。然后。走了。%SPEECH_OFF%把一个俘虏留在冰天雪地里，倒真像那些野蛮人干得出来的事。 他解释说他曾经是一个强壮的剑士。 他在痛苦中挤出一丝微笑。%SPEECH_ON%国王的。护卫。身在。无王。之地。还能。更惨。吗？%SPEECH_OFF%}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"%terrainImage%{The snowy wastes are home to not much of anything, so to find a man half-naked in its frigid geography is rather unusual. That he is actually alive even more so. You crouch beside him. His eyes are hollow and rime frosts make blinking them a struggle. His lips are jagged and purple. His nose a deep red bordering on black. You ask if he can speak. He nods.%SPEECH_ON%Barbarians. Took. Me.%SPEECH_OFF%You ask where his kidnappers are. He shrugs and continues his cold cadence.%SPEECH_ON%They. Got. Bored. And. Left.%SPEECH_OFF%It does seem in tune with the primitives to up and leave a prisoner in the ice. He explains that he was once a sturdy swordfighter. A smile squeezes  through the pain.%SPEECH_ON%A. King's. Guard. In. The. Kingless. Land. Things. Could. Be. Worse?%SPEECH_OFF%}\""
   },
   {
@@ -52,7 +52,7 @@
     "key": "We have a place for you, friend.",
     "original": "We have a place for you, friend.",
     "translation": "我们给你一个容身之处，朋友。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'We have a place for you, friend.'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Got taken by barbarians and left to die in the cold",
     "original": "Got taken by barbarians and left to die in the cold",
     "translation": "被野蛮人掳走，丢在严寒中等死",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Dude.worsenMood(1.5, 'Got taken by barbarians and left to die in the cold')"
   },
   {
@@ -76,7 +76,7 @@
     "key": "%terrainImage%{The nearly frozen man joins the company. He's a ragged wreck, but if what he said is true maybe he will someday become the fighter he could barely speak of.}",
     "original": "%terrainImage%{The nearly frozen man joins the company. He's a ragged wreck, but if what he said is true maybe he will someday become the fighter he could barely speak of.}",
     "translation": "%terrainImage%{那个几乎冻僵的人加入了战团。 他如今衣衫褴褛，虚弱不堪。但如果他说的是真的，或许有朝一日，他还能恢复成刚才好不容易才说出口的那个骁勇战士。}",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"%terrainImage%{The nearly frozen man joins the company. He's a ragged wreck, but if what he said is true maybe he will someday become the fighter he could barely speak of.}\""
   }
 ]

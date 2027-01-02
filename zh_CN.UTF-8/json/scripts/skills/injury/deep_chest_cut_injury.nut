@@ -36,7 +36,7 @@
     "key": "Deep Chest Cut",
     "original": "Deep Chest Cut",
     "translation": "胸部深切口",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Deep Chest Cut'"
   },
   {

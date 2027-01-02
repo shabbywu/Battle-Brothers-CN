@@ -36,7 +36,7 @@
     "key": "Become immune to being stunned",
     "original": "Become immune to being stunned",
     "translation": "变得免疫昏迷",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Become immune to being stunned'"
   },
   {

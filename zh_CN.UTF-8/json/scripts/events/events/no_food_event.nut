@@ -12,7 +12,7 @@
     "key": "I need to get the men something to eat.",
     "original": "I need to get the men something to eat.",
     "translation": "我得给他们弄点吃的。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'I need to get the men something to eat.'"
   },
   {

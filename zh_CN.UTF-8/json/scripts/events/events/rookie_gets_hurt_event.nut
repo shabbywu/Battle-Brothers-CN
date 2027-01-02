@@ -4,7 +4,7 @@
     "key": "He will be steeled by combat, or he will be killed by it.",
     "original": "He will be steeled by combat, or he will be killed by it.",
     "translation": "他将在战斗中得到锻炼，不然就会在战斗中丧命。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'He will be steeled by combat, or he will be killed by it.'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "[img]gfx/ui/events/event_22.png[/img]The man looks around him, at the bodies, at the land, at the sky. He nods and gets to his feet. Before heading back to camp, he thanks you for your words.%SPEECH_ON%Thankee, captain. I'll do a better job of hiding my f",
     "original": "[img]gfx/ui/events/event_22.png[/img]The man looks around him, at the bodies, at the land, at the sky. He nods and gets to his feet. Before heading back to camp, he thanks you for your words.%SPEECH_ON%Thankee, captain. I'll do a better job of hiding my fears.%SPEECH_OFF%You nod back with a terse smile before putting your fist to your chest.%SPEECH_ON%Bottle it all up right here and don't let anybody else see it. Half of any battle is convincing your opponent that you're crazier than they are. Being fearless is impossible, but faking it for a time is not.%SPEECH_OFF%The man nods again and heads back to camp with his head held a little bit higher.",
     "translation": "[img]gfx/ui/events/event_22.png[/img]他环顾四周，看着尸体，看着土地，看着天空。 他点头站了起来。 在回营地之前，他为你说的话向你表示感谢。%SPEECH_ON%谢谢你，队长。我会把自己的恐惧藏得更好。%SPEECH_OFF%你点头回敬他一个简洁的微笑，然后把拳头放在胸前。%SPEECH_ON%把恐惧埋在心底，别让其他人发现。 能让敌人觉得你比他们还疯，这场仗就赢了一半。 没人能做到无所畏惧，但暂时假装英勇无畏并没有那么难。%SPEECH_OFF%他再次点头，然后转身回到营地，这次，他的头抬得比以前更高了。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_22.png[/img]The man looks around him, at the bodies, at the land, at the sky. He nods and gets to his feet. Before heading back to camp, he thanks you for your words.%SPEECH_ON%Thankee, captain. I'll do a better job of hiding my fears.%SPEECH_OFF%You nod back with a terse smile before putting your fist to your chest.%SPEECH_ON%Bottle it all up right here and don't let anybody else see it. Half of any battle is convincing your opponent that you're crazier than they are. Being fearless is impossible, but faking it for a time is not.%SPEECH_OFF%The man nods again and heads back to camp with his head held a little bit higher.\""
   },
   {
@@ -28,7 +28,7 @@
     "key": "]+2[/color] Resolve",
     "original": "]+2[/color] Resolve",
     "translation": "]+2[/color] 决心",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Rookie.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+2[/color] Resolve'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "That's the spirit!",
     "original": "That's the spirit!",
     "translation": "就是这种气势！",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"That's the spirit!\""
   },
   {
@@ -44,7 +44,7 @@
     "key": "Lost confidence in himself",
     "original": "Lost confidence in himself",
     "translation": "对自己失去信心",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Rookie.worsenMood(1.0, 'Lost confidence in himself')"
   },
   {
@@ -52,7 +52,7 @@
     "key": "[img]gfx/ui/events/event_22.png[/img]Unfortunately, telling the man to 'suck it up' gets him nowhere. He turns to you, face covered in the blood and gore of battle, but before any words can come out his lip quivers and keels over again. You ask the man if",
     "original": "[img]gfx/ui/events/event_22.png[/img]Unfortunately, telling the man to 'suck it up' gets him nowhere. He turns to you, face covered in the blood and gore of battle, but before any words can come out his lip quivers and keels over again. You ask the man if he wishes to be cut from the company, but he shakes his head no. He'll get better, he explains. You nod and walk off, but there's little doubt that this poor show of resolve has hurt the man's pride.",
     "translation": "[img]gfx/ui/events/event_22.png[/img]不幸的是，告诉这个人“忍着点”并没有什么用。 他转过身来，脸上全是血和其他战斗留下的痕迹，他的嘴唇在他还没说出一个字之前就颤抖起来，他又跪在了地上。 你问他是不是想被战团开除，他摇头否认。 他解释说他会好起来的。 你点头走开了，但毫无疑问，自己这种缺乏决心的表现已经深深伤害了这个人的自尊心。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_22.png[/img]Unfortunately, telling the man to 'suck it up' gets him nowhere. He turns to you, face covered in the blood and gore of battle, but before any words can come out his lip quivers and keels over again. You ask the man if he wishes to be cut from the company, but he shakes his head no. He'll get better, he explains. You nod and walk off, but there's little doubt that this poor show of resolve has hurt the man's pride.\""
   },
   {
@@ -60,7 +60,7 @@
     "key": "Realized what being a mercenary means",
     "original": "Realized what being a mercenary means",
     "translation": "认识到了成为一名雇佣兵意味着什么",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Rookie.worsenMood(1.0, 'Realized what being a mercenary means')"
   },
   {
@@ -68,7 +68,7 @@
     "key": "]-3[/color] Resolve",
     "original": "]-3[/color] Resolve",
     "translation": "]-3[/color] 决心",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Rookie.getName() + ' loses [color=' + this.Const.UI.Color.NegativeEventValue + ']-3[/color] Resolve'"
   },
   {
@@ -76,7 +76,7 @@
     "key": " gains [color=",
     "original": " gains [color=",
     "translation": " 获得了 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Rookie.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+3[/color] Resolve'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "After battle...",
     "original": "After battle...",
     "translation": "战后…",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Title = 'After battle...'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Had an encouraging talk",
     "original": "Had an encouraging talk",
     "translation": "听取了一场激励人心的谈话",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Rookie.improveMood(1.0, 'Had an encouraging talk')"
   },
   {
@@ -108,7 +108,7 @@
     "key": "There is not a soul out here who isn't scared.",
     "original": "There is not a soul out here who isn't scared.",
     "translation": "没人能站在这里还不害怕的。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"There is not a soul out here who isn't scared.\""
   },
   {
@@ -116,7 +116,7 @@
     "key": " loses [color=",
     "original": " loses [color=",
     "translation": "失去 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Rookie.getName() + ' loses [color=' + this.Const.UI.Color.NegativeEventValue + ']-3[/color] Resolve'"
   },
   {
@@ -132,7 +132,7 @@
     "key": "]+3[/color] Resolve",
     "original": "]+3[/color] Resolve",
     "translation": "]+3[/color] 决心",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Rookie.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+3[/color] Resolve'"
   },
   {
@@ -140,7 +140,7 @@
     "key": "Iron sharpens iron.",
     "original": "Iron sharpens iron.",
     "translation": "铁磨铁，越磨越利。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Iron sharpens iron.'"
   },
   {

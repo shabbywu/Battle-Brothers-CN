@@ -4,7 +4,7 @@
     "key": " against ",
     "original": " against ",
     "translation": "，目标: ",
-    "stage": 1,
+    "stage": 5,
     "context": "\"* \" + _entity.getName() + \": Using \" + this.m.Skill.getName() + \" against \" + this.m.TargetTile.getEntity().getName() + \"!\""
   },
   {
@@ -12,7 +12,7 @@
     "key": ": Using ",
     "original": ": Using ",
     "translation": ": 使用",
-    "stage": 1,
+    "stage": 5,
     "context": "\"* \" + _entity.getName() + \": Using \" + this.m.Skill.getName() + \" against \" + this.m.TargetTile.getEntity().getName() + \"!\""
   }
 ]

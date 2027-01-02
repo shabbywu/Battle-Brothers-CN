@@ -20,7 +20,7 @@
     "key": "Split Nose",
     "original": "Split Nose",
     "translation": "鼻子劈裂",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Split Nose'"
   }
 ]

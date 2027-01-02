@@ -12,7 +12,7 @@
     "key": "The ",
     "original": "The ",
     "translation": "战团",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Title = 'The ' + this.World.Assets.getName()"
   },
   {
@@ -20,7 +20,7 @@
     "key": "The Gilder will reveal to us the way.",
     "original": "The Gilder will reveal to us the way.",
     "translation": "镀金者会指引我们的道路。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'The Gilder will reveal to us the way.'"
   }
 ]

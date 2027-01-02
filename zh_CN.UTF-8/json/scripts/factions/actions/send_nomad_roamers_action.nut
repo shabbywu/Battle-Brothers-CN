@@ -4,7 +4,7 @@
     "key": "A band of nomads scouting the area.",
     "original": "A band of nomads scouting the area.",
     "translation": "一群正在该地区侦察的游牧民。",
-    "stage": 1,
+    "stage": 5,
     "context": "party.setDescription('A band of nomads scouting the area.')"
   },
   {

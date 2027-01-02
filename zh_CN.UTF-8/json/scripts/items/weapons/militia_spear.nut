@@ -12,7 +12,7 @@
     "key": "A simple wooden spear with a metal tip.",
     "original": "A simple wooden spear with a metal tip.",
     "translation": "一条装有金属矛尖的简易木矛。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A simple wooden spear with a metal tip.'"
   },
   {

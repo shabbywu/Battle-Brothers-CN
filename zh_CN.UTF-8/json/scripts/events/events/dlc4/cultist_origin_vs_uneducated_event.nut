@@ -28,7 +28,7 @@
     "key": "Was denied the chance to convert ",
     "original": "Was denied the chance to convert ",
     "translation": "未获准劝化",
-    "stage": 2,
+    "stage": 5,
     "context": "_event.m.Cultist.worsenMood(1.0, 'Was denied the chance to convert ' + _event.m.Uneducated.getName())"
   },
   {

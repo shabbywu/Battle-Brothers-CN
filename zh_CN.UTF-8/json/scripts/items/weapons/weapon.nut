@@ -20,7 +20,7 @@
     "key": "Maximum Fatigue [color=",
     "original": "Maximum Fatigue [color=",
     "translation": "疲劳值上限 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Maximum Fatigue [color=' + this.Const.UI.Color.NegativeValue + ']' + this.m.StaminaModifier + '[/color]'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "%[/color] chance to hit",
     "original": "%[/color] chance to hit",
     "translation": "%[/color]",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Has an additional [color=' + this.Const.UI.Color.PositiveValue + ']+' + this.m.AdditionalAccuracy + '%[/color] chance to hit'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "Has an additional [color=",
     "original": "Has an additional [color=",
     "translation": "命中率提高 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Has an additional [color=' + this.Const.UI.Color.PositiveValue + ']+' + this.m.AdditionalAccuracy + '%[/color] chance to hit'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "[/color] uses",
     "original": "[/color] uses",
     "translation": "[/color] 发弹药",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Contains ammo for [color=' + this.Const.UI.Color.PositiveValue + ']' + this.m.Ammo + '[/color] uses'"
   },
   {
@@ -100,7 +100,7 @@
     "key": "[/color] tiles",
     "original": "[/color] tiles",
     "translation": "[/color] 格远",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Range of [color=' + this.Const.UI.Color.PositiveValue + ']' + this.getRangeMax() + '[/color] tiles'"
   },
   {
@@ -108,7 +108,7 @@
     "key": "%[/color] effective against armor",
     "original": "%[/color] effective against armor",
     "translation": "%[/color] 破甲效果",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.DamageValue + ']' + this.Math.floor(this.m.ArmorDamageMult * 100) + '%[/color] effective against armor'"
   },
   {
@@ -116,7 +116,7 @@
     "key": "Contains ammo for [color=",
     "original": "Contains ammo for [color=",
     "translation": "装有 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Contains ammo for [color=' + this.Const.UI.Color.PositiveValue + ']' + this.m.Ammo + '[/color] uses'"
   },
   {
@@ -124,7 +124,7 @@
     "key": "Range of [color=",
     "original": "Range of [color=",
     "translation": "攻击范围有 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Range of [color=' + this.Const.UI.Color.PositiveValue + ']' + this.getRangeMax() + '[/color] tiles'"
   },
   {
@@ -132,7 +132,7 @@
     "key": "%[/color] of damage ignores armor",
     "original": "%[/color] of damage ignores armor",
     "translation": "%[/color] 伤害无视护甲",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.DamageValue + ']' + this.Math.floor(this.m.DirectDamageMult + this.m.DirectDamageAdd * 100) + '%[/color] of damage ignores armor'"
   },
   {
@@ -148,7 +148,7 @@
     "key": "Shield damage of [color=",
     "original": "Shield damage of [color=",
     "translation": "破盾伤害 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Shield damage of [color=' + this.Const.UI.Color.DamageValue + ']' + this.m.ShieldDamage + '[/color]'"
   }
 ]

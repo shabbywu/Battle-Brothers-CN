@@ -20,7 +20,7 @@
     "key": "I work best alone.",
     "original": "I work best alone.",
     "translation": "我最好单独行动。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'I work best alone.'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "]+15%[/color] Melee Defense",
     "original": "]+15%[/color] Melee Defense",
     "translation": "]+15%[/color] 近战防御",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.PositiveValue + ']+15%[/color] Melee Defense'"
   }
 ]

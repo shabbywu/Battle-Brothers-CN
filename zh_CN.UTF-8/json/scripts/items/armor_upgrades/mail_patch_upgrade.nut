@@ -12,7 +12,7 @@
     "key": "]-2[/color] Maximum Fatigue",
     "original": "]-2[/color] Maximum Fatigue",
     "translation": "]-2[/color] 疲劳值上限",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + ']-2[/color] Maximum Fatigue'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "A large patch of mail has been added to this armor to further protect the most vulnerable areas.",
     "original": "A large patch of mail has been added to this armor to further protect the most vulnerable areas.",
     "translation": "这件盔甲上装有一块大型链甲护肩，进一步保护容易受伤的部位。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.ArmorDescription = 'A large patch of mail has been added to this armor to further protect the most vulnerable areas.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "A large patch of mail that can be added to any armor to further protect the most vulnerable areas.",
     "original": "A large patch of mail that can be added to any armor to further protect the most vulnerable areas.",
     "translation": "一块大型链甲护肩，能附加到任何盔甲上，更好地保护其弱点。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A large patch of mail that can be added to any armor to further protect the most vulnerable areas.'"
   },
   {

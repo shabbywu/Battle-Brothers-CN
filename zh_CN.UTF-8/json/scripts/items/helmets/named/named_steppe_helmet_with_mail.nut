@@ -4,7 +4,7 @@
     "key": "Decorated Nasal Helmet",
     "original": "Decorated Nasal Helmet",
     "translation": "装饰护鼻盔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Decorated Nasal Helmet'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Horsehair Helmet",
     "original": "Horsehair Helmet",
     "translation": "马鬃盔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Horsehair Helmet'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "A masterfully crafted helmet in the fashion of the steppe folks. Decorated with gold applications and equipped with additional cheek guards.",
     "original": "A masterfully crafted helmet in the fashion of the steppe folks. Decorated with gold applications and equipped with additional cheek guards.",
     "translation": "一顶做工精湛的草原式头盔，缀有金饰，另配护颊。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A masterfully crafted helmet in the fashion of the steppe folks. Decorated with gold applications and equipped with additional cheek guards.'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Headdress Helmet",
     "original": "Headdress Helmet",
     "translation": "垂巾盔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Headdress Helmet'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Steppe Helmet",
     "original": "Steppe Helmet",
     "translation": "草原盔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Steppe Helmet'"
   }
 ]

@@ -4,7 +4,7 @@
     "key": "Scale Armor",
     "original": "Scale Armor",
     "translation": "鳞甲",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Scale Armor'"
   },
   {

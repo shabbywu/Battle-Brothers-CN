@@ -4,6 +4,6 @@
     "key": "Sleeping",
     "original": "Sleeping",
     "translation": "休眠中",
-    "stage": 1
+    "stage": 5
   }
 ]

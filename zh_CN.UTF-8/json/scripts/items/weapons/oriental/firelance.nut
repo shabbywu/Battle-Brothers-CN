@@ -28,7 +28,7 @@
     "key": "Spear/Firearm, One-Handed",
     "original": "Spear/Firearm, One-Handed",
     "translation": "矛/火器, 单手持",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Categories = 'Spear/Firearm, One-Handed'"
   }
 ]

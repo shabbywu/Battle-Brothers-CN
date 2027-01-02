@@ -108,7 +108,7 @@
     "key": "You failed to save ",
     "original": "You failed to save ",
     "translation": "你没能从野蛮人的复仇中救下",
-    "stage": 2,
+    "stage": 5,
     "context": "this.World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation(this.Const.World.Assets.RelationCivilianContractFail * 2, 'You failed to save ' + this.Contract.m.Home.getName() + ' from barbarians out for revenge')"
   },
   {
@@ -124,7 +124,7 @@
     "key": " from barbarians out for revenge",
     "original": " from barbarians out for revenge",
     "translation": "。",
-    "stage": 2,
+    "stage": 5,
     "context": "this.World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation(this.Const.World.Assets.RelationCivilianContractFail * 2, 'You failed to save ' + this.Contract.m.Home.getName() + ' from barbarians out for revenge')"
   },
   {

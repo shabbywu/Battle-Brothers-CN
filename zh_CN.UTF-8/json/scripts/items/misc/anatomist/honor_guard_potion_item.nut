@@ -4,7 +4,7 @@
     "key": "Mutates the body, causing sickness",
     "original": "Mutates the body, causing sickness",
     "translation": "会让使用者的身体发生突变并导致疾病",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Mutates the body, causing sickness'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Elixir of Boneflesh",
     "original": "Elixir of Boneflesh",
     "translation": "血肉化骨药剂",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Elixir of Boneflesh'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Take between [color=",
     "original": "Take between [color=",
     "translation": "对弓箭、长矛等穿刺攻击获得[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Take between [color=' + this.Const.UI.Color.PositiveValue + ']25%[/color] and [color=' + this.Const.UI.Color.PositiveValue + ']50%[/color] less damage from piercing attacks, such as those from bows or spears'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "]25%[/color] and [color=",
     "original": "]25%[/color] and [color=",
     "translation": "]25%[/color]到[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Take between [color=' + this.Const.UI.Color.PositiveValue + ']25%[/color] and [color=' + this.Const.UI.Color.PositiveValue + ']50%[/color] less damage from piercing attacks, such as those from bows or spears'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "]50%[/color] less damage from piercing attacks, such as those from bows or spears",
     "original": "]50%[/color] less damage from piercing attacks, such as those from bows or spears",
     "translation": "]50%[/color] 的穿刺伤害减免。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Take between [color=' + this.Const.UI.Color.PositiveValue + ']25%[/color] and [color=' + this.Const.UI.Color.PositiveValue + ']50%[/color] less damage from piercing attacks, such as those from bows or spears'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "The undead are rightly feared for their unflagging purpose and their unbreakable will, but any experienced warrior knows of a third horror, the dread creatures resistance to spears and arrows. With this concoction, the living may obtain such an aegis as w",
     "original": "The undead are rightly feared for their unflagging purpose and their unbreakable will, but any experienced warrior knows of a third horror, the dread creatures resistance to spears and arrows. With this concoction, the living may obtain such an aegis as well!",
     "translation": "亡灵目标坚定，意志不屈，难怪令人畏惧，但任何有经验的战士都知道骷髅还有第三种可怕的地方，那就是这些怪物格外能抵挡长矛和利箭。有了这种混合物，就算是活人也可以获得这样的防护力！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'The undead are rightly feared for their unflagging purpose and their unbreakable will, but any experienced warrior knows of a third horror, the dread creatures resistance to spears and arrows. With this concoction, the living may obtain such an aegis as well!'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Right-click or drag onto the currently selected character in order to drink. This item will be consumed in the process.",
     "original": "Right-click or drag onto the currently selected character in order to drink. This item will be consumed in the process.",
     "translation": "右键单击或拖动到当前选定的角色上进行饮用。此物品会在使用过程中消耗掉。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Right-click or drag onto the currently selected character in order to drink. This item will be consumed in the process.'"
   }
 ]

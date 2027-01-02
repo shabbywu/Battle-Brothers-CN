@@ -4,7 +4,7 @@
     "key": "Lizard's",
     "original": "Lizard's",
     "translation": "蜥蜴之",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Lizard's\""
   },
   {
@@ -12,7 +12,7 @@
     "key": "Scale Clad",
     "original": "Scale Clad",
     "translation": "覆鳞",
-    "stage": 1,
+    "stage": 5,
     "context": "'Scale Clad'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Dragonskin",
     "original": "Dragonskin",
     "translation": "龙鳞",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dragonskin'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Wurmhide",
     "original": "Wurmhide",
     "translation": "蠕龙皮",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wurmhide'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Wurmscale",
     "original": "Wurmscale",
     "translation": "蠕龙鳞",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wurmscale'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Scaled",
     "original": "Scaled",
     "translation": "鳞片",
-    "stage": 1,
+    "stage": 5,
     "context": "'Scaled'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "A sturdy wooden frame lays the base for a shimmering heap of rare Lindwurm scales to form a shield impenetrable.",
     "original": "A sturdy wooden frame lays the base for a shimmering heap of rare Lindwurm scales to form a shield impenetrable.",
     "translation": "坚固木框基底上排满了稀有的林德蠕龙鳞片，这样一面闪亮盾牌堪称坚不可摧。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A sturdy wooden frame lays the base for a shimmering heap of rare Lindwurm scales to form a shield impenetrable.'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Snakehide",
     "original": "Snakehide",
     "translation": "蛇皮",
-    "stage": 1,
+    "stage": 5,
     "context": "'Snakehide'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Lindwurm's",
     "original": "Lindwurm's",
     "translation": "林德蠕龙之",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Lindwurm's\""
   }
 ]

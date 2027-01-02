@@ -4,7 +4,7 @@
     "key": "This winery is surrounded by a large vineyard. The wine produced here is a priced commodity in wealthier circles.",
     "original": "This winery is surrounded by a large vineyard. The wine produced here is a priced commodity in wealthier circles.",
     "translation": "大片葡萄园围绕在这家葡萄酒庄周围。这里出产的葡萄酒是富人圈子里的一种高价商品。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'This winery is surrounded by a large vineyard. The wine produced here is a priced commodity in wealthier circles.'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Winery",
     "original": "Winery",
     "translation": "葡萄酒庄",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Winery'"
   }
 ]

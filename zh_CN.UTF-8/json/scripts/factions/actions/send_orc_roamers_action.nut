@@ -12,7 +12,7 @@
     "key": "Orc Hunters",
     "original": "Orc Hunters",
     "translation": "兽人猎人",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getFaction().spawnEntity(settlement.getTile(), 'Orc Hunters', False, this.Const.World.Spawn.OrcRoamers, this.Math.min(settlement.getResources(), this.Math.rand(50, 100)) * this.getReputationToDifficultyLightMult())"
   }
 ]

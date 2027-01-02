@@ -4,7 +4,7 @@
     "key": "Skill [",
     "original": "Skill [",
     "translation": "技能 [",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logDebug('Skill [' + skill.getName() + '] removed from [' + this.m.Actor.getName() + '].')"
   },
   {
@@ -12,7 +12,7 @@
     "key": "] removed from [",
     "original": "] removed from [",
     "translation": "] 移除自 [",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logDebug('Skill [' + skill.getName() + '] removed from [' + this.m.Actor.getName() + '].')"
   },
   {
@@ -20,7 +20,7 @@
     "key": "# A = Active, P = Passive, H = Hidden",
     "original": "# A = Active, P = Passive, H = Hidden",
     "translation": "# A = 主动, P = 被动, H = 隐藏",
-    "stage": 1,
+    "stage": 5,
     "context": "this.logDebug('# A = Active, P = Passive, H = Hidden')"
   },
   {

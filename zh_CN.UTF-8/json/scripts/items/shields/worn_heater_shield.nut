@@ -12,7 +12,7 @@
     "key": "A rotten triangular wooden shield covered with leather, canvas and moss.",
     "original": "A rotten triangular wooden shield covered with leather, canvas and moss.",
     "translation": "一面腐朽的三角形木盾，外面蒙着皮革和帆布，长满了苔藓。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A rotten triangular wooden shield covered with leather, canvas and moss.'"
   }
 ]

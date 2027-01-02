@@ -4,7 +4,7 @@
     "key": "]-30%[/color] Initiative",
     "original": "]-30%[/color] Initiative",
     "translation": "]-30%[/color]主动值",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + ']-30%[/color] Initiative'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "This character has been to the other side. Faced with his own mortality, the experience of dying and coming back has left him a broken man.",
     "original": "This character has been to the other side. Faced with his own mortality, the experience of dying and coming back has left him a broken man.",
     "translation": "该角色到鬼门关外走了一遭。亲眼见识了自己的死期，又死而复生，这番经历彻底击垮了他。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'This character has been to the other side. Faced with his own mortality, the experience of dying and coming back has left him a broken man.'"
   },
   {

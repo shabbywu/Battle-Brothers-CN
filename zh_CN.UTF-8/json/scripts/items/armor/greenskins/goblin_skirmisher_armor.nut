@@ -4,7 +4,7 @@
     "key": "Skirmisher Armor",
     "original": "Skirmisher Armor",
     "translation": "散兵甲",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Skirmisher Armor'"
   }
 ]

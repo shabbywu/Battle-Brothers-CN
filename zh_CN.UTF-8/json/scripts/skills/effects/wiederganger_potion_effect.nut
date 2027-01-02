@@ -12,7 +12,7 @@
     "key": "Further mutations will cause a longer period of sickness",
     "original": "Further mutations will cause a longer period of sickness",
     "translation": "下次喝下突变药剂会导致更长时间的疾病",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Further mutations will cause a longer period of sickness'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "The threshold to sustain injuries on getting hit is increased by [color=",
     "original": "The threshold to sustain injuries on getting hit is increased by [color=",
     "translation": "被命中时遭受创伤的伤害阈值提高 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'The threshold to sustain injuries on getting hit is increased by [color=' + this.Const.UI.Color.PositiveValue + ']33%[/color]'"
   }
 ]

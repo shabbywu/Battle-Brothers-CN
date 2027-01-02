@@ -4,7 +4,7 @@
     "key": "Schrat's Shield",
     "original": "Schrat's Shield",
     "translation": "树人盾",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = \"Schrat's Shield\""
   }
 ]

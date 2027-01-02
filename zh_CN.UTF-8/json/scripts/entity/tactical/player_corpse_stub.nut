@@ -4,7 +4,7 @@
     "key": " daily",
     "original": " daily",
     "translation": "/日",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Paid [img]gfx/ui/tooltips/money.png[/img]' + this.m.DailyCost + ' daily'"
   },
   {
@@ -12,7 +12,7 @@
     "key": " battles and has ",
     "original": " battles and has ",
     "translation": "场战斗，达成过",
-    "stage": 1,
+    "stage": 5,
     "context": "text = text + ' Took part in ' + this.m.LifetimeStats.Battles + ' battles and has ' + this.m.LifetimeStats.Kills + ' kills.'"
   },
   {
@@ -60,7 +60,7 @@
     "key": " The most powerful opponent he vanquished was ",
     "original": " The most powerful opponent he vanquished was ",
     "translation": "他击败过的最强对手是",
-    "stage": 1,
+    "stage": 5,
     "context": "text = text + ' The most powerful opponent he vanquished was ' + this.m.LifetimeStats.MostPowerfulVanquished + '.'"
   },
   {
@@ -76,7 +76,7 @@
     "key": " Took part in ",
     "original": " Took part in ",
     "translation": "参加过",
-    "stage": 1,
+    "stage": 5,
     "context": "text = text + ' Took part in ' + this.m.LifetimeStats.Battles + ' battles and has ' + this.m.LifetimeStats.Kills + ' kills.'"
   },
   {

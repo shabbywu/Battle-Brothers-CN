@@ -4,7 +4,7 @@
     "key": "]+50[/color] Hitpoints",
     "original": "]+50[/color] Hitpoints",
     "translation": "]+50[/color] 生命值",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.PositiveValue + ']+50[/color] Hitpoints'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Further mutations will cause a longer period of sickness",
     "original": "Further mutations will cause a longer period of sickness",
     "translation": "下次喝下突变药剂会导致更长时间的疾病",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Further mutations will cause a longer period of sickness'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Ascendant Flesh",
     "original": "Ascendant Flesh",
     "translation": "血肉升华",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Ascendant Flesh'"
   }
 ]

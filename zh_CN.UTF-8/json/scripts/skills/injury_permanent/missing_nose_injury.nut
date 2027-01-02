@@ -4,7 +4,7 @@
     "key": "Missing Nose",
     "original": "Missing Nose",
     "translation": "鼻缺损",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Missing Nose'"
   },
   {

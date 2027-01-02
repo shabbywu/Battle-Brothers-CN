@@ -4,7 +4,7 @@
     "key": "A thick cloth robe with added leather parts for increased protection.",
     "original": "A thick cloth robe with added leather parts for increased protection.",
     "translation": "一件为了增强防护，增加了皮革部件的厚布长袍。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A thick cloth robe with added leather parts for increased protection.'"
   },
   {

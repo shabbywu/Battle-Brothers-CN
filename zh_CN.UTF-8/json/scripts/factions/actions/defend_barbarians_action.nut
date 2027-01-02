@@ -12,7 +12,7 @@
     "key": "Barbarians",
     "original": "Barbarians",
     "translation": "野蛮人",
-    "stage": 1,
+    "stage": 5,
     "context": "this.getFaction().spawnEntity(spawnpoints[i], 'Barbarians', False, this.Const.World.Spawn.Barbarians, this.m.Settlement.getResources() * 0.6600000262260437)"
   }
 ]

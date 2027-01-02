@@ -12,7 +12,7 @@
     "key": "Bonded with ",
     "original": "Bonded with ",
     "translation": "结交了",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Houndmaster.improveMood(1.0, 'Bonded with ' + _event.m.Messenger.getName())"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Woe is the mailman.",
     "original": "Woe is the mailman.",
     "translation": "不幸的送信员。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Woe is the mailman.'"
   }
 ]

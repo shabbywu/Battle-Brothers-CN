@@ -4,7 +4,7 @@
     "key": "Full Aketon Cap",
     "original": "Full Aketon Cap",
     "translation": "全包棉甲衬帽",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Full Aketon Cap'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "A large padded cloth cap also covering the neck.",
     "original": "A large padded cloth cap also covering the neck.",
     "translation": "一顶盖至颈部的填充布帽。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A large padded cloth cap also covering the neck.'"
   }
 ]

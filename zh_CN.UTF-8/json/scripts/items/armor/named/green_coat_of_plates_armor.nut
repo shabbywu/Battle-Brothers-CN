@@ -4,7 +4,7 @@
     "key": "Harness",
     "original": "Harness",
     "translation": "甲胄",
-    "stage": 1,
+    "stage": 5,
     "context": "'Harness'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Ward",
     "original": "Ward",
     "translation": "守护",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ward'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Plate Coat",
     "original": "Plate Coat",
     "translation": "覆板衣",
-    "stage": 1,
+    "stage": 5,
     "context": "'Plate Coat'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Shell",
     "original": "Shell",
     "translation": "坚壳",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shell'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Coat of Plates",
     "original": "Coat of Plates",
     "translation": "板甲衣",
-    "stage": 1,
+    "stage": 5,
     "context": "'Coat of Plates'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Plate Cuirass",
     "original": "Plate Cuirass",
     "translation": "胸板甲",
-    "stage": 1,
+    "stage": 5,
     "context": "'Plate Cuirass'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "A rare coat of plates enhanced with chainmail and additional padding. A piece of true craftsmanship!",
     "original": "A rare coat of plates enhanced with chainmail and additional padding. A piece of true craftsmanship!",
     "translation": "一件少见的加强有链甲和额外衬垫的板甲衣。一件真正的艺术品！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A rare coat of plates enhanced with chainmail and additional padding. A piece of true craftsmanship!'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Carapace",
     "original": "Carapace",
     "translation": "甲壳",
-    "stage": 1,
+    "stage": 5,
     "context": "'Carapace'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Bulwark",
     "original": "Bulwark",
     "translation": "堡垒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bulwark'"
   }
 ]

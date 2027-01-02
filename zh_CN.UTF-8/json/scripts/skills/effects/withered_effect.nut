@@ -4,7 +4,7 @@
     "key": "[/color] more turn(s).",
     "original": "[/color] more turn(s).",
     "translation": "[/color] 回合中慢慢消退。",
-    "stage": 1,
+    "stage": 5,
     "context": "return 'By means of dark magic, this character has withered to have the physique of an old man. Will slowly wear off over [color=' + this.Const.UI.Color.NegativeValue + ']' + this.m.TurnsLeft + '[/color] more turn(s).';"
   },
   {
@@ -36,7 +36,7 @@
     "key": " quickly recovered from withering thanks to his unnatural physiology",
     "original": " quickly recovered from withering thanks to his unnatural physiology",
     "translation": "靠他的后天生理机能迅速从凋零中恢复",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(this.getContainer().getActor()) + ' quickly recovered from withering thanks to his unnatural physiology')"
   },
   {
@@ -44,7 +44,7 @@
     "key": "%[/color] Initiative",
     "original": "%[/color] Initiative",
     "translation": "%[/color]主动值",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + ']-' + this.m.TurnsLeft * 25 + '%[/color] Initiative'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Withered",
     "original": "Withered",
     "translation": "凋零",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Withered'"
   },
   {

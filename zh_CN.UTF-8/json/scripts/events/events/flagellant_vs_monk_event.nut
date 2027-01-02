@@ -4,7 +4,7 @@
     "key": " gains [color=",
     "original": " gains [color=",
     "translation": " 获得了 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Monk.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+2[/color] Resolve'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "]+2[/color] Resolve",
     "original": "]+2[/color] Resolve",
     "translation": "]+2[/color] 决心",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Monk.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+2[/color] Resolve'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Alright that's enough. We've got actual work to do.",
     "original": "Alright that's enough. We've got actual work to do.",
     "translation": "好了，你们闹够了吧。我们有很多实际的事要做。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Alright that's enough. We've got actual work to do.\""
   },
   {
@@ -36,7 +36,7 @@
     "key": "A man left to torture himself can find the truest of horrors.",
     "original": "A man left to torture himself can find the truest of horrors.",
     "translation": "任由一个人折磨自己，他就能见识到真正的恐怖。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'A man left to torture himself can find the truest of horrors.'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "[img]gfx/ui/events/event_05.png[/img]Deciding to let the men talk, you step away for a time. When you return, you find the flagellant sitting next to the monk. The two saw back and forth on a log, their hands clasped in prayer as whispers of heavenly word",
     "original": "[img]gfx/ui/events/event_05.png[/img]Deciding to let the men talk, you step away for a time. When you return, you find the flagellant sitting next to the monk. The two saw back and forth on a log, their hands clasped in prayer as whispers of heavenly words part their lips. You've no urge to get closer to hear what they are saying for it is a comforting sight in and of itself. While you have no dog in what way is best to appease the gods, you can't help but feel a little better seeing the flagellant put down his tools of self-torture.",
     "translation": "[img]gfx/ui/events/event_05.png[/img]决定让他俩继续讨论，你走开了一段时间。 当你回来的时候，你发现自笞者坐在僧侣旁边。 两个人坐在一根圆木上，身子前后摇晃，双手合十，祈祷着，神圣的低语，从他们的嘴唇里冒了出来。 你没有必要去听他们在说什么，因为这本身就是一个令人欣慰的景象。 对于怎样取悦诸神最好，你并没有什么偏向，但你会不由自主地感到一丝欣慰，因为自笞者放下了折磨自己的工具。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]Deciding to let the men talk, you step away for a time. When you return, you find the flagellant sitting next to the monk. The two saw back and forth on a log, their hands clasped in prayer as whispers of heavenly words part their lips. You've no urge to get closer to hear what they are saying for it is a comforting sight in and of itself. While you have no dog in what way is best to appease the gods, you can't help but feel a little better seeing the flagellant put down his tools of self-torture.\""
   },
   {
@@ -76,7 +76,7 @@
     "key": "This is fascinating. Let's see where it goes.",
     "original": "This is fascinating. Let's see where it goes.",
     "translation": "真有趣。咱们看看接下来会发生什么。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"This is fascinating. Let's see where it goes.\""
   },
   {
@@ -84,7 +84,7 @@
     "key": "May the man find his peace now.",
     "original": "May the man find his peace now.",
     "translation": "愿这人找到自己的宁静。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'May the man find his peace now.'"
   },
   {
@@ -92,7 +92,7 @@
     "key": " is now a Pacified Flagellant",
     "original": " is now a Pacified Flagellant",
     "translation": "现在是一个被安抚的自笞者",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Flagellant.getName() + ' is now a Pacified Flagellant'"
   }
 ]

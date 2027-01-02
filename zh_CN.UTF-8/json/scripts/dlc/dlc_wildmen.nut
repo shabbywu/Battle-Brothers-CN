@@ -12,7 +12,7 @@
     "key": "Barbarians look forward to meeting their ancestors in the afterlife.",
     "original": "Barbarians look forward to meeting their ancestors in the afterlife.",
     "translation": "野蛮人期望在来世与他们的祖先相遇。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Barbarians look forward to meeting their ancestors in the afterlife.'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Scimitars and Shamshirs are more likely to inflict debilitating injuries when hitting a target.",
     "original": "Scimitars and Shamshirs are more likely to inflict debilitating injuries when hitting a target.",
     "translation": "短弯刀和狮尾弯刀在打击目标时更容易造成创伤。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Scimitars and Shamshirs are more likely to inflict debilitating injuries when hitting a target.'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "Barbarians often overwhelm their opponents at the start of battle, but quickly become fatigued.",
     "original": "Barbarians often overwhelm their opponents at the start of battle, but quickly become fatigued.",
     "translation": "野蛮人常常在战斗开始时压倒对手，但很快就会疲惫不堪。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Barbarians often overwhelm their opponents at the start of battle, but quickly become fatigued.'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Northern warhounds are sturdier than southern wardogs, but not as quick and agile.",
     "original": "Northern warhounds are sturdier than southern wardogs, but not as quick and agile.",
     "translation": "北方战獒比南方战犬更结实，但速度和灵活性都稍逊一筹。",
-    "stage": 1,
+    "stage": 5,
     "context": "'Northern warhounds are sturdier than southern wardogs, but not as quick and agile.'"
   },
   {
@@ -100,7 +100,7 @@
     "key": "With stones abundant everywhere, Slings will never run out of ammunition.",
     "original": "With stones abundant everywhere, Slings will never run out of ammunition.",
     "translation": "石头遍地都是，投石索永远不缺弹药。",
-    "stage": 1,
+    "stage": 5,
     "context": "'With stones abundant everywhere, Slings will never run out of ammunition.'"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Slings inflict the 'Daze' status effect on a hit to the head.",
     "original": "Slings inflict the 'Daze' status effect on a hit to the head.",
     "translation": "投石索命中头部会施加“茫然”状态效果。",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Slings inflict the 'Daze' status effect on a hit to the head.\""
   },
   {
@@ -132,7 +132,7 @@
     "key": "The rhythmic tribal beats of drummers reduce the fatigue of all barbarians on the field by a small amount each round.",
     "original": "The rhythmic tribal beats of drummers reduce the fatigue of all barbarians on the field by a small amount each round.",
     "translation": "鼓手有节奏的部落节拍每回合都能为所有野蛮人降低少量疲劳值。",
-    "stage": 1,
+    "stage": 5,
     "context": "'The rhythmic tribal beats of drummers reduce the fatigue of all barbarians on the field by a small amount each round.'"
   }
 ]

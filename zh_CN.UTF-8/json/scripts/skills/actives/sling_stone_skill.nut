@@ -76,7 +76,7 @@
     "key": "]100%[/color] chance to daze a target on a hit to the head",
     "original": "]100%[/color] chance to daze a target on a hit to the head",
     "translation": "]100%[/color]几率造成茫然",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Has a [color=' + this.Const.UI.Color.NegativeValue + ']100%[/color] chance to daze a target on a hit to the head'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "]Can not be used because this character is engaged in melee[/color]",
     "original": "]Can not be used because this character is engaged in melee[/color]",
     "translation": "]角色陷入近战，无法使用[/color]",
-    "stage": 1,
+    "stage": 5,
     "context": "text = '[color=' + this.Const.UI.Color.NegativeValue + ']Can not be used because this character is engaged in melee[/color]'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "Has a [color=",
     "original": "Has a [color=",
     "translation": "命中目标头部时有[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Has a [color=' + this.Const.UI.Color.NegativeValue + ']100%[/color] chance to daze a target on a hit to the head'"
   },
   {

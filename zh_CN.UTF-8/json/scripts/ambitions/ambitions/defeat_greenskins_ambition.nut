@@ -4,7 +4,7 @@
     "key": "Winning Slightly",
     "original": "Winning Slightly",
     "translation": "曙光乍现",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Winning Slightly'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Losing",
     "original": "Losing",
     "translation": "落于下风",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Losing'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Defeat the Greenskin Invasion",
     "original": "Defeat the Greenskin Invasion",
     "translation": "击败绿皮入侵",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.UIText = 'Defeat the Greenskin Invasion'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "The Greenskin Invasion is threatening to sweep away our world.\nWe shall stand strong and fend it off, for this is how legends are born!",
     "original": "The Greenskin Invasion is threatening to sweep away our world.\nWe shall stand strong and fend it off, for this is how legends are born!",
     "translation": "绿皮入侵的威胁正要荡平我们的世界。\n我们要坚守阵地，击退他们。传奇就是这样诞生的！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.ButtonText = 'The Greenskin Invasion is threatening to sweep away our world.\nWe shall stand strong and fend it off, for this is how legends are born!'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Defeat the Greenskin Invasion! Every contract against them, and every army or location destroyed, will bring you closer to saving the world of man.",
     "original": "Defeat the Greenskin Invasion! Every contract against them, and every army or location destroyed, will bring you closer to saving the world of man.",
     "translation": "击败绿皮入侵！每完成一次针对他们的合同，每摧毁一支军队或一处营地，都将使你们离拯救人类世界更近。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.TooltipText = 'Defeat the Greenskin Invasion! Every contract against them, and every army or location destroyed, will bring you closer to saving the world of man.'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Bards will sing our names now. If there are any left.",
     "original": "Bards will sing our names now. If there are any left.",
     "translation": "现在吟游诗人将会歌颂我们的名字了。如果他们没死绝的话。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.SuccessButtonText = 'Bards will sing our names now. If there are any left.'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Undecided",
     "original": "Undecided",
     "translation": "相持不下",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Undecided'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Winning",
     "original": "Winning",
     "translation": "胜利在望",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Winning'"
   }
 ]

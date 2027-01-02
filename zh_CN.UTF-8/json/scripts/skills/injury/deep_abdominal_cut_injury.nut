@@ -12,7 +12,7 @@
     "key": "Deep Abdominal Cut",
     "original": "Deep Abdominal Cut",
     "translation": "腹部深切口",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Deep Abdominal Cut'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "A deep cut at the abdomen has injured the muscle and makes it painful to move or even stand upright, reducing the constitution of this character.",
     "original": "A deep cut at the abdomen has injured the muscle and makes it painful to move or even stand upright, reducing the constitution of this character.",
     "translation": "该角色腹部挨了深深一刀，伤及肌肉，动一动甚至站直身子都疼，体质也因此下降。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A deep cut at the abdomen has injured the muscle and makes it painful to move or even stand upright, reducing the constitution of this character.'"
   }
 ]

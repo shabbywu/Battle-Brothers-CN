@@ -4,7 +4,7 @@
     "key": "Nachzehrer Trophy Necklace",
     "original": "Nachzehrer Trophy Necklace",
     "translation": "食尸鬼战利品项链",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Nachzehrer Trophy Necklace'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "This necklace fashioned from trophies taken of various Nachzehrers declares the one wearing it a veteran of battle against feral beasts, and not easily daunted.",
     "original": "This necklace fashioned from trophies taken of various Nachzehrers declares the one wearing it a veteran of battle against feral beasts, and not easily daunted.",
     "translation": "这条项链由多只食尸鬼身上的战利品制成，穿戴它的人会被视作应对野蛮凶兽的老手，不容易被吓到。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'This necklace fashioned from trophies taken of various Nachzehrers declares the one wearing it a veteran of battle against feral beasts, and not easily daunted.'"
   }
 ]

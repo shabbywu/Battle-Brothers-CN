@@ -4,7 +4,7 @@
     "key": "Is destroyed on use",
     "original": "Is destroyed on use",
     "translation": "使用即摧毁",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Is destroyed on use'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "]7[/color] tiles ablaze with burning fire for 2 rounds",
     "original": "]7[/color] tiles ablaze with burning fire for 2 rounds",
     "translation": "]7[/color] 个格子，持续2回合。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Will set [color=' + this.Const.UI.Color.DamageValue + ']7[/color] tiles ablaze with burning fire for 2 rounds'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Fire Pot",
     "original": "Fire Pot",
     "translation": "火油罐",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Fire Pot'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Worn in Offhand",
     "original": "Worn in Offhand",
     "translation": "副手持用",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Worn in Offhand'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Range of [color=",
     "original": "Range of [color=",
     "translation": "能投出 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Range of [color=' + this.Const.UI.Color.PositiveValue + ']' + this.m.RangeMax + '[/color] tiles'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "A pot filled with highly flammable liquid that will set an area ablaze with fire when thrown.",
     "original": "A pot filled with highly flammable liquid that will set an area ablaze with fire when thrown.",
     "translation": "一个装满高度易燃液体的罐子，投出时能点燃一片区域。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A pot filled with highly flammable liquid that will set an area ablaze with fire when thrown.'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Will set [color=",
     "original": "Will set [color=",
     "translation": "能点燃 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Will set [color=' + this.Const.UI.Color.DamageValue + ']7[/color] tiles ablaze with burning fire for 2 rounds'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "[/color] tiles",
     "original": "[/color] tiles",
     "translation": "[/color] 格远",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Range of [color=' + this.Const.UI.Color.PositiveValue + ']' + this.m.RangeMax + '[/color] tiles'"
   }
 ]

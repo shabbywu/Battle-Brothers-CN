@@ -4,7 +4,7 @@
     "key": "Heavy Mail Coif",
     "original": "Heavy Mail Coif",
     "translation": "重型链甲头肩巾",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Heavy Mail Coif'"
   },
   {

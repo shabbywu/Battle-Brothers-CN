@@ -4,7 +4,7 @@
     "key": "[img]gfx/ui/events/event_05.png[/img]%witchhunter% the witch hunter comes to you with a vial of unknown liquid.%SPEECH_ON%Anti-poison.%SPEECH_OFF%He explains. He pops the cork off and gives you a smell. There's a strong scent of piss. He nods.%SPEECH_ON%A",
     "original": "[img]gfx/ui/events/event_05.png[/img]%witchhunter% the witch hunter comes to you with a vial of unknown liquid.%SPEECH_ON%Anti-poison.%SPEECH_OFF%He explains. He pops the cork off and gives you a smell. There's a strong scent of piss. He nods.%SPEECH_ON%Aye, it's wretched, but you need the wretched to fight the wretched, and a goblin's poison is a real wretched matter to contend with. But this will help.%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_05.png[/img]女巫猎人 %witchhunter% 带了一小瓶未知的液体来找你。%SPEECH_ON%解毒剂。%SPEECH_OFF%他解释道。他拔掉软木塞，给你闻了闻。 有一股强烈的尿臭味。他点头。%SPEECH_ON%没错，够恶心的。可要对付恶心的东西，就得用同样恶心的东西。地精的毒药可是实打实的恶心玩意儿，有这个就好对付多了。%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_05.png[/img]%witchhunter% the witch hunter comes to you with a vial of unknown liquid.%SPEECH_ON%Anti-poison.%SPEECH_OFF%He explains. He pops the cork off and gives you a smell. There's a strong scent of piss. He nods.%SPEECH_ON%Aye, it's wretched, but you need the wretched to fight the wretched, and a goblin's poison is a real wretched matter to contend with. But this will help.%SPEECH_OFF%\""
   },
   {
@@ -20,7 +20,7 @@
     "key": "You gain ",
     "original": "You gain ",
     "translation": "你获得了",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'You gain ' + item.getName()"
   },
   {
@@ -36,7 +36,7 @@
     "key": "sha256:1700d710df68d45a2b4379b90193e12cfe79bfbedfa10eb2807cbe96509142d7",
     "original": "Useful.",
     "translation": "真有用。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Useful.\""
   }
 ]

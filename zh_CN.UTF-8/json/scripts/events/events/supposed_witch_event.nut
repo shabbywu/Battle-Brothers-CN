@@ -12,7 +12,7 @@
     "key": "Had a witch burned",
     "original": "Had a witch burned",
     "translation": "让人烧死了一名女巫",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Monk.improveMood(2.0, 'Had a witch burned')"
   },
   {
@@ -28,7 +28,7 @@
     "key": " gains [color=",
     "original": " gains [color=",
     "translation": " 获得了 [color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Cultist.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+' + resolve + '[/color] Resolve'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "[img]gfx/ui/events/event_79.png[/img]You will not stand idly by while an innocent woman is burned for some imaginary crime. Blade in hand, you climb the wooden pallets and cut her free. She quickly scurries away, seeking her own safety. The crowd, enraged",
     "original": "[img]gfx/ui/events/event_79.png[/img]You will not stand idly by while an innocent woman is burned for some imaginary crime. Blade in hand, you climb the wooden pallets and cut her free. She quickly scurries away, seeking her own safety. The crowd, enraged, sets upon the company in an instant. A scuffle between peasants and sellswords ends poorly for the former, but they do put in some damage.\n\n For losing control of the crowd, you have the monk beaten up, and the man carrying the torch, too. A few of the brothers believe this was the right thing to do and are pleased with your decision.",
     "translation": "[img]gfx/ui/events/event_79.png[/img]当一个无辜的女人因为虚构的罪行而被烧死时，你不会袖手旁观的。 手里拿着利刃，你爬上柴火堆，割断绳子救了她。 她急忙跑开，寻找安全的地点。 人群被激怒了，立刻向战团进攻。 农民和佣兵之间的混战对前者来说结局并不好，但他们确实造成了一定的伤害。\n\n 你命人把没能管住人群的僧侣痛打了一顿，连那个举火把的也没放过。 有几个兄弟认为这么做是对的，他们很满意你的决定。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = '[img]gfx/ui/events/event_79.png[/img]You will not stand idly by while an innocent woman is burned for some imaginary crime. Blade in hand, you climb the wooden pallets and cut her free. She quickly scurries away, seeking her own safety. The crowd, enraged, sets upon the company in an instant. A scuffle between peasants and sellswords ends poorly for the former, but they do put in some damage.\n\n For losing control of the crowd, you have the monk beaten up, and the man carrying the torch, too. A few of the brothers believe this was the right thing to do and are pleased with your decision.'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "[/color] Resolve",
     "original": "[/color] Resolve",
     "translation": "[/color] 决心",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Monk.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+' + resolve + '[/color] Resolve'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "True evil hides itself well.",
     "original": "True evil hides itself well.",
     "translation": "真正的恶魔很擅长隐藏自己。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'True evil hides itself well.'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Witnessed Davkul's power",
     "original": "Witnessed Davkul's power",
     "translation": "见证了达库尔的力量",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(1.0, \"Witnessed Davkul's power\")"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Oh shit.",
     "original": "Oh shit.",
     "translation": "噢，该死。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Oh shit.'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "I hope she finds somewhere safe to be.",
     "original": "I hope she finds somewhere safe to be.",
     "translation": "我希望她能找到一个安全的地方。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'I hope she finds somewhere safe to be.'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "What do the old gods say, %monkfull%?",
     "original": "What do the old gods say, %monkfull%?",
     "translation": "旧神有何旨意，%monkfull%？",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'What do the old gods say, %monkfull%?'"
   },
   {
@@ -92,7 +92,7 @@
     "key": "[img]gfx/ui/events/event_79.png[/img]You cross into a small hamlet beside the path. It's a rather nondescript place save for the woman tied atop a soon-to-be bonfire. She's surrounded by a band of peasants as is usual for a woman in this position. A monk ",
     "original": "[img]gfx/ui/events/event_79.png[/img]You cross into a small hamlet beside the path. It's a rather nondescript place save for the woman tied atop a soon-to-be bonfire. She's surrounded by a band of peasants as is usual for a woman in this position. A monk from the mob reads from a holy tome, apparently letting everyone know the deontological nature of her crimes. Another man dutifully stands by with a torch, his hands itchy to put it to use.\n\n Seeing you, the woman shouts for help.%SPEECH_ON%They're going to burn me! You must do something! I've done no wrong here!%SPEECH_OFF%",
     "translation": "[img]gfx/ui/events/event_79.png[/img]你走进路边的一个小村庄。若非那堆即将点燃的木柴上绑着个女人，这地方实在没什么特别的。和碰上这种事的女人一样，她身边围满了农民。人群中一名僧侣正诵读圣典，显然是在向众人解释她的罪行违背了哪些道义。另一名男子举着火把尽职地守在旁边，他已经巴不得要动手了。\n\n 看到你，那个女人大喊救命。%SPEECH_ON%他们要把我烧了！ 你必须做点什么！ 我在这里没有做错任何事！%SPEECH_OFF%",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_79.png[/img]You cross into a small hamlet beside the path. It's a rather nondescript place save for the woman tied atop a soon-to-be bonfire. She's surrounded by a band of peasants as is usual for a woman in this position. A monk from the mob reads from a holy tome, apparently letting everyone know the deontological nature of her crimes. Another man dutifully stands by with a torch, his hands itchy to put it to use.\n\n Seeing you, the woman shouts for help.%SPEECH_ON%They're going to burn me! You must do something! I've done no wrong here!%SPEECH_OFF%\""
   },
   {
@@ -100,7 +100,7 @@
     "key": " suffers light wounds",
     "original": " suffers light wounds",
     "translation": "受到了轻微伤",
-    "stage": 1,
+    "stage": 5,
     "context": "text = bro.getName() + ' suffers light wounds'"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Killed an evil spirit",
     "original": "Killed an evil spirit",
     "translation": "杀了一个邪灵",
-    "stage": 1,
+    "stage": 5,
     "context": "_event.m.Witchhunter.improveMood(2.0, 'Killed an evil spirit')"
   },
   {
@@ -116,7 +116,7 @@
     "key": "You set free an evil spirit",
     "original": "You set free an evil spirit",
     "translation": "你放走了一个邪灵",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.worsenMood(1.0, 'You set free an evil spirit')"
   },
   {
@@ -124,7 +124,7 @@
     "key": "[img]gfx/ui/events/event_79.png[/img]%cultist% steps forward and looks the villagers up and down. He shakes his head.%SPEECH_ON%You all should kill yourselves.%SPEECH_OFF%The town monk rustles up his cloak.%SPEECH_ON%E-excuse me?%SPEECH_OFF%The cultist st",
     "original": "[img]gfx/ui/events/event_79.png[/img]%cultist% steps forward and looks the villagers up and down. He shakes his head.%SPEECH_ON%You all should kill yourselves.%SPEECH_OFF%The town monk rustles up his cloak.%SPEECH_ON%E-excuse me?%SPEECH_OFF%The cultist starts to cut the woman down. A few of your mercenaries step forward to stop anyone from protesting. When she's free and sent running for her own safety, %cultist% speaks again.%SPEECH_ON%Kill yourselves. Each of you. Tonight. You've angered Davkul and his rage is a debt you'd do best to pay yourself.%SPEECH_OFF%The monk opens his mouth to say something, but his nose cracks as though indented by an invisible stone. He lurches, blood spewing from his nostrils. %cultist% nods.%SPEECH_ON%Hmm, he is angrier than I had thought. Davkul awaits us all, but he is now on your doorstep.%SPEECH_OFF%Screaming, the monk falls to the ground as his jaw sickeningly cracks open, his mouth left permanently ajar. The villagers scream and disperse like rabbits beneath the shadow of a hawk.",
     "translation": "[img]gfx/ui/events/event_79.png[/img]%cultist% 走上前去，上下打量着村民。他摇了摇头。%SPEECH_ON%你们都该自杀。%SPEECH_OFF%村里的僧侣把斗篷抖得沙沙作响。%SPEECH_ON%你、你说什么？%SPEECH_OFF%邪教徒动手割开绑住女人的绳索。 你的一些雇佣兵站出来阻止任何人的抗议。 等她脱身逃往安全之处后，%cultist% 又说了一遍。%SPEECH_ON%自尽吧。你们每个人。今晚。 你们激怒了达库尔，他的怒火就是一笔债，你们最好亲自偿还。%SPEECH_OFF%僧侣张开嘴想说点什么，但他的鼻子裂开了，仿佛被一块看不见的石头砸瘪了一样。 他踉踉跄跄，鼻孔里血流不止。%cultist% 点头。%SPEECH_ON%哼，他比我想象的更生气。 达库尔在等着我们每一个人，可他现在已经到你们家门口了。%SPEECH_OFF%僧侣尖叫着倒在了地上，下巴裂成两半，嘴再也合不上了。 村民们尖叫着四散而逃就像兔子看到了鹰的影子。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"[img]gfx/ui/events/event_79.png[/img]%cultist% steps forward and looks the villagers up and down. He shakes his head.%SPEECH_ON%You all should kill yourselves.%SPEECH_OFF%The town monk rustles up his cloak.%SPEECH_ON%E-excuse me?%SPEECH_OFF%The cultist starts to cut the woman down. A few of your mercenaries step forward to stop anyone from protesting. When she's free and sent running for her own safety, %cultist% speaks again.%SPEECH_ON%Kill yourselves. Each of you. Tonight. You've angered Davkul and his rage is a debt you'd do best to pay yourself.%SPEECH_OFF%The monk opens his mouth to say something, but his nose cracks as though indented by an invisible stone. He lurches, blood spewing from his nostrils. %cultist% nods.%SPEECH_ON%Hmm, he is angrier than I had thought. Davkul awaits us all, but he is now on your doorstep.%SPEECH_OFF%Screaming, the monk falls to the ground as his jaw sickeningly cracks open, his mouth left permanently ajar. The villagers scream and disperse like rabbits beneath the shadow of a hawk.\""
   },
   {
@@ -132,7 +132,7 @@
     "key": "Let's free her.",
     "original": "Let's free her.",
     "translation": "把她放了。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Let's free her.\""
   },
   {
@@ -148,7 +148,7 @@
     "key": "This isn't our problem.",
     "original": "This isn't our problem.",
     "translation": "这不是我们的问题。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"This isn't our problem.\""
   },
   {
@@ -164,7 +164,7 @@
     "key": "Rooting out evil is never easy.",
     "original": "Rooting out evil is never easy.",
     "translation": "铲除邪恶绝非易事。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'Rooting out evil is never easy.'"
   },
   {
@@ -172,7 +172,7 @@
     "key": "What does your strange god make of this, %cultistfull%?",
     "original": "What does your strange god make of this, %cultistfull%?",
     "translation": "你那位奇怪的神怎么看这件事，%cultistfull%？",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'What does your strange god make of this, %cultistfull%?'"
   },
   {
@@ -180,7 +180,7 @@
     "key": "Saw a witch burning at the stake",
     "original": "Saw a witch burning at the stake",
     "translation": "看到一个女巫在火刑柱上燃烧",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(1.0, 'Saw a witch burning at the stake')"
   },
   {
@@ -188,7 +188,7 @@
     "key": "What does a witch hunter say to this, %witchhunterfull%?",
     "original": "What does a witch hunter say to this, %witchhunterfull%?",
     "translation": "一个女巫猎人对这事会说什么，%witchhunterfull%？",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = 'What does a witch hunter say to this, %witchhunterfull%?'"
   },
   {
@@ -196,7 +196,7 @@
     "key": "Saw an evil spirit meet its end",
     "original": "Saw an evil spirit meet its end",
     "translation": "看到一个邪灵被终结",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(1.0, 'Saw an evil spirit meet its end')"
   },
   {
@@ -212,7 +212,7 @@
     "key": " freed a witch",
     "original": " freed a witch",
     "translation": "放走了一名女巫",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.worsenMood(1.0, _event.m.Cultist.getName() + ' freed a witch')"
   },
   {
@@ -220,7 +220,7 @@
     "key": "You saved a woman from being burned at the stake",
     "original": "You saved a woman from being burned at the stake",
     "translation": "你把一个女人从火刑柱上救了出来",
-    "stage": 1,
+    "stage": 5,
     "context": "bro.improveMood(1.0, 'You saved a woman from being burned at the stake')"
   },
   {
@@ -228,7 +228,7 @@
     "key": "[/color] Initiative",
     "original": "[/color] Initiative",
     "translation": "[/color]主动值",
-    "stage": 1,
+    "stage": 5,
     "context": "text = _event.m.Witchhunter.getName() + ' gains [color=' + this.Const.UI.Color.PositiveEventValue + ']+' + initiative + '[/color] Initiative'"
   },
   {
@@ -236,7 +236,7 @@
     "key": "sha256:bc20304b7817290a41ff998d2981181ed35cd240fca096533dd6a15b37192c88",
     "original": "Disturbing.",
     "translation": "让人不安。",
-    "stage": 1,
+    "stage": 5,
     "context": "Text = \"Disturbing.\""
   }
 ]

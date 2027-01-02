@@ -4,7 +4,7 @@
     "key": "Reactive Muscle Tissue",
     "original": "Reactive Muscle Tissue",
     "translation": "活化肌肉组织",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Reactive Muscle Tissue'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Further mutations will cause a longer period of sickness",
     "original": "Further mutations will cause a longer period of sickness",
     "translation": "下次喝下突变药剂会导致更长时间的疾病",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Further mutations will cause a longer period of sickness'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "This character accumulates no Fatigue from enemy attacks, whether they hit or miss",
     "original": "This character accumulates no Fatigue from enemy attacks, whether they hit or miss",
     "translation": "该角色不会因敌人的攻击（无论是否命中）而积累疲劳值。",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'This character accumulates no Fatigue from enemy attacks, whether they hit or miss'"
   },
   {

@@ -4,7 +4,7 @@
     "key": "Sword, One-Handed",
     "original": "Sword, One-Handed",
     "translation": "剑，单手持",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Categories = 'Sword, One-Handed'"
   },
   {

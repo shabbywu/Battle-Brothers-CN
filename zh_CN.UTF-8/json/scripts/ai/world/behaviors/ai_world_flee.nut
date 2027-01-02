@@ -4,6 +4,6 @@
     "key": "Fleeing",
     "original": "Fleeing",
     "translation": "溃逃中",
-    "stage": 1
+    "stage": 5
   }
 ]

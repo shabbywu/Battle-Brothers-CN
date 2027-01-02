@@ -12,7 +12,7 @@
     "key": "[/color] arrows",
     "original": "[/color] arrows",
     "translation": "[/color]支箭",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Contains [color=' + this.Const.UI.Color.PositiveValue + ']' + this.m.Ammo + '[/color] arrows'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Contains [color=",
     "original": "Contains [color=",
     "translation": "装有[color=",
-    "stage": 1,
+    "stage": 5,
     "context": "text = 'Contains [color=' + this.Const.UI.Color.PositiveValue + ']' + this.m.Ammo + '[/color] arrows'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "A quiver of arrows, required to use bows of all kinds. Is automatically refilled after each battle if you have enough ammunition.",
     "original": "A quiver of arrows, required to use bows of all kinds. Is automatically refilled after each battle if you have enough ammunition.",
     "translation": "一筒箭矢，使用各式弓时必备。弹药充足时，会在战斗后自动补充。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Description = 'A quiver of arrows, required to use bows of all kinds. Is automatically refilled after each battle if you have enough ammunition.'"
   }
 ]

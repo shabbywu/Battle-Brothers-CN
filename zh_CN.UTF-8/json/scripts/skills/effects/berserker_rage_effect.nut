@@ -4,7 +4,7 @@
     "key": "Rage",
     "original": "Rage",
     "translation": "狂怒",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.Name = 'Rage'"
   },
   {
@@ -12,7 +12,7 @@
     "key": " gains rage!",
     "original": " gains rage!",
     "translation": "狂怒了！",
-    "stage": 1,
+    "stage": 5,
     "context": "this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(actor) + ' gains rage!')"
   }
 ]

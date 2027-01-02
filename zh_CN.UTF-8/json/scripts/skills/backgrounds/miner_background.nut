@@ -20,7 +20,7 @@
     "key": "the Crawler",
     "original": "the Crawler",
     "translation": "爬行者",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Crawler'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "%name% the miner never did return to the mines, thankfully. If there's one life that could be worse than that of fighting for a living, it very well may be digging into mountains for a living! Apparently, the miner built a home by the sea, spending the re",
     "original": "%name% the miner never did return to the mines, thankfully. If there's one life that could be worse than that of fighting for a living, it very well may be digging into mountains for a living! Apparently, the miner built a home by the sea, spending the rest of his days peacefully fishing for dinner and enjoying sunrises or some such sappy shite.",
     "translation": "谢天谢地，矿工%name%从此再也没有回到矿井里。要说哪种日子比靠打仗糊口更苦，那多半就是靠挖山糊口了！据说，这位矿工在海边盖起了一座房子，余生过得平平静静，钓条鱼当晚餐，欣赏日出，诸如此类的酸溜溜的破事儿。",
-    "stage": 1,
+    "stage": 5,
     "context": "this.m.GoodEnding = \"%name% the miner never did return to the mines, thankfully. If there's one life that could be worse than that of fighting for a living, it very well may be digging into mountains for a living! Apparently, the miner built a home by the sea, spending the rest of his days peacefully fishing for dinner and enjoying sunrises or some such sappy shite.\""
   },
   {
@@ -44,7 +44,7 @@
     "key": "the Miner",
     "original": "the Miner",
     "translation": "矿工",
-    "stage": 1,
+    "stage": 5,
     "context": "'the Miner'"
   },
   {

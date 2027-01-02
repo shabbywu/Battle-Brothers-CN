@@ -4,7 +4,7 @@
     "key": "Tendon",
     "original": "Tendon",
     "translation": "筋角弓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tendon'"
   },
   {
@@ -12,7 +12,7 @@
     "key": "Quill",
     "original": "Quill",
     "translation": "翎羽",
-    "stage": 1,
+    "stage": 5,
     "context": "'Quill'"
   },
   {
@@ -20,7 +20,7 @@
     "key": "Mallet",
     "original": "Mallet",
     "translation": "重锤",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mallet'"
   },
   {
@@ -28,7 +28,7 @@
     "key": "Sly",
     "original": "Sly",
     "translation": "狡猾的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sly'"
   },
   {
@@ -36,7 +36,7 @@
     "key": "Warband",
     "original": "Warband",
     "translation": "战团",
-    "stage": 1,
+    "stage": 5,
     "context": "'Warband'"
   },
   {
@@ -44,7 +44,7 @@
     "key": "Honed",
     "original": "Honed",
     "translation": "历战的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Honed'"
   },
   {
@@ -52,7 +52,7 @@
     "key": "Ancient",
     "original": "Ancient",
     "translation": "远古之",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ancient'"
   },
   {
@@ -60,7 +60,7 @@
     "key": "Pin",
     "original": "Pin",
     "translation": "别针",
-    "stage": 1,
+    "stage": 5,
     "context": "'Pin'"
   },
   {
@@ -68,7 +68,7 @@
     "key": "Bludgeon",
     "original": "Bludgeon",
     "translation": "大棒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bludgeon'"
   },
   {
@@ -76,7 +76,7 @@
     "key": "Mauler",
     "original": "Mauler",
     "translation": "撞槌手",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mauler'"
   },
   {
@@ -84,7 +84,7 @@
     "key": "Empire's",
     "original": "Empire's",
     "translation": "帝国的",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Empire's\""
   },
   {
@@ -92,7 +92,7 @@
     "key": "Witherfang",
     "original": "Witherfang",
     "translation": "枯牙",
-    "stage": 1,
+    "stage": 5,
     "context": "'Witherfang'"
   },
   {
@@ -100,7 +100,7 @@
     "key": "Whip",
     "original": "Whip",
     "translation": "鞭",
-    "stage": 1,
+    "stage": 5,
     "context": "'Whip'"
   },
   {
@@ -108,7 +108,7 @@
     "key": "Brawler",
     "original": "Brawler",
     "translation": "格斗家",
-    "stage": 1,
+    "stage": 5,
     "context": "'Brawler'"
   },
   {
@@ -116,7 +116,7 @@
     "key": "Harbinger",
     "original": "Harbinger",
     "translation": "死亡宣告",
-    "stage": 1,
+    "stage": 5,
     "context": "'Harbinger'"
   },
   {
@@ -124,7 +124,7 @@
     "key": "Destroyer",
     "original": "Destroyer",
     "translation": "毁灭者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Destroyer'"
   },
   {
@@ -132,7 +132,7 @@
     "key": "Strider",
     "original": "Strider",
     "translation": "神行",
-    "stage": 1,
+    "stage": 5,
     "context": "'Strider'"
   },
   {
@@ -140,7 +140,7 @@
     "key": "Stinger",
     "original": "Stinger",
     "translation": "毒刺",
-    "stage": 1,
+    "stage": 5,
     "context": "'Stinger'"
   },
   {
@@ -148,7 +148,7 @@
     "key": "Shatterproof",
     "original": "Shatterproof",
     "translation": "坚不可摧的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shatterproof'"
   },
   {
@@ -156,7 +156,7 @@
     "key": "Dagger",
     "original": "Dagger",
     "translation": "匕首",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dagger'"
   },
   {
@@ -164,7 +164,7 @@
     "key": "War Cleaver",
     "original": "War Cleaver",
     "translation": "军用砍刀",
-    "stage": 1,
+    "stage": 5,
     "context": "'War Cleaver'"
   },
   {
@@ -172,7 +172,7 @@
     "key": "Startrail",
     "original": "Startrail",
     "translation": "出云",
-    "stage": 1,
+    "stage": 5,
     "context": "'Startrail'"
   },
   {
@@ -180,7 +180,7 @@
     "key": "Bardiche",
     "original": "Bardiche",
     "translation": "月牙斧",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bardiche'"
   },
   {
@@ -188,7 +188,7 @@
     "key": "Bragge",
     "original": "Bragge",
     "translation": "巴拉格",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bragge'"
   },
   {
@@ -196,7 +196,7 @@
     "key": "Striker",
     "original": "Striker",
     "translation": "打击者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Striker'"
   },
   {
@@ -204,7 +204,7 @@
     "key": "Longspear",
     "original": "Longspear",
     "translation": "长矛",
-    "stage": 1,
+    "stage": 5,
     "context": "'Longspear'"
   },
   {
@@ -212,7 +212,7 @@
     "key": "Warden",
     "original": "Warden",
     "translation": "守望者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Warden'"
   },
   {
@@ -220,7 +220,7 @@
     "key": "Howler",
     "original": "Howler",
     "translation": "嚎叫者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Howler'"
   },
   {
@@ -228,7 +228,7 @@
     "key": "Headcrusher",
     "original": "Headcrusher",
     "translation": "爆头者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Headcrusher'"
   },
   {
@@ -236,7 +236,7 @@
     "key": "Guard",
     "original": "Guard",
     "translation": "警卫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Guard'"
   },
   {
@@ -244,7 +244,7 @@
     "key": "Catapult",
     "original": "Catapult",
     "translation": "投石机",
-    "stage": 1,
+    "stage": 5,
     "context": "'Catapult'"
   },
   {
@@ -252,7 +252,7 @@
     "key": "Windblade",
     "original": "Windblade",
     "translation": "风刃",
-    "stage": 1,
+    "stage": 5,
     "context": "'Windblade'"
   },
   {
@@ -268,7 +268,7 @@
     "key": "Maul",
     "original": "Maul",
     "translation": "撞槌",
-    "stage": 1,
+    "stage": 5,
     "context": "'Maul'"
   },
   {
@@ -276,7 +276,7 @@
     "key": "Flurry",
     "original": "Flurry",
     "translation": "花剑",
-    "stage": 1,
+    "stage": 5,
     "context": "'Flurry'"
   },
   {
@@ -284,7 +284,7 @@
     "key": "Nailer",
     "original": "Nailer",
     "translation": "钉刺者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nailer'"
   },
   {
@@ -292,7 +292,7 @@
     "key": "Antique",
     "original": "Antique",
     "translation": "上古的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Antique'"
   },
   {
@@ -300,7 +300,7 @@
     "key": "Justice",
     "original": "Justice",
     "translation": "裁决",
-    "stage": 1,
+    "stage": 5,
     "context": "'Justice'"
   },
   {
@@ -308,7 +308,7 @@
     "key": "Slayer",
     "original": "Slayer",
     "translation": "杀手",
-    "stage": 1,
+    "stage": 5,
     "context": "'Slayer'"
   },
   {
@@ -316,7 +316,7 @@
     "key": "Cassio",
     "original": "Cassio",
     "translation": "卡西欧",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cassio'"
   },
   {
@@ -324,7 +324,7 @@
     "key": "Shamshir",
     "original": "Shamshir",
     "translation": "狮尾弯刀",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shamshir'"
   },
   {
@@ -332,7 +332,7 @@
     "key": "Skullcracker",
     "original": "Skullcracker",
     "translation": "开颅者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Skullcracker'"
   },
   {
@@ -340,7 +340,7 @@
     "key": "Perfidious",
     "original": "Perfidious",
     "translation": "背叛之",
-    "stage": 1,
+    "stage": 5,
     "context": "'Perfidious'"
   },
   {
@@ -348,7 +348,7 @@
     "key": "Dirk",
     "original": "Dirk",
     "translation": "长匕",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dirk'"
   },
   {
@@ -356,7 +356,7 @@
     "key": "Rippers",
     "original": "Rippers",
     "translation": "开膛者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rippers'"
   },
   {
@@ -364,7 +364,7 @@
     "key": "Fury",
     "original": "Fury",
     "translation": "狂怒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fury'"
   },
   {
@@ -372,7 +372,7 @@
     "key": "Meteor",
     "original": "Meteor",
     "translation": "天陨",
-    "stage": 1,
+    "stage": 5,
     "context": "'Meteor'"
   },
   {
@@ -380,7 +380,7 @@
     "key": "Quickpaw",
     "original": "Quickpaw",
     "translation": "迅爪",
-    "stage": 1,
+    "stage": 5,
     "context": "'Quickpaw'"
   },
   {
@@ -388,7 +388,7 @@
     "key": "Monumental",
     "original": "Monumental",
     "translation": "不朽的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Monumental'"
   },
   {
@@ -396,7 +396,7 @@
     "key": "Cleaver",
     "original": "Cleaver",
     "translation": "劈斩者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cleaver'"
   },
   {
@@ -404,7 +404,7 @@
     "key": "Salvation",
     "original": "Salvation",
     "translation": "救赎",
-    "stage": 1,
+    "stage": 5,
     "context": "'Salvation'"
   },
   {
@@ -412,7 +412,7 @@
     "key": "Tormentor",
     "original": "Tormentor",
     "translation": "摧残者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tormentor'"
   },
   {
@@ -420,7 +420,7 @@
     "key": "Rampart",
     "original": "Rampart",
     "translation": "壁垒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rampart'"
   },
   {
@@ -428,7 +428,7 @@
     "key": "Thug's Bane",
     "original": "Thug's Bane",
     "translation": "暴徒之末日",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Thug's Bane\""
   },
   {
@@ -436,7 +436,7 @@
     "key": "Strangler",
     "original": "Strangler",
     "translation": "绞杀者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Strangler'"
   },
   {
@@ -444,7 +444,7 @@
     "key": "Repeater",
     "original": "Repeater",
     "translation": "速射",
-    "stage": 1,
+    "stage": 5,
     "context": "'Repeater'"
   },
   {
@@ -452,7 +452,7 @@
     "key": "Shank",
     "original": "Shank",
     "translation": "靴里藏",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shank'"
   },
   {
@@ -460,7 +460,7 @@
     "key": "Time-honored",
     "original": "Time-honored",
     "translation": "悠久之",
-    "stage": 1,
+    "stage": 5,
     "context": "'Time-honored'"
   },
   {
@@ -468,7 +468,7 @@
     "key": "Cudgel",
     "original": "Cudgel",
     "translation": "棍棒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cudgel'"
   },
   {
@@ -476,7 +476,7 @@
     "key": "Barrier",
     "original": "Barrier",
     "translation": "阻截者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Barrier'"
   },
   {
@@ -484,7 +484,7 @@
     "key": "Mincer",
     "original": "Mincer",
     "translation": "绞肉机",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mincer'"
   },
   {
@@ -492,7 +492,7 @@
     "key": "Lances",
     "original": "Lances",
     "translation": "投枪",
-    "stage": 1,
+    "stage": 5,
     "context": "'Lances'"
   },
   {
@@ -500,7 +500,7 @@
     "key": "Mercenary's",
     "original": "Mercenary's",
     "translation": "雇佣兵的",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Mercenary's\""
   },
   {
@@ -508,7 +508,7 @@
     "key": "Bill",
     "original": "Bill",
     "translation": "镰",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bill'"
   },
   {
@@ -516,7 +516,7 @@
     "key": "Pole",
     "original": "Pole",
     "translation": "长柄",
-    "stage": 1,
+    "stage": 5,
     "context": "'Pole'"
   },
   {
@@ -524,7 +524,7 @@
     "key": "Reaver",
     "original": "Reaver",
     "translation": "掠夺者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Reaver'"
   },
   {
@@ -532,7 +532,7 @@
     "key": "Sellswords's",
     "original": "Sellswords's",
     "translation": "佣兵的",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Sellswords's\""
   },
   {
@@ -540,7 +540,7 @@
     "key": "of Defiance",
     "original": "of Defiance",
     "translation": "·反抗",
-    "stage": 1,
+    "stage": 5,
     "context": "'of Defiance'"
   },
   {
@@ -548,7 +548,7 @@
     "key": "Safeguard",
     "original": "Safeguard",
     "translation": "卫士",
-    "stage": 1,
+    "stage": 5,
     "context": "'Safeguard'"
   },
   {
@@ -556,7 +556,7 @@
     "key": "Poleblade",
     "original": "Poleblade",
     "translation": "长刃",
-    "stage": 1,
+    "stage": 5,
     "context": "'Poleblade'"
   },
   {
@@ -564,7 +564,7 @@
     "key": "Master-forged",
     "original": "Master-forged",
     "translation": "大师打造的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Master-forged'"
   },
   {
@@ -572,7 +572,7 @@
     "key": "Orcslayer",
     "original": "Orcslayer",
     "translation": "兽人杀手",
-    "stage": 1,
+    "stage": 5,
     "context": "'Orcslayer'"
   },
   {
@@ -580,7 +580,7 @@
     "key": "Whisperwind",
     "original": "Whisperwind",
     "translation": "风语者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Whisperwind'"
   },
   {
@@ -588,7 +588,7 @@
     "key": "Cataclysm",
     "original": "Cataclysm",
     "translation": "大灾变",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cataclysm'"
   },
   {
@@ -596,7 +596,7 @@
     "key": "South Star",
     "original": "South Star",
     "translation": "南境之星",
-    "stage": 1,
+    "stage": 5,
     "context": "'South Star'"
   },
   {
@@ -604,7 +604,7 @@
     "key": "Stern",
     "original": "Stern",
     "translation": "冷峻的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Stern'"
   },
   {
@@ -612,7 +612,7 @@
     "key": "Ominous",
     "original": "Ominous",
     "translation": "不祥的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ominous'"
   },
   {
@@ -628,7 +628,7 @@
     "key": "Forgotten",
     "original": "Forgotten",
     "translation": "被遗忘的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Forgotten'"
   },
   {
@@ -636,7 +636,7 @@
     "key": "Darts",
     "original": "Darts",
     "translation": "飞镖",
-    "stage": 1,
+    "stage": 5,
     "context": "'Darts'"
   },
   {
@@ -644,7 +644,7 @@
     "key": "Shieldbender",
     "original": "Shieldbender",
     "translation": "碎盾者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shieldbender'"
   },
   {
@@ -652,7 +652,7 @@
     "key": "Brutality",
     "original": "Brutality",
     "translation": "虐杀者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Brutality'"
   },
   {
@@ -660,7 +660,7 @@
     "key": "Splitters",
     "original": "Splitters",
     "translation": "分尸者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Splitters'"
   },
   {
@@ -668,7 +668,7 @@
     "key": "Clobber",
     "original": "Clobber",
     "translation": "痛击者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Clobber'"
   },
   {
@@ -676,7 +676,7 @@
     "key": "Murderous",
     "original": "Murderous",
     "translation": "凶残的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Murderous'"
   },
   {
@@ -684,7 +684,7 @@
     "key": "Longfang",
     "original": "Longfang",
     "translation": "长牙",
-    "stage": 1,
+    "stage": 5,
     "context": "'Longfang'"
   },
   {
@@ -692,7 +692,7 @@
     "key": "Board",
     "original": "Board",
     "translation": "护板",
-    "stage": 1,
+    "stage": 5,
     "context": "'Board'"
   },
   {
@@ -700,7 +700,7 @@
     "key": "Castigator",
     "original": "Castigator",
     "translation": "鞭笞者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Castigator'"
   },
   {
@@ -708,7 +708,7 @@
     "key": "Shower",
     "original": "Shower",
     "translation": "激流",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shower'"
   },
   {
@@ -716,7 +716,7 @@
     "key": "True",
     "original": "True",
     "translation": "真正的",
-    "stage": 1,
+    "stage": 5,
     "context": "'True'"
   },
   {
@@ -724,7 +724,7 @@
     "key": "Foe Feller",
     "original": "Foe Feller",
     "translation": "破敌者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Foe Feller'"
   },
   {
@@ -732,7 +732,7 @@
     "key": "Roar",
     "original": "Roar",
     "translation": "咆哮",
-    "stage": 1,
+    "stage": 5,
     "context": "'Roar'"
   },
   {
@@ -740,7 +740,7 @@
     "key": "Gapcloser",
     "original": "Gapcloser",
     "translation": "封喉剑",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gapcloser'"
   },
   {
@@ -748,7 +748,7 @@
     "key": "Bolter",
     "original": "Bolter",
     "translation": "爆矢弩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bolter'"
   },
   {
@@ -756,7 +756,7 @@
     "key": "Stampede",
     "original": "Stampede",
     "translation": "奔踏",
-    "stage": 1,
+    "stage": 5,
     "context": "'Stampede'"
   },
   {
@@ -764,7 +764,7 @@
     "key": "Old",
     "original": "Old",
     "translation": "陈旧的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Old'"
   },
   {
@@ -772,7 +772,7 @@
     "key": "Imperishable",
     "original": "Imperishable",
     "translation": "不灭的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Imperishable'"
   },
   {
@@ -780,7 +780,7 @@
     "key": "Barbarian",
     "original": "Barbarian",
     "translation": "野蛮人",
-    "stage": 1,
+    "stage": 5,
     "context": "'Barbarian'"
   },
   {
@@ -788,7 +788,7 @@
     "key": "Eye Poker",
     "original": "Eye Poker",
     "translation": "剜眼枪",
-    "stage": 1,
+    "stage": 5,
     "context": "'Eye Poker'"
   },
   {
@@ -796,7 +796,7 @@
     "key": "Snarrler",
     "original": "Snarrler",
     "translation": "响尾",
-    "stage": 1,
+    "stage": 5,
     "context": "'Snarrler'"
   },
   {
@@ -804,7 +804,7 @@
     "key": "Brock",
     "original": "Brock",
     "translation": "布洛克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Brock'"
   },
   {
@@ -812,7 +812,7 @@
     "key": "Sledge",
     "original": "Sledge",
     "translation": "大锤",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sledge'"
   },
   {
@@ -820,7 +820,7 @@
     "key": "Spike",
     "original": "Spike",
     "translation": "尖刺",
-    "stage": 1,
+    "stage": 5,
     "context": "'Spike'"
   },
   {
@@ -828,7 +828,7 @@
     "key": "Greatbow",
     "original": "Greatbow",
     "translation": "大弓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Greatbow'"
   },
   {
@@ -836,7 +836,7 @@
     "key": "Meat Axe",
     "original": "Meat Axe",
     "translation": "屠夫切肉刀",
-    "stage": 1,
+    "stage": 5,
     "context": "'Meat Axe'"
   },
   {
@@ -844,7 +844,7 @@
     "key": "Bladed Lance",
     "original": "Bladed Lance",
     "translation": "刃矛",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bladed Lance'"
   },
   {
@@ -852,7 +852,7 @@
     "key": "Staff",
     "original": "Staff",
     "translation": "责杖",
-    "stage": 1,
+    "stage": 5,
     "context": "'Staff'"
   },
   {
@@ -860,7 +860,7 @@
     "key": "Pricker",
     "original": "Pricker",
     "translation": "刺针",
-    "stage": 1,
+    "stage": 5,
     "context": "'Pricker'"
   },
   {
@@ -868,7 +868,7 @@
     "key": "Mangler",
     "original": "Mangler",
     "translation": "碾压者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mangler'"
   },
   {
@@ -876,7 +876,7 @@
     "key": "of Splendor",
     "original": "of Splendor",
     "translation": "·辉煌",
-    "stage": 1,
+    "stage": 5,
     "context": "'of Splendor'"
   },
   {
@@ -884,7 +884,7 @@
     "key": "Bleak Wolf's",
     "original": "Bleak Wolf's",
     "translation": "灰狼的",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Bleak Wolf's\""
   },
   {
@@ -892,7 +892,7 @@
     "key": "Hailbringer",
     "original": "Hailbringer",
     "translation": "唤雹者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hailbringer'"
   },
   {
@@ -900,7 +900,7 @@
     "key": "Nails",
     "original": "Nails",
     "translation": "钉刺",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nails'"
   },
   {
@@ -908,7 +908,7 @@
     "key": "Cold-forged",
     "original": "Cold-forged",
     "translation": "冷锻的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cold-forged'"
   },
   {
@@ -916,7 +916,7 @@
     "key": "Drake",
     "original": "Drake",
     "translation": "德雷克",
-    "stage": 1,
+    "stage": 5,
     "context": "'Drake'"
   },
   {
@@ -924,7 +924,7 @@
     "key": "Pummel",
     "original": "Pummel",
     "translation": "击槌",
-    "stage": 1,
+    "stage": 5,
     "context": "'Pummel'"
   },
   {
@@ -932,7 +932,7 @@
     "key": "Giant's Mace",
     "original": "Giant's Mace",
     "translation": "巨人之棒",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Giant's Mace\""
   },
   {
@@ -940,7 +940,7 @@
     "key": "Oathkeeper",
     "original": "Oathkeeper",
     "translation": "誓约守护者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Oathkeeper'"
   },
   {
@@ -948,7 +948,7 @@
     "key": "Stiletto",
     "original": "Stiletto",
     "translation": "细刃匕首",
-    "stage": 1,
+    "stage": 5,
     "context": "'Stiletto'"
   },
   {
@@ -956,7 +956,7 @@
     "key": "Grond",
     "original": "Grond",
     "translation": "戈隆德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grond'"
   },
   {
@@ -964,7 +964,7 @@
     "key": "Southern",
     "original": "Southern",
     "translation": "南方的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Southern'"
   },
   {
@@ -972,7 +972,7 @@
     "key": "Slicer",
     "original": "Slicer",
     "translation": "切削者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Slicer'"
   },
   {
@@ -980,7 +980,7 @@
     "key": "Beak",
     "original": "Beak",
     "translation": "铁喙",
-    "stage": 1,
+    "stage": 5,
     "context": "'Beak'"
   },
   {
@@ -988,7 +988,7 @@
     "key": "Lethal",
     "original": "Lethal",
     "translation": "致命的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Lethal'"
   },
   {
@@ -996,7 +996,7 @@
     "key": "Iron warper",
     "original": "Iron warper",
     "translation": "碎金锤",
-    "stage": 1,
+    "stage": 5,
     "context": "'Iron warper'"
   },
   {
@@ -1004,7 +1004,7 @@
     "key": "Hardened",
     "original": "Hardened",
     "translation": "久经沙场的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hardened'"
   },
   {
@@ -1012,7 +1012,7 @@
     "key": "Barbed",
     "original": "Barbed",
     "translation": "倒钩的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Barbed'"
   },
   {
@@ -1020,7 +1020,7 @@
     "key": "Stabber",
     "original": "Stabber",
     "translation": "背刺者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Stabber'"
   },
   {
@@ -1028,7 +1028,7 @@
     "key": "Desolation",
     "original": "Desolation",
     "translation": "荒凉",
-    "stage": 1,
+    "stage": 5,
     "context": "'Desolation'"
   },
   {
@@ -1036,7 +1036,7 @@
     "key": "Warbow",
     "original": "Warbow",
     "translation": "战弓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Warbow'"
   },
   {
@@ -1044,7 +1044,7 @@
     "key": "Well-balanced",
     "original": "Well-balanced",
     "translation": "平衡的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Well-balanced'"
   },
   {
@@ -1052,7 +1052,7 @@
     "key": "Jager",
     "original": "Jager",
     "translation": "猎人",
-    "stage": 1,
+    "stage": 5,
     "context": "'Jager'"
   },
   {
@@ -1060,7 +1060,7 @@
     "key": "Arched Blade",
     "original": "Arched Blade",
     "translation": "弧形刃",
-    "stage": 1,
+    "stage": 5,
     "context": "'Arched Blade'"
   },
   {
@@ -1068,7 +1068,7 @@
     "key": "Purifier",
     "original": "Purifier",
     "translation": "净化者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Purifier'"
   },
   {
@@ -1076,7 +1076,7 @@
     "key": "Archaic",
     "original": "Archaic",
     "translation": "古代的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Archaic'"
   },
   {
@@ -1084,7 +1084,7 @@
     "key": "Polearm",
     "original": "Polearm",
     "translation": "杆枪",
-    "stage": 1,
+    "stage": 5,
     "context": "'Polearm'"
   },
   {
@@ -1092,7 +1092,7 @@
     "key": "Needles",
     "original": "Needles",
     "translation": "针",
-    "stage": 1,
+    "stage": 5,
     "context": "'Needles'"
   },
   {
@@ -1100,7 +1100,7 @@
     "key": "Unbending",
     "original": "Unbending",
     "translation": "不折的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Unbending'"
   },
   {
@@ -1108,7 +1108,7 @@
     "key": "Thunder",
     "original": "Thunder",
     "translation": "雷鸣",
-    "stage": 1,
+    "stage": 5,
     "context": "'Thunder'"
   },
   {
@@ -1116,7 +1116,7 @@
     "key": "Rod of Fire",
     "original": "Rod of Fire",
     "translation": "火棒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rod of Fire'"
   },
   {
@@ -1124,7 +1124,7 @@
     "key": "Arrowfall",
     "original": "Arrowfall",
     "translation": "穿云",
-    "stage": 1,
+    "stage": 5,
     "context": "'Arrowfall'"
   },
   {
@@ -1132,7 +1132,7 @@
     "key": "Heartseeker",
     "original": "Heartseeker",
     "translation": "掏心者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Heartseeker'"
   },
   {
@@ -1140,7 +1140,7 @@
     "key": "Giant Hunter",
     "original": "Giant Hunter",
     "translation": "巨人杀手",
-    "stage": 1,
+    "stage": 5,
     "context": "'Giant Hunter'"
   },
   {
@@ -1148,7 +1148,7 @@
     "key": "Smacker",
     "original": "Smacker",
     "translation": "响吻",
-    "stage": 1,
+    "stage": 5,
     "context": "'Smacker'"
   },
   {
@@ -1156,7 +1156,7 @@
     "key": "of Slaughter",
     "original": "of Slaughter",
     "translation": "·杀戮",
-    "stage": 1,
+    "stage": 5,
     "context": "'of Slaughter'"
   },
   {
@@ -1172,7 +1172,7 @@
     "key": "Heritage",
     "original": "Heritage",
     "translation": "孑遗之",
-    "stage": 1,
+    "stage": 5,
     "context": "'Heritage'"
   },
   {
@@ -1180,7 +1180,7 @@
     "key": "Skoll",
     "original": "Skoll",
     "translation": "大头",
-    "stage": 1,
+    "stage": 5,
     "context": "'Skoll'"
   },
   {
@@ -1188,7 +1188,7 @@
     "key": "Unruly",
     "original": "Unruly",
     "translation": "桀骜的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Unruly'"
   },
   {
@@ -1196,7 +1196,7 @@
     "key": "Faust",
     "original": "Faust",
     "translation": "浮士德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Faust'"
   },
   {
@@ -1204,7 +1204,7 @@
     "key": "Chisel",
     "original": "Chisel",
     "translation": "凿子",
-    "stage": 1,
+    "stage": 5,
     "context": "'Chisel'"
   },
   {
@@ -1212,7 +1212,7 @@
     "key": "Bull",
     "original": "Bull",
     "translation": "巴尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bull'"
   },
   {
@@ -1220,7 +1220,7 @@
     "key": "Varg",
     "original": "Varg",
     "translation": "维格",
-    "stage": 1,
+    "stage": 5,
     "context": "'Varg'"
   },
   {
@@ -1228,7 +1228,7 @@
     "key": "Longblade",
     "original": "Longblade",
     "translation": "长刀",
-    "stage": 1,
+    "stage": 5,
     "context": "'Longblade'"
   },
   {
@@ -1236,7 +1236,7 @@
     "key": "Vengeance",
     "original": "Vengeance",
     "translation": "清算者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Vengeance'"
   },
   {
@@ -1244,7 +1244,7 @@
     "key": "Royal Mace",
     "original": "Royal Mace",
     "translation": "皇家战棒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Royal Mace'"
   },
   {
@@ -1252,7 +1252,7 @@
     "key": "Olof",
     "original": "Olof",
     "translation": "奥诺夫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Olof'"
   },
   {
@@ -1268,7 +1268,7 @@
     "key": "Maimer",
     "original": "Maimer",
     "translation": "残害者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Maimer'"
   },
   {
@@ -1276,7 +1276,7 @@
     "key": "Powderstick",
     "original": "Powderstick",
     "translation": "火药柱",
-    "stage": 1,
+    "stage": 5,
     "context": "'Powderstick'"
   },
   {
@@ -1284,7 +1284,7 @@
     "key": "Chieftain's",
     "original": "Chieftain's",
     "translation": "酋长的",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Chieftain's\""
   },
   {
@@ -1292,7 +1292,7 @@
     "key": "Unshakeable",
     "original": "Unshakeable",
     "translation": "不可动摇的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Unshakeable'"
   },
   {
@@ -1300,7 +1300,7 @@
     "key": "Bloodied",
     "original": "Bloodied",
     "translation": "染血的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bloodied'"
   },
   {
@@ -1308,7 +1308,7 @@
     "key": "Dash",
     "original": "Dash",
     "translation": "阿咆",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dash'"
   },
   {
@@ -1316,7 +1316,7 @@
     "key": "of the Gods",
     "original": "of the Gods",
     "translation": "·诸神",
-    "stage": 1,
+    "stage": 5,
     "context": "'of the Gods'"
   },
   {
@@ -1324,7 +1324,7 @@
     "key": "Veteran's",
     "original": "Veteran's",
     "translation": "老兵的",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Veteran's\""
   },
   {
@@ -1332,7 +1332,7 @@
     "key": "Blood-drenched",
     "original": "Blood-drenched",
     "translation": "血淋淋的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Blood-drenched'"
   },
   {
@@ -1340,7 +1340,7 @@
     "key": "Bloody",
     "original": "Bloody",
     "translation": "血腥的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bloody'"
   },
   {
@@ -1348,7 +1348,7 @@
     "key": "Snickersnee",
     "original": "Snickersnee",
     "translation": "短刀",
-    "stage": 1,
+    "stage": 5,
     "context": "'Snickersnee'"
   },
   {
@@ -1356,7 +1356,7 @@
     "key": "of the Sands",
     "original": "of the Sands",
     "translation": "·沙地",
-    "stage": 1,
+    "stage": 5,
     "context": "'of the Sands'"
   },
   {
@@ -1364,7 +1364,7 @@
     "key": "Heartstriker",
     "original": "Heartstriker",
     "translation": "透心者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Heartstriker'"
   },
   {
@@ -1372,7 +1372,7 @@
     "key": "Well-crafted",
     "original": "Well-crafted",
     "translation": "精工锻造的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Well-crafted'"
   },
   {
@@ -1380,7 +1380,7 @@
     "key": "Gruff",
     "original": "Gruff",
     "translation": "壮壮",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gruff'"
   },
   {
@@ -1388,7 +1388,7 @@
     "key": "Vanquisher",
     "original": "Vanquisher",
     "translation": "征伐者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Vanquisher'"
   },
   {
@@ -1396,7 +1396,7 @@
     "key": "Arbalest",
     "original": "Arbalest",
     "translation": "强弩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Arbalest'"
   },
   {
@@ -1404,7 +1404,7 @@
     "key": "Crescent",
     "original": "Crescent",
     "translation": "新月",
-    "stage": 1,
+    "stage": 5,
     "context": "'Crescent'"
   },
   {
@@ -1412,7 +1412,7 @@
     "key": "Famed",
     "original": "Famed",
     "translation": "著名的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Famed'"
   },
   {
@@ -1420,7 +1420,7 @@
     "key": "Infamous",
     "original": "Infamous",
     "translation": "恶名的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Infamous'"
   },
   {
@@ -1428,7 +1428,7 @@
     "key": "Savage",
     "original": "Savage",
     "translation": "野蛮的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Savage'"
   },
   {
@@ -1436,7 +1436,7 @@
     "key": "Javelins",
     "original": "Javelins",
     "translation": "标枪",
-    "stage": 1,
+    "stage": 5,
     "context": "'Javelins'"
   },
   {
@@ -1444,7 +1444,7 @@
     "key": "Nine Tailed Cat",
     "original": "Nine Tailed Cat",
     "translation": "九尾猫",
-    "stage": 1,
+    "stage": 5,
     "context": "'Nine Tailed Cat'"
   },
   {
@@ -1452,7 +1452,7 @@
     "key": "Heartspike",
     "original": "Heartspike",
     "translation": "穿心矛",
-    "stage": 1,
+    "stage": 5,
     "context": "'Heartspike'"
   },
   {
@@ -1460,7 +1460,7 @@
     "key": "Scepter",
     "original": "Scepter",
     "translation": "节杖",
-    "stage": 1,
+    "stage": 5,
     "context": "'Scepter'"
   },
   {
@@ -1468,7 +1468,7 @@
     "key": "Smasher",
     "original": "Smasher",
     "translation": "碎裂者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Smasher'"
   },
   {
@@ -1484,7 +1484,7 @@
     "key": "Fortress",
     "original": "Fortress",
     "translation": "堡垒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fortress'"
   },
   {
@@ -1492,7 +1492,7 @@
     "key": "Forebearer's",
     "original": "Forebearer's",
     "translation": "先行者的",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Forebearer's\""
   },
   {
@@ -1500,7 +1500,7 @@
     "key": "Comet",
     "original": "Comet",
     "translation": "彗星",
-    "stage": 1,
+    "stage": 5,
     "context": "'Comet'"
   },
   {
@@ -1508,7 +1508,7 @@
     "key": "Madness",
     "original": "Madness",
     "translation": "疯狂",
-    "stage": 1,
+    "stage": 5,
     "context": "'Madness'"
   },
   {
@@ -1516,7 +1516,7 @@
     "key": "Calamity",
     "original": "Calamity",
     "translation": "祸乱之源",
-    "stage": 1,
+    "stage": 5,
     "context": "'Calamity'"
   },
   {
@@ -1524,7 +1524,7 @@
     "key": "Crossbow",
     "original": "Crossbow",
     "translation": "弩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Crossbow'"
   },
   {
@@ -1532,7 +1532,7 @@
     "key": "Bend",
     "original": "Bend",
     "translation": "弯弓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bend'"
   },
   {
@@ -1540,7 +1540,7 @@
     "key": "Whacker",
     "original": "Whacker",
     "translation": "重击者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Whacker'"
   },
   {
@@ -1548,7 +1548,7 @@
     "key": "Mutt",
     "original": "Mutt",
     "translation": "笨狗",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mutt'"
   },
   {
@@ -1556,7 +1556,7 @@
     "key": "Dead Lord's",
     "original": "Dead Lord's",
     "translation": "死亡领主的",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Dead Lord's\""
   },
   {
@@ -1564,7 +1564,7 @@
     "key": "Seff",
     "original": "Seff",
     "translation": "谢弗",
-    "stage": 1,
+    "stage": 5,
     "context": "'Seff'"
   },
   {
@@ -1572,7 +1572,7 @@
     "key": "Skyfire",
     "original": "Skyfire",
     "translation": "天火",
-    "stage": 1,
+    "stage": 5,
     "context": "'Skyfire'"
   },
   {
@@ -1580,7 +1580,7 @@
     "key": "Champion's",
     "original": "Champion's",
     "translation": "冠军勇士的",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Champion's\""
   },
   {
@@ -1588,7 +1588,7 @@
     "key": "Finch",
     "original": "Finch",
     "translation": "芬奇",
-    "stage": 1,
+    "stage": 5,
     "context": "'Finch'"
   },
   {
@@ -1596,7 +1596,7 @@
     "key": "Kriegsmesser",
     "original": "Kriegsmesser",
     "translation": "双手战刀",
-    "stage": 1,
+    "stage": 5,
     "context": "'Kriegsmesser'"
   },
   {
@@ -1604,7 +1604,7 @@
     "key": "Shaft",
     "original": "Shaft",
     "translation": "把柄",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shaft'"
   },
   {
@@ -1612,7 +1612,7 @@
     "key": "Splitter",
     "original": "Splitter",
     "translation": "分尸者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Splitter'"
   },
   {
@@ -1620,7 +1620,7 @@
     "key": "Lacerator",
     "original": "Lacerator",
     "translation": "撕裂者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Lacerator'"
   },
   {
@@ -1628,7 +1628,7 @@
     "key": "Swiftblade",
     "original": "Swiftblade",
     "translation": "迅刃",
-    "stage": 1,
+    "stage": 5,
     "context": "'Swiftblade'"
   },
   {
@@ -1636,7 +1636,7 @@
     "key": "of Heroes",
     "original": "of Heroes",
     "translation": "·英雄",
-    "stage": 1,
+    "stage": 5,
     "context": "'of Heroes'"
   },
   {
@@ -1644,7 +1644,7 @@
     "key": "Penetrator",
     "original": "Penetrator",
     "translation": "摧破者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Penetrator'"
   },
   {
@@ -1652,7 +1652,7 @@
     "key": "Tiebreaker",
     "original": "Tiebreaker",
     "translation": "破局者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tiebreaker'"
   },
   {
@@ -1660,7 +1660,7 @@
     "key": "Fire Bringer's",
     "original": "Fire Bringer's",
     "translation": "唤火者的",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Fire Bringer's\""
   },
   {
@@ -1668,7 +1668,7 @@
     "key": "Widowmaker",
     "original": "Widowmaker",
     "translation": "寡妇制造者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Widowmaker'"
   },
   {
@@ -1676,7 +1676,7 @@
     "key": "Thresher",
     "original": "Thresher",
     "translation": "狂舞者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Thresher'"
   },
   {
@@ -1684,7 +1684,7 @@
     "key": "Chomper",
     "original": "Chomper",
     "translation": "大嘴",
-    "stage": 1,
+    "stage": 5,
     "context": "'Chomper'"
   },
   {
@@ -1692,7 +1692,7 @@
     "key": "Trusty",
     "original": "Trusty",
     "translation": "可靠的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Trusty'"
   },
   {
@@ -1700,7 +1700,7 @@
     "key": "Stalwart",
     "original": "Stalwart",
     "translation": "坚定的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Stalwart'"
   },
   {
@@ -1708,7 +1708,7 @@
     "key": "Castigater",
     "original": "Castigater",
     "translation": "鞭笞者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Castigater'"
   },
   {
@@ -1716,7 +1716,7 @@
     "key": "Cascade",
     "original": "Cascade",
     "translation": "瀑布",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cascade'"
   },
   {
@@ -1724,7 +1724,7 @@
     "key": "Hulking",
     "original": "Hulking",
     "translation": "沉重的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hulking'"
   },
   {
@@ -1732,7 +1732,7 @@
     "key": "Thunderer",
     "original": "Thunderer",
     "translation": "雷霆",
-    "stage": 1,
+    "stage": 5,
     "context": "'Thunderer'"
   },
   {
@@ -1740,7 +1740,7 @@
     "key": "Reach",
     "original": "Reach",
     "translation": "触及",
-    "stage": 1,
+    "stage": 5,
     "context": "'Reach'"
   },
   {
@@ -1748,7 +1748,7 @@
     "key": "Armorbreaker",
     "original": "Armorbreaker",
     "translation": "破甲者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Armorbreaker'"
   },
   {
@@ -1756,7 +1756,7 @@
     "key": "Thrasher",
     "original": "Thrasher",
     "translation": "抽打",
-    "stage": 1,
+    "stage": 5,
     "context": "'Thrasher'"
   },
   {
@@ -1764,7 +1764,7 @@
     "key": "Teal",
     "original": "Teal",
     "translation": "塔尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Teal'"
   },
   {
@@ -1772,7 +1772,7 @@
     "key": "Illustrious",
     "original": "Illustrious",
     "translation": "卓越的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Illustrious'"
   },
   {
@@ -1780,7 +1780,7 @@
     "key": "Sunderer",
     "original": "Sunderer",
     "translation": "分离者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sunderer'"
   },
   {
@@ -1788,7 +1788,7 @@
     "key": "Pike",
     "original": "Pike",
     "translation": "矛",
-    "stage": 1,
+    "stage": 5,
     "context": "'Pike'"
   },
   {
@@ -1796,7 +1796,7 @@
     "key": "Spearthrower",
     "original": "Spearthrower",
     "translation": "掷矛者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Spearthrower'"
   },
   {
@@ -1804,7 +1804,7 @@
     "key": "Swift spike",
     "original": "Swift spike",
     "translation": "迅捷尖刺",
-    "stage": 1,
+    "stage": 5,
     "context": "'Swift spike'"
   },
   {
@@ -1812,7 +1812,7 @@
     "key": "Snapper",
     "original": "Snapper",
     "translation": "咬咬",
-    "stage": 1,
+    "stage": 5,
     "context": "'Snapper'"
   },
   {
@@ -1820,7 +1820,7 @@
     "key": "Breaker",
     "original": "Breaker",
     "translation": "破坏者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Breaker'"
   },
   {
@@ -1828,7 +1828,7 @@
     "key": "Cutter",
     "original": "Cutter",
     "translation": "切割者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cutter'"
   },
   {
@@ -1836,7 +1836,7 @@
     "key": "Biter",
     "original": "Biter",
     "translation": "啃啃",
-    "stage": 1,
+    "stage": 5,
     "context": "'Biter'"
   },
   {
@@ -1844,7 +1844,7 @@
     "key": "Cunning",
     "original": "Cunning",
     "translation": "狡黠之刃",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cunning'"
   },
   {
@@ -1852,7 +1852,7 @@
     "key": "Flesh Tearer",
     "original": "Flesh Tearer",
     "translation": "凌迟者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Flesh Tearer'"
   },
   {
@@ -1860,7 +1860,7 @@
     "key": "of the North",
     "original": "of the North",
     "translation": "·朔来",
-    "stage": 1,
+    "stage": 5,
     "context": "'of the North'"
   },
   {
@@ -1868,7 +1868,7 @@
     "key": "Impaler",
     "original": "Impaler",
     "translation": "穿刺者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Impaler'"
   },
   {
@@ -1876,7 +1876,7 @@
     "key": "Needle",
     "original": "Needle",
     "translation": "刺针",
-    "stage": 1,
+    "stage": 5,
     "context": "'Needle'"
   },
   {
@@ -1884,7 +1884,7 @@
     "key": "Fleshcutter",
     "original": "Fleshcutter",
     "translation": "血肉切割者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fleshcutter'"
   },
   {
@@ -1892,7 +1892,7 @@
     "key": "Lightning",
     "original": "Lightning",
     "translation": "闪电",
-    "stage": 1,
+    "stage": 5,
     "context": "'Lightning'"
   },
   {
@@ -1900,7 +1900,7 @@
     "key": "Tremor",
     "original": "Tremor",
     "translation": "震击锤",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tremor'"
   },
   {
@@ -1908,7 +1908,7 @@
     "key": "Ritter",
     "original": "Ritter",
     "translation": "利特尔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ritter'"
   },
   {
@@ -1916,7 +1916,7 @@
     "key": "Shield",
     "original": "Shield",
     "translation": "盾",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shield'"
   },
   {
@@ -1924,7 +1924,7 @@
     "key": "of Divine Will",
     "original": "of Divine Will",
     "translation": "·神意",
-    "stage": 1,
+    "stage": 5,
     "context": "'of Divine Will'"
   },
   {
@@ -1932,7 +1932,7 @@
     "key": "Harpoons",
     "original": "Harpoons",
     "translation": "鱼叉",
-    "stage": 1,
+    "stage": 5,
     "context": "'Harpoons'"
   },
   {
@@ -1948,7 +1948,7 @@
     "key": "Render",
     "original": "Render",
     "translation": "残杀者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Render'"
   },
   {
@@ -1964,7 +1964,7 @@
     "key": "Mortal",
     "original": "Mortal",
     "translation": "致死的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mortal'"
   },
   {
@@ -1972,7 +1972,7 @@
     "key": "Pillar",
     "original": "Pillar",
     "translation": "擎天",
-    "stage": 1,
+    "stage": 5,
     "context": "'Pillar'"
   },
   {
@@ -1980,7 +1980,7 @@
     "key": "Spiky",
     "original": "Spiky",
     "translation": "尖锐的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Spiky'"
   },
   {
@@ -1988,7 +1988,7 @@
     "key": "Relic",
     "original": "Relic",
     "translation": "圣物·",
-    "stage": 1,
+    "stage": 5,
     "context": "'Relic'"
   },
   {
@@ -1996,7 +1996,7 @@
     "key": "King",
     "original": "King",
     "translation": "国王",
-    "stage": 1,
+    "stage": 5,
     "context": "'King'"
   },
   {
@@ -2004,7 +2004,7 @@
     "key": "Defender",
     "original": "Defender",
     "translation": "防卫者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Defender'"
   },
   {
@@ -2012,7 +2012,7 @@
     "key": "Bane",
     "original": "Bane",
     "translation": "贝恩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bane'"
   },
   {
@@ -2020,7 +2020,7 @@
     "key": "Bodkin",
     "original": "Bodkin",
     "translation": "锥子",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bodkin'"
   },
   {
@@ -2028,7 +2028,7 @@
     "key": "Bladed Staff",
     "original": "Bladed Staff",
     "translation": "刃杖",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bladed Staff'"
   },
   {
@@ -2036,7 +2036,7 @@
     "key": "Marvellous",
     "original": "Marvellous",
     "translation": "精妙的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Marvellous'"
   },
   {
@@ -2044,7 +2044,7 @@
     "key": "Avenger",
     "original": "Avenger",
     "translation": "复仇者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Avenger'"
   },
   {
@@ -2052,7 +2052,7 @@
     "key": "Malicious",
     "original": "Malicious",
     "translation": "恶毒的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Malicious'"
   },
   {
@@ -2060,7 +2060,7 @@
     "key": "Stomper",
     "original": "Stomper",
     "translation": "践踏者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Stomper'"
   },
   {
@@ -2068,7 +2068,7 @@
     "key": "Ironbiter",
     "original": "Ironbiter",
     "translation": "噬金锤",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ironbiter'"
   },
   {
@@ -2076,7 +2076,7 @@
     "key": "Unyielding",
     "original": "Unyielding",
     "translation": "顽强的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Unyielding'"
   },
   {
@@ -2084,7 +2084,7 @@
     "key": "Bulwark",
     "original": "Bulwark",
     "translation": "堡垒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bulwark'"
   },
   {
@@ -2092,7 +2092,7 @@
     "key": "Chopper",
     "original": "Chopper",
     "translation": "斩劈者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Chopper'"
   },
   {
@@ -2100,7 +2100,7 @@
     "key": "Jaws",
     "original": "Jaws",
     "translation": "凸颌",
-    "stage": 1,
+    "stage": 5,
     "context": "'Jaws'"
   },
   {
@@ -2108,7 +2108,7 @@
     "key": "Unsung Hero's",
     "original": "Unsung Hero's",
     "translation": "无名英雄的",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Unsung Hero's\""
   },
   {
@@ -2116,7 +2116,7 @@
     "key": "Wolf",
     "original": "Wolf",
     "translation": "狼",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wolf'"
   },
   {
@@ -2124,7 +2124,7 @@
     "key": "Painbringer",
     "original": "Painbringer",
     "translation": "苦痛制造者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Painbringer'"
   },
   {
@@ -2132,7 +2132,7 @@
     "key": "Warpike",
     "original": "Warpike",
     "translation": "战矛",
-    "stage": 1,
+    "stage": 5,
     "context": "'Warpike'"
   },
   {
@@ -2140,7 +2140,7 @@
     "key": "Ravager",
     "original": "Ravager",
     "translation": "掠袭者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ravager'"
   },
   {
@@ -2156,7 +2156,7 @@
     "key": "Slasher",
     "original": "Slasher",
     "translation": "切裂者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Slasher'"
   },
   {
@@ -2164,7 +2164,7 @@
     "key": "Flogger",
     "original": "Flogger",
     "translation": "鞭挞者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Flogger'"
   },
   {
@@ -2172,7 +2172,7 @@
     "key": "Wind",
     "original": "Wind",
     "translation": "疾风",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wind'"
   },
   {
@@ -2180,7 +2180,7 @@
     "key": "Cannon",
     "original": "Cannon",
     "translation": "加农炮",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cannon'"
   },
   {
@@ -2188,7 +2188,7 @@
     "key": "Venerable",
     "original": "Venerable",
     "translation": "庄严的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Venerable'"
   },
   {
@@ -2196,7 +2196,7 @@
     "key": "Flying Star",
     "original": "Flying Star",
     "translation": "流星",
-    "stage": 1,
+    "stage": 5,
     "context": "'Flying Star'"
   },
   {
@@ -2204,7 +2204,7 @@
     "key": "Gut-Seeker",
     "original": "Gut-Seeker",
     "translation": "断肠者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gut-Seeker'"
   },
   {
@@ -2212,7 +2212,7 @@
     "key": "Domination",
     "original": "Domination",
     "translation": "主宰",
-    "stage": 1,
+    "stage": 5,
     "context": "'Domination'"
   },
   {
@@ -2220,7 +2220,7 @@
     "key": "Vizier's",
     "original": "Vizier's",
     "translation": "维齐尔的",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Vizier's\""
   },
   {
@@ -2228,7 +2228,7 @@
     "key": "Thorn",
     "original": "Thorn",
     "translation": "棘刺",
-    "stage": 1,
+    "stage": 5,
     "context": "'Thorn'"
   },
   {
@@ -2236,7 +2236,7 @@
     "key": "Warscythe",
     "original": "Warscythe",
     "translation": "战镰",
-    "stage": 1,
+    "stage": 5,
     "context": "'Warscythe'"
   },
   {
@@ -2244,7 +2244,7 @@
     "key": "Stake",
     "original": "Stake",
     "translation": "尖桩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Stake'"
   },
   {
@@ -2252,7 +2252,7 @@
     "key": "Saber",
     "original": "Saber",
     "translation": "马刀",
-    "stage": 1,
+    "stage": 5,
     "context": "'Saber'"
   },
   {
@@ -2260,7 +2260,7 @@
     "key": "Domesplitter",
     "original": "Domesplitter",
     "translation": "灭顶之灾",
-    "stage": 1,
+    "stage": 5,
     "context": "'Domesplitter'"
   },
   {
@@ -2268,7 +2268,7 @@
     "key": "Masterwork",
     "original": "Masterwork",
     "translation": "杰出的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Masterwork'"
   },
   {
@@ -2276,7 +2276,7 @@
     "key": "of the Oasis",
     "original": "of the Oasis",
     "translation": "·绿洲",
-    "stage": 1,
+    "stage": 5,
     "context": "'of the Oasis'"
   },
   {
@@ -2284,7 +2284,7 @@
     "key": "Fang",
     "original": "Fang",
     "translation": "尖牙",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fang'"
   },
   {
@@ -2292,7 +2292,7 @@
     "key": "Sickle",
     "original": "Sickle",
     "translation": "镰刀",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sickle'"
   },
   {
@@ -2300,7 +2300,7 @@
     "key": "Tribal",
     "original": "Tribal",
     "translation": "部落的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tribal'"
   },
   {
@@ -2308,7 +2308,7 @@
     "key": "Spout",
     "original": "Spout",
     "translation": "龙卷",
-    "stage": 1,
+    "stage": 5,
     "context": "'Spout'"
   },
   {
@@ -2316,7 +2316,7 @@
     "key": "Oversized",
     "original": "Oversized",
     "translation": "超大的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Oversized'"
   },
   {
@@ -2324,7 +2324,7 @@
     "key": "Mutilater",
     "original": "Mutilater",
     "translation": "肢解者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mutilater'"
   },
   {
@@ -2332,7 +2332,7 @@
     "key": "Fleshrender",
     "original": "Fleshrender",
     "translation": "绞肉者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fleshrender'"
   },
   {
@@ -2340,7 +2340,7 @@
     "key": "Choir",
     "original": "Choir",
     "translation": "唱诗班",
-    "stage": 1,
+    "stage": 5,
     "context": "'Choir'"
   },
   {
@@ -2348,7 +2348,7 @@
     "key": "Esteemed",
     "original": "Esteemed",
     "translation": "高贵的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Esteemed'"
   },
   {
@@ -2356,7 +2356,7 @@
     "key": "Scruncher",
     "original": "Scruncher",
     "translation": "蹂躏者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Scruncher'"
   },
   {
@@ -2364,7 +2364,7 @@
     "key": "Deathdealer",
     "original": "Deathdealer",
     "translation": "死亡使者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Deathdealer'"
   },
   {
@@ -2372,7 +2372,7 @@
     "key": "Duke",
     "original": "Duke",
     "translation": "公爵",
-    "stage": 1,
+    "stage": 5,
     "context": "'Duke'"
   },
   {
@@ -2380,7 +2380,7 @@
     "key": "Swiftwind",
     "original": "Swiftwind",
     "translation": "疾风",
-    "stage": 1,
+    "stage": 5,
     "context": "'Swiftwind'"
   },
   {
@@ -2388,7 +2388,7 @@
     "key": "Gassenhauer",
     "original": "Gassenhauer",
     "translation": "双手重剑",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gassenhauer'"
   },
   {
@@ -2396,7 +2396,7 @@
     "key": "Hammer",
     "original": "Hammer",
     "translation": "锤子",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hammer'"
   },
   {
@@ -2412,7 +2412,7 @@
     "key": "Greatshield",
     "original": "Greatshield",
     "translation": "巨盾",
-    "stage": 1,
+    "stage": 5,
     "context": "'Greatshield'"
   },
   {
@@ -2420,7 +2420,7 @@
     "key": "Honor",
     "original": "Honor",
     "translation": "荣耀",
-    "stage": 1,
+    "stage": 5,
     "context": "'Honor'"
   },
   {
@@ -2428,7 +2428,7 @@
     "key": "Conqueror's",
     "original": "Conqueror's",
     "translation": "征服者的",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Conqueror's\""
   },
   {
@@ -2436,7 +2436,7 @@
     "key": "of the Moon",
     "original": "of the Moon",
     "translation": "·月亮",
-    "stage": 1,
+    "stage": 5,
     "context": "'of the Moon'"
   },
   {
@@ -2444,7 +2444,7 @@
     "key": "Messenger",
     "original": "Messenger",
     "translation": "信使",
-    "stage": 1,
+    "stage": 5,
     "context": "'Messenger'"
   },
   {
@@ -2452,7 +2452,7 @@
     "key": "Bonegrinder",
     "original": "Bonegrinder",
     "translation": "碎骨者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bonegrinder'"
   },
   {
@@ -2460,7 +2460,7 @@
     "key": "Warsong",
     "original": "Warsong",
     "translation": "战歌",
-    "stage": 1,
+    "stage": 5,
     "context": "'Warsong'"
   },
   {
@@ -2468,7 +2468,7 @@
     "key": "Spear",
     "original": "Spear",
     "translation": "矛",
-    "stage": 1,
+    "stage": 5,
     "context": "'Spear'"
   },
   {
@@ -2476,7 +2476,7 @@
     "key": "Hailstorm",
     "original": "Hailstorm",
     "translation": "雹暴",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hailstorm'"
   },
   {
@@ -2484,7 +2484,7 @@
     "key": "Solid",
     "original": "Solid",
     "translation": "坚硬的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Solid'"
   },
   {
@@ -2492,7 +2492,7 @@
     "key": "Bladeflurry",
     "original": "Bladeflurry",
     "translation": "乱舞刃锋",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bladeflurry'"
   },
   {
@@ -2500,7 +2500,7 @@
     "key": "Deadly",
     "original": "Deadly",
     "translation": "致命",
-    "stage": 1,
+    "stage": 5,
     "context": "'Deadly'"
   },
   {
@@ -2508,7 +2508,7 @@
     "key": "Iron Guard's",
     "original": "Iron Guard's",
     "translation": "铁卫的",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Iron Guard's\""
   },
   {
@@ -2516,7 +2516,7 @@
     "key": "Northern",
     "original": "Northern",
     "translation": "北方的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Northern'"
   },
   {
@@ -2524,7 +2524,7 @@
     "key": "Wedge",
     "original": "Wedge",
     "translation": "楔子",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wedge'"
   },
   {
@@ -2532,7 +2532,7 @@
     "key": "Legion's",
     "original": "Legion's",
     "translation": "军团的",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Legion's\""
   },
   {
@@ -2540,7 +2540,7 @@
     "key": "Deathbringer",
     "original": "Deathbringer",
     "translation": "死亡使者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Deathbringer'"
   },
   {
@@ -2548,7 +2548,7 @@
     "key": "Billhook",
     "original": "Billhook",
     "translation": "钩镰",
-    "stage": 1,
+    "stage": 5,
     "context": "'Billhook'"
   },
   {
@@ -2556,7 +2556,7 @@
     "key": "Earl",
     "original": "Earl",
     "translation": "伯爵",
-    "stage": 1,
+    "stage": 5,
     "context": "'Earl'"
   },
   {
@@ -2564,7 +2564,7 @@
     "key": "Harvester",
     "original": "Harvester",
     "translation": "收割者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Harvester'"
   },
   {
@@ -2572,7 +2572,7 @@
     "key": "Blades",
     "original": "Blades",
     "translation": "刀锋",
-    "stage": 1,
+    "stage": 5,
     "context": "'Blades'"
   },
   {
@@ -2580,7 +2580,7 @@
     "key": "Stormbringer",
     "original": "Stormbringer",
     "translation": "风暴使者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Stormbringer'"
   },
   {
@@ -2588,7 +2588,7 @@
     "key": "Remnant",
     "original": "Remnant",
     "translation": "圣遗·",
-    "stage": 1,
+    "stage": 5,
     "context": "'Remnant'"
   },
   {
@@ -2596,7 +2596,7 @@
     "key": "Ravenous",
     "original": "Ravenous",
     "translation": "贪婪的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ravenous'"
   },
   {
@@ -2604,7 +2604,7 @@
     "key": "Blind Justice",
     "original": "Blind Justice",
     "translation": "盲目的正义",
-    "stage": 1,
+    "stage": 5,
     "context": "'Blind Justice'"
   },
   {
@@ -2612,7 +2612,7 @@
     "key": "Warblade",
     "original": "Warblade",
     "translation": "战刃",
-    "stage": 1,
+    "stage": 5,
     "context": "'Warblade'"
   },
   {
@@ -2620,7 +2620,7 @@
     "key": "Curved Blade",
     "original": "Curved Blade",
     "translation": "弯刃刀",
-    "stage": 1,
+    "stage": 5,
     "context": "'Curved Blade'"
   },
   {
@@ -2636,7 +2636,7 @@
     "key": "Frozen",
     "original": "Frozen",
     "translation": "冰冻的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Frozen'"
   },
   {
@@ -2644,7 +2644,7 @@
     "key": "Barrage",
     "original": "Barrage",
     "translation": "齐射",
-    "stage": 1,
+    "stage": 5,
     "context": "'Barrage'"
   },
   {
@@ -2652,7 +2652,7 @@
     "key": "Chosen",
     "original": "Chosen",
     "translation": "天选的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Chosen'"
   },
   {
@@ -2660,7 +2660,7 @@
     "key": "Pecker",
     "original": "Pecker",
     "translation": "钻孔者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Pecker'"
   },
   {
@@ -2668,7 +2668,7 @@
     "key": "Ochsenherde",
     "original": "Ochsenherde",
     "translation": "群牛奔腾",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ochsenherde'"
   },
   {
@@ -2676,7 +2676,7 @@
     "key": "Thorns",
     "original": "Thorns",
     "translation": "棘刺",
-    "stage": 1,
+    "stage": 5,
     "context": "'Thorns'"
   },
   {
@@ -2684,7 +2684,7 @@
     "key": "Despoiler's",
     "original": "Despoiler's",
     "translation": "剥夺者的",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Despoiler's\""
   },
   {
@@ -2692,7 +2692,7 @@
     "key": "Bitter",
     "original": "Bitter",
     "translation": "苦涩的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bitter'"
   },
   {
@@ -2700,7 +2700,7 @@
     "key": "Colossal",
     "original": "Colossal",
     "translation": "巍然屹立的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Colossal'"
   },
   {
@@ -2708,7 +2708,7 @@
     "key": "Mercy",
     "original": "Mercy",
     "translation": "宽恕",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mercy'"
   },
   {
@@ -2716,7 +2716,7 @@
     "key": "Cord",
     "original": "Cord",
     "translation": "弦",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cord'"
   },
   {
@@ -2724,7 +2724,7 @@
     "key": "Bloodspiller",
     "original": "Bloodspiller",
     "translation": "饮血者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bloodspiller'"
   },
   {
@@ -2732,7 +2732,7 @@
     "key": "Headcleaver",
     "original": "Headcleaver",
     "translation": "斩首者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Headcleaver'"
   },
   {
@@ -2740,7 +2740,7 @@
     "key": "Misty",
     "original": "Misty",
     "translation": "阿虚",
-    "stage": 1,
+    "stage": 5,
     "context": "'Misty'"
   },
   {
@@ -2748,7 +2748,7 @@
     "key": "Greatsword",
     "original": "Greatsword",
     "translation": "大剑",
-    "stage": 1,
+    "stage": 5,
     "context": "'Greatsword'"
   },
   {
@@ -2780,7 +2780,7 @@
     "key": "Stinging",
     "original": "Stinging",
     "translation": "刺芒的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Stinging'"
   },
   {
@@ -2788,7 +2788,7 @@
     "key": "Reaver's",
     "original": "Reaver's",
     "translation": "掠夺者的",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Reaver's\""
   },
   {
@@ -2796,7 +2796,7 @@
     "key": "Malignant",
     "original": "Malignant",
     "translation": "险恶的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Malignant'"
   },
   {
@@ -2804,7 +2804,7 @@
     "key": "Captain's",
     "original": "Captain's",
     "translation": "队长的",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Captain's\""
   },
   {
@@ -2812,7 +2812,7 @@
     "key": "of Magnificence",
     "original": "of Magnificence",
     "translation": "·华丽",
-    "stage": 1,
+    "stage": 5,
     "context": "'of Magnificence'"
   },
   {
@@ -2820,7 +2820,7 @@
     "key": "of the Morning",
     "original": "of the Morning",
     "translation": "·晨光",
-    "stage": 1,
+    "stage": 5,
     "context": "'of the Morning'"
   },
   {
@@ -2828,7 +2828,7 @@
     "key": "Heartpiercer",
     "original": "Heartpiercer",
     "translation": "穿心者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Heartpiercer'"
   },
   {
@@ -2836,7 +2836,7 @@
     "key": "Axes",
     "original": "Axes",
     "translation": "投斧",
-    "stage": 1,
+    "stage": 5,
     "context": "'Axes'"
   },
   {
@@ -2844,7 +2844,7 @@
     "key": "Warsword",
     "original": "Warsword",
     "translation": "军用大剑",
-    "stage": 1,
+    "stage": 5,
     "context": "'Warsword'"
   },
   {
@@ -2852,7 +2852,7 @@
     "key": "Ward",
     "original": "Ward",
     "translation": "守护",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ward'"
   },
   {
@@ -2860,7 +2860,7 @@
     "key": "Revered",
     "original": "Revered",
     "translation": "崇高的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Revered'"
   },
   {
@@ -2868,7 +2868,7 @@
     "key": "Betrayer",
     "original": "Betrayer",
     "translation": "背弃者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Betrayer'"
   },
   {
@@ -2876,7 +2876,7 @@
     "key": "Conqueror",
     "original": "Conqueror",
     "translation": "征服者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Conqueror'"
   },
   {
@@ -2884,7 +2884,7 @@
     "key": "Gilded",
     "original": "Gilded",
     "translation": "镀金的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gilded'"
   },
   {
@@ -2892,7 +2892,7 @@
     "key": "Quick",
     "original": "Quick",
     "translation": "迅捷的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Quick'"
   },
   {
@@ -2900,7 +2900,7 @@
     "key": "Silver",
     "original": "Silver",
     "translation": "银灰",
-    "stage": 1,
+    "stage": 5,
     "context": "'Silver'"
   },
   {
@@ -2908,7 +2908,7 @@
     "key": "Breachers",
     "original": "Breachers",
     "translation": "突围者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Breachers'"
   },
   {
@@ -2916,7 +2916,7 @@
     "key": "Long lost",
     "original": "Long lost",
     "translation": "失落的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Long lost'"
   },
   {
@@ -2924,7 +2924,7 @@
     "key": "Lord",
     "original": "Lord",
     "translation": "领主",
-    "stage": 1,
+    "stage": 5,
     "context": "'Lord'"
   },
   {
@@ -2932,7 +2932,7 @@
     "key": "Protector",
     "original": "Protector",
     "translation": "保护者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Protector'"
   },
   {
@@ -2940,7 +2940,7 @@
     "key": "Willbreaker",
     "original": "Willbreaker",
     "translation": "摧心者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Willbreaker'"
   },
   {
@@ -2948,7 +2948,7 @@
     "key": "Thunderbringer",
     "original": "Thunderbringer",
     "translation": "唤雷者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Thunderbringer'"
   },
   {
@@ -2956,7 +2956,7 @@
     "key": "Rugged",
     "original": "Rugged",
     "translation": "牢固的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rugged'"
   },
   {
@@ -2964,7 +2964,7 @@
     "key": "Gruesome",
     "original": "Gruesome",
     "translation": "可怖的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gruesome'"
   },
   {
@@ -2972,7 +2972,7 @@
     "key": "Earthshaker",
     "original": "Earthshaker",
     "translation": "撼地者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Earthshaker'"
   },
   {
@@ -2980,7 +2980,7 @@
     "key": "Firm",
     "original": "Firm",
     "translation": "坚定的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Firm'"
   },
   {
@@ -2988,7 +2988,7 @@
     "key": "Bones",
     "original": "Bones",
     "translation": "小骨头",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bones'"
   },
   {
@@ -2996,7 +2996,7 @@
     "key": "Hound",
     "original": "Hound",
     "translation": "猎犬",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hound'"
   },
   {
@@ -3012,7 +3012,7 @@
     "key": "Claymore",
     "original": "Claymore",
     "translation": "阔剑",
-    "stage": 1,
+    "stage": 5,
     "context": "'Claymore'"
   },
   {
@@ -3020,7 +3020,7 @@
     "key": "Grizzle",
     "original": "Grizzle",
     "translation": "格瑞兹",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grizzle'"
   },
   {
@@ -3028,7 +3028,7 @@
     "key": "Long Reach",
     "original": "Long Reach",
     "translation": "长柄剑",
-    "stage": 1,
+    "stage": 5,
     "context": "'Long Reach'"
   },
   {
@@ -3036,7 +3036,7 @@
     "key": "Iron eater",
     "original": "Iron eater",
     "translation": "食铁者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Iron eater'"
   },
   {
@@ -3044,7 +3044,7 @@
     "key": "Witherbrand",
     "original": "Witherbrand",
     "translation": "凋零之刃",
-    "stage": 1,
+    "stage": 5,
     "context": "'Witherbrand'"
   },
   {
@@ -3052,7 +3052,7 @@
     "key": "Assassin's",
     "original": "Assassin's",
     "translation": "刺客的",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Assassin's\""
   },
   {
@@ -3060,7 +3060,7 @@
     "key": "Thrower",
     "original": "Thrower",
     "translation": "投手",
-    "stage": 1,
+    "stage": 5,
     "context": "'Thrower'"
   },
   {
@@ -3068,7 +3068,7 @@
     "key": "Mace",
     "original": "Mace",
     "translation": "锤",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mace'"
   },
   {
@@ -3076,7 +3076,7 @@
     "key": "Sellsword's",
     "original": "Sellsword's",
     "translation": "佣兵的",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Sellsword's\""
   },
   {
@@ -3084,7 +3084,7 @@
     "key": "Hacker",
     "original": "Hacker",
     "translation": "劈砍者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hacker'"
   },
   {
@@ -3092,7 +3092,7 @@
     "key": "Ghost",
     "original": "Ghost",
     "translation": "幽灵",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ghost'"
   },
   {
@@ -3108,7 +3108,7 @@
     "key": "Reaper",
     "original": "Reaper",
     "translation": "死神",
-    "stage": 1,
+    "stage": 5,
     "context": "'Reaper'"
   },
   {
@@ -3116,7 +3116,7 @@
     "key": "Tongue",
     "original": "Tongue",
     "translation": "长舌",
-    "stage": 1,
+    "stage": 5,
     "context": "'Tongue'"
   },
   {
@@ -3124,7 +3124,7 @@
     "key": "Keepsake",
     "original": "Keepsake",
     "translation": "纪念·",
-    "stage": 1,
+    "stage": 5,
     "context": "'Keepsake'"
   },
   {
@@ -3132,7 +3132,7 @@
     "key": "Voulge",
     "original": "Voulge",
     "translation": "斧枪",
-    "stage": 1,
+    "stage": 5,
     "context": "'Voulge'"
   },
   {
@@ -3140,7 +3140,7 @@
     "key": "Bloodletter",
     "original": "Bloodletter",
     "translation": "放血者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bloodletter'"
   },
   {
@@ -3148,7 +3148,7 @@
     "key": "Barb",
     "original": "Barb",
     "translation": "倒钩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Barb'"
   },
   {
@@ -3156,7 +3156,7 @@
     "key": "Reckoning",
     "original": "Reckoning",
     "translation": "审判",
-    "stage": 1,
+    "stage": 5,
     "context": "'Reckoning'"
   },
   {
@@ -3164,7 +3164,7 @@
     "key": "Basher",
     "original": "Basher",
     "translation": "猛击者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Basher'"
   },
   {
@@ -3172,7 +3172,7 @@
     "key": "Brutalizer",
     "original": "Brutalizer",
     "translation": "残虐者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Brutalizer'"
   },
   {
@@ -3180,7 +3180,7 @@
     "key": "Knightslayer",
     "original": "Knightslayer",
     "translation": "骑士杀手",
-    "stage": 1,
+    "stage": 5,
     "context": "'Knightslayer'"
   },
   {
@@ -3188,7 +3188,7 @@
     "key": "Baton",
     "original": "Baton",
     "translation": "短棍",
-    "stage": 1,
+    "stage": 5,
     "context": "'Baton'"
   },
   {
@@ -3196,7 +3196,7 @@
     "key": "Punisher",
     "original": "Punisher",
     "translation": "惩罚者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Punisher'"
   },
   {
@@ -3204,7 +3204,7 @@
     "key": "Club",
     "original": "Club",
     "translation": "棒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Club'"
   },
   {
@@ -3212,7 +3212,7 @@
     "key": "Gonne",
     "original": "Gonne",
     "translation": "火枪",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gonne'"
   },
   {
@@ -3220,7 +3220,7 @@
     "key": "Hyde",
     "original": "Hyde",
     "translation": "海德",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hyde'"
   },
   {
@@ -3236,7 +3236,7 @@
     "key": "Callous",
     "original": "Callous",
     "translation": "冰冷的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Callous'"
   },
   {
@@ -3244,7 +3244,7 @@
     "key": "Firebreather",
     "original": "Firebreather",
     "translation": "龙息",
-    "stage": 1,
+    "stage": 5,
     "context": "'Firebreather'"
   },
   {
@@ -3252,7 +3252,7 @@
     "key": "Mutilator",
     "original": "Mutilator",
     "translation": "毁坏者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Mutilator'"
   },
   {
@@ -3260,7 +3260,7 @@
     "key": "Beheader",
     "original": "Beheader",
     "translation": "斩首者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Beheader'"
   },
   {
@@ -3276,7 +3276,7 @@
     "key": "Sting",
     "original": "Sting",
     "translation": "毒针",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sting'"
   },
   {
@@ -3284,7 +3284,7 @@
     "key": "Dire",
     "original": "Dire",
     "translation": "恐怖的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dire'"
   },
   {
@@ -3292,7 +3292,7 @@
     "key": "Sword",
     "original": "Sword",
     "translation": "剑",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sword'"
   },
   {
@@ -3300,7 +3300,7 @@
     "key": "of Old",
     "original": "of Old",
     "translation": "·陈旧",
-    "stage": 1,
+    "stage": 5,
     "context": "'of Old'"
   },
   {
@@ -3308,7 +3308,7 @@
     "key": "Hail",
     "original": "Hail",
     "translation": "冰雹",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hail'"
   },
   {
@@ -3316,7 +3316,7 @@
     "key": "Blade",
     "original": "Blade",
     "translation": "刃",
-    "stage": 1,
+    "stage": 5,
     "context": "'Blade'"
   },
   {
@@ -3324,7 +3324,7 @@
     "key": "Ripper",
     "original": "Ripper",
     "translation": "开膛者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ripper'"
   },
   {
@@ -3332,7 +3332,7 @@
     "key": "Stakes",
     "original": "Stakes",
     "translation": "尖桩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Stakes'"
   },
   {
@@ -3340,7 +3340,7 @@
     "key": "Cujo",
     "original": "Cujo",
     "translation": "库丘",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cujo'"
   },
   {
@@ -3348,7 +3348,7 @@
     "key": "Lament",
     "original": "Lament",
     "translation": "挽歌",
-    "stage": 1,
+    "stage": 5,
     "context": "'Lament'"
   },
   {
@@ -3356,7 +3356,7 @@
     "key": "Rags",
     "original": "Rags",
     "translation": "抹布",
-    "stage": 1,
+    "stage": 5,
     "context": "'Rags'"
   },
   {
@@ -3364,7 +3364,7 @@
     "key": "Edges",
     "original": "Edges",
     "translation": "利刃",
-    "stage": 1,
+    "stage": 5,
     "context": "'Edges'"
   },
   {
@@ -3372,7 +3372,7 @@
     "key": "Spitter",
     "original": "Spitter",
     "translation": "喷吐者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Spitter'"
   },
   {
@@ -3380,7 +3380,7 @@
     "key": "Masterstroke",
     "original": "Masterstroke",
     "translation": "绝妙的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Masterstroke'"
   },
   {
@@ -3388,7 +3388,7 @@
     "key": "Exquisite",
     "original": "Exquisite",
     "translation": "精致的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Exquisite'"
   },
   {
@@ -3396,7 +3396,7 @@
     "key": "Torrent",
     "original": "Torrent",
     "translation": "激浪",
-    "stage": 1,
+    "stage": 5,
     "context": "'Torrent'"
   },
   {
@@ -3404,7 +3404,7 @@
     "key": "Amarog",
     "original": "Amarog",
     "translation": "奥马罗格",
-    "stage": 1,
+    "stage": 5,
     "context": "'Amarog'"
   },
   {
@@ -3412,7 +3412,7 @@
     "key": "Magnificent",
     "original": "Magnificent",
     "translation": "宏伟的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Magnificent'"
   },
   {
@@ -3420,7 +3420,7 @@
     "key": "Insurmountable",
     "original": "Insurmountable",
     "translation": "不可逾越的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Insurmountable'"
   },
   {
@@ -3428,7 +3428,7 @@
     "key": "Blaze",
     "original": "Blaze",
     "translation": "布雷泽",
-    "stage": 1,
+    "stage": 5,
     "context": "'Blaze'"
   },
   {
@@ -3436,7 +3436,7 @@
     "key": "Venom",
     "original": "Venom",
     "translation": "毒牙",
-    "stage": 1,
+    "stage": 5,
     "context": "'Venom'"
   },
   {
@@ -3444,7 +3444,7 @@
     "key": "Hatred",
     "original": "Hatred",
     "translation": "憎恶",
-    "stage": 1,
+    "stage": 5,
     "context": "'Hatred'"
   },
   {
@@ -3452,7 +3452,7 @@
     "key": "Immemorial",
     "original": "Immemorial",
     "translation": "太古的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Immemorial'"
   },
   {
@@ -3460,7 +3460,7 @@
     "key": "Backstabber",
     "original": "Backstabber",
     "translation": "背刺者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Backstabber'"
   },
   {
@@ -3468,7 +3468,7 @@
     "key": "of Rage",
     "original": "of Rage",
     "translation": "·愤怒",
-    "stage": 1,
+    "stage": 5,
     "context": "'of Rage'"
   },
   {
@@ -3476,7 +3476,7 @@
     "key": "Grim",
     "original": "Grim",
     "translation": "阴寒的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grim'"
   },
   {
@@ -3484,7 +3484,7 @@
     "key": "Ravagers",
     "original": "Ravagers",
     "translation": "掠袭者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ravagers'"
   },
   {
@@ -3492,7 +3492,7 @@
     "key": "Slayers",
     "original": "Slayers",
     "translation": "杀手",
-    "stage": 1,
+    "stage": 5,
     "context": "'Slayers'"
   },
   {
@@ -3500,7 +3500,7 @@
     "key": "Dignified",
     "original": "Dignified",
     "translation": "威严的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dignified'"
   },
   {
@@ -3508,7 +3508,7 @@
     "key": "Carapace",
     "original": "Carapace",
     "translation": "甲壳",
-    "stage": 1,
+    "stage": 5,
     "context": "'Carapace'"
   },
   {
@@ -3516,7 +3516,7 @@
     "key": "Dart",
     "original": "Dart",
     "translation": "矢",
-    "stage": 1,
+    "stage": 5,
     "context": "'Dart'"
   },
   {
@@ -3524,7 +3524,7 @@
     "key": "Trouncer",
     "original": "Trouncer",
     "translation": "决胜",
-    "stage": 1,
+    "stage": 5,
     "context": "'Trouncer'"
   },
   {
@@ -3532,7 +3532,7 @@
     "key": "Snake",
     "original": "Snake",
     "translation": "蛇",
-    "stage": 1,
+    "stage": 5,
     "context": "'Snake'"
   },
   {
@@ -3540,7 +3540,7 @@
     "key": "Bastion",
     "original": "Bastion",
     "translation": "堡垒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bastion'"
   },
   {
@@ -3548,7 +3548,7 @@
     "key": "of the South",
     "original": "of the South",
     "translation": "·南方",
-    "stage": 1,
+    "stage": 5,
     "context": "'of the South'"
   },
   {
@@ -3556,7 +3556,7 @@
     "key": "Spine",
     "original": "Spine",
     "translation": "脊刺",
-    "stage": 1,
+    "stage": 5,
     "context": "'Spine'"
   },
   {
@@ -3564,7 +3564,7 @@
     "key": "Firespitter",
     "original": "Firespitter",
     "translation": "火舌喷吐者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Firespitter'"
   },
   {
@@ -3572,7 +3572,7 @@
     "key": "Skullwarper",
     "original": "Skullwarper",
     "translation": "颅骨扭曲者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Skullwarper'"
   },
   {
@@ -3580,7 +3580,7 @@
     "key": "Sticky",
     "original": "Sticky",
     "translation": "黏糊糊的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sticky'"
   },
   {
@@ -3588,7 +3588,7 @@
     "key": "Flight",
     "original": "Flight",
     "translation": "天擎",
-    "stage": 1,
+    "stage": 5,
     "context": "'Flight'"
   },
   {
@@ -3596,7 +3596,7 @@
     "key": "Spanker",
     "original": "Spanker",
     "translation": "惩击者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Spanker'"
   },
   {
@@ -3604,7 +3604,7 @@
     "key": "Nomad's",
     "original": "Nomad's",
     "translation": "游牧民的",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Nomad's\""
   },
   {
@@ -3612,7 +3612,7 @@
     "key": "Axe",
     "original": "Axe",
     "translation": "斧头",
-    "stage": 1,
+    "stage": 5,
     "context": "'Axe'"
   },
   {
@@ -3620,7 +3620,7 @@
     "key": "Throwing Spears",
     "original": "Throwing Spears",
     "translation": "投矛",
-    "stage": 1,
+    "stage": 5,
     "context": "'Throwing Spears'"
   },
   {
@@ -3628,7 +3628,7 @@
     "key": "Grace",
     "original": "Grace",
     "translation": "荣光",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grace'"
   },
   {
@@ -3636,7 +3636,7 @@
     "key": "Gatecrasher",
     "original": "Gatecrasher",
     "translation": "破门者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gatecrasher'"
   },
   {
@@ -3644,7 +3644,7 @@
     "key": "Spath",
     "original": "Spath",
     "translation": "开山斧",
-    "stage": 1,
+    "stage": 5,
     "context": "'Spath'"
   },
   {
@@ -3652,7 +3652,7 @@
     "key": "Warlord's",
     "original": "Warlord's",
     "translation": "军阀的",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Warlord's\""
   },
   {
@@ -3660,7 +3660,7 @@
     "key": "Recurve",
     "original": "Recurve",
     "translation": "反曲弓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Recurve'"
   },
   {
@@ -3668,7 +3668,7 @@
     "key": "Haze",
     "original": "Haze",
     "translation": "哈兹",
-    "stage": 1,
+    "stage": 5,
     "context": "'Haze'"
   },
   {
@@ -3676,7 +3676,7 @@
     "key": "Vile",
     "original": "Vile",
     "translation": "卑鄙的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Vile'"
   },
   {
@@ -3684,7 +3684,7 @@
     "key": "Gouge",
     "original": "Gouge",
     "translation": "凿子",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gouge'"
   },
   {
@@ -3692,7 +3692,7 @@
     "key": "Claw",
     "original": "Claw",
     "translation": "爪爪",
-    "stage": 1,
+    "stage": 5,
     "context": "'Claw'"
   },
   {
@@ -3700,7 +3700,7 @@
     "key": "Scythe",
     "original": "Scythe",
     "translation": "长柄镰刀",
-    "stage": 1,
+    "stage": 5,
     "context": "'Scythe'"
   },
   {
@@ -3708,7 +3708,7 @@
     "key": "Spinning Death",
     "original": "Spinning Death",
     "translation": "轮转死神",
-    "stage": 1,
+    "stage": 5,
     "context": "'Spinning Death'"
   },
   {
@@ -3716,7 +3716,7 @@
     "key": "Balista",
     "original": "Balista",
     "translation": "弩弓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Balista'"
   },
   {
@@ -3732,7 +3732,7 @@
     "key": "Shieldbreaker",
     "original": "Shieldbreaker",
     "translation": "破盾者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shieldbreaker'"
   },
   {
@@ -3740,7 +3740,7 @@
     "key": "Skewer",
     "original": "Skewer",
     "translation": "刺钎",
-    "stage": 1,
+    "stage": 5,
     "context": "'Skewer'"
   },
   {
@@ -3748,7 +3748,7 @@
     "key": "Catchaser",
     "original": "Catchaser",
     "translation": "捉猫犬",
-    "stage": 1,
+    "stage": 5,
     "context": "'Catchaser'"
   },
   {
@@ -3756,7 +3756,7 @@
     "key": "Grasp",
     "original": "Grasp",
     "translation": "稳固者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grasp'"
   },
   {
@@ -3764,7 +3764,7 @@
     "key": "Trident",
     "original": "Trident",
     "translation": "三叉戟",
-    "stage": 1,
+    "stage": 5,
     "context": "'Trident'"
   },
   {
@@ -3772,7 +3772,7 @@
     "key": "Longpike",
     "original": "Longpike",
     "translation": "长枪",
-    "stage": 1,
+    "stage": 5,
     "context": "'Longpike'"
   },
   {
@@ -3780,7 +3780,7 @@
     "key": "Bruiser",
     "original": "Bruiser",
     "translation": "捶打者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bruiser'"
   },
   {
@@ -3788,7 +3788,7 @@
     "key": "Shiv",
     "original": "Shiv",
     "translation": "毒刃",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shiv'"
   },
   {
@@ -3796,7 +3796,7 @@
     "key": "Assaulter",
     "original": "Assaulter",
     "translation": "突袭者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Assaulter'"
   },
   {
@@ -3804,7 +3804,7 @@
     "key": "Sinew",
     "original": "Sinew",
     "translation": "筋弦",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sinew'"
   },
   {
@@ -3812,7 +3812,7 @@
     "key": "Red Rivers",
     "original": "Red Rivers",
     "translation": "血河",
-    "stage": 1,
+    "stage": 5,
     "context": "'Red Rivers'"
   },
   {
@@ -3820,7 +3820,7 @@
     "key": "Backstabbing",
     "original": "Backstabbing",
     "translation": "背刺之",
-    "stage": 1,
+    "stage": 5,
     "context": "'Backstabbing'"
   },
   {
@@ -3828,7 +3828,7 @@
     "key": "Ray",
     "original": "Ray",
     "translation": "疾射",
-    "stage": 1,
+    "stage": 5,
     "context": "'Ray'"
   },
   {
@@ -3836,7 +3836,7 @@
     "key": "Scimitar",
     "original": "Scimitar",
     "translation": "短弯刀",
-    "stage": 1,
+    "stage": 5,
     "context": "'Scimitar'"
   },
   {
@@ -3844,7 +3844,7 @@
     "key": "The",
     "original": "The",
     "translation": "唯一的",
-    "stage": 1,
+    "stage": 5,
     "context": "'The'"
   },
   {
@@ -3852,7 +3852,7 @@
     "key": "Stout",
     "original": "Stout",
     "translation": "坚实的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Stout'"
   },
   {
@@ -3860,7 +3860,7 @@
     "key": "of the Stars",
     "original": "of the Stars",
     "translation": "·星辰",
-    "stage": 1,
+    "stage": 5,
     "context": "'of the Stars'"
   },
   {
@@ -3868,7 +3868,7 @@
     "key": "Gladiator's",
     "original": "Gladiator's",
     "translation": "角斗士的",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Gladiator's\""
   },
   {
@@ -3876,7 +3876,7 @@
     "key": "Stormtail",
     "original": "Stormtail",
     "translation": "扇风尾",
-    "stage": 1,
+    "stage": 5,
     "context": "'Stormtail'"
   },
   {
@@ -3884,7 +3884,7 @@
     "key": "Glorious",
     "original": "Glorious",
     "translation": "辉煌的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Glorious'"
   },
   {
@@ -3892,7 +3892,7 @@
     "key": "Incorruptible",
     "original": "Incorruptible",
     "translation": "不毁的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Incorruptible'"
   },
   {
@@ -3900,7 +3900,7 @@
     "key": "Carver",
     "original": "Carver",
     "translation": "血肉雕刻者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Carver'"
   },
   {
@@ -3908,7 +3908,7 @@
     "key": "Precursor's",
     "original": "Precursor's",
     "translation": "先驱的",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Precursor's\""
   },
   {
@@ -3916,7 +3916,7 @@
     "key": "Brant",
     "original": "Brant",
     "translation": "布兰特",
-    "stage": 1,
+    "stage": 5,
     "context": "'Brant'"
   },
   {
@@ -3924,7 +3924,7 @@
     "key": "Sturdy",
     "original": "Sturdy",
     "translation": "结实的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Sturdy'"
   },
   {
@@ -3932,7 +3932,7 @@
     "key": "Razor",
     "original": "Razor",
     "translation": "剃刀",
-    "stage": 1,
+    "stage": 5,
     "context": "'Razor'"
   },
   {
@@ -3940,7 +3940,7 @@
     "key": "Malice",
     "original": "Malice",
     "translation": "怨毒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Malice'"
   },
   {
@@ -3948,7 +3948,7 @@
     "key": "Spines",
     "original": "Spines",
     "translation": "脊刺",
-    "stage": 1,
+    "stage": 5,
     "context": "'Spines'"
   },
   {
@@ -3956,7 +3956,7 @@
     "key": "Distinguished",
     "original": "Distinguished",
     "translation": "尊贵的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Distinguished'"
   },
   {
@@ -3964,7 +3964,7 @@
     "key": "Shredders",
     "original": "Shredders",
     "translation": "碎肉机",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shredders'"
   },
   {
@@ -3972,7 +3972,7 @@
     "key": "Banger",
     "original": "Banger",
     "translation": "响炮",
-    "stage": 1,
+    "stage": 5,
     "context": "'Banger'"
   },
   {
@@ -3980,7 +3980,7 @@
     "key": "Silver Lance",
     "original": "Silver Lance",
     "translation": "白银之枪",
-    "stage": 1,
+    "stage": 5,
     "context": "'Silver Lance'"
   },
   {
@@ -3988,7 +3988,7 @@
     "key": "Barricade",
     "original": "Barricade",
     "translation": "障壁",
-    "stage": 1,
+    "stage": 5,
     "context": "'Barricade'"
   },
   {
@@ -3996,7 +3996,7 @@
     "key": "Fleshripper",
     "original": "Fleshripper",
     "translation": "撕肉者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Fleshripper'"
   },
   {
@@ -4004,7 +4004,7 @@
     "key": "Redtooth",
     "original": "Redtooth",
     "translation": "红牙",
-    "stage": 1,
+    "stage": 5,
     "context": "'Redtooth'"
   },
   {
@@ -4012,7 +4012,7 @@
     "key": "Runner",
     "original": "Runner",
     "translation": "跑跑",
-    "stage": 1,
+    "stage": 5,
     "context": "'Runner'"
   },
   {
@@ -4020,7 +4020,7 @@
     "key": "of Cleansing Fire",
     "original": "of Cleansing Fire",
     "translation": "·净化之火",
-    "stage": 1,
+    "stage": 5,
     "context": "'of Cleansing Fire'"
   },
   {
@@ -4028,7 +4028,7 @@
     "key": "of the Rising Sun",
     "original": "of the Rising Sun",
     "translation": "·旭日",
-    "stage": 1,
+    "stage": 5,
     "context": "'of the Rising Sun'"
   },
   {
@@ -4036,7 +4036,7 @@
     "key": "Shafted Axe",
     "original": "Shafted Axe",
     "translation": "长柄战斧",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shafted Axe'"
   },
   {
@@ -4044,7 +4044,7 @@
     "key": "Ancestors'",
     "original": "Ancestors'",
     "translation": "祖先的",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Ancestors'\""
   },
   {
@@ -4052,7 +4052,7 @@
     "key": "Pointy",
     "original": "Pointy",
     "translation": "尖锐的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Pointy'"
   },
   {
@@ -4060,7 +4060,7 @@
     "key": "Phalanx",
     "original": "Phalanx",
     "translation": "方阵",
-    "stage": 1,
+    "stage": 5,
     "context": "'Phalanx'"
   },
   {
@@ -4076,7 +4076,7 @@
     "key": "Bonefur",
     "original": "Bonefur",
     "translation": "瘦仔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bonefur'"
   },
   {
@@ -4084,7 +4084,7 @@
     "key": "of the Gilder",
     "original": "of the Gilder",
     "translation": "·镀金者",
-    "stage": 1,
+    "stage": 5,
     "context": "'of the Gilder'"
   },
   {
@@ -4092,7 +4092,7 @@
     "key": "Gasher",
     "original": "Gasher",
     "translation": "砍杀者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Gasher'"
   },
   {
@@ -4108,7 +4108,7 @@
     "key": "Pummeler",
     "original": "Pummeler",
     "translation": "击锤",
-    "stage": 1,
+    "stage": 5,
     "context": "'Pummeler'"
   },
   {
@@ -4116,7 +4116,7 @@
     "key": "Grayfang",
     "original": "Grayfang",
     "translation": "灰牙",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grayfang'"
   },
   {
@@ -4132,7 +4132,7 @@
     "key": "Manslayer",
     "original": "Manslayer",
     "translation": "谋害者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Manslayer'"
   },
   {
@@ -4156,7 +4156,7 @@
     "key": "Spikes",
     "original": "Spikes",
     "translation": "尖刺",
-    "stage": 1,
+    "stage": 5,
     "context": "'Spikes'"
   },
   {
@@ -4164,7 +4164,7 @@
     "key": "Bloodthirster",
     "original": "Bloodthirster",
     "translation": "渴血者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Bloodthirster'"
   },
   {
@@ -4172,7 +4172,7 @@
     "key": "Spirit",
     "original": "Spirit",
     "translation": "精神",
-    "stage": 1,
+    "stage": 5,
     "context": "'Spirit'"
   },
   {
@@ -4180,7 +4180,7 @@
     "key": "Violent",
     "original": "Violent",
     "translation": "残酷的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Violent'"
   },
   {
@@ -4188,7 +4188,7 @@
     "key": "Curio",
     "original": "Curio",
     "translation": "古董",
-    "stage": 1,
+    "stage": 5,
     "context": "'Curio'"
   },
   {
@@ -4196,7 +4196,7 @@
     "key": "Grisly",
     "original": "Grisly",
     "translation": "可怕的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Grisly'"
   },
   {
@@ -4204,7 +4204,7 @@
     "key": "Forefather's",
     "original": "Forefather's",
     "translation": "先祖之",
-    "stage": 1,
+    "stage": 5,
     "context": "\"Forefather's\""
   },
   {
@@ -4212,7 +4212,7 @@
     "key": "Longbow",
     "original": "Longbow",
     "translation": "长弓",
-    "stage": 1,
+    "stage": 5,
     "context": "'Longbow'"
   },
   {
@@ -4228,7 +4228,7 @@
     "key": "Edge",
     "original": "Edge",
     "translation": "利刃",
-    "stage": 1,
+    "stage": 5,
     "context": "'Edge'"
   },
   {
@@ -4236,7 +4236,7 @@
     "key": "Oathbreaker",
     "original": "Oathbreaker",
     "translation": "背誓者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Oathbreaker'"
   },
   {
@@ -4244,7 +4244,7 @@
     "key": "Shooter",
     "original": "Shooter",
     "translation": "射手",
-    "stage": 1,
+    "stage": 5,
     "context": "'Shooter'"
   },
   {
@@ -4252,7 +4252,7 @@
     "key": "Cherished",
     "original": "Cherished",
     "translation": "珍爱的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cherished'"
   },
   {
@@ -4260,7 +4260,7 @@
     "key": "Knocker",
     "original": "Knocker",
     "translation": "敲打者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Knocker'"
   },
   {
@@ -4268,7 +4268,7 @@
     "key": "Lasher",
     "original": "Lasher",
     "translation": "鞭尾",
-    "stage": 1,
+    "stage": 5,
     "context": "'Lasher'"
   },
   {
@@ -4276,7 +4276,7 @@
     "key": "Warmace",
     "original": "Warmace",
     "translation": "战棒",
-    "stage": 1,
+    "stage": 5,
     "context": "'Warmace'"
   },
   {
@@ -4284,7 +4284,7 @@
     "key": "Buried",
     "original": "Buried",
     "translation": "被埋葬的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Buried'"
   },
   {
@@ -4292,7 +4292,7 @@
     "key": "Emissary",
     "original": "Emissary",
     "translation": "密使",
-    "stage": 1,
+    "stage": 5,
     "context": "'Emissary'"
   },
   {
@@ -4300,7 +4300,7 @@
     "key": "Glimmer",
     "original": "Glimmer",
     "translation": "晨光",
-    "stage": 1,
+    "stage": 5,
     "context": "'Glimmer'"
   },
   {
@@ -4308,7 +4308,7 @@
     "key": "Barbs",
     "original": "Barbs",
     "translation": "倒钩",
-    "stage": 1,
+    "stage": 5,
     "context": "'Barbs'"
   },
   {
@@ -4316,7 +4316,7 @@
     "key": "Stonefist",
     "original": "Stonefist",
     "translation": "大地之拳",
-    "stage": 1,
+    "stage": 5,
     "context": "'Stonefist'"
   },
   {
@@ -4324,7 +4324,7 @@
     "key": "Zweihander",
     "original": "Zweihander",
     "translation": "双手剑",
-    "stage": 1,
+    "stage": 5,
     "context": "'Zweihander'"
   },
   {
@@ -4332,7 +4332,7 @@
     "key": "Harbingers",
     "original": "Harbingers",
     "translation": "死亡宣告",
-    "stage": 1,
+    "stage": 5,
     "context": "'Harbingers'"
   },
   {
@@ -4340,7 +4340,7 @@
     "key": "Cutlass",
     "original": "Cutlass",
     "translation": "水手弯刀",
-    "stage": 1,
+    "stage": 5,
     "context": "'Cutlass'"
   },
   {
@@ -4348,7 +4348,7 @@
     "key": "Battle-forged",
     "original": "Battle-forged",
     "translation": "身经百战的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Battle-forged'"
   },
   {
@@ -4356,7 +4356,7 @@
     "key": "Flail",
     "original": "Flail",
     "translation": "链枷",
-    "stage": 1,
+    "stage": 5,
     "context": "'Flail'"
   },
   {
@@ -4364,7 +4364,7 @@
     "key": "Wall",
     "original": "Wall",
     "translation": "盾墙",
-    "stage": 1,
+    "stage": 5,
     "context": "'Wall'"
   },
   {
@@ -4372,7 +4372,7 @@
     "key": "Windslasher",
     "original": "Windslasher",
     "translation": "斩风者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Windslasher'"
   },
   {
@@ -4380,7 +4380,7 @@
     "key": "Guardian",
     "original": "Guardian",
     "translation": "守护者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Guardian'"
   },
   {
@@ -4388,7 +4388,7 @@
     "key": "Chilling",
     "original": "Chilling",
     "translation": "冰寒的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Chilling'"
   },
   {
@@ -4396,7 +4396,7 @@
     "key": "of Carnage",
     "original": "of Carnage",
     "translation": "·大屠杀",
-    "stage": 1,
+    "stage": 5,
     "context": "'of Carnage'"
   },
   {
@@ -4404,7 +4404,7 @@
     "key": "Brazen",
     "original": "Brazen",
     "translation": "布拉森",
-    "stage": 1,
+    "stage": 5,
     "context": "'Brazen'"
   },
   {
@@ -4412,7 +4412,7 @@
     "key": "Keeper",
     "original": "Keeper",
     "translation": "拦截者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Keeper'"
   },
   {
@@ -4420,7 +4420,7 @@
     "key": "Quickblade",
     "original": "Quickblade",
     "translation": "快刀",
-    "stage": 1,
+    "stage": 5,
     "context": "'Quickblade'"
   },
   {
@@ -4428,7 +4428,7 @@
     "key": "Maugrim",
     "original": "Maugrim",
     "translation": "奥格瑞姆",
-    "stage": 1,
+    "stage": 5,
     "context": "'Maugrim'"
   },
   {
@@ -4436,7 +4436,7 @@
     "key": "Razor-sharp",
     "original": "Razor-sharp",
     "translation": "锋锐的",
-    "stage": 1,
+    "stage": 5,
     "context": "'Razor-sharp'"
   },
   {
@@ -4444,7 +4444,7 @@
     "key": "Menfeller",
     "original": "Menfeller",
     "translation": "屠杀者",
-    "stage": 1,
+    "stage": 5,
     "context": "'Menfeller'"
   },
   {
@@ -4452,7 +4452,7 @@
     "key": "Splinter",
     "original": "Splinter",
     "translation": "纤刃",
-    "stage": 1,
+    "stage": 5,
     "context": "'Splinter'"
   },
   {
@@ -4460,7 +4460,7 @@
     "key": "Spire",
     "original": "Spire",
     "translation": "尖塔",
-    "stage": 1,
+    "stage": 5,
     "context": "'Spire'"
   },
   {
@@ -4468,7 +4468,7 @@
     "key": "Pincer",
     "original": "Pincer",
     "translation": "钢钳",
-    "stage": 1,
+    "stage": 5,
     "context": "'Pincer'"
   }
 ]
